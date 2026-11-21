@@ -2,7 +2,7 @@
 layout: app-solcast
 title: Solcast
 app_icon: /assets/app-icons/icon_Solcast.png
-app_description: "실시간 날씨와 여러분의 하루에 맞춘 개인 맞춤형 라이프스타일 안내."
+app_description: "매일의 날씨 가이드: 무엇을 입고, 무엇을 챙기고, 무엇을 조심할지 알려 드립니다."
 app_store_url: "https://apps.apple.com/us/app/solcast/id6763927556"
 lang: ko
 permalink: /solcast/ko/
@@ -10,31 +10,31 @@ redirect_from:
   - /marketing-url/solcast/ko/
 ---
 
-# 어떻게 입고, 계획하고, 하루를 지킬지 정확히 아세요.
+# 어떻게 입고, 계획하고, 대비할지 정확히 알 수 있습니다.
 
-Solcast는 예보를 넘어섭니다. 무엇을 입을지, 언제 우산을 챙길지, 가족을 어떻게 편안하게 지킬지 알려줍니다. 이 모든 것이 여러분의 삶에 맞춰 개인화되고 쉬운 언어로 전달됩니다. 광고 없음, 계정 없음, 그리고 무료로 사용할 수 있습니다. 그냥 열고 사용하세요.
+Solcast는 날씨를 대신 읽고 하루에 어떤 의미인지 알려 줍니다. 무엇을 입을지, 무엇을 챙길지, 무엇을 조심할지. 아이와 반려동물도 함께 챙기며, 쉬운 말로 전합니다. 광고 없음, 계정 없음, 무료 다운로드.
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Solcast highlights">
-  <span class="marketing-chip">숫자가 아닌 답</span>
-  <span class="marketing-chip">16가지 라이프스타일 지수</span>
-  <span class="marketing-chip">광고나 계정 없음</span>
-  <span class="marketing-chip">무료로 사용</span>
+  <span class="marketing-chip">숫자 대신 답</span>
+  <span class="marketing-chip">16가지 생활 지수</span>
+  <span class="marketing-chip">공식 기상 특보</span>
+  <span class="marketing-chip">광고·계정 없음</span>
 </div>
 
-<div class="marketing-stat-grid" aria-label="Solcast at a glance">
+<div class="marketing-stat-grid" aria-label="Solcast 한눈에 보기">
   <article class="marketing-stat">
     <span class="marketing-stat-value">16</span>
-    <span class="marketing-stat-label">자외선과 SPF부터 대기질과 수분 섭취까지, 개인 맞춤형 라이프스타일 지수</span>
+    <span class="marketing-stat-label">가지 생활 지수. 자외선과 자외선 차단제부터 대기질과 수분 섭취까지</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">7일</span>
-    <span class="marketing-stat-label">기온, 바람, 자외선, 강수, 대기질, 꽃가루를 담은 예보</span>
+    <span class="marketing-stat-label">예보와 앞으로 24시간의 시간별 보기</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">비공개이자 기기 내 처리로, 계정 없음, 추적 없음, 광고 없음</span>
+    <span class="marketing-stat-value">0</span>
+    <span class="marketing-stat-label">계정, 광고, 추적기 없음. 설정은 기기에 남습니다</span>
   </article>
 </div>
 
@@ -44,51 +44,51 @@ Solcast는 예보를 넘어섭니다. 무엇을 입을지, 언제 우산을 챙�
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhone 및 iPad에서 무료로 다운로드하세요. iOS 18.0 이상에서 작동합니다.</p>
+  <p class="marketing-meta-note">iPhone과 iPad에서 무료로 다운로드하세요. iOS 18.0 이상이 필요합니다.</p>
 </div>
 
 <!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="sc-why-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">사람들이 선택하는 이유</p>
-    <h2 id="sc-why-title" class="marketing-section-title">실제로 무엇을 해야 할지 알려주는 날씨 앱.</h2>
-    <p class="marketing-section-intro">Solcast는 여러분을 위해 예보를 읽어 명확하고 개인적인 안내로 바꿔줍니다. 그래서 휴대폰을 한 번 보는 것이 해독해야 할 숫자의 벽이 아니라 하루의 계획이 됩니다.</p>
+    <p class="marketing-eyebrow">선택하는 이유</p>
+    <h2 id="sc-why-title" class="marketing-section-title">무엇을 해야 할지 알려 주는 날씨 앱.</h2>
+    <p class="marketing-section-intro">Solcast는 예보를 명확하고 개인적인 조언으로 바꿉니다. 휴대폰을 한 번 보면 숫자 더미가 아니라 하루 계획이 보입니다.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>숫자가 아닌 답</h3>
-      <p>습도 백분율과 자외선 지수를 직접 해석하는 대신, Solcast는 한눈에 따를 수 있는 명확한 행동 항목을 줍니다.</p>
+      <h3>숫자 대신 답</h3>
+      <p>습도와 자외선 수치를 직접 해석하는 대신, 한눈에 따라 할 수 있는 짧은 팁을 받습니다.</p>
       <ul class="marketing-list">
-        <li>"점심 전에 SPF 50을 바르세요"와 "아이들을 위해 우비를 챙기세요"</li>
-        <li>"포장도로가 식는 해가 진 후에 개를 산책시키세요"</li>
-        <li>그날의 실제 상황에 기반한 쉬운 언어의 조언</li>
+        <li>우산, 자외선 차단제, 선글라스를 챙기라는 알림</li>
+        <li>운동, 강아지 산책, 아이들 바깥 놀이에 가장 좋은 시간</li>
+        <li>평온한 날에는 그렇다고 알려 드립니다</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>여러분의 생활 방식에 맞춘 개인화</h3>
-      <p>여러분의 민감도, 옷차림 스타일, 가족 구성을 설정하면 모든 추천이 즉시 여러분의 삶에 맞게 적응합니다.</p>
+      <h3>나에게 맞춤</h3>
+      <p>생활 방식을 한 번만 알려 주면 모든 팁, 지수, 코디가 바로 맞춰집니다.</p>
       <ul class="marketing-list">
-        <li>햇빛, 눈, 알레르기, 편두통 민감도 설정</li>
-        <li>캐주얼, 비즈니스, 포멀, 스포티 옷차림 스타일</li>
-        <li>편두통이 잦은 부모를 위한 조언은 러너를 위한 것과 다릅니다</li>
+        <li>더위를 타나요, 추위를 타나요? 햇빛, 강한 빛, 알레르기, 편두통에 민감한가요?</li>
+        <li>캐주얼, 비즈니스 캐주얼, 포멀, 스포티 스타일</li>
+        <li>야외 운동, 아이, 반려동물, 자동차</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>여러분의 하루를 앞서갑니다</h3>
-      <p>Solcast는 날씨가 아침, 오후, 저녁 사이에 언제 바뀌는지 감지하여, 어떤 것도 여러분을 갑자기 놀라게 하지 않습니다.</p>
+      <h3>늘 한발 앞서</h3>
+      <p>Solcast는 아침, 오후, 저녁 사이의 변화를 찾아내 날씨에 당황하지 않게 해 줍니다.</p>
       <ul class="marketing-list">
-        <li>하루 중 나중을 위해 겉옷을 챙겨야 할지 알 수 있습니다</li>
-        <li>정오 이후 비가 그치면 우산을 집에 두세요</li>
-        <li>운동이나 산책하기 가장 좋은 시간대를 찾으세요</li>
+        <li>나중에 비가 오거나 기온이 떨어질 때 미리 알림</li>
+        <li>운전자를 위한 결빙, 눈, 안개 도로 경고</li>
+        <li>큰 날씨 변화가 다가오면 앱에서 알림</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>기본이 비공개</h3>
-      <p>계정 없음, 분석 없음, 광고 없음. 모든 것이 여러분의 기기에서 계산되며 위치는 절대 저장되지 않습니다.</p>
+      <h3>공식 특보, 누구나 무료</h3>
+      <p>각국 기상 기관의 기상 특보가 제공되는 지역에서는 대시보드 맨 위에 표시됩니다.</p>
       <ul class="marketing-list">
-        <li>가입할 것 없이 그냥 열고 사용하세요</li>
-        <li>위치는 오직 날씨를 가져오는 데만 사용됩니다</li>
+        <li>기관이 발표한 제목, 지역, 전체 내용</li>
+        <li>가장 심각한 특보부터 표시</li>
       </ul>
     </article>
   </div>
@@ -96,85 +96,86 @@ Solcast는 예보를 넘어섭니다. 무엇을 입을지, 언제 우산을 챙�
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-arch-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">제품 구성</p>
+    <p class="marketing-eyebrow">주요 기능</p>
     <h2 id="sc-arch-title" class="marketing-section-title">하나의 대시보드, 하루를 계획하는 세 가지 방법.</h2>
-    <p class="marketing-section-intro">Solcast의 각 부분은 같은 차분하고 읽기 쉬운 스타일을 유지하면서, 무슨 일이 일어나고 있는지, 그것이 여러분에게 무엇을 의미하는지, 무엇을 입을지라는 서로 다른 질문에 답합니다.</p>
+    <p class="marketing-section-intro">Solcast의 각 부분은 서로 다른 질문에 답합니다. 무슨 일이 일어나는지, 나에게 어떤 의미인지, 무엇을 입을지.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>일일 브리핑</h3>
-      <p>앱을 여는 순간 최대 6개의 개인 맞춤 행동 항목이 여러분의 하루를 요약합니다.</p>
+      <h3>Today's Briefing</h3>
+      <p>앱을 여는 순간, 하루를 위한 팁을 중요한 순서로 최대 6개 보여 드립니다.</p>
       <ul class="marketing-list">
-        <li>햇빛, 대기질, 옷차림 안내를 쉬운 말로</li>
-        <li>100개 이상 국가의 공휴일 알림</li>
+        <li>뇌우, 폭염, 한파, 대기질, 알레르기, 독감 위험 알림</li>
+        <li>여러 나라의 공휴일</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>지수 &amp; 예보</h3>
-      <p>16가지 라이프스타일 지수, 완전한 7일 예보, 시간별 스트립이 데이터를 맥락 속에 담습니다.</p>
+      <h3>지수와 예보</h3>
+      <p>16가지 생활 지수, 7일 예보, 앞으로 24시간의 시간별 예보.</p>
       <ul class="marketing-list">
-        <li>자외선, SPF, 알레르기, 대기질, 쾌적도, 독감 위험 등</li>
-        <li>다음 24시간을 스크롤하여 비나 자외선 급증에 맞춰 계획하세요</li>
+        <li>쾌적함, 자외선, 자외선 차단제, 알레르기, 대기질, 운동, 나들이, 세차 등</li>
+        <li>체감 온도, 비와 눈, 바람, 습도, 일출과 일몰</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>옷차림 추천</h3>
-      <p>상황과 여러분의 스타일에 맞춰 조정된, 모든 레이어에 걸쳐 오늘 무엇을 입을지 확인하세요.</p>
+      <h3>코디 추천</h3>
+      <p>날씨와 스타일에 맞춘 머리부터 발끝까지 완성된 코디.</p>
       <ul class="marketing-list">
-        <li>상의, 겉옷, 신발, 액세서리</li>
-        <li>아이와 반려동물을 위한 전용 장비 제안</li>
+        <li>상의, 하의, 겉옷, 신발, 액세서리</li>
+        <li>아이를 위한 보온 레이어와 우비, 반려동물을 위한 옷과 발 보호</li>
       </ul>
     </article>
   </div>
-  <p class="marketing-meta-note marketing-meta-note--center">날씨 데이터는 <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>로 제공됩니다.</p>
+  <p class="marketing-meta-note marketing-meta-note--center">날씨 데이터 제공: <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a> 및 기타 데이터 제공업체.</p>
 </section>
 
 <section class="marketing-band" aria-labelledby="sc-flow-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">작동 방식</p>
-    <h2 id="sc-flow-title" class="marketing-section-title">첫 실행부터 개인 맞춤 계획까지 다섯 단계로.</h2>
+    <p class="marketing-eyebrow">사용 방법</p>
+    <h2 id="sc-flow-title" class="marketing-section-title">처음 실행부터 나만의 계획까지 다섯 단계.</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Solcast를 여세요</h3>
-      <p>먼저 거쳐야 할 계정, 광고, 가입 없이 몇 초 만에 준비됩니다.</p>
+      <h3>Solcast 열기</h3>
+      <p>계정도 가입도 없이 몇 초면 준비됩니다.</p>
     </article>
     <article class="marketing-step">
-      <h3>위치를 허용하거나 검색하세요</h3>
-      <p>자동 날씨를 위해 위치를 허용하거나, 따라가고 싶은 도시를 검색하세요.</p>
+      <h3>위치 허용 또는 검색</h3>
+      <p>현지 날씨를 위해 위치를 공유하거나, 보고 싶은 도시를 검색하세요.</p>
     </article>
     <article class="marketing-step">
-      <h3>대시보드를 확인하세요</h3>
-      <p>여러분의 개인 맞춤 브리핑, 예보, 라이프스타일 지수가 즉시 나타납니다.</p>
+      <h3>대시보드 보기</h3>
+      <p>브리핑, 코디, 예보, 지수가 바로 나타납니다.</p>
     </article>
     <article class="marketing-step">
-      <h3>환경설정을 미세 조정하세요</h3>
-      <p>설정에서 언제든지 기온 내성, 민감도, 옷차림 스타일, 가족 구성을 설정하세요.</p>
+      <h3>나에 대해 알려 주기</h3>
+      <p>추위를 느끼는 정도, 민감한 부분, 옷 스타일, 가족 구성을 언제든 설정에서 지정하세요.</p>
     </article>
     <article class="marketing-step">
-      <h3>장소를 추가하세요</h3>
-      <p>중요한 도시를 저장하고 원할 때마다 각각의 현지 시간대로 확인하세요.</p>
+      <h3>장소 추가</h3>
+      <p>중요한 도시를 저장하세요. 각 도시의 예보가 현지 시간으로 표시됩니다.</p>
     </article>
   </div>
 </section>
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-audience-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">누구를 위한 것인가</p>
-    <h2 id="sc-audience-title" class="marketing-section-title">여러분의 온 가족을 위해 만들어졌습니다.</h2>
+    <p class="marketing-eyebrow">이런 분께</p>
+    <h2 id="sc-audience-title" class="marketing-section-title">온 가족을 위해 만들었습니다.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>여러분이 돌보는 사람들에게 맞춘 안내</h3>
-      <p>부모는 소아 건강 지침에 기반한 자외선 차단 알림, 추운 날씨 레이어링 팁, 아이를 위한 수분 섭취 알림을 받습니다. 반려동물 주인은 수의학 연구에 기반한 발바닥에 안전한 산책 시간, 폭풍 스트레스 경고, 냉각 제안을 받습니다.</p>
+      <h3>소중한 사람과 반려동물을 위한 조언</h3>
+      <p>부모님께는 어린이 건강 지침을 바탕으로 한 자외선 차단, 겹쳐 입기, 수분 섭취 팁을 드립니다. 반려인께는 수의학 조언을 바탕으로 한 산책 시간, 발 보호, 뇌우 경고, 더위 대비 팁을 드립니다.</p>
     </article>
     <article class="marketing-story-card">
-      <h3>실제 일상을 위해 만들어졌습니다</h3>
+      <h3>실제 일상을 위해</h3>
       <ul class="marketing-list">
-        <li>아이를 편안하고 안전하게 지키는 부모</li>
-        <li>안전하고 편안한 산책 시간을 맞추는 반려동물 주인</li>
-        <li>꽃가루, 대기질, 기압을 살피는 알레르기 및 편두통 환자</li>
-        <li>그날의 상황에 맞춰 계획하는 통근자와 운전자</li>
+        <li>아이를 편안하고 안전하게 지키고 싶은 부모</li>
+        <li>안전하고 즐거운 산책을 계획하는 반려인</li>
+        <li>대기질, 꽃가루, 고도를 살피는 알레르기나 편두통이 있는 분</li>
+        <li>날씨에 맞춰 하루를 계획하는 통근자와 운전자</li>
+        <li>먼 도시를 살피는 여행자와 가족</li>
       </ul>
     </article>
   </div>
@@ -182,31 +183,39 @@ Solcast는 예보를 넘어섭니다. 무엇을 입을지, 언제 우산을 챙�
 
 <section class="marketing-band" aria-labelledby="sc-offer-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">제공과 신뢰</p>
-    <h2 id="sc-offer-title" class="marketing-section-title">무료 다운로드. 설계부터 비공개.</h2>
+    <p class="marketing-eyebrow">무료와 Premium</p>
+    <h2 id="sc-offer-title" class="marketing-section-title">무료로 사용하세요. 더 필요하면 Premium.</h2>
   </div>
   <div class="marketing-price-grid">
-    <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">오늘 포함된 것</span>
-      <h3 class="marketing-price-summary">현재의 모든 기능을 무료로 이용할 수 있습니다.</h3>
-      <p>일일 브리핑, 7일 및 시간별 예보, 16가지 라이프스타일 지수 전체, 옷차림 추천, 스마트 날씨 알림을 최대 4개의 저장 도시와 함께 계정 없이 이용할 수 있습니다.</p>
-      <p class="marketing-price-note">iOS 18.0 이상의 iPhone 및 iPad와 호환됩니다.</p>
-    </article>
     <article class="marketing-price-card">
-      <span class="marketing-price-tier">개인정보 기조</span>
-      <h3 class="marketing-price-summary">계정 없음. 추적 없음. 광고 없음.</h3>
-      <p>여러분의 설정과 개인화 정보는 기기에 그대로 남습니다. 날씨 및 장소 조회는 좌표 또는 검색어만 보내고, 공휴일 조회는 국가 코드만 보냅니다.</p>
-      <p class="marketing-price-note"><a href="/solcast/privacy/ko/">개인정보 처리방침 읽기</a></p>
+      <span class="marketing-price-tier">무료</span>
+      <h3 class="marketing-price-summary">하루에 필요한 모든 것.</h3>
+      <p>Today's Briefing, 코디 추천, 16가지 지수 전체, 7일 및 시간별 예보, 공식 기상 특보, 날씨 변화 알림, 최대 4개 도시 저장. 알레르기 조언은 대기질과 날씨로 추정합니다.</p>
+      <p class="marketing-price-note">현재 위치는 항상 포함되며 한도에 포함되지 않습니다.</p>
+    </article>
+    <article class="marketing-price-card is-featured">
+      <span class="marketing-price-tier">Solcast Premium</span>
+      <h3 class="marketing-price-summary">꽃가루, 건강·야외 정보, 무제한 도시.</h3>
+      <ul class="marketing-list">
+        <li>여러 나라의 잔디, 나무, 잡초 꽃가루 예보와 내가 반응하는 꽃가루의 5일 전망</li>
+        <li>미국, 잉글랜드, 유럽 대부분 지역의 이번 주 독감, 코로나19, RSV 유행 현황</li>
+        <li>곰팡이, 천식, 관절 통증 전망과 모기·진드기 활동</li>
+        <li>정원 물주기 조언과 해안 도시의 해변 상태</li>
+        <li>도시 무제한 저장</li>
+      </ul>
+      <p class="marketing-price-note">월간, 6개월, 연간 자동 갱신 플랜. App Store 계정 설정에서 언제든 해지할 수 있습니다.</p>
     </article>
   </div>
+  <p class="marketing-meta-note marketing-meta-note--center">계정, 추적, 광고 없음. 설정과 저장한 도시는 기기에 남고, 데이터 서비스는 도시 위치처럼 필요한 정보만 받으며 사용자가 누구인지는 절대 알 수 없습니다. <a href="/solcast/privacy/ko/">개인정보 처리방침 읽기</a>.</p>
 </section>
 
 <section class="marketing-cta-panel" aria-labelledby="sc-next-title">
-  <h2 id="sc-next-title">매일을 자신 있게 계획할 준비가 되셨나요?</h2>
-  <p>Solcast를 다운로드하여 개인 맞춤 대시보드를 즉시 확인하세요.</p>
+  <h2 id="sc-next-title">준비된 채로 나설 준비가 되셨나요?</h2>
+  <p>Solcast를 다운로드하고 나만의 대시보드를 바로 확인하세요.</p>
   <div class="marketing-link-row">
-    <a class="marketing-inline-link" href="/solcast/support/ko/">지원 방문</a>
-    <a class="marketing-inline-link" href="/solcast/privacy/ko/">개인정보 처리방침 읽기</a>
+    <a class="marketing-inline-link" href="/solcast/support/ko/">지원</a>
+    <a class="marketing-inline-link" href="/solcast/privacy/ko/">개인정보 처리방침</a>
+    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용 약관</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

@@ -9,96 +9,107 @@ redirect_from:
   - /privacy-policies/solcast/de/
 ---
 
-**Gültig ab:** 8. November 2026
+**Gültig ab:** 15. November 2026
 
-Solcast („die App") ist eine kostenlose Wetter- und Lifestyle-Ratgeber-App für iPhone und iPad. Datenschutz steht im Mittelpunkt ihrer Entwicklung. Diese Richtlinie erklärt genau, welche Daten bei der Nutzung von Solcast beteiligt sind und, was noch wichtiger ist, welche nicht.
+Solcast („die App“) ist eine Wetter- und Alltags-App für iPhone und iPad, kostenlos herunterladbar mit optionalem Premium-Abo. Diese Richtlinie erklärt, welche Daten bei der Nutzung von Solcast eine Rolle spielen, wohin sie gehen und was wir nie erfassen.
 
 ## Die Kurzfassung
 
 | Frage | Antwort |
 |-------|---------|
-| Erheben Sie personenbezogene Daten? | Nein |
-| Wird mein Standort auf Ihren Servern gespeichert? | Nein |
-| Gibt es Konten oder Anmeldungen? | Nein |
-| Gibt es Tracking oder Analysen? | Nein |
+| Erfasst ihr personenbezogene Daten? | Nein |
+| Wird mein Standort auf euren Servern gespeichert? | Nein |
+| Gibt es Konten oder Logins? | Nein |
+| Gibt es Tracking oder Analyse? | Nein |
 | Gibt es Werbung? | Nein |
-| Werden meine Daten verkauft oder geteilt? | Nein |
-| Ist die App für Kinder sicher? | Ja |
+| Werden meine Daten verkauft? | Nein |
+| Erfasst die App Daten von Kindern? | Nein |
 
-Ihr Standort wird nur verwendet, um Wetterdaten anzufordern, und wird niemals auf einem von uns kontrollierten Server gespeichert. Alle Empfehlungen werden auf Ihrem Gerät berechnet.
+Um deine Vorhersage anzuzeigen, sendet Solcast den Standort der Stadt, die du ansiehst, an die unten aufgeführten Wetter- und Datendienste. Deine Einstellungen, gespeicherten Städte und persönlichen Angaben bleiben auf deinem Gerät.
 
-## Welche Daten Erhoben Werden
+## Welche Daten erfasst werden
 
-**Keine.** Solcast hat keine Benutzerkonten, keine Analyseplattform, kein Werbe-SDK und keinerlei Tracking-Mechanismus. Wir erheben, speichern oder übertragen keine personenbezogenen Informationen.
+**Von uns keine.** Solcast hat keine Benutzerkonten, keine Analyse, keine Werbung und kein Tracking jeglicher Art. Wir betreiben keine Server, die deine Daten empfangen, und wir erfassen, speichern oder verkaufen keine personenbezogenen Daten.
 
-## Wie die App Daten Lokal Verwendet
+## Wie die App Daten nutzt
 
 ### Standort
 
-Wenn Sie die Standortberechtigung erteilen, werden Ihre Koordinaten an die Wetterdienste (unten aufgeführt) gesendet, um Vorhersagen für Ihre Region abzurufen. Ihr Standort wird niemals auf unseren Servern gespeichert.
+Wenn du den Standortzugriff erlaubst, nutzt Solcast deinen Standort, um Wetter und weitere Bedingungen für deinen Ort abzurufen. Es sendet diesen Standort oder den Standort einer gesuchten Stadt an die unten aufgeführten Dienste. Wir selbst erhalten oder speichern ihn nie.
 
-Von Ihnen hinzugefügte gespeicherte Standorte werden ausschließlich auf Ihrem Gerät gespeichert und nirgendwohin übertragen, außer als Koordinaten in Wetterdatenanfragen.
+Gespeicherte Städte bleiben nur auf deinem Gerät. Sie verlassen dein Gerät nur als Standortangaben in den unten beschriebenen Anfragen.
 
 ### Einstellungen
 
-Ihre Personalisierungseinstellungen (Temperatureinheit, Empfindlichkeitsstufen, Kleidungsstil, Haushaltsoptionen) werden lokal auf Ihrem Gerät gespeichert. Sie verlassen niemals Ihr Gerät.
+Deine Einstellungen (Temperatureinheit, Empfindlichkeiten, Kleidungsstil, Haushalt und Premium-Auswahl wie die Pollen, auf die du reagierst, und dein Garten) werden auf deinem Gerät gespeichert und nirgendwohin gesendet.
 
-### Verarbeitung auf dem Gerät
+### Auf deinem Gerät berechnete Hinweise
 
-Alle Lifestyle-Indizes, Kleidungsempfehlungen und täglichen Briefings werden vollständig auf Ihrem Gerät berechnet. Es werden keine Einstellungen, Ergebnisse oder personenbezogenen Daten zur Verarbeitung an einen externen Server gesendet.
+Today's Briefing, die Alltagsindizes, Outfit-Vorschläge und Hinweise zu Wetterwechseln werden alle auf deinem Gerät berechnet. Deine Einstellungen und die Ergebnisse werden nie an einen Server gesendet.
 
-### Temporärer Zwischenspeicher
+### Gespeicherte Daten
 
-Die App führt einen kurzlebigen In-Memory-Zwischenspeicher von Wetterdaten, damit Sie zwischen gespeicherten Standorten wechseln können, ohne auf einen erneuten Download warten zu müssen. Dieser Zwischenspeicher existiert nur im Gerätespeicher, wird niemals in einen dauerhaften Speicher geschrieben und wird beim Schließen der App gelöscht.
+Aktuelles Wetter wird im Arbeitsspeicher gehalten, damit du schnell zwischen gespeicherten Städten wechseln kannst, und beim Schließen der App gelöscht. Solcast merkt sich außerdem kurz, welche Mitteilungen es gesendet hat, damit sie sich nicht wiederholen, und für Premium-Pollen eine Liste kürzlich angesehener Orte mit dem Datum der nächsten Prüfung. Für Premium-Funktionen speichert es einige öffentliche Referenzdaten bis zu 30 Tage, etwa Berichte von Gesundheitsbehörden und Listen von Pegelstationen, die nichts über dich enthalten. Pollendaten selbst werden nie gespeichert. All das bleibt auf deinem Gerät.
 
 ## Berechtigungen
 
-Solcast fordert zwei Berechtigungen an:
+Solcast fragt nach zwei Berechtigungen:
 
 | Berechtigung | Zweck |
 |--------------|-------|
-| **Standort (Bei Nutzung)** | Wetter-, Luftqualitäts- und Pollendaten für Ihre aktuelle Position abrufen |
-| **Mitteilungen** | Smarte Wetterwarnungen als Mitteilungen anzeigen, die auf Ihrem Gerät erstellt werden |
+| **Standort (Beim Verwenden der App)** | Wetter und weitere Bedingungen für deinen Ort abrufen |
+| **Mitteilungen** | Dich über große Wetterwechsel und schwere offizielle Warnungen informieren |
 
-Es werden keine weiteren Berechtigungen angefordert: weder Kamera, Kontakte, Mikrofon, Tracking noch irgendetwas anderes.
+Weitere Berechtigungen werden nicht angefragt: weder Kamera, Fotos, Kontakte, Mikrofon, Tracking noch anderes.
 
-## Dienste von Drittanbietern
+## Dienste, mit denen die App verbunden ist
 
-Die App verbindet sich mit den folgenden Diensten, um Wetter- und Umweltdaten abzurufen:
+| Dienst | Was er liefert | Was er erhält |
+|--------|----------------|---------------|
+| [Apple Weather](https://www.apple.com/legal/privacy/) | Vorhersagen und offizielle Wetterwarnungen | Den Standort, den du ansiehst |
+| [Apple Maps](https://www.apple.com/legal/privacy/) | Städtesuche, Ortsnamen und lokale Zeitzonen | Deinen Suchtext oder einen Standort |
+| [OpenWeather](https://openweather.co.uk/privacy-policy) | Luftqualität und die Vorhersage, wenn Apple Weather kurz nicht erreichbar ist | Den Standort, den du ansiehst |
+| [Nager.Date](https://date.nager.at/) | Feiertage | Nur einen Ländercode und ein Jahr (z. B. „DE“, 2026) |
+| [Apple App Store](https://www.apple.com/legal/privacy/) | Premium-Abos | Kaufanfragen, abgewickelt von Apple |
 
-| Dienst | Was Er Bereitstellt | Gesendete Daten |
-|--------|---------------------|-----------------|
-| [Apple Wetter](https://www.apple.com/legal/privacy/) | Wettervorhersagen und -bedingungen | Nur geografische Koordinaten |
-| Wetter- und Umweltdienste von Drittanbietern | Ergänzende Vorhersagen, Luftqualität, Pollen | Nur geografische Koordinaten |
-| [Apple Karten](https://www.apple.com/legal/privacy/) | Standortsuche und Anzeige des Städtenamens | Nur Suchanfrage oder Koordinaten |
-| Feiertagsdienst | Erkennung von Feiertagen | Nur Ländercode (z. B. „US") |
+**Nur Premium.** Diese Dienste werden nur genutzt, solange du ein Abo hast, und nur für die Funktionen, die du eingeschaltet hast:
 
-**Es werden niemals personenbezogene Daten, Gerätekennungen, Werbe-IDs oder Nutzereinstellungen an diese Dienste gesendet.**
+| Dienst | Was er liefert | Was er erhält |
+|--------|----------------|---------------|
+| [Google](https://policies.google.com/privacy) | Pollenvorhersagen | Den Standort, den du ansiehst, und die Sprache der App |
+| US Centers for Disease Control and Prevention (CDC) | Aktivität von Atemwegserkrankungen in den USA | Nur den Namen deines US-Bundesstaats |
+| UK Health Security Agency (UKHSA) | Aktivität von Atemwegserkrankungen in England | Nichts über deinen Standort |
+| Europäisches Zentrum für die Prävention und die Kontrolle von Krankheiten (ECDC), veröffentlicht auf GitHub | Aktivität von Atemwegserkrankungen in der EU/im EWR | Nichts über deinen Standort |
+| Nationale Meeres- und Wetterdienste: US National Oceanic and Atmospheric Administration (NOAA), Norwegische Kartierungsbehörde (Kartverket), Marine Institute (Irland), Land Information New Zealand (LINZ), Dänisches Meteorologisches Institut (DMI) und Pacific Islands Ocean Observing System (PacIOOS) | Gezeiten, Wassertemperatur und Wellen für Küstenstädte | Die nächstgelegene Station oder ein kleines Gebiet um die Stadt. Manche erhalten nichts über deinen Standort |
 
-## Datenweitergabe
+**Name, Konto, Gerätekennung, Werbe-ID oder Einstellungen werden nie an diese Dienste gesendet.** Wie bei jeder Internetverbindung kann jeder Dienst die IP-Adresse deines Geräts sehen, wenn die App ihn kontaktiert. Wie er damit umgeht, regelt seine eigene Datenschutzrichtlinie.
 
-Wir verkaufen, vermieten, lizenzieren oder teilen Ihre Daten mit niemandem. Der einzige Netzwerkverkehr, den die App erzeugt, ist das Abrufen von Wetterdaten (Koordinaten), die Suche nach Orten und Städtenamen über Apple Karten (Suchanfrage oder Koordinaten) und das Abrufen von Feiertagsdaten (Ländercode) von den oben aufgeführten Diensten.
+Die Zahlung für Premium wird vollständig von Apple abgewickelt. Wir sehen nie deine Zahlungsdaten oder Informationen zu deinem Apple Account.
 
-## Datenaufbewahrung und -löschung
+## Weitergabe von Daten
 
-Wir speichern keine Daten auf unseren Servern, es gibt also nichts aufzubewahren oder zu löschen. Alle Informationen auf Ihrem Gerät (Einstellungen, gespeicherte Standorte, zwischengespeichertes Wetter) werden in dem Moment entfernt, in dem Sie die App löschen.
+Wir verkaufen, vermieten oder teilen deine Daten nicht. Dein Gerät verlässt nur, was oben aufgeführt ist, direkt gesendet an diese Dienste, damit die App dir Wetter und zugehörige Informationen zeigen kann.
 
-## Ihre Rechte
+## Aufbewahrung und Löschung
 
-Da wir nichts erheben, gibt es auf unserer Seite keine personenbezogenen Daten, auf die zugegriffen, die korrigiert, übertragen oder gelöscht werden könnten. Sie haben die vollständige Kontrolle über alles lokal Gespeicherte, indem Sie die App verwalten oder entfernen.
+Wir speichern keine Daten auf unseren Servern, daher gibt es bei uns nichts aufzubewahren oder zu löschen. Alles, was Solcast auf deinem Gerät speichert (Einstellungen, gespeicherte Städte und gespeicherte Daten), wird beim Löschen der App entfernt. Ein Abo verwaltest oder kündigst du in deinen App-Store-Kontoeinstellungen.
+
+## Deine Rechte
+
+Da wir nichts erfassen, gibt es bei uns keine personenbezogenen Daten, die wir einsehen, berichtigen, übertragen oder löschen könnten. Du kontrollierst alles, was auf deinem Gerät gespeichert ist, und kannst es durch Löschen der App entfernen.
 
 ## Datenschutz für Kinder
 
-Solcast erhebt von niemandem Informationen, auch nicht von Kindern unter 13 Jahren (oder dem in Ihrer Rechtsordnung geltenden Alter). Da keine personenbezogenen Daten erhoben werden, ist die App für Nutzer jeden Alters sicher.
+Solcast erfasst von niemandem Informationen, auch nicht von Kindern unter 13 Jahren (oder dem in deinem Land geltenden Alter).
 
 ## Internationale Nutzer
 
-Da Solcast keine personenbezogenen Daten erhebt, findet keine grenzüberschreitende Übertragung personenbezogener Daten statt. Wetter- und Feiertagsanfragen enthalten nur geografische Koordinaten oder Ländercodes. Unabhängig von Ihrem Standort werden keine personenbezogenen Daten oder Gerätekennungen einbezogen.
+Solcast erfasst keine personenbezogenen Daten, daher übertragen wir keine über Landesgrenzen. Die oben aufgeführten Dienste können sich in anderen Ländern befinden. Sie erhalten nur die in den Tabellen beschriebenen Informationen, ohne persönliche Angaben.
 
-## Änderungen an Dieser Richtlinie
+## Änderungen dieser Richtlinie
 
-Wenn wir diese Richtlinie aktualisieren, wird die überarbeitete Version hier mit einem neuen Datum des Inkrafttretens veröffentlicht. Die fortgesetzte Nutzung der App nach einer Aktualisierung gilt als Annahme der überarbeiteten Richtlinie.
+Wenn wir diese Richtlinie ändern, veröffentlichen wir die neue Fassung hier mit einem neuen Gültigkeitsdatum. Wenn du die App nach einer Änderung weiter nutzt, akzeptierst du die neue Fassung.
 
 ## Kontakt
 
-Fragen zu dieser Datenschutzrichtlinie? Senden Sie uns eine E-Mail an [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).
+Fragen zu dieser Datenschutzrichtlinie? Schreib uns an [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).

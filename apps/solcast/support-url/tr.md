@@ -11,95 +11,137 @@ redirect_from:
 
 # Size nasıl yardımcı olabiliriz?
 
-Solcast'ten en iyi şekilde yararlanmanızı istiyoruz. Bir şey beklendiği gibi çalışmıyorsa veya bir sorunuz varsa, yanıtı büyük olasılıkla aşağıda bulacaksınız. Bulamazsanız bize ulaşın, yardımcı olalım.
+Solcast'ten en iyi şekilde yararlanmanızı istiyoruz. Bir şey beklendiği gibi çalışmıyorsa veya bir sorunuz varsa, yanıtı büyük olasılıkla aşağıda bulacaksınız. Bulamazsanız bize yazın, yardımcı olalım.
+
+Uygulama İngilizce olduğundan, uygulamadaki adlar burada Solcast'te gördüğünüz şekliyle yer alır.
 
 ## Başlarken
 
 ### Uygulamayı nasıl kurarım?
 
-Sadece Solcast'i açın. Hesap yok, kayıt yok. İstendiğinde, bölgenizin havasını getirebilmemiz için konum iznini verin (bunu atlayıp manuel olarak bir şehir de arayabilirsiniz). Kişiselleştirilmiş kontrol paneliniz; tahmininiz, kıyafet önerileriniz ve günlük brifinginizle birlikte hemen görünür.
+Solcast'i açmanız yeterli. Hesap yok, kayıt yok. İstendiğinde konum erişimine izin verin; böylece Solcast yerel havanızı gösterebilir. Dilerseniz bunu atlayıp bir şehir arayabilirsiniz. Panonuz tahmin, kıyafet ve Today's Briefing ile hemen açılır.
 
 ### Önerileri nasıl kişiselleştiririm?
 
-Ayarları açmak için dişli simgesine (sağ üst) dokunun. Üç bölümde 11 seçenek bulacaksınız:
+Ayarlar'ı açmak için sağ üstteki dişli simgesine dokunun. Önerilerinizi şu bölümler belirler:
 
-- **Sizin Hakkınızda**: sıcaklık birimi (°C/°F), sıcaklık hassasiyeti, güneş hassasiyeti, göz hassasiyeti, alerji hassasiyeti, migren hassasiyeti
-- **Tarzınız**: giyim tarzı (Günlük, İş Günlüğü, Resmi, Sportif) ve açık hava egzersiz tercihi
-- **Haneniz**: çocuklar, evcil hayvanlar, arabalar
+- **About You**: sıcaklık birimi (°C/°F), genelde üşüyüp üşümediğiniz, güneşe, gözlere, alerjiye ve migrene duyarlılık
+- **Style**: giyim tarzı (Casual, Business Casual, Formal, Sporty) ve açık havada spor yapıp yapmadığınız
+- **Household**: çocuklar, evcil hayvanlar ve araba
 
-Her değişiklik hemen geçerli olur, yeniden yüklemeye gerek yoktur.
+Her değişiklik hemen uygulanır. Ayrıca sistem, açık veya koyu görünüm seçtiğiniz **General** ile abone olabileceğiniz veya Premium özelliklerini ayarlayabileceğiniz **Premium** bölümleri de vardır.
 
 ### Konumları nasıl yönetirim?
 
-En fazla 4 konum kaydedebilirsiniz. Aralarında geçiş yapmak için kontrol panelindeki konum seçiciyi kullanın veya yeni bir şehir eklemek için arama simgesine dokunun. Her konum, havayı kendi yerel saat diliminde gösterir; böylece saatler (gün doğumu, gün batımı, saatlik tahmin) her zaman o şehirle ilgilidir.
+Şehir eklemek için panodaki şehir sırasının sonundaki **+** düğmesine dokunun; bir şehre geçmek için üzerine dokunun. Ücretsiz plan en fazla 4 şehir kaydeder, Premium sınırı kaldırır. Mevcut konumunuz her zaman gösterilir ve sınıra sayılmaz. Her şehir saatlerini (saatlik tahmin, gün doğumu, gün batımı) kendi yerel saatiyle gösterir.
 
 ## Sık Sorulan Sorular
 
 ### Solcast ücretsiz mi?
 
-Evet. Solcast'i indirmek ücretsizdir ve tahminler, kıyafet önerileri, günlük brifing, 16 yaşam tarzı endeksinin tamamı ve akıllı hava durumu uyarıları dahil mevcut tüm özellikler reklamsız ve hesapsız olarak ücretsiz sunulur. İleride isteğe bağlı premium özellikler sunabiliriz.
+Evet. Solcast reklamsız ve hesapsız olarak ücretsiz indirilir. Ücretsiz plan Today's Briefing, kıyafet önerileri, 16 günlük endeksin tamamı, 7 günlük ve saatlik tahmin, resmi hava uyarıları, hava değişikliği uyarıları ve en fazla 4 kayıtlı şehri içerir. Solcast Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir.
+
+### Solcast Premium neleri içerir?
+
+- **Polen tahmini**: birçok ülkede çimen, ağaç ve yabani ot düzeyleri, başlıca bitkiler ve tepki verdiğiniz polenler için 5 günlük görünüm
+- **Solunum yolu hastalıkları**: şehrinizin bölgesinde bu haftaki grip, COVID-19 ve RSV etkinliği (ABD, İngiltere ve Avrupa'nın büyük bölümü)
+- **Küf, astım ve eklem ağrısı**: önümüzdeki günler için tahminden hesaplanan risk düzeyleri
+- **Sivrisinek ve kene**: gün gün ısırma etkinliği; yüksek olduğunda kıyafetinize böcek kovucu eklenir
+- **My Garden**: çim, sebze ve saksı bitkileri için sulama önerileri ve don uyarıları
+- **Plaj ve deniz**: kıyı şehirleri için su sıcaklığı, dalgalar, gelgitler ve suda ne giyileceği
+- **Sınırsız kayıtlı şehir**
+
+Herhangi bir Premium özelliğini veya bir kısmını Ayarlar > Premium'dan kapatabilirsiniz.
+
+### Nasıl abone olurum ve ücreti nedir?
+
+Ayarlar'ı açın ve "Solcast Premium" afişine dokunun. Aylık, 6 aylık veya yıllık plan seçebilirsiniz. Uygulama, abone olmadan önce güncel fiyatı yerel para biriminizde gösterir. Ödeme, App Store hesabınız üzerinden Apple tarafından yapılır.
+
+### Aboneliğimi nasıl iptal eder veya değiştiririm?
+
+Cihazınızda **Ayarlar > [adınız] > Abonelikler**'e gidin ve Solcast'i seçin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Premium, ödediğiniz dönemin sonuna kadar etkin kalır. Ayrıntılar için Apple'ın [Kullanım Koşulları](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)'na bakın.
+
+### Abone oldum ama Premium görünmüyor. Ne yapmalıyım?
+
+"Solcast Premium" ekranını açın ve **Restore Purchases**'a dokunun. Abone olurken kullandığınız Apple Hesabı ile giriş yaptığınızdan emin olun.
+
+### Aboneliğim sona ererse ne olur?
+
+Polen ve diğer Premium özellikleri kaybolur; ücretsiz plandaki her şey çalışmaya devam eder. 4'ten fazla şehir kaydettiyseniz hepsi kalır, ancak 4'ün altına düşene veya yeniden abone olana kadar yeni şehir ekleyemezsiniz.
+
+### Neden polen göremiyorum?
+
+Polen tahmini Premium'un bir parçasıdır. Polen verileri her ülkede yoktur ve polen mevsimi dışında Solcast düzeyler yerine mevsim dışı olduğunu belirtir. Ücretsiz planda alerji önerileri hava kalitesi ve hava durumundan tahmin edilir ve uygulama bunu belirtir.
+
+### Resmi hava uyarıları nedir?
+
+Ulusal bir meteoroloji kurumu şehriniz için fırtına, sel veya sıcak hava gibi bir uyarı yayımladığında, uyarı kurumun kendi başlığıyla panonuzun en üstünde görünür. Uyarının tamamını okumak için dokunun. Şiddetli ve aşırı uyarılar, uygulamayı kullanırken ayrıca bildirim gönderir. Uyarılar herkese ücretsizdir. Kapsam ülkeye göre değişir ve bazı yerlerde uyarı yoktur.
+
+### Today's Briefing nedir?
+
+Panonuzun en üstünde, ayarlarınıza ve tahmine göre en önemlisi önde olmak üzere gününüz için 6 ipucuna kadar sunan bir kart. Gün içindeki değişiklikler konusunda uyarır (örneğin "Sabah kuru, ama öğleden sonra yağmur geliyor") ve baktığınız şehirdeki resmi tatilleri hatırlatır.
 
 ### Solcast verilerimi topluyor mu?
 
-Hayır. Kullanıcı hesabı, analiz, izleme veya reklam yoktur. Tüm tercihleriniz cihazınızda kalır. Ayrıntılar için tam [Gizlilik Politikamıza](https://bartlettbutter.com/solcast/privacy/tr/) bakın.
+Hayır. Hesap, analiz, izleme ve reklam yoktur. Tercihleriniz ve kayıtlı şehirleriniz cihazınızda kalır. Tahmininizi göstermek için Solcast şehrinizin konumunu hava ve veri hizmetlerine gönderir. Tam liste için [Gizlilik Politikamıza](https://bartlettbutter.com/solcast/privacy/tr/) bakın.
 
-### İnternet bağlantısına ihtiyacım var mı?
+### İnternet bağlantısı gerekir mi?
 
-Yeni hava durumu verilerini almak için bir bağlantıya ihtiyacınız var. Yüklendikten sonra, önceden alınan tahminler kaydedilmiş konumlar arasında geçiş yaparken anında kullanılabilir. Tüm öneriler ve endeksler, bağlantıdan bağımsız olarak cihazınızda hesaplanır.
+Evet, güncel hava için. Kayıtlı şehirler arasında geçiş yaptığınızda yakın zamanda yüklenen hava hemen görünür, Solcast da bu sırada günceller.
 
 ### Solcast iPad'de çalışır mı?
 
-Evet. Solcast, daha büyük ekrandan yararlanan uyarlanabilir bir düzenle hem iPhone hem de iPad için optimize edilmiştir.
+Evet. Solcast, büyük ekrana uygun bir düzenle iPhone ve iPad'de çalışır.
 
-### Celsius ve Fahrenheit arasında geçiş yapabilir miyim?
+### Celsius ile Fahrenheit arasında geçiş yapabilir miyim?
 
-Evet. Ayarlar > Sizin Hakkınızda bölümüne gidin ve üstteki Sıcaklık Birimi seçiciyi kullanın. Tüm sıcaklık gösterimleri hemen güncellenir.
+Evet. Ayarlar > About You'ya gidin ve en üstteki "Temperature Unit" seçicisini kullanın. Tüm sıcaklıklar hemen güncellenir.
 
-### Günlük brifing nedir?
+### Hava verileri nereden geliyor?
 
-Ayarlarınıza ve koşullara göre uyarlanmış en fazla 6 sade dilde eylem maddesi içeren, kontrol panelinizin üst kısmındaki bir bakışta görülebilen bir karttır. Ayrıca gün boyunca hava değişimleri konusunda sizi uyarabilir (ör. "Kuru sabah, ancak öğleden sonra yağmur geliyor") ve seçtiğiniz konumdaki ulusal tatilleri hatırlatabilir.
-
-### Hava durumu verileri nereden geliyor?
-
-Solcast, hava kalitesi ve polen dahil güvenilir ve doğru tahminler sunmak için Apple Hava Durumu'nun yanı sıra ek üçüncü taraf hava durumu ve çevresel veri hizmetlerini kullanır. Gösterilen tüm değerler gerçek ölçümlerdir. Hiçbir şey tahmin edilmez veya uydurulmaz.
+Tahmin ağırlıklı olarak Apple Weather'dan gelir. Hava kalitesi OpenWeather'dan gelir; Apple Weather kısa süreliğine kullanılamazsa tahmini de OpenWeather sağlar. Premium polen tahmini Google'dan, Premium sağlık ve plaj bilgileri halk sağlığı kurumlarından ve ulusal deniz ve meteoroloji hizmetlerinden gelir. Endeksler, kıyafetler ve özet bu verilerden hesaplanır. Ücretsiz alerji tahmini ile küf, astım ve eklem ağrısı görünümü gibi bazı öneriler tahmindir ve uygulama bunları böyle etiketler. Solcast asla uydurma bir sayı göstermez: bir değer yoksa boş bırakılır veya gizlenir.
 
 ## İzinler
 
-### Solcast neden konumuma ihtiyaç duyuyor?
+### Solcast konumuma neden ihtiyaç duyuyor?
 
-Konum (Kullanılırken), bölgeniz için doğru hava durumu, hava kalitesi ve polen verilerini almak için kullanılır. Koordinatlarınız yalnızca hava durumu hizmetlerine gönderilir ve kontrol ettiğimiz hiçbir sunucuda asla saklanmaz. Konum erişimi vermeden de konumları manuel olarak ekleyebilirsiniz.
+Konum (Uygulamayı Kullanırken) bulunduğunuz yerin havasını, hava kalitesini ve diğer koşullarını almak için kullanılır. Yalnızca ihtiyaç duyan hava ve veri hizmetlerine gönderilir ve bizim yönettiğimiz hiçbir sunucuda saklanmaz. Konumunuzu paylaşmadan da şehir arayabilirsiniz.
 
-### Solcast kamerama, kişilerime veya başka bir şeye erişiyor mu?
+### Solcast neden bildirim göndermek için izin istiyor?
 
-Hayır. Solcast konum dışında yalnızca bildirim gönderme izni ister ve bunu akıllı hava durumu uyarıları için kullanır. Kameranıza, fotoğraflarınıza, kişilerinize, mikrofonunuza, sağlık verilerinize veya diğer bilgilere erişmez.
+Bildirimler, yaklaşan yağmur veya sert bir sıcaklık düşüşü gibi büyük hava değişikliklerini ve şiddetli resmi uyarıları bildirir. Solcast bunları, siz uygulamayı kullanırken havayı güncellediğinde kontrol eder. İzni, bildirecek bir şeyi ilk kez olduğunda ister. Bildirimleri istediğiniz zaman cihazınızın Ayarlar'ından kapatabilirsiniz.
+
+### Solcast kameraya, kişilere veya başka bir şeye erişiyor mu?
+
+Hayır. Solcast yalnızca konum ve bildirim izni ister. Kameranıza, fotoğraflarınıza, kişilerinize, mikrofonunuza, sağlık verilerinize veya başka bir şeye erişmez.
 
 ## Sorun Giderme
 
-### Hava durumu verileri yüklenmiyor
+### Hava verileri yüklenmiyor
 
-1. Cihazınızın etkin bir Wi-Fi veya hücresel bağlantısı olduğunu doğrulayın.
-2. Yenilemeyi zorlamak için kontrol panelinde aşağı çekin.
-3. Hâlâ yüklenmiyorsa, hava durumu hizmeti geçici olarak kullanılamıyor olabilir. Birkaç dakika sonra tekrar deneyin.
+1. Cihazınızın Wi-Fi'ye veya hücresel veriye bağlı olduğundan emin olun.
+2. Yenilemek için panoyu aşağı çekin.
+3. Hâlâ yüklenmiyorsa hava hizmeti geçici olarak kullanılamıyor olabilir. Birkaç dakika sonra tekrar deneyin.
 
 ### Konumum algılanmıyor
 
-Cihazınızın Ayarlar > Gizlilik ve Güvenlik > Konum Hizmetleri > Solcast bölümüne gidin ve erişimin "Uygulamayı Kullanırken" olarak ayarlandığından emin olun. Zaten etkinse, kapatıp açmayı veya uygulamayı yeniden başlatmayı deneyin.
+Cihazınızda Ayarlar > Gizlilik ve Güvenlik > Konum Servisleri > Solcast'e gidin ve "Uygulamayı Kullanırken"i seçin. Zaten açıksa kapatıp yeniden açın veya uygulamayı yeniden başlatın. Konumunuz bulunana kadar Solcast ilk kayıtlı şehrinizi gösterir.
 
 ### Bir endeks veya öneri yanlış görünüyor
 
-Öneriler, kişisel ayarlarınızla birleştirilen canlı hava durumu verilerine dayanır. Ayarlar > Sizin Hakkınızda bölümünde hassasiyet anahtarlarınızı yeniden kontrol edin ve doğru konumun seçili olduğunu doğrulayın. Bazı veriler (hava kalitesi, polen) bölgeye göre değişir ve her yerde bulunmayabilir. Veri kullanılamadığında uygulama bu endeksleri otomatik olarak gizler.
+Öneriler en son tahmine ve ayarlarınıza dayanır. Ayarlar > About You'daki duyarlılıklarınızı ve doğru şehrin seçili olduğunu kontrol edin. Hava kalitesi, polen ve resmi uyarılar gibi bazı bilgiler her yerde mevcut değildir ve Solcast bunları eksik olduğu yerlerde gizler.
 
-### Saatlik tahmin şeridi görünmüyor
+### Saatlik tahmin görünmüyor
 
-Saatlik şerit, ana tahminden ayrı olarak yüklenir. Yenilemek için aşağı çekin. Veri kaynağı geçici olarak kullanılamıyorsa, kontrol panelinizin geri kalanı normal şekilde çalışmaya devam eder.
+Yenilemek için aşağı çekin. Saatlik veriler kısa süreliğine kullanılamazsa panonun geri kalanı çalışmaya devam eder.
 
 ### Uzak bir şehir için saatler yanlış görünüyor
 
-Bu, tasarım gereğidir. Her kaydedilmiş konum, hava durumu saatlerini (gün doğumu, gün batımı, saatlik tahmin) cihazınızın saat diliminde değil, o şehrin yerel saat diliminde gösterir. Bu, bilginin o konumda planlama için yararlı olmasını sağlar.
+Bu bilinçli bir tercihtir. Her kayıtlı şehir saatlerini (saatlik tahmin, gün doğumu, gün batımı) cihazınızın değil o şehrin yerel saatiyle gösterir, böylece o yer için plan yapabilirsiniz.
 
 ### Uygulama çöküyor
 
-App Store'dan en son sürümü çalıştırdığınızdan emin olun ve cihazınızı yeniden başlatın. Çökmeler devam ederse, araştırabilmemiz için lütfen cihaz modeliniz ve iOS sürümünüzle bize e-posta gönderin.
+App Store'daki en son sürüme sahip olduğunuzdan emin olun ve cihazınızı yeniden başlatın. Çökmeler sürerse, inceleyebilmemiz için cihaz modelinizi ve iOS sürümünüzü bize e-postayla gönderin.
 
 ## Bize Ulaşın
 
@@ -107,4 +149,4 @@ Yanıtınızı bulamadınız mı? Yardımcı olmaktan memnuniyet duyarız.
 
 **E-posta:** [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com)
 
-Lütfen sorununuzun kısa bir açıklamasını ve cihaz modelinizi / iOS sürümünüzü ekleyin. Genellikle 48 saat içinde yanıt veririz.
+Lütfen sorunun kısa bir açıklamasını, cihaz modelinizi ve iOS sürümünüzü ekleyin. Genellikle 48 saat içinde yanıt veririz.

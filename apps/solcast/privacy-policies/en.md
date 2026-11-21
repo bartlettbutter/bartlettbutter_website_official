@@ -8,9 +8,9 @@ redirect_from:
   - /privacy-policies/solcast/
 ---
 
-**Effective Date:** November 8, 2026
+**Effective Date:** November 15, 2026
 
-Solcast ("the App") is a free weather and lifestyle guidance app for iPhone and iPad. Privacy is central to how we built it. This policy explains exactly what data is involved when you use Solcast and, more importantly, what isn't.
+Solcast ("the App") is a weather and lifestyle guidance app for iPhone and iPad, free to download with an optional Premium subscription. This policy explains what data is involved when you use Solcast, where it goes, and what we never collect.
 
 ## The Short Version
 
@@ -21,34 +21,34 @@ Solcast ("the App") is a free weather and lifestyle guidance app for iPhone and 
 | Are there accounts or logins? | No |
 | Is there tracking or analytics? | No |
 | Are there ads? | No |
-| Is my data sold or shared? | No |
-| Is the app safe for children? | Yes |
+| Is my data sold? | No |
+| Does the app collect data from children? | No |
 
-Your location is used only to request weather data and is never stored on any server we control. All recommendations are computed on your device.
+To show your forecast, Solcast sends the location of the city you're viewing to the weather and data services listed below. Your preferences, saved cities, and personal settings stay on your device.
 
 ## What Data Is Collected
 
-**None.** Solcast has no user accounts, no analytics platform, no advertising SDK, and no tracking mechanism of any kind. We do not collect, store, or transmit personal information.
+**None by us.** Solcast has no user accounts, no analytics, no advertising, and no tracking of any kind. We don't run servers that receive your data, and we don't collect, store, or sell personal information.
 
-## How the App Uses Data Locally
+## How the App Uses Data
 
 ### Location
 
-When you grant location permission, your coordinates are sent to weather services (listed below) to retrieve forecasts for your area. Your location is never stored on our servers.
+When you allow location access, Solcast uses your location to get the weather and other conditions for where you are. It sends that location, or the location of a city you searched for, to the services listed below. We never receive or store it.
 
-Saved locations you add are stored on your device only and are not transmitted anywhere except as coordinates in weather data requests.
+Cities you save are kept on your device only. They leave your device only as locations in the requests described below.
 
 ### Preferences
 
-Your personalization settings (temperature unit, sensitivity levels, dressing style, household options) are stored locally on your device. They never leave your device.
+Your settings (temperature unit, sensitivities, dressing style, household, and Premium choices such as the pollen you react to and your garden) are stored on your device and are never sent anywhere.
 
-### On-Device Processing
+### Advice Worked Out on Your Device
 
-All lifestyle indices, outfit recommendations, and daily briefings are computed entirely on your device. No preferences, results, or personal data are sent to any external server for processing.
+Today's Briefing, the everyday indices, outfit picks, and weather-change alerts are all worked out on your device. Your preferences and the results are never sent to any server.
 
-### Temporary Cache
+### Stored Data
 
-The app keeps a short-lived, in-memory cache of weather data so you can switch between saved locations without waiting for a fresh download. This cache exists only in device memory, is never written to persistent storage, and is cleared when the app is closed.
+Recent weather is kept in memory so you can switch between saved cities quickly, and it's cleared when the app closes. Solcast also keeps a short record of the notifications it has sent, so it doesn't repeat them, and for Premium pollen, a list of recently viewed places with the date to check each one again. For Premium features, it saves some public reference data for up to 30 days, such as health agency reports and lists of tide stations, which contain nothing about you. Pollen data itself is never stored. All of this stays on your device.
 
 ## Permissions
 
@@ -56,47 +56,58 @@ Solcast requests two permissions:
 
 | Permission | Purpose |
 |------------|---------|
-| **Location (When In Use)** | Fetch weather, air quality, and pollen data for your current position |
-| **Notifications** | Show smart weather alerts as notifications created on your device |
+| **Location (While Using the App)** | Get the weather and other conditions for where you are |
+| **Notifications** | Tell you about big weather changes and severe official warnings |
 
-No other permissions are requested: not camera, contacts, microphone, tracking, or anything else.
+No other permissions are requested: not camera, photos, contacts, microphone, tracking, or anything else.
 
-## Third-Party Services
+## Services the App Connects To
 
-The app connects to the following services to fetch weather and environmental data:
+| Service | What It Provides | What It Receives |
+|---------|------------------|------------------|
+| [Apple Weather](https://www.apple.com/legal/privacy/) | Forecasts and official weather warnings | The location you're viewing |
+| [Apple Maps](https://www.apple.com/legal/privacy/) | City search, place names, and local time zones | Your search text, or a location |
+| [OpenWeather](https://openweather.co.uk/privacy-policy) | Air quality, and the forecast when Apple Weather is briefly unavailable | The location you're viewing |
+| [Nager.Date](https://date.nager.at/) | Public holidays | A country code and year only (e.g., "US", 2026) |
+| [Apple App Store](https://www.apple.com/legal/privacy/) | Premium subscriptions | Purchase requests, handled by Apple |
 
-| Service | What It Provides | Data Sent |
-|---------|-----------------|-----------|
-| [Apple Weather](https://www.apple.com/legal/privacy/) | Weather forecasts and conditions | Geographic coordinates only |
-| [Apple Maps](https://www.apple.com/legal/privacy/) | Location search and city name display | Search query or coordinates only |
-| Third-party weather & environmental services | Supplemental forecasts, air quality, pollen | Geographic coordinates only |
-| Public holiday service | Public holiday detection | Country code only (e.g., "US") |
+**Premium only.** These services are used only while you subscribe and only for the features you have switched on:
 
-**No personal data, device identifiers, advertising IDs, or user preferences are ever sent to these services.**
+| Service | What It Provides | What It Receives |
+|---------|------------------|------------------|
+| [Google](https://policies.google.com/privacy) | Pollen forecasts | The location you're viewing and the app's language |
+| US Centers for Disease Control and Prevention (CDC) | Respiratory illness activity in the US | Your US state name only |
+| UK Health Security Agency (UKHSA) | Respiratory illness activity in England | Nothing about your location |
+| European Centre for Disease Prevention and Control (ECDC), published on GitHub | Respiratory illness activity in the EU/EEA | Nothing about your location |
+| National ocean and weather services: US National Oceanic and Atmospheric Administration (NOAA), Norwegian Mapping Authority (Kartverket), Ireland's Marine Institute, Land Information New Zealand (LINZ), Danish Meteorological Institute (DMI), and the Pacific Islands Ocean Observing System (PacIOOS) | Tides, water temperature, and waves for coastal cities | The nearest station, or a small area around the city. Some receive nothing about your location |
+
+**No name, account, device identifier, advertising ID, or preference is ever sent to these services.** As with any internet connection, each service can see your device's IP address when the app contacts it. How they handle that is covered by their own privacy policies.
+
+Payment for Premium is handled entirely by Apple. We never see your payment details or Apple Account information.
 
 ## Data Sharing
 
-We do not sell, rent, license, or share your data with anyone. The only network traffic the app generates is fetching weather data (coordinates), looking up locations and city names with Apple Maps (search query or coordinates), and fetching holiday data (country code) from the services listed above.
+We do not sell, rent, or share your data. The only information that leaves your device is what is listed above, sent directly to those services so the app can show you weather and related information.
 
 ## Data Retention & Deletion
 
-We store no data on our servers, so there is nothing to retain or delete. All information on your device (preferences, saved locations, cached weather) is removed the moment you delete the app.
+We store no data on our servers, so there is nothing for us to keep or delete. Everything Solcast stores on your device (preferences, saved cities, and stored data) is removed when you delete the app. To manage or cancel a subscription, use your App Store account settings.
 
 ## Your Rights
 
-Because we collect nothing, there is no personal data to access, correct, port, or erase on our end. You have complete control over everything stored locally by managing or removing the app.
+Because we collect nothing, there is no personal data for us to access, correct, transfer, or erase. You control everything stored on your device, and you can remove it by deleting the app.
 
 ## Children's Privacy
 
-Solcast does not collect information from anyone, including children under 13 (or the applicable age in your jurisdiction). Because no personal data is gathered, the app is safe for users of all ages.
+Solcast does not collect information from anyone, including children under 13 (or the applicable age in your jurisdiction).
 
 ## International Users
 
-Because Solcast collects no personal data, no cross-border transfer of personal information occurs. Weather and holiday requests contain only geographic coordinates or country codes. No personal data or device identifiers are included regardless of your location.
+Solcast does not collect personal data, so we transfer none across borders. The services listed above may be located in other countries. They receive only the information described in the tables, with no personal details.
 
 ## Changes to This Policy
 
-If we update this policy, the revised version will be posted here with a new effective date. Continued use of the app after an update constitutes acceptance of the revised policy.
+If we update this policy, the revised version will be posted here with a new effective date. Continued use of the app after an update means you accept the revised policy.
 
 ## Contact
 

@@ -2,7 +2,7 @@
 layout: app-solcast
 title: Solcast
 app_icon: /assets/app-icons/icon_Solcast.png
-app_description: "Real-time weather with personalized lifestyle guidance, tailored to your day."
+app_description: "Your daily weather guide: what to wear, what to bring, and what to watch out for."
 app_store_url: "https://apps.apple.com/us/app/solcast/id6763927556"
 permalink: /solcast/
 redirect_from:
@@ -11,29 +11,29 @@ redirect_from:
 
 # Know exactly how to dress, plan, and protect your day.
 
-Solcast goes beyond the forecast. It tells you what to wear, when to bring an umbrella, and how to keep your family comfortable, all personalized to your life and delivered in plain language. No ads, no accounts, and free to use. Just open and go.
+Solcast reads the weather for you and tells you what it means for your day: what to wear, what to bring, and what to watch out for. It looks after you, your kids, and your pets too, in plain language. No ads, no account, and free to download.
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Solcast highlights">
   <span class="marketing-chip">Answers, not numbers</span>
-  <span class="marketing-chip">16 lifestyle indices</span>
+  <span class="marketing-chip">16 everyday indices</span>
+  <span class="marketing-chip">Official weather warnings</span>
   <span class="marketing-chip">No ads or accounts</span>
-  <span class="marketing-chip">Free to use</span>
 </div>
 
 <div class="marketing-stat-grid" aria-label="Solcast at a glance">
   <article class="marketing-stat">
     <span class="marketing-stat-value">16</span>
-    <span class="marketing-stat-label">personalized lifestyle indices, from UV and SPF to air quality and hydration</span>
+    <span class="marketing-stat-label">everyday indices, from UV and sunscreen to air quality and hydration</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">7-day</span>
-    <span class="marketing-stat-label">forecast with temperature, wind, UV, precipitation, air quality, and pollen</span>
+    <span class="marketing-stat-label">forecast plus an hour-by-hour view of the next 24 hours</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">private and on-device, with no accounts, no tracking, and no ads</span>
+    <span class="marketing-stat-value">0</span>
+    <span class="marketing-stat-label">accounts, ads, or trackers. Your preferences stay on your device</span>
   </article>
 </div>
 
@@ -43,7 +43,7 @@ Solcast goes beyond the forecast. It tells you what to wear, when to bring an um
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Free to download on iPhone and iPad. Works on iOS 18.0 or later.</p>
+  <p class="marketing-meta-note">Free to download on iPhone and iPad. Requires iOS 18.0 or later.</p>
 </div>
 
 <!--hero-end-->
@@ -52,42 +52,42 @@ Solcast goes beyond the forecast. It tells you what to wear, when to bring an um
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Why people choose it</p>
     <h2 id="sc-why-title" class="marketing-section-title">A weather app that tells you what to actually do.</h2>
-    <p class="marketing-section-intro">Solcast reads the forecast for you and turns it into clear, personal guidance, so a glance at your phone becomes a plan for the day rather than a wall of numbers to decode.</p>
+    <p class="marketing-section-intro">Solcast turns the forecast into clear, personal guidance, so a glance at your phone becomes a plan for the day rather than a wall of numbers to decode.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
       <h3>Answers, not numbers</h3>
-      <p>Instead of decoding humidity percentages and UV indices yourself, Solcast gives you clear action items you can follow at a glance.</p>
+      <p>Instead of decoding humidity and UV readings yourself, you get short tips you can act on at a glance.</p>
       <ul class="marketing-list">
-        <li>"Apply SPF 50 before lunch" and "pack rain gear for the kids"</li>
-        <li>"Walk your dog after sunset when pavement cools"</li>
-        <li>Plain-language advice grounded in the day's real conditions</li>
+        <li>Reminders to pack an umbrella, sunscreen, or sunglasses</li>
+        <li>The best times to work out, walk your dog, or let the kids play outside</li>
+        <li>On a calm day, Solcast tells you that too</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Personalized to how you live</h3>
-      <p>Dial in your sensitivities, dressing style, and household, and every recommendation adapts instantly to fit your life.</p>
+      <h3>Personal to you</h3>
+      <p>Tell Solcast how you live once, and every tip, index, and outfit adapts instantly.</p>
       <ul class="marketing-list">
-        <li>Sun, eye, allergy, and migraine sensitivity settings</li>
-        <li>Casual, business, formal, or sporty dressing styles</li>
-        <li>Advice for a migraine-prone parent differs from a runner's</li>
+        <li>Run hot or cold? Sensitive to sun, bright light, allergies, or migraines?</li>
+        <li>Casual, business casual, formal, or sporty dressing styles</li>
+        <li>Exercise outdoors, kids, pets, or a car</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Stays ahead of your day</h3>
-      <p>Solcast detects when weather shifts between morning, afternoon, and evening, so nothing catches you off guard.</p>
+      <p>Solcast spots changes between morning, afternoon, and evening, so the weather doesn't catch you out.</p>
       <ul class="marketing-list">
-        <li>Know to bring a layer for later in the day</li>
-        <li>Leave the umbrella at home when rain clears after noon</li>
-        <li>Find the best window for a workout or a walk</li>
+        <li>A heads-up when rain arrives or temperatures drop later in the day</li>
+        <li>Icy, snowy, or foggy road warnings for drivers</li>
+        <li>An alert in the app when a big change is coming</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Private by default</h3>
-      <p>No accounts, no analytics, no ads. Everything is computed on your device and your location is never stored.</p>
+      <h3>Official warnings, free for everyone</h3>
+      <p>Severe-weather warnings from national weather agencies appear at the top of your dashboard, where available.</p>
       <ul class="marketing-list">
-        <li>Open and go with nothing to sign up for</li>
-        <li>Location is used only to fetch weather</li>
+        <li>The agency's own headline, area, and full report</li>
+        <li>The most severe warnings shown first</li>
       </ul>
     </article>
   </div>
@@ -95,85 +95,86 @@ Solcast goes beyond the forecast. It tells you what to wear, when to bring an um
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-arch-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Product architecture</p>
+    <p class="marketing-eyebrow">What's inside</p>
     <h2 id="sc-arch-title" class="marketing-section-title">One dashboard, three ways to plan your day.</h2>
-    <p class="marketing-section-intro">While keeping the same calm, readable style, each part of Solcast answers a different question: what is happening, what it means for you, and what to wear.</p>
+    <p class="marketing-section-intro">Each part of Solcast answers a different question: what's happening, what it means for you, and what to wear.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Daily Briefing</h3>
-      <p>Up to six personalized action items summarize your day the moment you open the app.</p>
+      <h3>Today's Briefing</h3>
+      <p>Up to six tips for your day, most important first, the moment you open the app.</p>
       <ul class="marketing-list">
-        <li>Sun, air-quality, and dressing guidance in plain words</li>
-        <li>Holiday reminders for 100+ countries</li>
+        <li>Storm, heat, cold, air quality, allergy, and flu risk alerts</li>
+        <li>Public holidays in many countries</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Indices &amp; forecast</h3>
-      <p>Sixteen lifestyle indices, a full 7-day forecast, and an hourly strip put the data in context.</p>
+      <p>Sixteen everyday indices, a 7-day outlook, and the next 24 hours, hour by hour.</p>
       <ul class="marketing-list">
-        <li>UV, SPF, allergy, air quality, comfort, flu risk, and more</li>
-        <li>Scroll the next 24 hours to plan around rain or UV spikes</li>
+        <li>Comfort, UV, sunscreen, allergy, air quality, sports, travel, car wash, and more</li>
+        <li>Feels-like temperature, rain and snow, wind, humidity, sunrise and sunset</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Outfit Picks</h3>
-      <p>See what to wear today across every layer, tuned to conditions and your style.</p>
+      <h3>Outfit picks</h3>
+      <p>A complete outfit, head to toe, picked for the weather and your style.</p>
       <ul class="marketing-list">
-        <li>Tops, outerwear, footwear, and accessories</li>
-        <li>Dedicated gear suggestions for kids and pets</li>
+        <li>Top, bottoms, outerwear, shoes, and accessories</li>
+        <li>Warm layers and rain gear for kids, coats and paw protection for pets</li>
       </ul>
     </article>
   </div>
-  <p class="marketing-meta-note marketing-meta-note--center">Weather data is powered by <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+  <p class="marketing-meta-note marketing-meta-note--center">Weather data is provided by <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a> and other data providers.</p>
 </section>
 
 <section class="marketing-band" aria-labelledby="sc-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">How it works</p>
-    <h2 id="sc-flow-title" class="marketing-section-title">From first launch to a personalized plan in five steps.</h2>
+    <h2 id="sc-flow-title" class="marketing-section-title">From first launch to a personal plan in five steps.</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
       <h3>Open Solcast</h3>
-      <p>Ready in seconds with no account, no ads, and no sign-up to work through first.</p>
+      <p>Ready in seconds, with no account and nothing to sign up for.</p>
     </article>
     <article class="marketing-step">
       <h3>Allow location or search</h3>
-      <p>Grant location for automatic weather, or search for any city you want to follow.</p>
+      <p>Share your location for local weather, or search for any city you want to follow.</p>
     </article>
     <article class="marketing-step">
       <h3>See your dashboard</h3>
-      <p>Your personalized briefing, forecast, and lifestyle indices appear immediately.</p>
+      <p>Your briefing, outfit, forecast, and indices appear right away.</p>
     </article>
     <article class="marketing-step">
-      <h3>Fine-tune preferences</h3>
-      <p>Set your temperature tolerance, sensitivities, dressing style, and household anytime in Settings.</p>
+      <h3>Tell Solcast about you</h3>
+      <p>Set how you feel the cold, your sensitivities, dressing style, and household anytime in Settings.</p>
     </article>
     <article class="marketing-step">
       <h3>Add your places</h3>
-      <p>Save the cities that matter and check each one in its own local timezone whenever you like.</p>
+      <p>Save the cities you care about. Each one shows its forecast in local time.</p>
     </article>
   </div>
 </section>
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-audience-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Who it serves</p>
+    <p class="marketing-eyebrow">Who it's for</p>
     <h2 id="sc-audience-title" class="marketing-section-title">Built for your whole household.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Guidance tuned to the people you care for</h3>
-      <p>Parents get sun-protection reminders, cold-weather layering tips, and hydration alerts for kids, grounded in pediatric health guidelines. Pet owners get paw-safe walk timing, storm-stress warnings, and cooling suggestions informed by veterinary research.</p>
+      <h3>Guidance for the people and pets you care for</h3>
+      <p>Parents get sun-protection reminders, layering tips, and hydration nudges for kids, based on children's health guidelines. Pet owners get walk timing, paw protection, storm warnings, and cooling tips based on veterinary advice.</p>
     </article>
     <article class="marketing-story-card">
       <h3>Made for real daily routines</h3>
       <ul class="marketing-list">
         <li>Parents keeping kids comfortable and protected</li>
         <li>Pet owners timing safe, comfortable walks</li>
-        <li>Allergy and migraine sufferers watching pollen, air quality, and pressure</li>
+        <li>People with allergies or migraines watching air quality, pollen, and altitude</li>
         <li>Commuters and drivers planning around the day's conditions</li>
+        <li>Travelers and families keeping an eye on cities far away</li>
       </ul>
     </article>
   </div>
@@ -181,31 +182,39 @@ Solcast goes beyond the forecast. It tells you what to wear, when to bring an um
 
 <section class="marketing-band" aria-labelledby="sc-offer-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Offer and trust</p>
-    <h2 id="sc-offer-title" class="marketing-section-title">Free to download. Private by design.</h2>
+    <p class="marketing-eyebrow">Free and Premium</p>
+    <h2 id="sc-offer-title" class="marketing-section-title">Free to use. Premium when you want more.</h2>
   </div>
   <div class="marketing-price-grid">
-    <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Included today</span>
-      <h3 class="marketing-price-summary">All current features are available at no cost.</h3>
-      <p>The daily briefing, 7-day and hourly forecasts, all 16 lifestyle indices, outfit picks, and smart weather alerts, with up to 4 saved cities and no account.</p>
-      <p class="marketing-price-note">Compatible with iPhone and iPad on iOS 18.0 or later.</p>
-    </article>
     <article class="marketing-price-card">
-      <span class="marketing-price-tier">Privacy posture</span>
-      <h3 class="marketing-price-summary">No accounts. No tracking. No ads.</h3>
-      <p>Your preferences and personalization stay on your device. Weather and place lookups send only coordinates or a search query, and holiday lookups send only a country code.</p>
-      <p class="marketing-price-note"><a href="/solcast/privacy/">Read privacy policy</a></p>
+      <span class="marketing-price-tier">Free</span>
+      <h3 class="marketing-price-summary">Everything you need for the day ahead.</h3>
+      <p>Today's Briefing, outfit picks, all 16 indices, the 7-day and hourly forecasts, official weather warnings, weather-change alerts, and up to 4 saved cities. Allergy advice is estimated from air quality and weather.</p>
+      <p class="marketing-price-note">Your current location is always included and never counts toward the limit.</p>
+    </article>
+    <article class="marketing-price-card is-featured">
+      <span class="marketing-price-tier">Solcast Premium</span>
+      <h3 class="marketing-price-summary">Pollen, health and outdoor insights, and unlimited cities.</h3>
+      <ul class="marketing-list">
+        <li>Grass, tree, and weed pollen forecasts in many countries, with a 5-day outlook for the pollen you react to</li>
+        <li>This week's flu, COVID-19, and RSV activity in the US, England, and much of Europe</li>
+        <li>Mold, asthma, and joint-pain outlooks, plus mosquito and tick activity</li>
+        <li>Watering advice for your garden, and beach conditions for coastal cities</li>
+        <li>Unlimited saved cities</li>
+      </ul>
+      <p class="marketing-price-note">Monthly, 6-month, or yearly plans that renew automatically. Cancel anytime in your App Store account settings.</p>
     </article>
   </div>
+  <p class="marketing-meta-note marketing-meta-note--center">No accounts, no tracking, no ads. Your preferences and saved cities stay on your device, and data services receive only what they need, such as your city's location, never who you are. <a href="/solcast/privacy/">Read the privacy policy</a>.</p>
 </section>
 
 <section class="marketing-cta-panel" aria-labelledby="sc-next-title">
-  <h2 id="sc-next-title">Ready to plan every day with confidence?</h2>
-  <p>Download Solcast and see your personalized dashboard immediately.</p>
+  <h2 id="sc-next-title">Ready to step outside prepared?</h2>
+  <p>Download Solcast and see your personal dashboard right away.</p>
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/">Visit support</a>
     <a class="marketing-inline-link" href="/solcast/privacy/">Read privacy policy</a>
+    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

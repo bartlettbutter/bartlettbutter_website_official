@@ -2,7 +2,7 @@
 layout: app-solcast
 title: Solcast
 app_icon: /assets/app-icons/icon_Solcast.png
-app_description: "实时天气，配以个性化生活方式指导，为您的一天量身定制。"
+app_description: "您的每日天气指南：穿什么、带什么、注意什么。"
 app_store_url: "https://apps.apple.com/us/app/solcast/id6763927556"
 lang: zh-Hans
 permalink: /solcast/zh-Hans/
@@ -10,31 +10,31 @@ redirect_from:
   - /marketing-url/solcast/zh-Hans/
 ---
 
-# 准确知道如何着装、规划和保护您的一天。
+# 清楚知道怎么穿、怎么安排、怎么防护。
 
-Solcast超越了单纯的预报。它告诉您该穿什么、何时带伞，以及如何让家人保持舒适，全部根据您的生活个性化定制，并以通俗易懂的语言呈现。没有广告，没有账户，免费使用。只需打开即可使用。
+Solcast 替您读懂天气，告诉您它对今天意味着什么：穿什么、带什么、注意什么。它也会照顾您的孩子和宠物，用简单的话说清楚。无广告、无需账户，免费下载。
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Solcast highlights">
-  <span class="marketing-chip">答案，而非数字</span>
-  <span class="marketing-chip">16项生活方式指数</span>
-  <span class="marketing-chip">无广告或账户</span>
-  <span class="marketing-chip">免费使用</span>
+  <span class="marketing-chip">给答案，不堆数字</span>
+  <span class="marketing-chip">16 项生活指数</span>
+  <span class="marketing-chip">官方天气预警</span>
+  <span class="marketing-chip">无广告、无账户</span>
 </div>
 
-<div class="marketing-stat-grid" aria-label="Solcast at a glance">
+<div class="marketing-stat-grid" aria-label="Solcast 一览">
   <article class="marketing-stat">
     <span class="marketing-stat-value">16</span>
-    <span class="marketing-stat-label">项个性化生活方式指数，从紫外线和SPF到空气质量和水分补充</span>
+    <span class="marketing-stat-label">项生活指数，从紫外线和防晒到空气质量和饮水</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">7天</span>
-    <span class="marketing-stat-label">预报，涵盖温度、风力、紫外线、降水、空气质量和花粉</span>
+    <span class="marketing-stat-value">7 天</span>
+    <span class="marketing-stat-label">预报，外加未来 24 小时的逐小时预报</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">私密且在设备端运行，没有账户、没有追踪、没有广告</span>
+    <span class="marketing-stat-value">0</span>
+    <span class="marketing-stat-label">账户、广告或追踪器。您的偏好设置保留在设备上</span>
   </article>
 </div>
 
@@ -44,51 +44,51 @@ Solcast超越了单纯的预报。它告诉您该穿什么、何时带伞，以�
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">在iPhone和iPad上免费下载。需要iOS 18.0或更高版本。</p>
+  <p class="marketing-meta-note">iPhone 和 iPad 免费下载。需要 iOS 18.0 或更高版本。</p>
 </div>
 
 <!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="sc-why-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">人们为何选择它</p>
-    <h2 id="sc-why-title" class="marketing-section-title">一款告诉您实际该做什么的天气应用。</h2>
-    <p class="marketing-section-intro">Solcast替您读懂预报，并将它转化为清晰、个性化的指导，于是瞥一眼手机就成了一天的计划，而不是一堵需要解读的数字之墙。</p>
+    <p class="marketing-eyebrow">为什么选择它</p>
+    <h2 id="sc-why-title" class="marketing-section-title">一款告诉您该做什么的天气应用。</h2>
+    <p class="marketing-section-intro">Solcast 把预报变成清晰、贴合您的建议。看一眼手机，得到的是一天的计划，而不是一堆数字。</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>答案，而非数字</h3>
-      <p>Solcast不会让您自己解读湿度百分比和紫外线指数，而是给您可以一目了然照做的清晰行动建议。</p>
+      <h3>给答案，不堆数字</h3>
+      <p>不用自己解读湿度和紫外线数值，您会收到一眼就能照做的简短提示。</p>
       <ul class="marketing-list">
-        <li>"午餐前涂抹SPF 50"和"为孩子准备雨具"</li>
-        <li>"日落后路面凉爽时遛狗"</li>
-        <li>植根于当天真实状况的通俗建议</li>
+        <li>提醒带伞、涂防晒或戴墨镜</li>
+        <li>运动、遛狗或让孩子在户外玩耍的最佳时段</li>
+        <li>天气平稳的日子，Solcast 也会告诉您</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>根据您的生活方式个性化</h3>
-      <p>设定您的敏感度、着装风格和家庭情况，每条建议都会即时适应您的生活。</p>
+      <h3>为您量身定制</h3>
+      <p>告诉 Solcast 一次您的生活方式，每条提示、指数和穿搭都会立即调整。</p>
       <ul class="marketing-list">
-        <li>阳光、眼部、过敏和偏头痛敏感度设置</li>
-        <li>休闲、商务、正式或运动着装风格</li>
-        <li>易患偏头痛的家长看到的建议与跑步者不同</li>
+        <li>怕冷还是怕热？对阳光、强光、过敏或偏头痛敏感吗？</li>
+        <li>休闲、商务休闲、正式或运动风格</li>
+        <li>户外运动、孩子、宠物或汽车</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>领先于您的一天</h3>
-      <p>Solcast会检测天气在早晨、下午和傍晚之间的变化，所以没有什么能让您措手不及。</p>
+      <h3>总是快人一步</h3>
+      <p>Solcast 会发现早上、下午和晚上之间的变化，让天气不再让您措手不及。</p>
       <ul class="marketing-list">
-        <li>知道要为一天中稍后的时段带一件外套</li>
-        <li>当午后雨过天晴时把伞留在家里</li>
-        <li>找到锻炼或散步的最佳时间窗口</li>
+        <li>稍后下雨或降温时提前提醒</li>
+        <li>为司机提示路面结冰、积雪或大雾</li>
+        <li>天气将有大变化时在应用内提醒</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>默认私密</h3>
-      <p>没有账户，没有分析，没有广告。一切都在您的设备上计算，您的位置从不存储。</p>
+      <h3>官方预警，人人免费</h3>
+      <p>在有覆盖的地区，各国气象部门发布的灾害天气预警会显示在主页面顶部。</p>
       <ul class="marketing-list">
-        <li>打开即用，无需注册任何内容</li>
-        <li>位置仅用于获取天气</li>
+        <li>气象部门原始标题、影响区域和完整内容</li>
+        <li>最严重的预警优先显示</li>
       </ul>
     </article>
   </div>
@@ -96,85 +96,86 @@ Solcast超越了单纯的预报。它告诉您该穿什么、何时带伞，以�
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-arch-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">产品架构</p>
-    <h2 id="sc-arch-title" class="marketing-section-title">一个仪表板，三种规划您一天的方式。</h2>
-    <p class="marketing-section-intro">Solcast的每个部分都保持同样沉稳、易读的风格，同时各自回答一个不同的问题：正在发生什么、这对您意味着什么，以及该穿什么。</p>
+    <p class="marketing-eyebrow">主要功能</p>
+    <h2 id="sc-arch-title" class="marketing-section-title">一个主页面，三种方式规划您的一天。</h2>
+    <p class="marketing-section-intro">Solcast 的每个部分回答一个不同的问题：发生了什么、对您意味着什么、该穿什么。</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>每日简报</h3>
-      <p>多达六条个性化行动建议，在您打开应用的那一刻就概括您的一天。</p>
+      <h3>Today's Briefing</h3>
+      <p>一打开应用，就按重要程度给出最多六条今日提示。</p>
       <ul class="marketing-list">
-        <li>用通俗语言呈现的阳光、空气质量和着装指导</li>
-        <li>覆盖100多个国家的假日提醒</li>
+        <li>雷暴、高温、寒冷、空气质量、过敏和流感风险提醒</li>
+        <li>许多国家的公共假日</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>指数与预报</h3>
-      <p>十六项生活方式指数、完整的7天预报和每小时条，将数据置于情境之中。</p>
+      <p>16 项生活指数、7 天预报，以及未来 24 小时逐小时预报。</p>
       <ul class="marketing-list">
-        <li>紫外线、SPF、过敏、空气质量、舒适度、流感风险等</li>
-        <li>滚动查看接下来24小时，围绕降雨或紫外线高峰进行规划</li>
+        <li>舒适度、紫外线、防晒、过敏、空气质量、运动、出行、洗车等</li>
+        <li>体感温度、雨雪、风、湿度、日出和日落</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>穿搭推荐</h3>
-      <p>查看今天各层次该穿什么，根据状况和您的风格调校。</p>
+      <h3>穿搭建议</h3>
+      <p>根据天气和您的风格，从头到脚搭配好一整套。</p>
       <ul class="marketing-list">
-        <li>上衣、外套、鞋履和配饰</li>
-        <li>为孩子和宠物提供专门的装备建议</li>
+        <li>上衣、下装、外套、鞋子和配饰</li>
+        <li>给孩子的保暖层和雨具，给宠物的外套和爪子保护</li>
       </ul>
     </article>
   </div>
-  <p class="marketing-meta-note marketing-meta-note--center">天气数据由<a href="https://weatherkit.apple.com/legal-attribution.html">Apple 天气</a>提供支持。</p>
+  <p class="marketing-meta-note marketing-meta-note--center">天气数据由 <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a> 及其他数据提供方提供。</p>
 </section>
 
 <section class="marketing-band" aria-labelledby="sc-flow-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">工作原理</p>
-    <h2 id="sc-flow-title" class="marketing-section-title">五个步骤，从首次启动到一份个性化计划。</h2>
+    <p class="marketing-eyebrow">如何使用</p>
+    <h2 id="sc-flow-title" class="marketing-section-title">从首次打开到个人计划，只需五步。</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>打开Solcast</h3>
-      <p>几秒内就绪，无需账户，没有广告，也无需先完成任何注册。</p>
+      <h3>打开 Solcast</h3>
+      <p>几秒即可使用，无需账户，无需注册。</p>
     </article>
     <article class="marketing-step">
       <h3>允许定位或搜索</h3>
-      <p>授予位置权限以自动获取天气，或搜索您想关注的任何城市。</p>
+      <p>分享位置获取本地天气，或搜索任何想关注的城市。</p>
     </article>
     <article class="marketing-step">
-      <h3>查看您的仪表板</h3>
-      <p>您的个性化简报、预报和生活方式指数会立即出现。</p>
+      <h3>查看主页面</h3>
+      <p>简报、穿搭、预报和指数立即呈现。</p>
     </article>
     <article class="marketing-step">
-      <h3>微调偏好</h3>
-      <p>随时在设置中设定您的温度耐受度、敏感度、着装风格和家庭情况。</p>
+      <h3>告诉 Solcast 关于您</h3>
+      <p>随时在设置中填写您对冷的感受、敏感项、穿衣风格和家庭情况。</p>
     </article>
     <article class="marketing-step">
       <h3>添加您的地点</h3>
-      <p>保存重要的城市，随时以各自的当地时区查看每一个。</p>
+      <p>保存您在意的城市，每个城市都按当地时间显示预报。</p>
     </article>
   </div>
 </section>
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-audience-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">它为谁服务</p>
-    <h2 id="sc-audience-title" class="marketing-section-title">为您的整个家庭打造。</h2>
+    <p class="marketing-eyebrow">适合谁</p>
+    <h2 id="sc-audience-title" class="marketing-section-title">为全家打造。</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>为您所关爱的人量身调校的指导</h3>
-      <p>父母可获得基于儿科健康指南的防晒提醒、寒冷天气分层穿衣建议和孩子的补水提醒。宠物主人可获得参考兽医研究的爪垫安全遛狗时机、暴风雨压力警告和降温建议。</p>
+      <h3>照顾您在意的人和宠物</h3>
+      <p>家长会收到基于儿童健康指南的防晒提醒、分层穿衣和饮水提示。宠物主人会收到基于兽医建议的遛宠时间、爪子保护、雷暴提醒和降温建议。</p>
     </article>
     <article class="marketing-story-card">
-      <h3>为真实的日常作息打造</h3>
+      <h3>为真实的日常而设计</h3>
       <ul class="marketing-list">
-        <li>让孩子保持舒适并受到保护的父母</li>
-        <li>为安全、舒适的散步把握时机的宠物主人</li>
-        <li>关注花粉、空气质量和气压的过敏与偏头痛患者</li>
-        <li>围绕当天状况进行规划的通勤者和驾驶者</li>
+        <li>希望孩子舒适又安全的家长</li>
+        <li>想安排安全、舒适散步的宠物主人</li>
+        <li>关注空气质量、花粉和海拔的过敏或偏头痛人群</li>
+        <li>根据天气安排一天的通勤者和司机</li>
+        <li>关注远方城市的旅行者和家人</li>
       </ul>
     </article>
   </div>
@@ -182,31 +183,39 @@ Solcast超越了单纯的预报。它告诉您该穿什么、何时带伞，以�
 
 <section class="marketing-band" aria-labelledby="sc-offer-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">优惠与信任</p>
-    <h2 id="sc-offer-title" class="marketing-section-title">免费下载。以隐私为本设计。</h2>
+    <p class="marketing-eyebrow">免费与 Premium</p>
+    <h2 id="sc-offer-title" class="marketing-section-title">免费使用。想要更多，就选 Premium。</h2>
   </div>
   <div class="marketing-price-grid">
-    <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">现已包含</span>
-      <h3 class="marketing-price-summary">当前所有功能均可免费使用。</h3>
-      <p>每日简报、7天和每小时预报、全部16项生活方式指数、穿搭推荐以及智能天气提醒，最多可保存4个城市，无需账户。</p>
-      <p class="marketing-price-note">兼容iPhone和iPad，需要iOS 18.0或更高版本。</p>
-    </article>
     <article class="marketing-price-card">
-      <span class="marketing-price-tier">隐私姿态</span>
-      <h3 class="marketing-price-summary">无需账户。没有追踪。没有广告。</h3>
-      <p>您的偏好设置和个性化内容保留在您的设备上。天气和地点查询仅发送坐标或搜索查询，假日查询仅发送国家代码。</p>
-      <p class="marketing-price-note"><a href="/solcast/privacy/zh-Hans/">阅读隐私政策</a></p>
+      <span class="marketing-price-tier">免费</span>
+      <h3 class="marketing-price-summary">一天所需，一应俱全。</h3>
+      <p>Today's Briefing、穿搭建议、全部 16 项指数、7 天和逐小时预报、官方天气预警、天气变化提醒，以及最多 4 个已保存城市。过敏建议根据空气质量和天气估算。</p>
+      <p class="marketing-price-note">当前位置始终显示，不计入数量上限。</p>
+    </article>
+    <article class="marketing-price-card is-featured">
+      <span class="marketing-price-tier">Solcast Premium</span>
+      <h3 class="marketing-price-summary">花粉、健康与户外信息，城市数量不限。</h3>
+      <ul class="marketing-list">
+        <li>许多国家的草类、树木和杂草花粉预报，并提供您过敏花粉的 5 天展望</li>
+        <li>美国、英格兰和欧洲大部分地区本周的流感、新冠和 RSV 活动情况</li>
+        <li>霉菌、哮喘和关节痛展望，以及蚊子和蜱虫活动</li>
+        <li>花园浇水建议，以及沿海城市的海滩状况</li>
+        <li>保存城市数量不限</li>
+      </ul>
+      <p class="marketing-price-note">按月、6 个月或按年自动续订。可随时在 App Store 账户设置中取消。</p>
     </article>
   </div>
+  <p class="marketing-meta-note marketing-meta-note--center">无账户、无追踪、无广告。您的偏好设置和已保存城市保留在设备上，数据服务只会收到所需信息（例如城市位置），绝不会知道您是谁。<a href="/solcast/privacy/zh-Hans/">阅读隐私政策</a>。</p>
 </section>
 
 <section class="marketing-cta-panel" aria-labelledby="sc-next-title">
-  <h2 id="sc-next-title">准备好满怀信心地规划每一天了吗？</h2>
-  <p>下载Solcast，立即查看您的个性化仪表板。</p>
+  <h2 id="sc-next-title">准备好从容出门了吗？</h2>
+  <p>下载 Solcast，立即查看您的个人主页面。</p>
   <div class="marketing-link-row">
-    <a class="marketing-inline-link" href="/solcast/support/zh-Hans/">访问支持</a>
-    <a class="marketing-inline-link" href="/solcast/privacy/zh-Hans/">阅读隐私政策</a>
+    <a class="marketing-inline-link" href="/solcast/support/zh-Hans/">获取支持</a>
+    <a class="marketing-inline-link" href="/solcast/privacy/zh-Hans/">隐私政策</a>
+    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

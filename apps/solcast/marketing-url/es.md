@@ -2,7 +2,7 @@
 layout: app-solcast
 title: Solcast
 app_icon: /assets/app-icons/icon_Solcast.png
-app_description: "Clima en tiempo real con orientación de estilo de vida personalizada, adaptada a tu día."
+app_description: "Tu guía diaria del clima: qué ponerte, qué llevar y a qué prestar atención."
 app_store_url: "https://apps.apple.com/us/app/solcast/id6763927556"
 lang: es
 permalink: /solcast/es/
@@ -10,31 +10,31 @@ redirect_from:
   - /marketing-url/solcast/es/
 ---
 
-# Sabe exactamente cómo vestir, planificar y proteger tu día.
+# Sabe exactamente cómo vestirte, planificar y protegerte cada día.
 
-Solcast va más allá del pronóstico. Te dice qué ponerte, cuándo llevar paraguas y cómo mantener cómoda a tu familia, todo personalizado a tu vida y entregado en lenguaje sencillo. Sin anuncios, sin cuentas y gratis para usar. Solo abre y listo.
+Solcast lee el clima por ti y te dice qué significa para tu día: qué ponerte, qué llevar y a qué prestar atención. También cuida de tus hijos y tus mascotas, en un lenguaje sencillo. Sin anuncios, sin cuenta y gratis para descargar.
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Solcast highlights">
   <span class="marketing-chip">Respuestas, no números</span>
-  <span class="marketing-chip">16 índices de estilo de vida</span>
+  <span class="marketing-chip">16 índices cotidianos</span>
+  <span class="marketing-chip">Avisos meteorológicos oficiales</span>
   <span class="marketing-chip">Sin anuncios ni cuentas</span>
-  <span class="marketing-chip">Gratis para usar</span>
 </div>
 
-<div class="marketing-stat-grid" aria-label="Solcast at a glance">
+<div class="marketing-stat-grid" aria-label="Solcast de un vistazo">
   <article class="marketing-stat">
     <span class="marketing-stat-value">16</span>
-    <span class="marketing-stat-label">índices de estilo de vida personalizados, desde UV y SPF hasta calidad del aire e hidratación</span>
+    <span class="marketing-stat-label">índices cotidianos, desde UV y protector solar hasta calidad del aire e hidratación</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">7 días</span>
-    <span class="marketing-stat-label">de pronóstico con temperatura, viento, UV, precipitación, calidad del aire y polen</span>
+    <span class="marketing-stat-label">de pronóstico, más una vista hora a hora de las próximas 24 horas</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">privado y en el dispositivo, sin cuentas, sin rastreo y sin anuncios</span>
+    <span class="marketing-stat-value">0</span>
+    <span class="marketing-stat-label">cuentas, anuncios o rastreadores. Tus preferencias se quedan en tu dispositivo</span>
   </article>
 </div>
 
@@ -44,51 +44,51 @@ Solcast va más allá del pronóstico. Te dice qué ponerte, cuándo llevar para
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Descarga gratuita en iPhone y iPad. Funciona en iOS 18.0 o posterior.</p>
+  <p class="marketing-meta-note">Descarga gratuita para iPhone y iPad. Requiere iOS 18.0 o posterior.</p>
 </div>
 
 <!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="sc-why-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Por qué lo elige la gente</p>
-    <h2 id="sc-why-title" class="marketing-section-title">Una app de clima que te dice qué hacer de verdad.</h2>
-    <p class="marketing-section-intro">Solcast lee el pronóstico por ti y lo convierte en orientación clara y personal, para que un vistazo a tu teléfono se convierta en un plan para el día en lugar de un muro de números que descifrar.</p>
+    <p class="marketing-eyebrow">Por qué elegirla</p>
+    <h2 id="sc-why-title" class="marketing-section-title">Una app del clima que te dice qué hacer.</h2>
+    <p class="marketing-section-intro">Solcast convierte el pronóstico en consejos claros y personales, para que un vistazo al móvil sea un plan para el día y no un muro de números.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
       <h3>Respuestas, no números</h3>
-      <p>En lugar de descifrar tú mismo los porcentajes de humedad y los índices UV, Solcast te da acciones claras que puedes seguir de un vistazo.</p>
+      <p>En lugar de interpretar tú la humedad y el UV, recibes consejos breves que puedes seguir de un vistazo.</p>
       <ul class="marketing-list">
-        <li>"Aplica SPF 50 antes del almuerzo" y "lleva impermeable para los niños"</li>
-        <li>"Pasea a tu perro después del atardecer, cuando el pavimento se enfríe"</li>
-        <li>Consejos en lenguaje sencillo basados en las condiciones reales del día</li>
+        <li>Recordatorios para llevar paraguas, protector solar o gafas de sol</li>
+        <li>Las mejores horas para entrenar, pasear al perro o que los niños jueguen fuera</li>
+        <li>En un día tranquilo, Solcast también te lo dice</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Personalizado a cómo vives</h3>
-      <p>Ajusta tus sensibilidades, estilo de vestir y hogar, y cada recomendación se adapta al instante a tu vida.</p>
+      <h3>Hecha a tu medida</h3>
+      <p>Cuéntale a Solcast cómo vives una vez, y cada consejo, índice y conjunto se adapta al instante.</p>
       <ul class="marketing-list">
-        <li>Ajustes de sensibilidad al sol, a los ojos, a las alergias y a las migrañas</li>
-        <li>Estilos de vestir casual, de negocios, formal o deportivo</li>
-        <li>El consejo para un padre propenso a migrañas difiere del de un corredor</li>
+        <li>¿Eres caluroso o friolero? ¿Sensible al sol, la luz intensa, las alergias o las migrañas?</li>
+        <li>Estilos casual, business casual, formal o deportivo</li>
+        <li>Ejercicio al aire libre, niños, mascotas o coche</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Se anticipa a tu día</h3>
-      <p>Solcast detecta cuándo el clima cambia entre la mañana, la tarde y la noche, para que nada te tome por sorpresa.</p>
+      <h3>Siempre un paso por delante</h3>
+      <p>Solcast detecta los cambios entre la mañana, la tarde y la noche para que el clima no te pille desprevenido.</p>
       <ul class="marketing-list">
-        <li>Sabes que debes llevar una capa extra para más tarde</li>
-        <li>Deja el paraguas en casa cuando la lluvia se despeja después del mediodía</li>
-        <li>Encuentra el mejor momento para entrenar o pasear</li>
+        <li>Un aviso cuando llega la lluvia o baja la temperatura más tarde</li>
+        <li>Avisos de hielo, nieve o niebla en carretera para conductores</li>
+        <li>Un aviso en la app cuando se acerca un cambio importante</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Privado por defecto</h3>
-      <p>Sin cuentas, sin analíticas, sin anuncios. Todo se calcula en tu dispositivo y tu ubicación nunca se almacena.</p>
+      <h3>Avisos oficiales, gratis para todos</h3>
+      <p>Los avisos de fenómenos adversos de los servicios meteorológicos nacionales aparecen arriba en tu panel, donde estén disponibles.</p>
       <ul class="marketing-list">
-        <li>Abre y listo, sin nada que registrar</li>
-        <li>La ubicación se usa solo para obtener el clima</li>
+        <li>El titular del propio servicio, la zona y el aviso completo</li>
+        <li>Los avisos más graves aparecen primero</li>
       </ul>
     </article>
   </div>
@@ -96,85 +96,86 @@ Solcast va más allá del pronóstico. Te dice qué ponerte, cuándo llevar para
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-arch-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Arquitectura del producto</p>
+    <p class="marketing-eyebrow">Qué incluye</p>
     <h2 id="sc-arch-title" class="marketing-section-title">Un panel, tres formas de planificar tu día.</h2>
-    <p class="marketing-section-intro">Cada parte de Solcast responde a una pregunta diferente: qué está pasando, qué significa para ti y qué ponerte, manteniendo siempre el mismo estilo tranquilo y legible.</p>
+    <p class="marketing-section-intro">Cada parte de Solcast responde a una pregunta distinta: qué está pasando, qué significa para ti y qué ponerte.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Resumen Diario</h3>
-      <p>Hasta seis acciones personalizadas resumen tu día en cuanto abres la app.</p>
+      <h3>Today's Briefing</h3>
+      <p>Hasta seis consejos para tu día, lo más importante primero, en cuanto abres la app.</p>
       <ul class="marketing-list">
-        <li>Orientación de sol, calidad del aire y vestimenta en palabras sencillas</li>
-        <li>Recordatorios de festivos para más de 100 países</li>
+        <li>Alertas de tormenta, calor, frío, calidad del aire, alergia y gripe</li>
+        <li>Festivos en muchos países</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Índices y pronóstico</h3>
-      <p>Dieciséis índices de estilo de vida, un pronóstico completo de 7 días y una franja horaria ponen los datos en contexto.</p>
+      <p>Dieciséis índices cotidianos, un pronóstico de 7 días y las próximas 24 horas, hora a hora.</p>
       <ul class="marketing-list">
-        <li>UV, SPF, alergia, calidad del aire, confort, riesgo de gripe y más</li>
-        <li>Desplázate por las próximas 24 horas para planificar en torno a la lluvia o picos de UV</li>
+        <li>Confort, UV, protector solar, alergia, calidad del aire, deporte, viajes, lavado del coche y más</li>
+        <li>Sensación térmica, lluvia y nieve, viento, humedad, amanecer y atardecer</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Sugerencias de Atuendo</h3>
-      <p>Descubre qué ponerte hoy en cada capa, ajustado a las condiciones y a tu estilo.</p>
+      <h3>Qué ponerte</h3>
+      <p>Un conjunto completo, de la cabeza a los pies, elegido según el clima y tu estilo.</p>
       <ul class="marketing-list">
-        <li>Tops, abrigos, calzado y accesorios</li>
-        <li>Sugerencias de equipo específicas para niños y mascotas</li>
+        <li>Parte de arriba, pantalones, abrigo, calzado y accesorios</li>
+        <li>Capas de abrigo y ropa de lluvia para niños, abrigos y protección de patas para mascotas</li>
       </ul>
     </article>
   </div>
-  <p class="marketing-meta-note marketing-meta-note--center">Los datos del clima están impulsados por <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+  <p class="marketing-meta-note marketing-meta-note--center">Datos meteorológicos de <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a> y otros proveedores de datos.</p>
 </section>
 
 <section class="marketing-band" aria-labelledby="sc-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Cómo funciona</p>
-    <h2 id="sc-flow-title" class="marketing-section-title">Del primer inicio a un plan personalizado en cinco pasos.</h2>
+    <h2 id="sc-flow-title" class="marketing-section-title">Del primer inicio a un plan personal en cinco pasos.</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
       <h3>Abre Solcast</h3>
-      <p>Listo en segundos, sin cuenta, sin anuncios y sin registro que resolver primero.</p>
+      <p>Lista en segundos, sin cuenta y sin registro.</p>
     </article>
     <article class="marketing-step">
       <h3>Permite la ubicación o busca</h3>
-      <p>Concede la ubicación para obtener el clima automáticamente, o busca cualquier ciudad que quieras seguir.</p>
+      <p>Comparte tu ubicación para el clima local o busca cualquier ciudad que quieras seguir.</p>
     </article>
     <article class="marketing-step">
-      <h3>Ve tu panel</h3>
-      <p>Tu resumen personalizado, el pronóstico y los índices de estilo de vida aparecen de inmediato.</p>
+      <h3>Mira tu panel</h3>
+      <p>Tu resumen, conjunto, pronóstico e índices aparecen enseguida.</p>
     </article>
     <article class="marketing-step">
-      <h3>Ajusta las preferencias</h3>
-      <p>Configura tu tolerancia a la temperatura, sensibilidades, estilo de vestir y hogar cuando quieras en Configuración.</p>
+      <h3>Cuéntale a Solcast sobre ti</h3>
+      <p>Indica en Ajustes cuándo quieras cómo sientes el frío, tus sensibilidades, tu estilo y tu hogar.</p>
     </article>
     <article class="marketing-step">
       <h3>Añade tus lugares</h3>
-      <p>Guarda las ciudades que te importan y revisa cada una en su propia zona horaria local cuando quieras.</p>
+      <p>Guarda las ciudades que te importan. Cada una muestra su pronóstico en hora local.</p>
     </article>
   </div>
 </section>
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-audience-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">A quién sirve</p>
-    <h2 id="sc-audience-title" class="marketing-section-title">Creado para todo tu hogar.</h2>
+    <p class="marketing-eyebrow">Para quién es</p>
+    <h2 id="sc-audience-title" class="marketing-section-title">Pensada para todo tu hogar.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Orientación ajustada a las personas que cuidas</h3>
-      <p>Los padres reciben recordatorios de protección solar, consejos de capas para clima frío y alertas de hidratación para niños, basados en pautas de salud pediátrica. Los dueños de mascotas reciben horarios de paseo seguros para las patas, advertencias de estrés por tormentas y sugerencias de refrescamiento basadas en investigación veterinaria.</p>
+      <h3>Consejos para las personas y mascotas que cuidas</h3>
+      <p>Los padres reciben recordatorios de protección solar, consejos para abrigar en capas e hidratación para los niños, basados en guías de salud infantil. Quienes tienen mascotas reciben horarios de paseo, protección de patas, avisos de tormenta y consejos para refrescarlas, basados en recomendaciones veterinarias.</p>
     </article>
     <article class="marketing-story-card">
-      <h3>Hecho para las rutinas diarias reales</h3>
+      <h3>Hecha para la rutina real</h3>
       <ul class="marketing-list">
-        <li>Padres que mantienen a los niños cómodos y protegidos</li>
-        <li>Dueños de mascotas que planifican paseos seguros y cómodos</li>
-        <li>Personas con alergias y migrañas que vigilan el polen, la calidad del aire y la presión</li>
-        <li>Personas que se desplazan y conductores que planifican según las condiciones del día</li>
+        <li>Padres que quieren a sus hijos cómodos y protegidos</li>
+        <li>Dueños de mascotas que buscan paseos seguros y agradables</li>
+        <li>Personas con alergias o migrañas atentas a la calidad del aire, el polen y la altitud</li>
+        <li>Quienes se desplazan o conducen y planifican según el tiempo</li>
+        <li>Viajeros y familias pendientes de ciudades lejanas</li>
       </ul>
     </article>
   </div>
@@ -182,31 +183,39 @@ Solcast va más allá del pronóstico. Te dice qué ponerte, cuándo llevar para
 
 <section class="marketing-band" aria-labelledby="sc-offer-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Oferta y confianza</p>
-    <h2 id="sc-offer-title" class="marketing-section-title">Descarga gratuita. Privado por diseño.</h2>
+    <p class="marketing-eyebrow">Gratis y Premium</p>
+    <h2 id="sc-offer-title" class="marketing-section-title">Gratis para usar. Premium cuando quieras más.</h2>
   </div>
   <div class="marketing-price-grid">
-    <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Incluido hoy</span>
-      <h3 class="marketing-price-summary">Todas las funciones actuales están disponibles sin coste.</h3>
-      <p>El resumen diario, los pronósticos de 7 días y por horas, los 16 índices de estilo de vida, las sugerencias de atuendo y las alertas meteorológicas inteligentes, con hasta 4 ciudades guardadas y sin cuenta.</p>
-      <p class="marketing-price-note">Compatible con iPhone y iPad en iOS 18.0 o posterior.</p>
-    </article>
     <article class="marketing-price-card">
-      <span class="marketing-price-tier">Postura de privacidad</span>
-      <h3 class="marketing-price-summary">Sin cuentas. Sin rastreo. Sin anuncios.</h3>
-      <p>Tus preferencias y tu personalización se quedan en tu dispositivo. Las consultas de clima y lugares solo envían coordenadas o una consulta de búsqueda, y las consultas de días festivos solo envían un código de país.</p>
-      <p class="marketing-price-note"><a href="/solcast/privacy/es/">Leer política de privacidad</a></p>
+      <span class="marketing-price-tier">Gratis</span>
+      <h3 class="marketing-price-summary">Todo lo que necesitas para el día.</h3>
+      <p>Today's Briefing, sugerencias de ropa, los 16 índices, pronósticos de 7 días y por horas, avisos meteorológicos oficiales, alertas de cambios del tiempo y hasta 4 ciudades guardadas. Los consejos de alergia se estiman a partir de la calidad del aire y el tiempo.</p>
+      <p class="marketing-price-note">Tu ubicación actual siempre está incluida y no cuenta para el límite.</p>
+    </article>
+    <article class="marketing-price-card is-featured">
+      <span class="marketing-price-tier">Solcast Premium</span>
+      <h3 class="marketing-price-summary">Polen, información de salud y aire libre, y ciudades ilimitadas.</h3>
+      <ul class="marketing-list">
+        <li>Pronósticos de polen de gramíneas, árboles y malezas en muchos países, con un pronóstico de 5 días para el polen al que reaccionas</li>
+        <li>La actividad de gripe, COVID-19 y VRS de esta semana en EE. UU., Inglaterra y gran parte de Europa</li>
+        <li>Pronósticos de moho, asma y dolor articular, además de actividad de mosquitos y garrapatas</li>
+        <li>Consejos de riego para tu jardín y condiciones de playa en ciudades costeras</li>
+        <li>Ciudades guardadas ilimitadas</li>
+      </ul>
+      <p class="marketing-price-note">Planes mensual, semestral o anual con renovación automática. Cancela cuando quieras en los ajustes de tu cuenta del App Store.</p>
     </article>
   </div>
+  <p class="marketing-meta-note marketing-meta-note--center">Sin cuentas, sin rastreo, sin anuncios. Tus preferencias y ciudades guardadas se quedan en tu dispositivo, y los servicios de datos reciben solo lo que necesitan, como la ubicación de tu ciudad, nunca quién eres. <a href="/solcast/privacy/es/">Lee la política de privacidad</a>.</p>
 </section>
 
 <section class="marketing-cta-panel" aria-labelledby="sc-next-title">
-  <h2 id="sc-next-title">¿Listo para planificar cada día con confianza?</h2>
-  <p>Descarga Solcast y ve tu panel personalizado de inmediato.</p>
+  <h2 id="sc-next-title">¿Listo para salir preparado?</h2>
+  <p>Descarga Solcast y mira tu panel personal al instante.</p>
   <div class="marketing-link-row">
-    <a class="marketing-inline-link" href="/solcast/support/es/">Visitar soporte</a>
-    <a class="marketing-inline-link" href="/solcast/privacy/es/">Leer política de privacidad</a>
+    <a class="marketing-inline-link" href="/solcast/support/es/">Ir a soporte</a>
+    <a class="marketing-inline-link" href="/solcast/privacy/es/">Leer la política de privacidad</a>
+    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Condiciones de uso</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

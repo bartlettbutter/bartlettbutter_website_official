@@ -9,96 +9,107 @@ redirect_from:
   - /privacy-policies/solcast/nl/
 ---
 
-**Ingangsdatum:** 8 november 2026
+**Ingangsdatum:** 15 november 2026
 
-Solcast ("de App") is een gratis weer- en lifestyle-adviesapp voor iPhone en iPad. Privacy staat centraal in de manier waarop we deze hebben gebouwd. Dit beleid legt precies uit welke gegevens betrokken zijn wanneer u Solcast gebruikt en, belangrijker nog, welke niet.
+Solcast ('de App') is een weer- en dagelijkse adviesapp voor iPhone en iPad, gratis te downloaden met een optioneel Premium-abonnement. Dit beleid legt uit welke gegevens een rol spelen als je Solcast gebruikt, waar ze naartoe gaan en wat we nooit verzamelen.
 
 ## De Korte Versie
 
 | Vraag | Antwoord |
 |-------|----------|
 | Verzamelen jullie persoonsgegevens? | Nee |
-| Wordt mijn locatie opgeslagen op jullie servers? | Nee |
-| Zijn er accounts of aanmeldingen? | Nee |
+| Wordt mijn locatie op jullie servers bewaard? | Nee |
+| Zijn er accounts of logins? | Nee |
 | Is er tracking of analyse? | Nee |
 | Zijn er advertenties? | Nee |
-| Worden mijn gegevens verkocht of gedeeld? | Nee |
-| Is de app veilig voor kinderen? | Ja |
+| Worden mijn gegevens verkocht? | Nee |
+| Verzamelt de app gegevens van kinderen? | Nee |
 
-Uw locatie wordt alleen gebruikt om weergegevens op te vragen en wordt nooit opgeslagen op een server die wij beheren. Alle aanbevelingen worden op uw apparaat berekend.
+Om je verwachting te tonen, stuurt Solcast de locatie van de stad die je bekijkt naar de weer- en gegevensdiensten hieronder. Je voorkeuren, bewaarde steden en persoonlijke instellingen blijven op je apparaat.
 
 ## Welke Gegevens Worden Verzameld
 
-**Geen.** Solcast heeft geen gebruikersaccounts, geen analyseplatform, geen advertentie-SDK en geen enkel trackingmechanisme. We verzamelen, bewaren of verzenden geen persoonlijke informatie.
+**Geen door ons.** Solcast heeft geen gebruikersaccounts, geen analyse, geen advertenties en geen enkele vorm van tracking. We hebben geen servers die je gegevens ontvangen, en we verzamelen, bewaren of verkopen geen persoonlijke informatie.
 
-## Hoe de App Gegevens Lokaal Gebruikt
+## Hoe de App Gegevens Gebruikt
 
 ### Locatie
 
-Wanneer u locatietoestemming verleent, worden uw coördinaten naar de weerdiensten (hieronder vermeld) verzonden om voorspellingen voor uw gebied op te halen. Uw locatie wordt nooit op onze servers opgeslagen.
+Als je locatietoegang toestaat, gebruikt Solcast je locatie om het weer en andere omstandigheden voor jouw plek op te halen. Het stuurt die locatie, of de locatie van een gezochte stad, naar de diensten hieronder. Wij ontvangen of bewaren haar nooit.
 
-Opgeslagen locaties die u toevoegt, worden alleen op uw apparaat opgeslagen en worden nergens naartoe verzonden, behalve als coördinaten in weergegevensverzoeken.
+Steden die je bewaart, blijven alleen op je apparaat. Ze verlaten je apparaat alleen als locaties in de verzoeken die hieronder staan beschreven.
 
 ### Voorkeuren
 
-Uw personalisatie-instellingen (temperatuureenheid, gevoeligheidsniveaus, kledingstijl, huishoudopties) worden lokaal op uw apparaat opgeslagen. Ze verlaten nooit uw apparaat.
+Je instellingen (temperatuureenheid, gevoeligheden, kledingstijl, huishouden en Premium-keuzes zoals de pollen waarop je reageert en je tuin) worden op je apparaat bewaard en nergens naartoe gestuurd.
 
-### Verwerking op het Apparaat
+### Advies Berekend op Je Apparaat
 
-Alle lifestyle-indexen, kledingaanbevelingen en dagelijkse briefings worden volledig op uw apparaat berekend. Er worden geen voorkeuren, resultaten of persoonsgegevens naar een externe server verzonden voor verwerking.
+Today's Briefing, de dagelijkse indexen, outfitkeuzes en meldingen bij weersveranderingen worden allemaal op je apparaat berekend. Je voorkeuren en de resultaten worden nooit naar een server gestuurd.
 
-### Tijdelijke Cache
+### Opgeslagen Gegevens
 
-De app houdt een kortstondige, in-memory cache van weergegevens bij zodat u tussen opgeslagen locaties kunt schakelen zonder op een nieuwe download te wachten. Deze cache bestaat alleen in het geheugen van het apparaat, wordt nooit naar permanente opslag geschreven en wordt gewist wanneer de app wordt gesloten.
+Recent weer wordt in het geheugen gehouden zodat je snel tussen bewaarde steden kunt wisselen, en wordt gewist als de app sluit. Solcast bewaart ook een korte geschiedenis van verstuurde meldingen, zodat die niet herhaald worden, en voor Premium-pollen een lijst met recent bekeken plaatsen met de datum waarop ze opnieuw worden gecontroleerd. Voor Premium-functies bewaart het sommige openbare referentiegegevens tot 30 dagen, zoals rapporten van gezondheidsinstanties en lijsten met getijdenstations, die niets over jou bevatten. Pollengegevens zelf worden nooit bewaard. Dit alles blijft op je apparaat.
 
 ## Toestemmingen
 
-Solcast vraagt twee toestemmingen:
+Solcast vraagt om twee toestemmingen:
 
 | Toestemming | Doel |
 |-------------|------|
-| **Locatie (Tijdens gebruik)** | Weer-, luchtkwaliteits- en pollengegevens ophalen voor uw huidige positie |
-| **Meldingen** | Slimme weerswaarschuwingen tonen als meldingen die op uw apparaat worden aangemaakt |
+| **Locatie (Bij gebruik van app)** | Het weer en andere omstandigheden voor jouw plek ophalen |
+| **Meldingen** | Je waarschuwen voor grote weersveranderingen en zware officiële waarschuwingen |
 
-Er wordt geen andere toestemming gevraagd: geen camera, contacten, microfoon, tracking of iets anders.
+Er worden geen andere toestemmingen gevraagd: geen camera, foto's, contacten, microfoon, tracking of iets anders.
 
-## Diensten van Derden
+## Diensten Waarmee de App Verbindt
 
-De app maakt verbinding met de volgende diensten om weer- en milieugegevens op te halen:
+| Dienst | Wat het levert | Wat het ontvangt |
+|--------|----------------|------------------|
+| [Apple Weather](https://www.apple.com/legal/privacy/) | Verwachtingen en officiële weerwaarschuwingen | De locatie die je bekijkt |
+| [Apple Maps](https://www.apple.com/legal/privacy/) | Steden zoeken, plaatsnamen en tijdzones | Je zoektekst of een locatie |
+| [OpenWeather](https://openweather.co.uk/privacy-policy) | Luchtkwaliteit, en de verwachting als Apple Weather even niet beschikbaar is | De locatie die je bekijkt |
+| [Nager.Date](https://date.nager.at/) | Feestdagen | Alleen een landcode en een jaar (bijv. 'NL', 2026) |
+| [Apple App Store](https://www.apple.com/legal/privacy/) | Premium-abonnementen | Aankoopverzoeken, afgehandeld door Apple |
 
-| Dienst | Wat Het Biedt | Verzonden Gegevens |
-|--------|---------------|--------------------|
-| [Apple Weer](https://www.apple.com/legal/privacy/) | Weersvoorspellingen en -omstandigheden | Alleen geografische coördinaten |
-| Weer- en milieudiensten van derden | Aanvullende voorspellingen, luchtkwaliteit, pollen | Alleen geografische coördinaten |
-| [Apple Kaarten](https://www.apple.com/legal/privacy/) | Locatiezoekopdrachten en weergave van plaatsnaam | Alleen de zoekopdracht of coördinaten |
-| Feestdagendienst | Detectie van feestdagen | Alleen de landcode (bijv. "US") |
+**Alleen Premium.** Deze diensten worden alleen gebruikt zolang je een abonnement hebt, en alleen voor de functies die je hebt aangezet:
 
-**Er worden nooit persoonsgegevens, apparaat-ID's, advertentie-ID's of gebruikersvoorkeuren naar deze diensten verzonden.**
+| Dienst | Wat het levert | Wat het ontvangt |
+|--------|----------------|------------------|
+| [Google](https://policies.google.com/privacy) | Pollenverwachtingen | De locatie die je bekijkt en de taal van de app |
+| US Centers for Disease Control and Prevention (CDC) | Activiteit van luchtweginfecties in de VS | Alleen de naam van je Amerikaanse staat |
+| UK Health Security Agency (UKHSA) | Activiteit van luchtweginfecties in Engeland | Niets over je locatie |
+| Europees Centrum voor ziektepreventie en -bestrijding (ECDC), gepubliceerd op GitHub | Activiteit van luchtweginfecties in de EU/EER | Niets over je locatie |
+| Nationale zee- en weerdiensten: US National Oceanic and Atmospheric Administration (NOAA), Noorse kartografische dienst (Kartverket), Marine Institute (Ierland), Land Information New Zealand (LINZ), Deens Meteorologisch Instituut (DMI) en Pacific Islands Ocean Observing System (PacIOOS) | Getijden, watertemperatuur en golven voor kuststeden | Het dichtstbijzijnde station of een klein gebied rond de stad. Sommige ontvangen niets over je locatie |
+
+**Naam, account, apparaat-ID, advertentie-ID of voorkeuren worden nooit naar deze diensten gestuurd.** Zoals bij elke internetverbinding kan elke dienst het IP-adres van je apparaat zien als de app contact maakt. Hoe zij daarmee omgaan, staat in hun eigen privacybeleid.
+
+Betaling voor Premium wordt volledig door Apple afgehandeld. We zien nooit je betaalgegevens of de gegevens van je Apple Account.
 
 ## Gegevens Delen
 
-We verkopen, verhuren, licentiëren of delen uw gegevens met niemand. Het enige netwerkverkeer dat de app genereert, is het ophalen van weergegevens (coördinaten), het zoeken naar locaties en plaatsnamen via Apple Kaarten (zoekopdracht of coördinaten) en het ophalen van feestdaggegevens (landcode) van de hierboven vermelde diensten.
+We verkopen, verhuren of delen je gegevens niet. Alleen wat hierboven staat verlaat je apparaat, rechtstreeks verstuurd naar die diensten zodat de app je het weer en bijbehorende informatie kan tonen.
 
-## Bewaring en Verwijdering van Gegevens
+## Bewaren en Verwijderen van Gegevens
 
-We slaan geen gegevens op onze servers op, dus er is niets te bewaren of te verwijderen. Alle informatie op uw apparaat (voorkeuren, opgeslagen locaties, weer in cache) wordt verwijderd op het moment dat u de app verwijdert.
+We bewaren geen gegevens op onze servers, dus er is bij ons niets te bewaren of te verwijderen. Alles wat Solcast op je apparaat bewaart (voorkeuren, bewaarde steden en opgeslagen gegevens) wordt verwijderd als je de app verwijdert. Een abonnement beheer of zeg je op in je App Store-accountinstellingen.
 
-## Uw Rechten
+## Je Rechten
 
-Omdat we niets verzamelen, zijn er aan onze kant geen persoonsgegevens om in te zien, te corrigeren, over te dragen of te wissen. U heeft volledige controle over alles wat lokaal is opgeslagen door de app te beheren of te verwijderen.
+Omdat we niets verzamelen, hebben we geen persoonsgegevens om in te zien, te corrigeren, over te dragen of te wissen. Jij beheert alles wat op je apparaat staat en kunt het verwijderen door de app te verwijderen.
 
 ## Privacy van Kinderen
 
-Solcast verzamelt van niemand informatie, ook niet van kinderen jonger dan 13 jaar (of de toepasselijke leeftijd in uw rechtsgebied). Omdat er geen persoonsgegevens worden verzameld, is de app veilig voor gebruikers van alle leeftijden.
+Solcast verzamelt van niemand informatie, ook niet van kinderen jonger dan 13 jaar (of de leeftijd die in jouw land geldt).
 
 ## Internationale Gebruikers
 
-Omdat Solcast geen persoonsgegevens verzamelt, vindt er geen grensoverschrijdende overdracht van persoonsgegevens plaats. Weer- en feestdagverzoeken bevatten alleen geografische coördinaten of landcodes. Er worden geen persoonsgegevens of apparaat-ID's opgenomen, ongeacht uw locatie.
+Solcast verzamelt geen persoonsgegevens, dus we dragen er geen over tussen landen. De diensten hierboven kunnen in andere landen gevestigd zijn. Ze ontvangen alleen de informatie uit de tabellen, zonder persoonlijke gegevens.
 
-## Wijzigingen in Dit Beleid
+## Wijzigingen in dit Beleid
 
-Als we dit beleid bijwerken, wordt de herziene versie hier geplaatst met een nieuwe ingangsdatum. Voortgezet gebruik van de app na een update houdt aanvaarding van het herziene beleid in.
+Als we dit beleid bijwerken, plaatsen we de herziene versie hier met een nieuwe ingangsdatum. Als je de app na een wijziging blijft gebruiken, ga je akkoord met de herziene versie.
 
 ## Contact
 
-Vragen over dit privacybeleid? Stuur ons een e-mail op [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).
+Vragen over dit privacybeleid? Mail ons op [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).

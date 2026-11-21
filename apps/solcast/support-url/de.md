@@ -11,100 +11,142 @@ redirect_from:
 
 # Wie können wir dir helfen?
 
-Wir möchten, dass du das Beste aus Solcast herausholst. Wenn etwas nicht wie erwartet funktioniert oder du eine Frage hast, findest du die Antwort wahrscheinlich unten. Falls nicht, wende dich an uns, und wir helfen dir.
+Wir möchten, dass du das Beste aus Solcast herausholst. Wenn etwas nicht wie erwartet funktioniert oder du eine Frage hast, findest du die Antwort wahrscheinlich unten. Falls nicht, schreib uns, und wir helfen dir.
+
+Die App ist auf Englisch, daher stehen Bezeichnungen aus der App hier so, wie du sie in Solcast siehst.
 
 ## Erste Schritte
 
 ### Wie richte ich die App ein?
 
-Öffne einfach Solcast. Kein Konto, keine Anmeldung. Wenn du dazu aufgefordert wirst, erteile die Standortberechtigung, damit wir das Wetter deiner Umgebung abrufen können (du kannst dies auch überspringen und eine Stadt manuell suchen). Dein personalisiertes Dashboard erscheint sofort mit deiner Vorhersage, deinen Outfit-Vorschlägen und deinem täglichen Briefing.
+Öffne einfach Solcast. Kein Konto, keine Anmeldung. Wenn du gefragt wirst, erlaube den Standortzugriff, damit Solcast dein lokales Wetter zeigen kann, oder überspringe das und suche stattdessen nach einer Stadt. Dein Dashboard erscheint sofort mit Vorhersage, Outfit und Today's Briefing.
 
 ### Wie personalisiere ich die Empfehlungen?
 
-Tippe auf das Zahnradsymbol (oben rechts), um die Einstellungen zu öffnen. Du findest 11 Optionen in drei Bereichen:
+Tippe oben rechts auf das Zahnrad, um die Einstellungen zu öffnen. Diese Bereiche bestimmen deine Hinweise:
 
-- **Über Dich**: Temperatureinheit (°C/°F), Temperaturempfindlichkeit, Sonnenempfindlichkeit, Augenempfindlichkeit, Allergieempfindlichkeit, Migräneempfindlichkeit
-- **Dein Stil**: Kleidungsstil (Lässig, Business Casual, Formell, Sportlich) und Vorliebe für Sport im Freien
-- **Dein Haushalt**: Kinder, Haustiere, Autos
+- **About You**: Temperatureinheit (°C/°F), ob dir eher kalt oder warm ist, sowie Empfindlichkeit für Sonne, Augen, Allergien und Migräne
+- **Style**: Kleidungsstil (Casual, Business Casual, Formal, Sporty) und ob du draußen Sport machst
+- **Household**: Kinder, Haustiere und Auto
 
-Jede Änderung wird sofort wirksam, ohne dass ein Neuladen erforderlich ist.
+Jede Änderung wirkt sofort. Außerdem gibt es **General**, wo du helles, dunkles oder System-Erscheinungsbild wählst, und **Premium**, wo du ein Abo abschließen oder Premium-Funktionen anpassen kannst.
 
-### Wie verwalte ich Standorte?
+### Wie verwalte ich Orte?
 
-Du kannst bis zu 4 Standorte speichern. Verwende die Standortauswahl im Dashboard, um zwischen ihnen zu wechseln, oder tippe auf das Suchsymbol, um eine neue Stadt hinzuzufügen. Jeder Standort zeigt das Wetter in seiner eigenen Ortszeitzone an, sodass die Zeiten (Sonnenaufgang, Sonnenuntergang, stündliche Vorhersage) immer für diese Stadt relevant sind.
+Tippe im Dashboard am Ende der Städteleiste auf **+**, um eine Stadt hinzuzufügen, und tippe auf eine Stadt, um zu ihr zu wechseln. Im kostenlosen Plan kannst du bis zu 4 Städte speichern, mit Premium unbegrenzt viele. Dein aktueller Standort wird immer angezeigt und zählt nicht zum Limit. Jede Stadt zeigt ihre Zeiten (Stundenvorhersage, Sonnenauf- und -untergang) in ihrer eigenen Ortszeit.
 
-## Häufig gestellte Fragen
+## Häufige Fragen
 
 ### Ist Solcast kostenlos?
 
-Ja. Solcast ist kostenlos herunterzuladen, und alle aktuellen Funktionen, darunter Vorhersagen, Outfit-Vorschläge, das tägliche Briefing, alle 16 Lifestyle-Indizes und smarte Wetterwarnungen, sind ohne Kosten verfügbar, ohne Werbung und ohne erforderliches Konto. Möglicherweise führen wir in Zukunft optionale Premium-Funktionen ein.
+Ja. Solcast ist kostenlos herunterladbar, ohne Werbung und ohne Konto. Der kostenlose Plan umfasst Today's Briefing, Outfit-Vorschläge, alle 16 Alltagsindizes, 7-Tage- und Stundenvorhersage, offizielle Wetterwarnungen, Hinweise bei Wetterwechseln und bis zu 4 gespeicherte Städte. Solcast Premium ist ein optionales Abo mit zusätzlichen Funktionen.
 
-### Erhebt Solcast meine Daten?
+### Was ist in Solcast Premium enthalten?
 
-Nein. Es gibt keine Benutzerkonten, keine Analysen, kein Tracking und keine Werbung. Alle deine Einstellungen bleiben auf deinem Gerät. Weitere Einzelheiten findest du in unserer vollständigen [Datenschutzrichtlinie](https://bartlettbutter.com/solcast/privacy/de/).
+- **Pollenvorhersage**: Gräser-, Baum- und Kräuterpollen in vielen Ländern, die wichtigsten Pflanzen und ein 5-Tage-Ausblick für die Pollen, auf die du reagierst
+- **Atemwegserkrankungen**: aktuelle Grippe-, COVID-19- und RSV-Aktivität in der Region deiner Stadt (USA, England und große Teile Europas)
+- **Schimmel, Asthma und Gelenkschmerzen**: aus der Vorhersage geschätzte Risikostufen für die kommenden Tage
+- **Mücken und Zecken**: Stichaktivität Tag für Tag, mit Insektenschutz im Outfit, wenn sie hoch ist
+- **My Garden**: Gießtipps und Frosthinweise für Rasen, Gemüse und Topfpflanzen
+- **Strand und Wasser**: Wassertemperatur, Wellen, Gezeiten und passende Kleidung im Wasser, für Küstenstädte
+- **Unbegrenzt viele gespeicherte Städte**
+
+Du kannst jede Premium-Funktion oder Teile davon unter Einstellungen > Premium ausschalten.
+
+### Wie schließe ich ein Abo ab und was kostet es?
+
+Öffne die Einstellungen und tippe auf das Banner „Solcast Premium“. Du kannst ein Monats-, 6-Monats- oder Jahresabo wählen. Die App zeigt dir den aktuellen Preis in deiner Landeswährung, bevor du abschließt. Die Zahlung läuft über Apple und dein App-Store-Konto.
+
+### Wie kündige oder ändere ich mein Abo?
+
+Öffne auf deinem Gerät **Einstellungen > [dein Name] > Abonnements** und wähle Solcast. Abos verlängern sich automatisch, wenn du nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv. Details findest du in Apples [Nutzungsbedingungen](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+
+### Ich habe ein Abo abgeschlossen, aber Premium wird nicht angezeigt. Was tun?
+
+Öffne den Bildschirm „Solcast Premium“ und tippe auf **Restore Purchases**. Achte darauf, dass du mit demselben Apple Account angemeldet bist, mit dem du das Abo abgeschlossen hast.
+
+### Was passiert, wenn mein Abo endet?
+
+Pollen und die übrigen Premium-Funktionen verschwinden, alles aus dem kostenlosen Plan funktioniert weiter. Wenn du mehr als 4 Städte gespeichert hast, bleiben alle erhalten, aber du kannst erst wieder eine hinzufügen, wenn du weniger als 4 hast oder erneut ein Abo abschließt.
+
+### Warum sehe ich keine Pollen?
+
+Die Pollenvorhersage gehört zu Premium. Pollendaten gibt es nicht in jedem Land, und außerhalb der Pollensaison zeigt Solcast einen Hinweis statt Werte. Im kostenlosen Plan werden Allergiehinweise aus Luftqualität und Wetter geschätzt, und die App sagt das auch.
+
+### Was sind offizielle Wetterwarnungen?
+
+Wenn ein nationaler Wetterdienst eine Warnung für deine Stadt herausgibt, etwa vor Gewitter, Hochwasser oder Hitze, erscheint sie ganz oben im Dashboard mit der Überschrift des Wetterdienstes. Tippe darauf, um die vollständige Meldung zu lesen. Bei schweren und extremen Warnungen bekommst du zusätzlich eine Mitteilung, während du die App nutzt. Warnungen sind für alle kostenlos. Die Abdeckung hängt vom Land ab, manche Orte haben keine.
+
+### Was ist Today's Briefing?
+
+Eine Karte oben im Dashboard mit bis zu 6 Tipps für deinen Tag, das Wichtigste zuerst, basierend auf deinen Einstellungen und der Vorhersage. Sie warnt dich vor Wetterwechseln im Tagesverlauf (zum Beispiel „Trockener Morgen, aber am Nachmittag kommt Regen“) und erinnert an Feiertage in der Stadt, die du ansiehst.
+
+### Sammelt Solcast meine Daten?
+
+Nein. Keine Konten, keine Analyse, kein Tracking und keine Werbung. Deine Einstellungen und gespeicherten Städte bleiben auf deinem Gerät. Um deine Vorhersage anzuzeigen, sendet Solcast den Standort deiner Stadt an Wetter- und Datendienste. Die vollständige Liste findest du in unserer [Datenschutzrichtlinie](https://bartlettbutter.com/solcast/privacy/de/).
 
 ### Brauche ich eine Internetverbindung?
 
-Du brauchst eine Verbindung, um frische Wetterdaten abzurufen. Nach dem Laden sind zuvor abgerufene Vorhersagen beim Wechsel zwischen gespeicherten Standorten sofort verfügbar. Alle Empfehlungen und Indizes werden unabhängig von der Konnektivität auf deinem Gerät berechnet.
+Ja, für aktuelles Wetter. Wenn du zwischen gespeicherten Städten wechselst, erscheint kürzlich geladenes Wetter sofort, während Solcast es aktualisiert.
 
 ### Funktioniert Solcast auf dem iPad?
 
-Ja. Solcast ist sowohl für iPhone als auch iPad optimiert, mit einem adaptiven Layout, das den größeren Bildschirm nutzt.
+Ja. Solcast läuft auf iPhone und iPad, mit einem Layout für den größeren Bildschirm.
 
 ### Kann ich zwischen Celsius und Fahrenheit wechseln?
 
-Ja. Gehe zu Einstellungen > Über Dich und verwende die Temperatureinheit-Auswahl oben. Alle Temperaturanzeigen werden sofort aktualisiert.
+Ja. Öffne Einstellungen > About You und nutze ganz oben die Auswahl „Temperature Unit“. Alle Temperaturen passen sich sofort an.
 
-### Was ist das tägliche Briefing?
+### Woher kommen die Wetterdaten?
 
-Eine auf einen Blick erfassbare Karte oben in deinem Dashboard mit bis zu 6 verständlichen Handlungsempfehlungen, die auf deine Einstellungen und Bedingungen zugeschnitten sind. Sie kann dich auch über Wetterwechsel im Tagesverlauf informieren (z. B. „Trockener Morgen, aber am Nachmittag kommt Regen") und dich an nationale Feiertage an deinem gewählten Standort erinnern.
-
-### Woher stammen die Wetterdaten?
-
-Solcast nutzt Apple Wetter zusammen mit zusätzlichen Wetter- und Umweltdatendiensten von Drittanbietern, um zuverlässige, genaue Vorhersagen zu liefern, einschließlich Luftqualität und Pollen. Alle angezeigten Werte sind echte Messungen. Nichts wird geschätzt oder erfunden.
+Die Vorhersage kommt hauptsächlich von Apple Weather. Die Luftqualität kommt von OpenWeather, das auch die Vorhersage liefert, wenn Apple Weather kurz nicht erreichbar ist. Die Premium-Pollenvorhersage kommt von Google, Premium-Gesundheits- und Strandinfos von Gesundheitsbehörden sowie nationalen Meeres- und Wetterdiensten. Indizes, Outfits und Briefing werden aus diesen Daten berechnet. Manche Hinweise sind Schätzungen, etwa die kostenlose Allergieschätzung und der Ausblick für Schimmel, Asthma und Gelenkschmerzen, und die App kennzeichnet sie so. Solcast zeigt nie erfundene Zahlen: Fehlt ein Wert, bleibt er leer oder wird ausgeblendet.
 
 ## Berechtigungen
 
-### Warum benötigt Solcast meinen Standort?
+### Warum braucht Solcast meinen Standort?
 
-Der Standort (Bei Nutzung) wird verwendet, um genaue Wetter-, Luftqualitäts- und Pollendaten für deine Umgebung abzurufen. Deine Koordinaten werden nur an Wetterdienste gesendet und niemals auf einem von uns kontrollierten Server gespeichert. Du kannst auch Standorte manuell hinzufügen, ohne Standortzugriff zu gewähren.
+Der Standort („Beim Verwenden der App“) wird genutzt, um Wetter, Luftqualität und weitere Bedingungen für deinen Ort abzurufen. Er wird nur an die Wetter- und Datendienste gesendet, die ihn brauchen, und nie auf einem Server gespeichert, den wir betreiben. Du kannst Städte auch suchen, ohne deinen Standort zu teilen.
 
-### Greift Solcast auf meine Kamera, meine Kontakte oder etwas anderes zu?
+### Warum fragt Solcast nach Mitteilungen?
 
-Nein. Neben dem Standort fragt Solcast nur nach der Erlaubnis, Mitteilungen zu senden, die es für smarte Wetterwarnungen nutzt. Es greift nicht auf deine Kamera, Fotos, Kontakte, dein Mikrofon, Gesundheitsdaten oder andere Informationen zu.
+Mitteilungen informieren dich über große Wetterwechsel, etwa aufziehenden Regen oder einen starken Temperaturabfall, und über schwere offizielle Warnungen. Solcast prüft das, wenn es das Wetter aktualisiert, während du die App nutzt. Die Erlaubnis wird erst abgefragt, wenn es etwas zu melden gibt. Du kannst Mitteilungen jederzeit in den Einstellungen deines Geräts ausschalten.
+
+### Greift Solcast auf Kamera, Kontakte oder anderes zu?
+
+Nein. Solcast fragt nur nach Standort und Mitteilungen. Es greift nicht auf Kamera, Fotos, Kontakte, Mikrofon, Gesundheitsdaten oder anderes zu.
 
 ## Fehlerbehebung
 
-### Wetterdaten werden nicht geladen
+### Die Wetterdaten laden nicht
 
-1. Bestätige, dass dein Gerät eine aktive WLAN- oder Mobilfunkverbindung hat.
-2. Ziehe im Dashboard nach unten, um eine Aktualisierung zu erzwingen.
-3. Wenn es immer noch nicht lädt, ist der Wetterdienst möglicherweise vorübergehend nicht verfügbar. Versuche es in ein paar Minuten erneut.
+1. Prüfe, ob dein Gerät mit WLAN oder mobilen Daten verbunden ist.
+2. Zieh das Dashboard nach unten, um es zu aktualisieren.
+3. Wenn es weiterhin nicht lädt, ist der Wetterdienst vielleicht kurz nicht erreichbar. Versuche es in ein paar Minuten erneut.
 
 ### Mein Standort wird nicht erkannt
 
-Gehe zu den Einstellungen deines Geräts > Datenschutz & Sicherheit > Ortungsdienste > Solcast und stelle sicher, dass der Zugriff auf „Beim Verwenden der App" eingestellt ist. Falls er bereits aktiviert ist, versuche, ihn aus- und wieder einzuschalten, oder starte die App neu.
+Öffne auf deinem Gerät Einstellungen > Datenschutz & Sicherheit > Ortungsdienste > Solcast und wähle „Beim Verwenden der App“. Ist das schon eingestellt, schalte es aus und wieder ein oder starte die App neu. Bis dein Standort gefunden ist, zeigt Solcast deine erste gespeicherte Stadt.
 
-### Ein Index oder eine Empfehlung erscheint falsch
+### Ein Index oder eine Empfehlung wirkt falsch
 
-Empfehlungen basieren auf Live-Wetterdaten in Kombination mit deinen persönlichen Einstellungen. Überprüfe deine Empfindlichkeitsschalter in Einstellungen > Über Dich und bestätige, dass der richtige Standort ausgewählt ist. Einige Daten (Luftqualität, Pollen) variieren je nach Region und sind möglicherweise nicht überall verfügbar. Die App blendet diese Indizes automatisch aus, wenn keine Daten verfügbar sind.
+Die Hinweise beruhen auf der aktuellen Vorhersage und deinen Einstellungen. Prüfe deine Empfindlichkeiten unter Einstellungen > About You und ob die richtige Stadt ausgewählt ist. Manche Informationen wie Luftqualität, Pollen und offizielle Warnungen gibt es nicht überall, und Solcast blendet sie dort aus.
 
-### Die stündliche Vorhersageleiste wird nicht angezeigt
+### Die Stundenvorhersage wird nicht angezeigt
 
-Die stündliche Leiste wird getrennt von der Hauptvorhersage geladen. Ziehe nach unten, um zu aktualisieren. Wenn die Datenquelle vorübergehend nicht verfügbar ist, funktioniert der Rest deines Dashboards weiterhin normal.
+Zieh nach unten, um zu aktualisieren. Sind Stundendaten kurz nicht verfügbar, funktioniert der Rest des Dashboards weiter.
 
-### Die Zeiten sehen für eine entfernte Stadt falsch aus
+### Die Zeiten für eine entfernte Stadt wirken falsch
 
-Das ist beabsichtigt. Jeder gespeicherte Standort zeigt die Wetterzeiten (Sonnenaufgang, Sonnenuntergang, stündliche Vorhersage) in der Ortszeitzone dieser Stadt an, nicht in der Zeitzone deines Geräts. Dies stellt sicher, dass die Informationen für die Planung an diesem Ort nützlich sind.
+Das ist so gewollt. Jede gespeicherte Stadt zeigt ihre Zeiten (Stundenvorhersage, Sonnenauf- und -untergang) in ihrer eigenen Ortszeit, nicht in der deines Geräts, damit du für diesen Ort planen kannst.
 
 ### Die App stürzt ab
 
-Stelle sicher, dass du die neueste Version aus dem App Store verwendest, und starte dein Gerät neu. Wenn die Abstürze weiterhin auftreten, sende uns bitte eine E-Mail mit deinem Gerätemodell und deiner iOS-Version, damit wir es untersuchen können.
+Stelle sicher, dass du die neueste Version aus dem App Store hast, und starte dein Gerät neu. Stürzt sie weiter ab, schick uns dein Gerätemodell und deine iOS-Version per E-Mail, damit wir uns das ansehen können.
 
 ## Kontakt
 
-Keine Antwort gefunden? Wir helfen gerne.
+Keine Antwort gefunden? Wir helfen gern.
 
 **E-Mail:** [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com)
 
-Bitte gib eine kurze Beschreibung deines Problems sowie dein Gerätemodell / deine iOS-Version an. Wir antworten in der Regel innerhalb von 48 Stunden.
+Beschreibe bitte kurz das Problem und nenne dein Gerätemodell und deine iOS-Version. Wir antworten in der Regel innerhalb von 48 Stunden.

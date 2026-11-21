@@ -2,7 +2,7 @@
 layout: app-solcast
 title: Solcast
 app_icon: /assets/app-icons/icon_Solcast.png
-app_description: "Realtime weer met gepersonaliseerd lifestyle-advies, afgestemd op jouw dag."
+app_description: "Je dagelijkse weergids: wat je aantrekt, wat je meeneemt en waar je op let."
 app_store_url: "https://apps.apple.com/us/app/solcast/id6763927556"
 lang: nl
 permalink: /solcast/nl/
@@ -10,31 +10,31 @@ redirect_from:
   - /marketing-url/solcast/nl/
 ---
 
-# Weet precies hoe je je kleedt, plant en je dag beschermt.
+# Weet precies hoe je je kleedt, plant en beschermt.
 
-Solcast gaat verder dan de voorspelling. Het vertelt je wat je moet dragen, wanneer je een paraplu moet meenemen en hoe je je gezin comfortabel houdt, allemaal gepersonaliseerd op jouw leven en geleverd in gewone taal. Geen advertenties, geen accounts en gratis te gebruiken. Gewoon openen en gaan.
+Solcast leest het weer voor je en vertelt wat het betekent voor je dag: wat je aantrekt, wat je meeneemt en waar je op moet letten. Het denkt ook aan je kinderen en huisdieren, in gewone taal. Geen advertenties, geen account en gratis te downloaden.
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Solcast highlights">
   <span class="marketing-chip">Antwoorden, geen cijfers</span>
-  <span class="marketing-chip">16 lifestyle-indexen</span>
+  <span class="marketing-chip">16 dagelijkse indexen</span>
+  <span class="marketing-chip">Officiële weerwaarschuwingen</span>
   <span class="marketing-chip">Geen advertenties of accounts</span>
-  <span class="marketing-chip">Gratis te gebruiken</span>
 </div>
 
-<div class="marketing-stat-grid" aria-label="Solcast at a glance">
+<div class="marketing-stat-grid" aria-label="Solcast in het kort">
   <article class="marketing-stat">
     <span class="marketing-stat-value">16</span>
-    <span class="marketing-stat-label">gepersonaliseerde lifestyle-indexen, van UV en SPF tot luchtkwaliteit en hydratatie</span>
+    <span class="marketing-stat-label">dagelijkse indexen, van UV en zonnebrand tot luchtkwaliteit en drinken</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">7-daagse</span>
-    <span class="marketing-stat-label">voorspelling met temperatuur, wind, UV, neerslag, luchtkwaliteit en pollen</span>
+    <span class="marketing-stat-value">7 dagen</span>
+    <span class="marketing-stat-label">verwachting, plus een uur-tot-uuroverzicht van de komende 24 uur</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">privé en op het apparaat, zonder accounts, zonder tracking en zonder advertenties</span>
+    <span class="marketing-stat-value">0</span>
+    <span class="marketing-stat-label">accounts, advertenties of trackers. Je voorkeuren blijven op je apparaat</span>
   </article>
 </div>
 
@@ -44,51 +44,51 @@ Solcast gaat verder dan de voorspelling. Het vertelt je wat je moet dragen, wann
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Gratis te downloaden op iPhone en iPad. Werkt op iOS 18.0 of hoger.</p>
+  <p class="marketing-meta-note">Gratis te downloaden voor iPhone en iPad. Vereist iOS 18.0 of nieuwer.</p>
 </div>
 
 <!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="sc-why-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Waarom mensen ervoor kiezen</p>
-    <h2 id="sc-why-title" class="marketing-section-title">Een weer-app die je vertelt wat je écht moet doen.</h2>
-    <p class="marketing-section-intro">Solcast leest de voorspelling voor je en zet die om in duidelijk, persoonlijk advies, zodat een blik op je telefoon een plan voor de dag wordt in plaats van een muur van cijfers om te ontcijferen.</p>
+    <p class="marketing-eyebrow">Waarom Solcast</p>
+    <h2 id="sc-why-title" class="marketing-section-title">Een weerapp die vertelt wat je moet doen.</h2>
+    <p class="marketing-section-intro">Solcast maakt van de verwachting duidelijk, persoonlijk advies. Zo wordt een blik op je telefoon een plan voor de dag in plaats van een muur van cijfers.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
       <h3>Antwoorden, geen cijfers</h3>
-      <p>In plaats van zelf luchtvochtigheidspercentages en UV-indexen te ontcijferen, geeft Solcast je duidelijke actiepunten die je in één oogopslag kunt opvolgen.</p>
+      <p>In plaats van zelf luchtvochtigheid en UV te ontcijferen, krijg je korte tips die je direct kunt opvolgen.</p>
       <ul class="marketing-list">
-        <li>"Breng SPF 50 aan voor de lunch" en "neem regenkleding mee voor de kinderen"</li>
-        <li>"Laat je hond uit na zonsondergang, wanneer het wegdek afkoelt"</li>
-        <li>Advies in gewone taal, gebaseerd op de echte omstandigheden van de dag</li>
+        <li>Herinneringen om een paraplu, zonnebrand of zonnebril mee te nemen</li>
+        <li>De beste tijden om te sporten, de hond uit te laten of de kinderen buiten te laten spelen</li>
+        <li>Op een rustige dag zegt Solcast dat ook</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Gepersonaliseerd op hoe jij leeft</h3>
-      <p>Stel je gevoeligheden, kledingstijl en huishouden in, en elke aanbeveling past zich direct aan jouw leven aan.</p>
+      <h3>Afgestemd op jou</h3>
+      <p>Vertel Solcast één keer hoe je leeft, en elke tip, index en outfit past zich direct aan.</p>
       <ul class="marketing-list">
-        <li>Instellingen voor gevoeligheid voor zon, ogen, allergie en migraine</li>
-        <li>Casual, zakelijke, formele of sportieve kledingstijlen</li>
-        <li>Advies voor een migrainegevoelige ouder verschilt van dat van een hardloper</li>
+        <li>Heb je het snel koud of warm? Gevoelig voor zon, fel licht, allergieën of migraine?</li>
+        <li>Kledingstijl casual, business casual, formeel of sportief</li>
+        <li>Buiten sporten, kinderen, huisdieren of een auto</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Blijft je dag voor</h3>
-      <p>Solcast detecteert wanneer het weer verandert tussen ochtend, middag en avond, zodat niets je verrast.</p>
+      <h3>Altijd een stap vooruit</h3>
+      <p>Solcast ziet veranderingen tussen ochtend, middag en avond, zodat het weer je niet verrast.</p>
       <ul class="marketing-list">
-        <li>Weet dat je voor later op de dag een laag moet meenemen</li>
-        <li>Laat de paraplu thuis wanneer de regen na de middag optrekt</li>
-        <li>Vind het beste moment voor een training of een wandeling</li>
+        <li>Een seintje als later regen komt of de temperatuur daalt</li>
+        <li>Waarschuwingen voor gladheid, sneeuw of mist voor automobilisten</li>
+        <li>Een waarschuwing in de app als er een grote verandering aankomt</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Standaard privé</h3>
-      <p>Geen accounts, geen analyse, geen advertenties. Alles wordt op je apparaat berekend en je locatie wordt nooit opgeslagen.</p>
+      <h3>Officiële waarschuwingen, gratis voor iedereen</h3>
+      <p>Waarschuwingen voor zwaar weer van nationale weerdiensten staan bovenaan je dashboard, waar beschikbaar.</p>
       <ul class="marketing-list">
-        <li>Openen en gaan, met niets om je voor aan te melden</li>
-        <li>Locatie wordt alleen gebruikt om het weer op te halen</li>
+        <li>De kop van de weerdienst zelf, het gebied en het volledige bericht</li>
+        <li>De zwaarste waarschuwingen staan bovenaan</li>
       </ul>
     </article>
   </div>
@@ -96,85 +96,86 @@ Solcast gaat verder dan de voorspelling. Het vertelt je wat je moet dragen, wann
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-arch-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Productarchitectuur</p>
+    <p class="marketing-eyebrow">Wat erin zit</p>
     <h2 id="sc-arch-title" class="marketing-section-title">Eén dashboard, drie manieren om je dag te plannen.</h2>
-    <p class="marketing-section-intro">Met behoud van dezelfde rustige, leesbare stijl beantwoordt elk onderdeel van Solcast een andere vraag: wat er gebeurt, wat het voor jou betekent en wat je moet dragen.</p>
+    <p class="marketing-section-intro">Elk onderdeel van Solcast beantwoordt een andere vraag: wat er gebeurt, wat het voor jou betekent en wat je aantrekt.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dagelijkse Briefing</h3>
-      <p>Tot zes gepersonaliseerde actiepunten vatten je dag samen op het moment dat je de app opent.</p>
+      <h3>Today's Briefing</h3>
+      <p>Tot zes tips voor je dag, het belangrijkste eerst, zodra je de app opent.</p>
       <ul class="marketing-list">
-        <li>Advies over zon, luchtkwaliteit en kleding in gewone woorden</li>
-        <li>Feestdagherinneringen voor 100+ landen</li>
+        <li>Waarschuwingen voor onweer, hitte, kou, luchtkwaliteit, allergie en griep</li>
+        <li>Feestdagen in veel landen</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Indexen &amp; voorspelling</h3>
-      <p>Zestien lifestyle-indexen, een volledige 7-daagse voorspelling en een uurstrook plaatsen de gegevens in context.</p>
+      <h3>Indexen &amp; verwachting</h3>
+      <p>Zestien dagelijkse indexen, een 7-daagse verwachting en de komende 24 uur, uur voor uur.</p>
       <ul class="marketing-list">
-        <li>UV, SPF, allergie, luchtkwaliteit, comfort, grieprisico en meer</li>
-        <li>Scroll door de komende 24 uur om te plannen rond regen of UV-pieken</li>
+        <li>Comfort, UV, zonnebrand, allergie, luchtkwaliteit, sport, uitstapjes, autowassen en meer</li>
+        <li>Gevoelstemperatuur, regen en sneeuw, wind, luchtvochtigheid, zonsopkomst en zonsondergang</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Outfitsuggesties</h3>
-      <p>Zie wat je vandaag moet dragen over elke laag, afgestemd op de omstandigheden en jouw stijl.</p>
+      <h3>Outfitkeuzes</h3>
+      <p>Een complete outfit van top tot teen, gekozen voor het weer en je stijl.</p>
       <ul class="marketing-list">
-        <li>Tops, bovenkleding, schoeisel en accessoires</li>
-        <li>Specifieke uitrustingssuggesties voor kinderen en huisdieren</li>
+        <li>Bovenstuk, broek, jas, schoenen en accessoires</li>
+        <li>Warme laagjes en regenkleding voor kinderen, jasjes en potenbescherming voor huisdieren</li>
       </ul>
     </article>
   </div>
-  <p class="marketing-meta-note marketing-meta-note--center">Weergegevens worden aangedreven door <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a>.</p>
+  <p class="marketing-meta-note marketing-meta-note--center">Weergegevens van <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather</a> en andere gegevensleveranciers.</p>
 </section>
 
 <section class="marketing-band" aria-labelledby="sc-flow-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Hoe het werkt</p>
-    <h2 id="sc-flow-title" class="marketing-section-title">Van de eerste start naar een gepersonaliseerd plan in vijf stappen.</h2>
+    <p class="marketing-eyebrow">Zo werkt het</p>
+    <h2 id="sc-flow-title" class="marketing-section-title">Van eerste start tot persoonlijk plan in vijf stappen.</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
       <h3>Open Solcast</h3>
-      <p>Binnen enkele seconden klaar, zonder account, zonder advertenties en zonder aanmelding om eerst door te werken.</p>
+      <p>Binnen seconden klaar, zonder account en zonder aanmelden.</p>
     </article>
     <article class="marketing-step">
       <h3>Sta locatie toe of zoek</h3>
-      <p>Geef locatietoegang voor automatisch weer, of zoek een stad die je wilt volgen.</p>
+      <p>Deel je locatie voor het lokale weer, of zoek elke stad die je wilt volgen.</p>
     </article>
     <article class="marketing-step">
       <h3>Bekijk je dashboard</h3>
-      <p>Je gepersonaliseerde briefing, voorspelling en lifestyle-indexen verschijnen direct.</p>
+      <p>Je briefing, outfit, verwachting en indexen verschijnen meteen.</p>
     </article>
     <article class="marketing-step">
-      <h3>Verfijn voorkeuren</h3>
-      <p>Stel je temperatuurtolerantie, gevoeligheden, kledingstijl en huishouden op elk moment in bij Instellingen.</p>
+      <h3>Vertel Solcast over jezelf</h3>
+      <p>Stel in Instellingen op elk moment in hoe je kou ervaart, je gevoeligheden, kledingstijl en huishouden.</p>
     </article>
     <article class="marketing-step">
-      <h3>Voeg je plaatsen toe</h3>
-      <p>Bewaar de steden die er toe doen en bekijk elke stad in zijn eigen lokale tijdzone wanneer je maar wilt.</p>
+      <h3>Voeg je plekken toe</h3>
+      <p>Bewaar de steden die je belangrijk vindt. Elke stad toont de verwachting in lokale tijd.</p>
     </article>
   </div>
 </section>
 
 <section class="marketing-band marketing-band--plain" aria-labelledby="sc-audience-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Voor wie het is</p>
+    <p class="marketing-eyebrow">Voor wie</p>
     <h2 id="sc-audience-title" class="marketing-section-title">Gemaakt voor je hele huishouden.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Advies afgestemd op de mensen voor wie je zorgt</h3>
-      <p>Ouders krijgen herinneringen voor zonbescherming, tips voor laagjes bij koud weer en hydratatiewaarschuwingen voor kinderen, gebaseerd op pediatrische gezondheidsrichtlijnen. Huisdiereigenaren krijgen pootveilige wandeltijden, waarschuwingen voor stormstress en verkoelingssuggesties op basis van veterinair onderzoek.</p>
+      <h3>Advies voor de mensen en dieren om wie je geeft</h3>
+      <p>Ouders krijgen herinneringen voor zonbescherming, tips voor laagjes en drinken voor kinderen, gebaseerd op gezondheidsrichtlijnen voor kinderen. Huisdiereigenaren krijgen wandeltijden, potenbescherming, onweerswaarschuwingen en verkoelingstips, gebaseerd op veterinair advies.</p>
     </article>
     <article class="marketing-story-card">
-      <h3>Gemaakt voor echte dagelijkse routines</h3>
+      <h3>Gemaakt voor het echte dagelijkse leven</h3>
       <ul class="marketing-list">
-        <li>Ouders die kinderen comfortabel en beschermd houden</li>
-        <li>Huisdiereigenaren die veilige, comfortabele wandelingen timen</li>
-        <li>Allergie- en migrainepatiënten die pollen, luchtkwaliteit en luchtdruk in de gaten houden</li>
-        <li>Forensen en bestuurders die plannen rond de omstandigheden van de dag</li>
+        <li>Ouders die hun kinderen comfortabel en beschermd willen houden</li>
+        <li>Huisdiereigenaren die veilige, prettige wandelingen plannen</li>
+        <li>Mensen met allergieën of migraine die luchtkwaliteit, pollen en hoogte in de gaten houden</li>
+        <li>Forenzen en automobilisten die hun dag op het weer afstemmen</li>
+        <li>Reizigers en families die steden ver weg volgen</li>
       </ul>
     </article>
   </div>
@@ -182,31 +183,39 @@ Solcast gaat verder dan de voorspelling. Het vertelt je wat je moet dragen, wann
 
 <section class="marketing-band" aria-labelledby="sc-offer-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Aanbod en vertrouwen</p>
-    <h2 id="sc-offer-title" class="marketing-section-title">Gratis te downloaden. Privé van nature.</h2>
+    <p class="marketing-eyebrow">Gratis en Premium</p>
+    <h2 id="sc-offer-title" class="marketing-section-title">Gratis te gebruiken. Premium als je meer wilt.</h2>
   </div>
   <div class="marketing-price-grid">
-    <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Vandaag inbegrepen</span>
-      <h3 class="marketing-price-summary">Alle huidige functies zijn kosteloos beschikbaar.</h3>
-      <p>De dagelijkse briefing, 7-daagse en uurvoorspellingen, alle 16 lifestyle-indexen, outfitsuggesties en slimme weerswaarschuwingen, met maximaal 4 bewaarde steden en zonder account.</p>
-      <p class="marketing-price-note">Compatibel met iPhone en iPad op iOS 18.0 of hoger.</p>
-    </article>
     <article class="marketing-price-card">
-      <span class="marketing-price-tier">Privacyhouding</span>
-      <h3 class="marketing-price-summary">Geen accounts. Geen tracking. Geen advertenties.</h3>
-      <p>Je voorkeuren en personalisatie blijven op je apparaat. Weer- en plaatsopzoekingen versturen alleen coördinaten of een zoekopdracht, en feestdagopzoekingen versturen alleen een landcode.</p>
-      <p class="marketing-price-note"><a href="/solcast/privacy/nl/">Privacybeleid lezen</a></p>
+      <span class="marketing-price-tier">Gratis</span>
+      <h3 class="marketing-price-summary">Alles wat je nodig hebt voor de dag.</h3>
+      <p>Today's Briefing, outfitkeuzes, alle 16 indexen, de 7-daagse en uurverwachting, officiële weerwaarschuwingen, waarschuwingen bij weersveranderingen en tot 4 bewaarde steden. Allergieadvies wordt geschat op basis van luchtkwaliteit en weer.</p>
+      <p class="marketing-price-note">Je huidige locatie is altijd inbegrepen en telt niet mee voor de limiet.</p>
+    </article>
+    <article class="marketing-price-card is-featured">
+      <span class="marketing-price-tier">Solcast Premium</span>
+      <h3 class="marketing-price-summary">Pollen, gezondheids- en buiteninfo, en onbeperkt steden.</h3>
+      <ul class="marketing-list">
+        <li>Pollenverwachting voor grassen, bomen en kruiden in veel landen, met een 5-daagse verwachting voor de pollen waarop je reageert</li>
+        <li>De griep-, COVID-19- en RSV-activiteit van deze week in de VS, Engeland en een groot deel van Europa</li>
+        <li>Verwachting voor schimmel, astma en gewrichtspijn, plus activiteit van muggen en teken</li>
+        <li>Wateradvies voor je tuin en strandomstandigheden voor kuststeden</li>
+        <li>Onbeperkt bewaarde steden</li>
+      </ul>
+      <p class="marketing-price-note">Maand-, halfjaar- of jaarabonnement dat automatisch verlengt. Altijd op te zeggen in je App Store-accountinstellingen.</p>
     </article>
   </div>
+  <p class="marketing-meta-note marketing-meta-note--center">Geen accounts, geen tracking, geen advertenties. Je voorkeuren en bewaarde steden blijven op je apparaat, en gegevensdiensten krijgen alleen wat ze nodig hebben, zoals de locatie van je stad, nooit wie je bent. <a href="/solcast/privacy/nl/">Lees het privacybeleid</a>.</p>
 </section>
 
 <section class="marketing-cta-panel" aria-labelledby="sc-next-title">
-  <h2 id="sc-next-title">Klaar om elke dag met vertrouwen te plannen?</h2>
-  <p>Download Solcast en bekijk direct je gepersonaliseerde dashboard.</p>
+  <h2 id="sc-next-title">Klaar om voorbereid naar buiten te gaan?</h2>
+  <p>Download Solcast en zie meteen je persoonlijke dashboard.</p>
   <div class="marketing-link-row">
-    <a class="marketing-inline-link" href="/solcast/support/nl/">Ondersteuning bezoeken</a>
-    <a class="marketing-inline-link" href="/solcast/privacy/nl/">Privacybeleid lezen</a>
+    <a class="marketing-inline-link" href="/solcast/support/nl/">Naar ondersteuning</a>
+    <a class="marketing-inline-link" href="/solcast/privacy/nl/">Lees het privacybeleid</a>
+    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Gebruiksvoorwaarden</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

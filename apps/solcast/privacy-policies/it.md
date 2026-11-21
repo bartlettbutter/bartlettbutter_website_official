@@ -9,96 +9,107 @@ redirect_from:
   - /privacy-policies/solcast/it/
 ---
 
-**Data di entrata in vigore:** 8 novembre 2026
+**Data di entrata in vigore:** 15 novembre 2026
 
-Solcast ("l'App") è un'app gratuita di meteo e consigli sullo stile di vita per iPhone e iPad. La privacy è centrale nel modo in cui l'abbiamo costruita. Questa informativa spiega esattamente quali dati sono coinvolti quando usi Solcast e, cosa più importante, quali no.
+Solcast («l'App») è un'app di meteo e consigli quotidiani per iPhone e iPad, da scaricare gratis con un abbonamento Premium facoltativo. Questa informativa spiega quali dati entrano in gioco quando usi Solcast, dove vanno e cosa non raccogliamo mai.
 
 ## Versione Breve
 
 | Domanda | Risposta |
 |---------|----------|
 | Raccogliete dati personali? | No |
-| La mia posizione viene memorizzata sui vostri server? | No |
-| Ci sono account o accessi? | No |
-| C'è tracciamento o analisi? | No |
-| Ci sono pubblicità? | No |
-| I miei dati vengono venduti o condivisi? | No |
-| L'app è sicura per i bambini? | Sì |
+| La mia posizione viene salvata sui vostri server? | No |
+| Ci sono account o login? | No |
+| Ci sono tracciamento o analisi? | No |
+| C'è pubblicità? | No |
+| I miei dati vengono venduti? | No |
+| L'app raccoglie dati dai bambini? | No |
 
-La tua posizione viene utilizzata solo per richiedere dati meteo e non viene mai memorizzata su alcun server sotto il nostro controllo. Tutte le raccomandazioni sono calcolate sul tuo dispositivo.
+Per mostrarti le previsioni, Solcast invia la posizione della città che stai guardando ai servizi meteo e di dati elencati sotto. Le tue preferenze, le città salvate e le impostazioni personali restano sul tuo dispositivo.
 
 ## Quali Dati Vengono Raccolti
 
-**Nessuno.** Solcast non ha account utente, né piattaforma di analisi, né SDK pubblicitari, né alcun meccanismo di tracciamento di qualsiasi tipo. Non raccogliamo, memorizziamo o trasmettiamo informazioni personali.
+**Nessuno da parte nostra.** Solcast non ha account utente, analisi, pubblicità né tracciamento di alcun tipo. Non gestiamo server che ricevono i tuoi dati, e non raccogliamo, conserviamo né vendiamo informazioni personali.
 
-## Come l'App Utilizza i Dati Localmente
+## Come l'App Utilizza i Dati
 
 ### Posizione
 
-Quando concedi l'autorizzazione alla posizione, le tue coordinate vengono inviate ai servizi meteo (elencati di seguito) per recuperare le previsioni della tua zona. La tua posizione non viene mai memorizzata sui nostri server.
+Se consenti l'accesso alla posizione, Solcast la usa per ottenere meteo e altre condizioni dove ti trovi. Invia quella posizione, o quella di una città cercata, ai servizi elencati sotto. Noi non la riceviamo né la conserviamo mai.
 
-Le posizioni salvate che aggiungi vengono memorizzate solo sul tuo dispositivo e non vengono trasmesse da nessuna parte, tranne che come coordinate nelle richieste di dati meteo.
+Le città che salvi restano solo sul tuo dispositivo. Ne escono solo come posizioni nelle richieste descritte sotto.
 
 ### Preferenze
 
-Le tue impostazioni di personalizzazione (unità di temperatura, livelli di sensibilità, stile di abbigliamento, opzioni per la famiglia) vengono memorizzate localmente sul tuo dispositivo. Non lasciano mai il tuo dispositivo.
+Le tue impostazioni (unità di temperatura, sensibilità, stile, famiglia e scelte Premium come i pollini a cui reagisci e il tuo giardino) sono salvate sul dispositivo e non vengono mai inviate da nessuna parte.
 
-### Elaborazione sul Dispositivo
+### Consigli Calcolati sul Dispositivo
 
-Tutti gli indici sullo stile di vita, le raccomandazioni sull'abbigliamento e i briefing giornalieri vengono calcolati interamente sul tuo dispositivo. Nessuna preferenza, risultato o dato personale viene inviato ad alcun server esterno per l'elaborazione.
+Today's Briefing, gli indici quotidiani, i suggerimenti di outfit e gli avvisi sui cambiamenti del tempo sono tutti calcolati sul tuo dispositivo. Le tue preferenze e i risultati non vengono mai inviati a un server.
 
-### Cache Temporanea
+### Dati Conservati
 
-L'app mantiene una cache di breve durata, in memoria, dei dati meteo in modo che tu possa passare tra le posizioni salvate senza attendere un nuovo download. Questa cache esiste solo nella memoria del dispositivo, non viene mai scritta nell'archiviazione persistente e viene cancellata alla chiusura dell'app.
+Il meteo recente resta in memoria per passare velocemente da una città salvata all'altra, e viene cancellato alla chiusura dell'app. Solcast conserva anche una breve cronologia delle notifiche inviate per non ripeterle e, per i pollini Premium, un elenco dei luoghi visti di recente con la data in cui ricontrollarli. Per le funzioni Premium salva alcuni dati pubblici di riferimento per un massimo di 30 giorni, come rapporti di enti sanitari ed elenchi di stazioni mareografiche, che non contengono nulla su di te. I dati sui pollini non vengono mai conservati. Tutto questo resta sul tuo dispositivo.
 
 ## Autorizzazioni
 
-Solcast richiede due autorizzazioni:
+Solcast chiede due autorizzazioni:
 
 | Autorizzazione | Scopo |
 |----------------|-------|
-| **Posizione (Durante l'uso)** | Recuperare dati su meteo, qualità dell'aria e pollini per la tua posizione attuale |
-| **Notifiche** | Mostrare gli avvisi meteo intelligenti come notifiche create sul tuo dispositivo |
+| **Posizione (Mentre usi l'app)** | Ottenere meteo e altre condizioni dove ti trovi |
+| **Notifiche** | Avvisarti dei grandi cambiamenti del tempo e delle allerte ufficiali gravi |
 
-Non viene richiesta alcuna altra autorizzazione: né fotocamera, contatti, microfono, tracciamento o altro.
+Non viene chiesta nessun'altra autorizzazione: né fotocamera, foto, contatti, microfono, tracciamento, né altro.
 
-## Servizi di Terze Parti
+## Servizi a Cui l'App si Collega
 
-L'app si connette ai seguenti servizi per recuperare dati meteorologici e ambientali:
+| Servizio | Cosa fornisce | Cosa riceve |
+|----------|---------------|-------------|
+| [Apple Weather](https://www.apple.com/legal/privacy/) | Previsioni e allerte meteo ufficiali | La posizione che stai guardando |
+| [Apple Maps](https://www.apple.com/legal/privacy/) | Ricerca città, nomi dei luoghi e fusi orari | Il testo cercato o una posizione |
+| [OpenWeather](https://openweather.co.uk/privacy-policy) | Qualità dell'aria, e le previsioni quando Apple Weather non è disponibile per un momento | La posizione che stai guardando |
+| [Nager.Date](https://date.nager.at/) | Festività | Solo un codice paese e un anno (es. «IT», 2026) |
+| [Apple App Store](https://www.apple.com/legal/privacy/) | Abbonamenti Premium | Richieste di acquisto, gestite da Apple |
 
-| Servizio | Cosa Fornisce | Dati Inviati |
-|----------|---------------|--------------|
-| [Apple Meteo](https://www.apple.com/legal/privacy/) | Previsioni e condizioni meteo | Solo coordinate geografiche |
-| Servizi meteorologici e ambientali di terze parti | Previsioni supplementari, qualità dell'aria, pollini | Solo coordinate geografiche |
-| [Apple Mappe](https://www.apple.com/legal/privacy/) | Ricerca di posizioni e visualizzazione del nome della città | Solo la query di ricerca o le coordinate |
-| Servizio di giorni festivi | Rilevamento dei giorni festivi | Solo il codice del paese (es. "US") |
+**Solo Premium.** Questi servizi sono usati solo mentre sei abbonato e solo per le funzioni che hai attivato:
 
-**Nessun dato personale, identificatore del dispositivo, ID pubblicitario o preferenza utente viene mai inviato a questi servizi.**
+| Servizio | Cosa fornisce | Cosa riceve |
+|----------|---------------|-------------|
+| [Google](https://policies.google.com/privacy) | Previsioni dei pollini | La posizione che stai guardando e la lingua dell'app |
+| Centers for Disease Control and Prevention degli USA (CDC) | Attività delle malattie respiratorie negli USA | Solo il nome del tuo stato USA |
+| UK Health Security Agency (UKHSA) | Attività delle malattie respiratorie in Inghilterra | Niente sulla tua posizione |
+| Centro europeo per la prevenzione e il controllo delle malattie (ECDC), pubblicato su GitHub | Attività delle malattie respiratorie nell'UE/SEE | Niente sulla tua posizione |
+| Servizi nazionali oceanografici e meteorologici: National Oceanic and Atmospheric Administration degli USA (NOAA), Autorità cartografica norvegese (Kartverket), Marine Institute irlandese, Land Information New Zealand (LINZ), Istituto meteorologico danese (DMI) e Pacific Islands Ocean Observing System (PacIOOS) | Maree, temperatura dell'acqua e onde per le città costiere | La stazione più vicina o una piccola area attorno alla città. Alcuni non ricevono niente sulla tua posizione |
+
+**Nome, account, identificativo del dispositivo, ID pubblicitario o preferenze non vengono mai inviati a questi servizi.** Come per qualsiasi connessione internet, ogni servizio può vedere l'indirizzo IP del dispositivo quando l'app lo contatta. Il modo in cui lo trattano è regolato dalle loro informative sulla privacy.
+
+Il pagamento di Premium è gestito interamente da Apple. Non vediamo mai i tuoi dati di pagamento né le informazioni del tuo Apple Account.
 
 ## Condivisione dei Dati
 
-Non vendiamo, affittiamo, concediamo in licenza né condividiamo i tuoi dati con nessuno. L'unico traffico di rete generato dall'app è il recupero dei dati meteo (coordinate), la ricerca di luoghi e nomi di città con Apple Mappe (query di ricerca o coordinate) e il recupero dei giorni festivi (codice del paese) dai servizi elencati sopra.
+Non vendiamo, affittiamo né condividiamo i tuoi dati. Dal dispositivo esce solo ciò che è elencato sopra, inviato direttamente a quei servizi perché l'app possa mostrarti il meteo e le informazioni collegate.
 
 ## Conservazione ed Eliminazione dei Dati
 
-Non memorizziamo alcun dato sui nostri server, quindi non c'è nulla da conservare o eliminare. Tutte le informazioni sul tuo dispositivo (preferenze, posizioni salvate, meteo in cache) vengono rimosse nel momento in cui elimini l'app.
+Non conserviamo dati sui nostri server, quindi da parte nostra non c'è nulla da conservare o eliminare. Tutto ciò che Solcast salva sul dispositivo (preferenze, città salvate e dati conservati) viene rimosso quando elimini l'app. Per gestire o annullare un abbonamento usa le impostazioni del tuo account App Store.
 
-## I tuoi Diritti
+## I Tuoi Diritti
 
-Poiché non raccogliamo nulla, non ci sono dati personali a cui accedere, da correggere, trasferire o cancellare dalla nostra parte. Hai il pieno controllo su tutto ciò che è memorizzato localmente gestendo o rimuovendo l'app.
+Poiché non raccogliamo nulla, non abbiamo dati personali da consultare, correggere, trasferire o cancellare. Controlli tu tutto ciò che è salvato sul dispositivo e puoi rimuoverlo eliminando l'app.
 
 ## Privacy dei Minori
 
-Solcast non raccoglie informazioni da nessuno, inclusi i bambini di età inferiore ai 13 anni (o l'età applicabile nella tua giurisdizione). Poiché non vengono raccolti dati personali, l'app è sicura per gli utenti di tutte le età.
+Solcast non raccoglie informazioni da nessuno, compresi i minori di 13 anni (o dell'età prevista nella tua giurisdizione).
 
 ## Utenti Internazionali
 
-Poiché Solcast non raccoglie dati personali, non avviene alcun trasferimento transfrontaliero di informazioni personali. Le richieste di meteo e giorni festivi contengono solo coordinate geografiche o codici dei paesi. Nessun dato personale o identificatore del dispositivo viene incluso, indipendentemente dalla tua posizione.
+Solcast non raccoglie dati personali, quindi non ne trasferiamo tra paesi. I servizi elencati sopra possono trovarsi in altri paesi. Ricevono solo le informazioni descritte nelle tabelle, senza dati personali.
 
-## Modifiche a Questa Informativa
+## Modifiche a questa Informativa
 
-Se aggiorniamo questa informativa, la versione rivista verrà pubblicata qui con una nuova data di entrata in vigore. L'uso continuato dell'app dopo un aggiornamento costituisce accettazione dell'informativa rivista.
+Se aggiorniamo questa informativa, pubblicheremo qui la versione rivista con una nuova data di entrata in vigore. Continuando a usare l'app dopo un aggiornamento accetti la versione rivista.
 
-## Contatto
+## Contatti
 
-Domande su questa informativa sulla privacy? Inviaci un'e-mail all'indirizzo [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).
+Domande su questa informativa sulla privacy? Scrivici a [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).

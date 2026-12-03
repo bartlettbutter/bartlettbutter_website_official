@@ -1227,12 +1227,8 @@ img {
 @media (max-width: 960px) {
   .works-grid {
     /* Below this width 8 columns get cramped: switch to 4 columns,
-       10 apps + 2 slots = 3 full rows. */
+       13 apps + 3 slots = 4 full rows, so every slot stays visible. */
     grid-template-columns: repeat(4, minmax(0, 112px));
-  }
-
-  .work-slot:nth-last-child(-n+4) {
-    display: none;
   }
 
   .works-story-grid {

@@ -1,0 +1,173 @@
+# What's new: app launches, notable updates, and upcoming apps. Drives both
+# the /news/ page (pages/news.md) and the Atom feed (/feed.xml), newest first.
+#
+# Fields:
+#   date     YYYY-MM-DD. For releases, the App Store release date (Apple's
+#            lookup API, releaseDate / currentVersionReleaseDate); for
+#            "coming soon", the day the app's pages went up on this site.
+#   app      App slug (folder under apps/). The app's name, icon, and page link
+#            come from its English marketing page, so they're never retyped.
+#   kind     launch | update | coming_soon
+#   version  Optional, shown for updates ("Version 1.1.0").
+#   summary  One plain sentence. Optional for launches: when omitted, the
+#            app's own app_description is used.
+#   notes    Optional bullet list, e.g. the App Store release notes.
+#
+# Entries are English only (like App Store release notes); the page chrome
+# around them is shared. Add new entries at the top.
+
+- date: 2026-12-03
+  app: cryptosift
+  kind: coming_soon
+  summary: "A plain-language crypto market briefing, the leading coins in 18 groups, and the risks behind every coin, with an optional Premium Screener. Coming soon to iPhone and iPad."
+
+- date: 2026-11-22
+  app: solcast
+  kind: update
+  version: "1.1.0"
+  summary: "Solcast Premium and official weather warnings arrive, Today's Briefing expands, and the iPad layout is redesigned."
+  notes:
+    - "Added Solcast Premium, an optional subscription"
+    - "Introduced official severe-weather warnings for all users, where available"
+    - "Expanded Today's Briefing to show more tips each day"
+    - "Redesigned the iPad layout for all screen sizes"
+    - "Improved visual consistency and stability"
+
+- date: 2026-11-08
+  app: sayminder
+  kind: launch
+
+- date: 2026-11-06
+  app: trafficvibe
+  kind: update
+  version: "1.0.1"
+  summary: "Faster launch, better reliability, and improved accessibility."
+  notes:
+    - "Faster launch, especially for places you have opened before"
+    - "Your briefing now updates when you return to the app after moving to a new location"
+    - "More reliable map details, such as tolls, rail crossings, and speed cameras, in large cities"
+    - "Fixes for missed departure reminders and for alerts sent for the wrong city"
+    - "Improved VoiceOver support, safer data handling during app updates, and general stability fixes"
+
+- date: 2026-11-05
+  app: linkhq
+  kind: update
+  version: "1.0.1"
+  summary: "Saved links are easier to browse and find again."
+  notes:
+    - "Automatic sorting of links into 16 topics, done on device"
+    - "The app is reorganized into Library, Favorites, Categories, and Settings tabs"
+    - "A sidebar on iPad lists your library by group"
+    - "Rate LinkHQ from Settings"
+    - "Improved detection of removed links, plus layout and bug fixes"
+
+- date: 2026-11-02
+  app: etfwise
+  kind: update
+  version: "1.1.0"
+  summary: "The new Screener, a refreshed look, and wider fund coverage."
+  notes:
+    - "New Screener: find the funds that match your own rules, with the optional ETFWise Premium subscription"
+    - "A refreshed design with dark mode, a new app icon, and easier-to-read text"
+    - "More funds to explore, including value, growth, and volatility ETFs, plus an up-to-date fund list"
+    - "A new Feedback section in Settings for leaving a review"
+    - "Faster loading and more reliable, up-to-date returns"
+
+- date: 2026-11-01
+  app: formulens
+  kind: update
+  version: "1.1.0"
+  summary: "FormuLens now reads K-beauty and J-beauty labels, with accuracy and stability improvements."
+  notes:
+    - "Read Korean, Japanese, and Chinese ingredient labels"
+    - "Labels shot at any angle are turned upright"
+    - "Search ingredients by Korean, Japanese, or Chinese name"
+    - "More soothing ingredients recognized"
+    - "Accuracy improvements and bug fixes"
+
+- date: 2026-10-18
+  app: earncall
+  kind: coming_soon
+
+- date: 2026-10-18
+  app: probiolens
+  kind: coming_soon
+
+- date: 2026-10-17
+  app: barkpedia
+  kind: update
+  version: "1.1.5"
+  summary: "Richer content in your language and a smoother experience."
+  notes:
+    - "Fully translated breed content across all 14 supported languages"
+    - "Improved localization for a consistent, single-language experience"
+    - "Better stability and performance throughout the app"
+
+- date: 2026-10-13
+  app: linkhq
+  kind: launch
+
+- date: 2026-10-11
+  app: trafficvibe
+  kind: launch
+
+- date: 2026-10-06
+  app: journeyfolio
+  kind: update
+  version: "1.0.5"
+  summary: "A fresh, easier way to plan and enjoy your trips."
+  notes:
+    - "See what's coming up and what's happening today, all in one place"
+    - "Friendly reminders so nothing is left unbooked"
+    - "Weather forecasts, now free for everyone"
+    - "A cleaner, refreshed look throughout the app"
+
+- date: 2026-09-26
+  app: nekopedia
+  kind: update
+  version: "1.0.4"
+  summary: "Smoother and easier to use in your language."
+  notes:
+    - "Refined language and localization throughout the app"
+    - "Refreshed main screens for a cleaner, faster experience"
+    - "Bug fixes and better overall stability"
+
+- date: 2026-07-22
+  app: formulens
+  kind: launch
+
+- date: 2026-07-19
+  app: huepick
+  kind: update
+  version: "1.0.1"
+  summary: "Smarter color analysis and new creative tools."
+  notes:
+    - "Science-backed color analysis for professional accuracy"
+    - "Smart tool suggestions based on your image's colors"
+    - "New Color Harmonies with six classical modes"
+    - "Creative Playground for artistic photo effects"
+    - "Bug fixes and stability improvements"
+
+- date: 2026-06-16
+  app: nekopedia
+  kind: launch
+
+- date: 2026-06-10
+  app: huepick
+  kind: launch
+
+- date: 2026-05-25
+  app: solcast
+  kind: launch
+
+- date: 2026-04-27
+  app: etfwise
+  kind: launch
+
+- date: 2026-04-21
+  app: journeyfolio
+  kind: launch
+
+- date: 2026-04-14
+  app: barkpedia
+  kind: launch

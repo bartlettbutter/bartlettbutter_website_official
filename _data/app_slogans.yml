@@ -745,3 +745,64 @@ earncall:
     marketing: "聽懂推動季度的聲音"
     support: "解答每個財報疑問"
     privacy: "只用公開市場數據，絕不涉及個人"
+cryptosift:
+  en:
+    marketing: "Sift the signal from the noise"
+    support: "Help for every coin question"
+    privacy: "No account, no wallet, no tracking"
+  ar:
+    marketing: "التقط الإشارة وسط الضجيج"
+    support: "مساعدة لكل سؤال عن العملات"
+    privacy: "لا حساب، لا محفظة، لا تتبع"
+  de:
+    marketing: "Signal statt Rauschen"
+    support: "Hilfe für jede Coin-Frage"
+    privacy: "Kein Konto, keine Wallet, kein Tracking"
+  es:
+    marketing: "Separa la señal del ruido"
+    support: "Ayuda para cada duda sobre monedas"
+    privacy: "Sin cuenta, sin cartera, sin rastreo"
+  fr:
+    marketing: "Distinguez le signal du bruit"
+    support: "Aide pour chaque question sur les cryptos"
+    privacy: "Sans compte, sans portefeuille, sans suivi"
+  hi:
+    marketing: "क्रिप्टो के शोर में असली संकेत"
+    support: "हर कॉइन सवाल के लिए मदद"
+    privacy: "कोई खाता नहीं, वॉलेट नहीं, ट्रैकिंग नहीं"
+  it:
+    marketing: "Separa il segnale dal rumore"
+    support: "Supporto per ogni dubbio sulle monete"
+    privacy: "Niente account, wallet o tracciamento"
+  ja:
+    marketing: "ノイズからシグナルを見抜く"
+    support: "コインの疑問をすぐ解決"
+    privacy: "アカウントもウォレットも追跡もなし"
+  ko:
+    marketing: "크립토 소음 속 신호를 골라내세요"
+    support: "모든 코인 질문에 도움을"
+    privacy: "계정도, 지갑도, 추적도 없이"
+  nl:
+    marketing: "Haal het signaal uit de ruis"
+    support: "Hulp bij elke coinvraag"
+    privacy: "Geen account, geen wallet, geen tracking"
+  pt:
+    marketing: "Separe o sinal do ruído"
+    support: "Ajuda para cada dúvida sobre moedas"
+    privacy: "Sem conta, sem carteira, sem rastreamento"
+  ru:
+    marketing: "Отделяйте сигнал от шума"
+    support: "Помощь по любому вопросу о монетах"
+    privacy: "Без учётной записи, кошелька и отслеживания"
+  tr:
+    marketing: "Gürültüden sinyali ayıklayın"
+    support: "Her coin sorusu için yardım"
+    privacy: "Hesap yok, cüzdan yok, izleme yok"
+  zh-Hans:
+    marketing: "从噪音中筛出信号"
+    support: "解答每个币种问题"
+    privacy: "无账户、无钱包、无追踪"
+  zh-Hant:
+    marketing: "從雜訊中篩出訊號"
+    support: "解答每個幣種問題"
+    privacy: "無帳戶、無錢包、無追蹤"

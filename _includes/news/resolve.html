@@ -1,0 +1,22 @@
+{%- comment -%}
+  Resolves one _data/news.yml entry (passed as include.entry) into display
+  values shared by the /news/ page and /feed.xml. Liquid includes share the
+  caller's scope, so the caller reads the n_* variables after including this.
+  The app's name, icon, link, and default summary come from its English
+  marketing page (the pages with an app_store_url and no lang), so a news
+  entry never retypes them. That page list is built once per render and
+  reused for every entry.
+{%- endcomment -%}
+{%- assign n_url = "/" | append: include.entry.app | append: "/" -%}
+{%- unless news_app_pages -%}{%- assign news_app_pages = site.pages | where_exp: "p", "p.app_store_url" | where_exp: "p", "p.lang == nil" -%}{%- endunless -%}
+{%- assign n_page = news_app_pages | where: "url", n_url | first -%}
+{%- assign n_name = n_page.title | default: include.entry.app -%}
+{%- assign n_icon = n_page.app_icon | replace: "/app-icons/", "/app-icons/web/" | replace: ".png", ".webp" -%}
+{%- assign n_summary = include.entry.summary | default: n_page.app_description -%}
+{%- assign n_date_iso = include.entry.date | date: "%Y-%m-%d" -%}
+{%- assign n_anchor = n_date_iso | append: "-" | append: include.entry.app | append: "-" | append: include.entry.kind -%}
+{%- case include.entry.kind -%}
+  {%- when "launch" -%}{%- assign n_kind_label = "New app" -%}{%- assign n_title = n_name | append: " is on the App Store" -%}
+  {%- when "coming_soon" -%}{%- assign n_kind_label = "Coming soon" -%}{%- assign n_title = n_name | append: " is coming soon" -%}
+  {%- else -%}{%- assign n_kind_label = "Update" -%}{%- assign n_title = n_name | append: " " | append: include.entry.version | strip -%}
+{%- endcase -%}

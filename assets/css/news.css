@@ -1,0 +1,134 @@
+/* ============================================
+   What's new (/news/) — a vertical timeline of app launches, updates, and
+   upcoming apps rendered from _data/news.yml. Loaded only on that page via
+   its `extra_css` front matter. Uses the shared subpage tokens.
+   ============================================ */
+
+.news-intro {
+  max-width: 620px;
+  margin: 0 auto 40px;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+/* `.content-body` prefix: outranks the shared list rules in subpage.css. */
+.content-body .news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.content-body .news-item {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+  padding: 22px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  background: var(--color-bg);
+  scroll-margin-top: 96px;
+}
+
+.news-item:target {
+  border-color: var(--neutral-50);
+  box-shadow: 0 0 0 3px var(--neutral-20);
+}
+
+.news-icon img {
+  display: block;
+  width: 56px;
+  height: 56px;
+  border-radius: 13px;
+  box-shadow: 0 6px 16px rgba(3, 7, 18, 0.12);
+}
+
+.news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.news-kind {
+  display: inline-flex;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--neutral-10);
+  border: 1px solid var(--color-border);
+  color: var(--neutral-70);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.news-item--launch .news-kind {
+  background: #E8F7EE;
+  border-color: #BFE6CF;
+  color: #17603A;
+}
+
+.news-item--coming-soon .news-kind {
+  background: #FFF4D6;
+  border-color: #F3DB97;
+  color: #7A5300;
+}
+
+.content-body .news-title {
+  margin: 0 0 6px;
+  padding: 0;
+  border: 0;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.news-title a {
+  color: var(--color-text-strong);
+  text-decoration: none;
+}
+
+.news-title a:hover,
+.news-title a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.news-summary {
+  margin: 0;
+}
+
+.content-body .news-notes {
+  margin: 10px 0 0;
+  padding-inline-start: 20px;
+  font-size: 15px;
+  color: var(--neutral-70);
+}
+
+.content-body .news-notes li {
+  margin-bottom: 4px;
+}
+
+@media (max-width: 600px) {
+  .content-body .news-item {
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .news-icon img {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+  }
+
+  .content-body .news-title {
+    font-size: 17px;
+  }
+}

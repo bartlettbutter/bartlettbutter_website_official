@@ -16,6 +16,7 @@
 # apps to link a Terms of Use.
 marketing:
   - barkpedia
+  - cryptosift
   - earncall
   - etfwise
   - formulens
@@ -30,6 +31,7 @@ marketing:
 
 support:
   - barkpedia
+  - cryptosift
   - earncall
   - etfwise
   - formulens
@@ -44,6 +46,7 @@ support:
 
 privacy:
   - barkpedia
+  - cryptosift
   - earncall
   - etfwise
   - formulens
@@ -57,5 +60,6 @@ privacy:
   - trafficvibe
 
 terms:
+  - cryptosift
   - etfwise
   - journeyfolio

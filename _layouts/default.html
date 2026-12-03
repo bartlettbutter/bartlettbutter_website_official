@@ -7,10 +7,20 @@
   identified by the /support/, /privacy/, or /terms/ marker (app slugs and
   language codes never collide with those words); the optional language code
   is always the trailing segment.
+
+  Studio-wide pages that aren't about one app (What's new, Privacy & Legal)
+  set `site_page: true`: they get no app slug or app theme, and their section
+  is "site". Such a page lists its languages by setting `translated: true`
+  once every language file exists, under /<page>/ and /<page>/<code>/.
 {%- endcomment -%}
 {%- assign url_parts = page.url | split: "/" -%}
 {%- assign app_slug = url_parts[1] -%}
-{%- if page.url contains "/support/" -%}
+{%- if page.site_page -%}
+  {%- assign app_slug = "" -%}
+  {%- assign section = "site" -%}
+  {%- assign page_kind = "" -%}
+  {%- assign kind_meta = page.description -%}
+{%- elsif page.url contains "/support/" -%}
   {%- assign section = "support" -%}
 {%- elsif page.url contains "/privacy/" -%}
   {%- assign section = "privacy" -%}
@@ -56,6 +66,12 @@
     {%- assign current_code = page.lang | default: "en" -%}
     {%- assign current_language = page_languages | where: "code", current_code | first -%}
   {%- endif -%}
+{%- elsif page.site_page and page.translated -%}
+  {%- assign page_languages = site.data.languages -%}
+  {%- assign lang_base_url = "/" | append: url_parts[1] | append: "/" -%}
+  {%- assign first_page_language = page_languages | first -%}
+  {%- assign current_code = page.lang | default: "en" -%}
+  {%- assign current_language = page_languages | where: "code", current_code | first -%}
 {%- endif -%}
 {%- comment -%}
   Localized UI chrome strings (nav labels, skip link, language menu, JS-driven
@@ -80,6 +96,7 @@
 {%- assign browser_theme_color = "#030712" -%}
 {%- case app_slug -%}
   {%- when "barkpedia" -%}{%- assign browser_theme_color = "#153B72" -%}
+  {%- when "cryptosift" -%}{%- assign browser_theme_color = "#2E1A5E" -%}
   {%- when "earncall" -%}{%- assign browser_theme_color = "#0B2328" -%}
   {%- when "etfwise" -%}{%- assign browser_theme_color = "#1C5A95" -%}
   {%- when "formulens" -%}{%- assign browser_theme_color = "#8A173A" -%}
@@ -92,6 +109,16 @@
   {%- when "solcast" -%}{%- assign browser_theme_color = "#A55B10" -%}
   {%- when "trafficvibe" -%}{%- assign browser_theme_color = "#152B48" -%}
 {%- endcase -%}
+{%- comment -%}
+  Smart App Banner: on every page of an app that is live on the App Store,
+  Safari on iPhone and iPad offers "Open" / "Get" at the top. The ID is
+  `app_store_id` in _data/apps/<app>.yml (empty for pre-launch apps, which
+  get no banner).
+{%- endcomment -%}
+{%- assign itunes_app_id = nil -%}
+{%- if app_slug and app_slug != "" -%}
+  {%- assign itunes_app_id = site.data.apps[app_slug].app_store_id -%}
+{%- endif -%}
 {%- assign header_slogan = nil -%}
 {%- if app_slug and app_slug != "" -%}
   {%- assign slogan_data = site.data.app_slogans[app_slug] -%}
@@ -130,6 +157,8 @@
   <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ lang_base_url }}">
   {% endif %}
   <meta name="theme-color" content="{{ browser_theme_color }}">
+  {% if itunes_app_id %}<meta name="apple-itunes-app" content="app-id={{ itunes_app_id }}">{% endif %}
+  <link rel="alternate" type="application/atom+xml" title="Bartlett Butter: What's new" href="{{ site.url }}/feed.xml">
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website">
@@ -138,12 +167,14 @@
   <meta property="og:description" content="{{ kind_meta | default: site.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   {% if page.app_icon %}<meta property="og:image" content="{{ site.url }}{{ page.app_icon }}">
-  <meta property="og:image:alt" content="{{ page.title }} app icon">{% endif %}
+  <meta property="og:image:alt" content="{{ page.title }} app icon">{% elsif page.site_page %}<meta property="og:image" content="{{ site.url }}/assets/images/logo_footer.png">
+  <meta property="og:image:alt" content="Bartlett Butter logo">{% endif %}
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{ page_title | escape }}">
   <meta name="twitter:description" content="{{ kind_meta | default: site.description }}">
   {% if page.app_icon %}<meta name="twitter:image" content="{{ site.url }}{{ page.app_icon }}">
-  <meta name="twitter:image:alt" content="{{ page.title }} app icon">{% endif %}
+  <meta name="twitter:image:alt" content="{{ page.title }} app icon">{% elsif page.site_page %}<meta name="twitter:image" content="{{ site.url }}/assets/images/logo_footer.png">
+  <meta name="twitter:image:alt" content="Bartlett Butter logo">{% endif %}
 
   {%- comment -%} Structured data: app-level SoftwareApplication entity on marketing pages. {%- endcomment -%}
   {% if section == "marketing" and page.app_icon %}
@@ -174,6 +205,7 @@
   <link rel="stylesheet" href="/assets/css/subpage.css">
   {% if section == "marketing" %}<link rel="stylesheet" href="/assets/css/marketing.css">{% endif %}
   {% if app_slug and app_slug != "" %}<link rel="stylesheet" href="/assets/css/app-themes.css">{% endif %}
+  {% if page.extra_css %}<link rel="stylesheet" href="{{ page.extra_css }}">{% endif %}
   {% if section == "marketing" and app_slug == "barkpedia" %}<link rel="stylesheet" href="/assets/css/apps/barkpedia.css">{% endif %}
   {% if section == "marketing" and app_slug == "etfwise" %}<link rel="stylesheet" href="/assets/css/apps/etfwise.css">{% endif %}
   {% if section == "marketing" and app_slug == "huepick" %}<link rel="stylesheet" href="/assets/css/apps/huepick.css">{% endif %}
@@ -185,6 +217,7 @@
   {% if section == "marketing" and app_slug == "formulens" %}<link rel="stylesheet" href="/assets/css/apps/formulens.css">{% endif %}
   {% if section == "marketing" and app_slug == "probiolens" %}<link rel="stylesheet" href="/assets/css/apps/probiolens.css">{% endif %}
   {% if section == "marketing" and app_slug == "earncall" %}<link rel="stylesheet" href="/assets/css/apps/earncall.css">{% endif %}
+  {% if section == "marketing" and app_slug == "cryptosift" %}<link rel="stylesheet" href="/assets/css/apps/cryptosift.css">{% endif %}
   {% if section == "marketing" and app_slug == "journeyfolio" %}<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/css/apps/journeyfolio.css">{% endif %}
 </head>
 <body{% if app_slug and app_slug != "" %} data-app="{{ app_slug }}"{% endif %} data-ui-on-this-page="{{ ui.on_this_page }}" data-ui-scroll-table="{{ ui.scroll_table }}" data-ui-development-in-progress="{{ ui.development_in_progress }}" data-ui-google-play-coming-soon="{{ ui.google_play_coming_soon }}" data-ui-app-store-coming-soon="{{ ui.app_store_coming_soon }}">
@@ -258,7 +291,7 @@
   {% endif %}
 
   <!-- Main content -->
-  <main id="main" class="content-body"{% if page_kind != "" %} data-toc="true"{% endif %} tabindex="-1">
+  <main id="main" class="content-body"{% if page_kind != "" or page.toc %} data-toc="true"{% endif %} tabindex="-1">
     {{ content }}
   </main>
 
@@ -272,6 +305,10 @@
         <img src="/assets/images/logo_footer.png" alt="Bartlett Butter" width="32" height="32">
         <span><strong>BARTLETT</strong> BUTTER</span>
       </div>
+      <nav class="footer-links" aria-label="Bartlett Butter">
+        <a href="/news/">{{ ui.whats_new }}</a>
+        <a href="/legal/{% if ui_lang != "en" %}{{ ui_lang }}/{% endif %}">{{ ui.privacy_legal }}</a>
+      </nav>
       <p class="footer-copy">&copy; <span data-current-year>2026</span> Bartlett Butter LLC. All rights reserved.</p>
     </div>
   </footer>

@@ -608,6 +608,28 @@ body {
   opacity: 0.4;
 }
 
+/* Studio-wide links (What's new, Privacy & Legal) between brand and copyright. */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.footer-links a {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ─── Responsive ─── */
 @media (max-width: 768px) {
   /* Force the header onto a single row on phones. The base .nav uses

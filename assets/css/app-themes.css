@@ -201,3 +201,19 @@
   --app-card-shadow: 0 26px 68px rgba(11, 35, 40, 0.11);
   --app-display-weight: 700;
 }
+
+/* CryptoSift — gold coin and violet trend arrow on lavender, sampled from the
+   app icon (lavender #E0D6FF, violet #9059F1, deep purple #6F3CC3, sunflower
+   gold #FFC200) plus the deep indigo #2E1A5E from the app's brand end card. */
+[data-app="cryptosift"] {
+  --app-accent: #6F3CC3;
+  --app-accent-rgb: 111, 60, 195;
+  --app-accent-strong: #2E1A5E;
+  --app-accent-strong-rgb: 46, 26, 94;
+  --app-accent-soft: #EDE6FF;
+  --app-highlight: #FFF3D1;
+  --app-header-bg: linear-gradient(135deg, #EDE6FF 0%, #F4F0FF 60%, #FFF3D1 100%);
+  --app-ambient: linear-gradient(180deg, rgba(237, 230, 255, 0.94) 0%, rgba(244, 240, 255, 0.94) 62%, rgba(255, 255, 255, 0.98) 100%);
+  --app-card-shadow: 0 26px 68px rgba(46, 26, 94, 0.11);
+  --app-display-weight: 700;
+}

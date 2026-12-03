@@ -19,6 +19,8 @@ en:
   meta_support: "%app% support: answers to common questions and how to reach Bartlett Butter."
   meta_privacy: "How %app% handles your data: the full privacy policy from Bartlett Butter."
   meta_terms: "The terms of use for %app%, including how Premium subscriptions are billed, renewed, and canceled."
+  whats_new: "What's new"
+  privacy_legal: "Privacy & Legal"
 
 ar:
   skip_to_content: "تخطي إلى المحتوى"
@@ -41,6 +43,8 @@ ar:
   meta_support: "دعم %app%: إجابات عن الأسئلة الشائعة وطرق التواصل مع Bartlett Butter."
   meta_privacy: "كيف يتعامل %app% مع بياناتك: سياسة الخصوصية الكاملة من Bartlett Butter."
   meta_terms: "شروط استخدام %app%، بما في ذلك كيفية فوترة اشتراكات Premium وتجديدها وإلغائها."
+  whats_new: "ما الجديد"
+  privacy_legal: "الخصوصية والمعلومات القانونية"
 
 de:
   skip_to_content: "Zum Inhalt springen"
@@ -63,6 +67,8 @@ de:
   meta_support: "%app% Support: Antworten auf häufige Fragen und wie Sie Bartlett Butter erreichen."
   meta_privacy: "Wie %app% mit Ihren Daten umgeht: die vollständige Datenschutzrichtlinie von Bartlett Butter."
   meta_terms: "Die Nutzungsbedingungen für %app%, einschließlich Abrechnung, Verlängerung und Kündigung von Premium-Abos."
+  whats_new: "Neuigkeiten"
+  privacy_legal: "Datenschutz & Rechtliches"
 
 es:
   skip_to_content: "Ir al contenido"
@@ -85,6 +91,8 @@ es:
   meta_support: "Soporte de %app%: respuestas a las preguntas frecuentes y cómo contactar con Bartlett Butter."
   meta_privacy: "Cómo trata %app% tus datos: la política de privacidad completa de Bartlett Butter."
   meta_terms: "Los términos de uso de %app%, incluido cómo se cobran, renuevan y cancelan las suscripciones Premium."
+  whats_new: "Novedades"
+  privacy_legal: "Privacidad y aviso legal"
 
 fr:
   skip_to_content: "Aller au contenu"
@@ -107,6 +115,8 @@ fr:
   meta_support: "Assistance %app% : réponses aux questions fréquentes et comment contacter Bartlett Butter."
   meta_privacy: "Comment %app% traite vos données : la politique de confidentialité complète de Bartlett Butter."
   meta_terms: "Les conditions d'utilisation de %app%, y compris la facturation, le renouvellement et la résiliation des abonnements Premium."
+  whats_new: "Nouveautés"
+  privacy_legal: "Confidentialité et mentions légales"
 
 hi:
   skip_to_content: "सामग्री पर जाएँ"
@@ -129,6 +139,8 @@ hi:
   meta_support: "%app% सहायता: सामान्य प्रश्नों के उत्तर और Bartlett Butter से संपर्क करने का तरीका।"
   meta_privacy: "%app% आपके डेटा को कैसे संभालता है: Bartlett Butter की पूरी निजता नीति।"
   meta_terms: "%app% की उपयोग की शर्तें, जिनमें Premium सदस्यता के बिलिंग, नवीनीकरण और रद्द करने की जानकारी शामिल है।"
+  whats_new: "नया क्या है"
+  privacy_legal: "गोपनीयता और कानूनी जानकारी"
 
 it:
   skip_to_content: "Vai al contenuto"
@@ -151,6 +163,8 @@ it:
   meta_support: "Supporto %app%: risposte alle domande frequenti e come contattare Bartlett Butter."
   meta_privacy: "Come %app% gestisce i tuoi dati: l'informativa sulla privacy completa di Bartlett Butter."
   meta_terms: "I termini di utilizzo di %app%, incluse fatturazione, rinnovo e annullamento degli abbonamenti Premium."
+  whats_new: "Novità"
+  privacy_legal: "Privacy e note legali"
 
 ja:
   skip_to_content: "コンテンツへ移動"
@@ -173,6 +187,8 @@ ja:
   meta_support: "%app% サポート：よくある質問への回答と Bartlett Butter へのお問い合わせ方法。"
   meta_privacy: "%app% によるデータの取り扱いについて：Bartlett Butter のプライバシーポリシー全文。"
   meta_terms: "%app% の利用規約：Premium サブスクリプションの請求、自動更新、解約について。"
+  whats_new: "最新情報"
+  privacy_legal: "プライバシーと法的情報"
 
 ko:
   skip_to_content: "콘텐츠로 건너뛰기"
@@ -195,6 +211,8 @@ ko:
   meta_support: "%app% 지원: 자주 묻는 질문에 대한 답변과 Bartlett Butter 문의 방법."
   meta_privacy: "%app%이(가) 데이터를 처리하는 방식: Bartlett Butter의 전체 개인정보 처리방침."
   meta_terms: "%app% 이용약관: Premium 구독의 결제, 갱신, 해지 방법 안내."
+  whats_new: "새 소식"
+  privacy_legal: "개인정보 및 법적 고지"
 
 nl:
   skip_to_content: "Ga naar inhoud"
@@ -217,6 +235,8 @@ nl:
   meta_support: "%app% ondersteuning: antwoorden op veelgestelde vragen en hoe je Bartlett Butter bereikt."
   meta_privacy: "Hoe %app% met je gegevens omgaat: het volledige privacybeleid van Bartlett Butter."
   meta_terms: "De gebruiksvoorwaarden van %app%, inclusief hoe Premium-abonnementen worden gefactureerd, verlengd en opgezegd."
+  whats_new: "Nieuws"
+  privacy_legal: "Privacy en juridische informatie"
 
 pt:
   skip_to_content: "Ir para o conteúdo"
@@ -239,6 +259,8 @@ pt:
   meta_support: "Suporte do %app%: respostas às perguntas frequentes e como entrar em contato com a Bartlett Butter."
   meta_privacy: "Como o %app% trata seus dados: a política de privacidade completa da Bartlett Butter."
   meta_terms: "Os termos de uso do %app%, incluindo como as assinaturas Premium são cobradas, renovadas e canceladas."
+  whats_new: "Novidades"
+  privacy_legal: "Privacidade e informações legais"
 
 ru:
   skip_to_content: "Перейти к содержимому"
@@ -261,6 +283,8 @@ ru:
   meta_support: "Поддержка %app%: ответы на частые вопросы и способы связаться с Bartlett Butter."
   meta_privacy: "Как %app% обращается с вашими данными: полная политика конфиденциальности Bartlett Butter."
   meta_terms: "Условия использования %app%, включая оплату, продление и отмену подписок Premium."
+  whats_new: "Что нового"
+  privacy_legal: "Конфиденциальность и правовая информация"
 
 tr:
   skip_to_content: "İçeriğe atla"
@@ -283,6 +307,8 @@ tr:
   meta_support: "%app% destek: sık sorulan soruların yanıtları ve Bartlett Butter ile iletişim yolları."
   meta_privacy: "%app% verilerinizi nasıl işler: Bartlett Butter'ın tam gizlilik politikası."
   meta_terms: "%app% kullanım koşulları: Premium aboneliklerin nasıl faturalandırıldığı, yenilendiği ve iptal edildiği."
+  whats_new: "Yenilikler"
+  privacy_legal: "Gizlilik ve Yasal Bilgiler"
 
 zh-Hans:
   skip_to_content: "跳到内容"
@@ -305,6 +331,8 @@ zh-Hans:
   meta_support: "%app% 支持：常见问题解答以及如何联系 Bartlett Butter。"
   meta_privacy: "%app% 如何处理你的数据：Bartlett Butter 的完整隐私政策。"
   meta_terms: "%app% 的使用条款，包括 Premium 订阅的扣费、续订与取消方式。"
+  whats_new: "最新动态"
+  privacy_legal: "隐私与法律信息"
 
 zh-Hant:
   skip_to_content: "跳至內容"
@@ -327,3 +355,5 @@ zh-Hant:
   meta_support: "%app% 支援：常見問題解答以及如何聯絡 Bartlett Butter。"
   meta_privacy: "%app% 如何處理你的資料：Bartlett Butter 的完整隱私政策。"
   meta_terms: "%app% 的使用條款，包括 Premium 訂閱的扣款、續訂與取消方式。"
+  whats_new: "最新動態"
+  privacy_legal: "隱私與法律資訊"

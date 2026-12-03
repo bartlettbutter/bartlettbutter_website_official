@@ -13,4 +13,9 @@
 #
 # `en: {}` is present so the layout's `site.data.apps.earncall[m_lang]`
 # lookup resolves to an empty map (and the `.en` fallback) rather than nil.
+# Not on the App Store yet. When it launches, set app_store_id to the
+# numeric App Store ID (the digits after /id in app_store_url) to turn on
+# the Smart App Banner on all of this app's pages.
+app_store_id:
+
 en: {}

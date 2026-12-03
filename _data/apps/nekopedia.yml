@@ -7,6 +7,10 @@
 # Screenshots live in /assets/screenshots/nekopedia/ (660px-wide web copies of
 # the App Store mockups).
 
+# App Store ID (the digits after /id in the marketing pages' app_store_url).
+# Turns on the Smart App Banner on all of this app's pages.
+app_store_id: 6762495266
+
 en:
   hero_gallery:
     # No label/title: this strip is purely visual and shared across all

@@ -1,0 +1,35 @@
+---
+layout: default
+site_page: true
+title: "What's new"
+description: "New Bartlett Butter apps, notable updates, and what's coming soon."
+permalink: /news/
+extra_css: /assets/css/news.css
+---
+{%- comment -%}
+  Rendered from _data/news.yml (newest first); the same data feeds /feed.xml.
+{%- endcomment -%}
+{%- assign entries = site.data.news | sort: "date" | reverse -%}
+<h1>What's new</h1>
+<p class="news-intro">New apps, notable updates, and what's coming soon from Bartlett Butter. Follow along in any feed reader with the <a href="/feed.xml">Atom feed</a>.</p>
+
+<ol class="news-list">
+{%- for entry in entries %}
+  {%- include news/resolve.html entry=entry %}
+  <li class="news-item news-item--{{ entry.kind | replace: '_', '-' }}" id="{{ n_anchor }}">
+    <a class="news-icon" href="{{ n_url }}" tabindex="-1" aria-hidden="true"><img src="{{ n_icon }}" alt="" width="56" height="56" loading="lazy"></a>
+    <div class="news-body">
+      <p class="news-meta"><span class="news-kind">{{ n_kind_label }}</span> <time datetime="{{ n_date_iso }}">{{ entry.date | date: "%B %-d, %Y" }}</time></p>
+      <h2 class="news-title"><a href="{{ n_url }}">{{ n_title | escape }}</a></h2>
+      <p class="news-summary">{{ n_summary | escape }}</p>
+      {%- if entry.notes %}
+      <ul class="news-notes">
+        {%- for note in entry.notes %}
+        <li>{{ note | escape }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ol>

@@ -25,7 +25,7 @@ Basta aprire l'app. Non c'è nessun account, nessuna registrazione e nessun wall
 |---|---|
 | Briefing | Fino a sei note di una frase sul mercato, scritte sul tuo dispositivo con regole fisse |
 | Markets | Capitalizzazione totale del mercato e la sua variazione nelle 24 ore, volume nelle 24 ore, dominanza di Bitcoin ed Ether, i maggiori rialzi e ribassi tra le prime 100 e la performance per settore |
-| Picks | La moneta principale di ciascuno dei 18 gruppi in sei sezioni, più la ricerca |
+| Picks | La moneta principale di ciascuno dei 22 gruppi in sei sezioni, più la ricerca |
 | Screener | Le tue regole di filtro sulle monete più grandi (Premium) |
 | Settings | Premium, lingua (per ora inglese), aspetto, finestra di rendimento, feedback e l'avvertenza legale |
 
@@ -45,20 +45,20 @@ CryptoSift è gratuito da scaricare, senza pubblicità e senza account. Il Brief
 
 ### Come vengono scelte le Picks?
 
-Le Picks coprono sei sezioni con 18 gruppi e 102 monete curate. Ogni sezione mostra la moneta *liquida* più grande di ciascuno dei suoi gruppi per capitalizzazione di mercato, dove liquida significa almeno 1 milione di dollari di volume di scambi nelle ultime 24 ore. Se un gruppo non ha alcuna moneta liquida, il suo posto va alla successiva moneta liquida più grande della sezione. Tocca **See More** (vedi altro) su una sezione per vedere le prime tre monete liquide di ciascuno dei suoi gruppi. Le Picks sono ordinate per dimensione, non in base a previsioni sulla performance futura.
+Le Picks coprono sei sezioni con 22 gruppi e 114 monete curate. Ogni sezione mostra la moneta *liquida* più grande di ciascuno dei suoi gruppi per capitalizzazione di mercato, dove liquida significa almeno 1 milione di dollari di volume di scambi nelle ultime 24 ore. Se un gruppo non ha alcuna moneta liquida, il suo posto va alla successiva moneta liquida più grande della sezione. Tocca **See More** (vedi altro) su una sezione per vedere le prime tre monete liquide di ciascuno dei suoi gruppi. Le Picks sono ordinate per dimensione, non in base a previsioni sulla performance futura.
 
 | Sezione | Gruppi |
 |---|---|
 | Store of Value & Payments (riserva di valore e pagamenti) | Digital Gold, Payments, Privacy |
 | Smart Contract Platforms (piattaforme di smart contract) | Established L1, Next-Gen L1, Interoperability |
-| Infrastructure & Scaling (infrastruttura e scalabilità) | Layer 2, Oracles & Data, DePIN |
-| DeFi & Exchanges (DeFi ed exchange) | DEX & Trading, Lending & Yield, Exchange Tokens |
+| Infrastructure & Scaling (infrastruttura e scalabilità) | Layer 2, Oracles & Data, Storage, Compute & DePIN |
+| DeFi & Exchanges (DeFi ed exchange) | DEX & Trading, Derivatives & Perps, Lending & Yield, Liquid Staking & Restaking, Exchange Tokens |
 | Real-World Assets (asset del mondo reale) | Tokenization, On-chain Credit, Enterprise |
-| AI, Gaming & Memes (IA, gaming e meme) | AI & Data, Gaming & Metaverse, Meme Coins |
+| AI, Gaming & Memes (IA, gaming e meme) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
 ### Perché non trovo stablecoin o token wrapped?
 
-Stablecoin, token wrapped e di liquid staking, e azioni, materie prime e fondi tokenizzati seguono il valore di un altro asset, quindi sono esclusi da Picks, dai movimenti e dai settori di Markets, dalla ricerca e dallo Screener. In questo modo ogni selezione è un cripto-asset a tutti gli effetti e i rendimenti dei settori non vengono falsati.
+Stablecoin, token wrapped, ricevute di token in staking, e azioni, materie prime e fondi tokenizzati seguono il valore di un altro asset, quindi sono esclusi da Picks, dai movimenti e dai settori di Markets, dalla ricerca e dallo Screener. In questo modo ogni selezione è un cripto-asset a tutti gli effetti e i rendimenti dei settori non vengono falsati. Il gruppo Liquid Staking & Restaking include i token propri dei protocolli di staking, mai i token in staking in sé.
 
 ### Quali monete posso cercare?
 
@@ -88,7 +88,7 @@ Lo Screener filtra le 300 monete più grandi più tutte le monete curate in base
 
 ### Come gestisco, annullo o ripristino il mio abbonamento?
 
-Per gestire o annullare, apri **Settings** in CryptoSift e tocca **Manage Subscription** (gestisci abbonamento) sul banner Premium, oppure vai in **Impostazioni → Account Apple → Abbonamenti** sul tuo dispositivo. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca **Restore Purchases** (ripristina acquisti) nella schermata dei piani, oppure **Already subscribed? Restore purchases** (già abbonato? ripristina acquisti) sotto il banner Premium in Settings, con lo stesso Account Apple. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/cryptosift/terms/it/) per tutti i dettagli sull'abbonamento.
+Per gestire o annullare, apri **Settings** in CryptoSift e tocca **Manage Subscription** (gestisci abbonamento) sul banner Premium, oppure vai in **Impostazioni → Account Apple → Abbonamenti** sul tuo dispositivo. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca **Restore Purchases** (ripristina acquisti) nella schermata dei piani, con lo stesso Account Apple. Per aprire la schermata dei piani, tocca il banner Premium in Settings o la scheda Screener. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/cryptosift/terms/it/) per tutti i dettagli sull'abbonamento.
 
 ### Quanto sono aggiornati i dati?
 

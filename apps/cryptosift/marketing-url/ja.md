@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "やさしい言葉の暗号資産ブリーフィング、18グループの主要コイン、すべてのコインの背後にあるリスク。オプションでプレミアムスクリーナーも。"
+app_description: "やさしい言葉の暗号資産ブリーフィング、22グループの主要コイン、すべてのコインの背後にあるリスク。オプションでプレミアムスクリーナーも。"
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: ja
 permalink: /cryptosift/ja/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/ja/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # 暗号資産のノイズから、本当のシグナルをすくい取る。
 
-**やさしい言葉の市場ブリーフィング、18グループの主要コイン、そしてすべてのコインの背後にあるリスクを、1日数分で。アカウント不要、広告なし、ウォレット接続も不要です。**
+**やさしい言葉の市場ブリーフィング、22グループの主要コイン、そしてすべてのコインの背後にあるリスクを、1日数分で。アカウント不要、広告なし、ウォレット接続も不要です。**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="CryptoSift アプリアイコン" width="96" height="96">
-  <span class="marketing-coming-soon-badge">近日公開</span>
-</div>
+<!--gallery-->
 
 暗号資産市場は眠りませんが、あなたが一日中見張る必要はありません。CryptoSiftは開くたびに、市場を短いブリーフィング、各グループの主要コイン、そして注目すべき値動きのコインに整理します。一度チェックしてトレンドをつかんだら、あとは自分の一日を過ごしましょう。
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">毎日のブリーフィング</span>
-  <span class="marketing-chip">18のコイングループ</span>
+  <span class="marketing-chip">22のコイングループ</span>
   <span class="marketing-chip">すべてのコインにリスク表示</span>
   <span class="marketing-chip">プレミアムスクリーナー</span>
   <span class="marketing-chip">アカウント不要</span>
@@ -33,12 +28,12 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">のコイングループを6つのセクションに。デジタルゴールドやレイヤー2から、現実資産、AI、ミームコインまで</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">上位300</span>
-    <span class="marketing-stat-label">（時価総額順）のコインと厳選102コインすべてが、検索とスクリーナーの対象。ステーブルコインとラップド・トークン化資産は除きます</span>
+    <span class="marketing-stat-label">（時価総額順）のコインと厳選114コインすべてが、検索とスクリーナーの対象。ステーブルコインとラップド・トークン化資産は除きます</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ redirect_from:
   <p class="marketing-meta-note">iPhoneとiPadに近日公開。ダウンロード無料で、スクリーナー用のオプションのプレミアム購読があります。iOS 18.0以降が必要です。</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>今日のピック</h3>
-      <p>18グループそれぞれで、十分な流動性がある中で時価総額が最大のコインを6つのセクションに整理。どこでどのコインがリードしているかが常にわかります。</p>
+      <p>22グループそれぞれで、十分な流動性がある中で時価総額が最大のコインを6つのセクションに整理。どこでどのコインがリードしているかが常にわかります。</p>
       <ul class="marketing-list">
         <li>時価総額で順位付けし、1日の取引高が100万ドル未満のコインは除外</li>
         <li>See More（もっと見る）で各グループの上位3コインを表示</li>
@@ -93,7 +88,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>本物の暗号資産だけ</h3>
-      <p>ステーブルコイン、ラップドトークンやリキッドステーキングトークン、トークン化された株式・コモディティ・ファンドは、ピック、マーケットの値動きランキングとセクター、検索、スクリーナーから除外されます。</p>
+      <p>ステーブルコイン、ラップドトークン、ステーキングのレシートトークン、トークン化された株式・コモディティ・ファンドは、ピック、マーケットの値動きランキングとセクター、検索、スクリーナーから除外されます。</p>
       <ul class="marketing-list">
         <li>すべてのピックがそれ自体で暗号資産です</li>
         <li>セクターのパフォーマンスが、他の資産に連動するコインでゆがみません</li>
@@ -130,7 +125,7 @@ redirect_from:
       <h3>ピック（Picks）</h3>
       <p>各グループの主要コインに加え、時価総額上位のコインを名前やシンボルで即座に検索できます。</p>
       <ul class="marketing-list">
-        <li>6つのセクション、18グループ、厳選された102コイン</li>
+        <li>6つのセクション、22グループ、厳選された114コイン</li>
         <li>See More（もっと見る）をタップして各グループの上位3コインを表示</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ redirect_from:
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">6つのセクション、18グループ</p>
+    <p class="marketing-eyebrow">6つのセクション、22グループ</p>
     <h2 id="cs-groups-title" class="marketing-section-title">暗号資産のあらゆる領域を、各コインの実際の役割で分類。</h2>
     <p class="marketing-section-intro">セクションは、最も広く引用されている暗号資産の分類体系であるCoinDeskのデジタル資産分類基準（DACS）をモデルにしています。各厳選コインは、宣伝のされ方ではなく、そのチェーンやプロトコルが実際に何をするかによって、1つのグループに属します。</p>
   </div>
@@ -162,11 +157,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>インフラとスケーリング</h3>
-      <p>レイヤー2（Layer 2）、オラクルとデータ（Oracles &amp; Data）、DePIN。</p>
+      <p>レイヤー2（Layer 2）、オラクルとデータ（Oracles &amp; Data）、ストレージ（Storage）、コンピュートとDePIN（Compute &amp; DePIN）。</p>
     </article>
     <article class="marketing-card">
       <h3>DeFiと取引所</h3>
-      <p>DEXとトレーディング（DEX &amp; Trading）、レンディングと利回り（Lending &amp; Yield）、取引所トークン（Exchange Tokens）。</p>
+      <p>DEXとトレーディング（DEX &amp; Trading）、デリバティブと無期限先物（Derivatives &amp; Perps）、レンディングと利回り（Lending &amp; Yield）、リキッドステーキングとリステーキング（Liquid Staking &amp; Restaking）、取引所トークン（Exchange Tokens）。</p>
     </article>
     <article class="marketing-card">
       <h3>現実資産（RWA）</h3>
@@ -174,7 +169,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>AI・ゲーム・ミーム</h3>
-      <p>AIとデータ（AI &amp; Data）、ゲームとメタバース（Gaming &amp; Metaverse）、ミームコイン（Meme Coins）。</p>
+      <p>AIとデータ（AI &amp; Data）、AIエージェント（AI Agents）、ゲームとメタバース（Gaming &amp; Metaverse）、ミームコイン（Meme Coins）。</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>ピックを閲覧</h3>
-      <p>18グループそれぞれの主要コインをチェックしたり、時価総額上位のコインを名前やシンボルで検索したりできます。</p>
+      <p>22グループそれぞれの主要コインをチェックしたり、時価総額上位のコインを名前やシンボルで検索したりできます。</p>
     </article>
     <article class="marketing-step">
       <h3>任意のコインを開く</h3>

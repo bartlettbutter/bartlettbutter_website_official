@@ -25,7 +25,7 @@ redirect_from:
 |---|---|
 | Briefing | 시장에 관한 최대 여섯 개의 한 문장 노트. 고정된 규칙에 따라 기기에서 작성 |
 | Markets | 전체 시가총액과 24시간 변화, 24시간 거래량, 비트코인 및 이더 도미넌스, 상위 100개 중 상승 및 하락 상위 코인, 섹터 성과 |
-| Picks | 여섯 개 섹션에 걸친 18개 그룹 각각의 선두 코인과 검색 |
+| Picks | 여섯 개 섹션에 걸친 22개 그룹 각각의 선두 코인과 검색 |
 | Screener | 규모가 가장 큰 코인들에 적용하는 나만의 필터 규칙(프리미엄) |
 | Settings | 프리미엄, 언어(현재는 영어), 화면 모드, 수익률 기간, 피드백, 면책 조항 |
 
@@ -45,20 +45,20 @@ CryptoSift는 광고 없이 계정 없이 무료로 다운로드할 수 있습�
 
 ### 추천은 어떻게 선정되나요?
 
-추천은 여섯 개 섹션, 18개 그룹, 엄선된 102개 코인을 다룹니다. 각 섹션은 그룹마다 시가총액 기준으로 가장 큰 *유동성 있는* 코인을 보여 주며, 여기서 유동성 있다는 것은 최근 24시간 거래량이 100만 달러 이상이라는 뜻입니다. 어떤 그룹에 유동성 있는 코인이 없으면 그 자리는 해당 섹션에서 그다음으로 큰 유동성 있는 코인에게 돌아갑니다. 섹션에서 **See More**(더 보기)를 누르면 각 그룹의 유동성 있는 상위 세 코인을 볼 수 있습니다. 추천은 규모에 따라 순위가 매겨질 뿐, 미래 성과에 대한 어떤 견해도 반영하지 않습니다.
+추천은 여섯 개 섹션, 22개 그룹, 엄선된 114개 코인을 다룹니다. 각 섹션은 그룹마다 시가총액 기준으로 가장 큰 *유동성 있는* 코인을 보여 주며, 여기서 유동성 있다는 것은 최근 24시간 거래량이 100만 달러 이상이라는 뜻입니다. 어떤 그룹에 유동성 있는 코인이 없으면 그 자리는 해당 섹션에서 그다음으로 큰 유동성 있는 코인에게 돌아갑니다. 섹션에서 **See More**(더 보기)를 누르면 각 그룹의 유동성 있는 상위 세 코인을 볼 수 있습니다. 추천은 규모에 따라 순위가 매겨질 뿐, 미래 성과에 대한 어떤 견해도 반영하지 않습니다.
 
 | 섹션 | 그룹 |
 |---|---|
 | Store of Value & Payments (가치 저장 및 결제) | Digital Gold, Payments, Privacy |
 | Smart Contract Platforms (스마트 계약 플랫폼) | Established L1, Next-Gen L1, Interoperability |
-| Infrastructure & Scaling (인프라 및 확장성) | Layer 2, Oracles & Data, DePIN |
-| DeFi & Exchanges (디파이 및 거래소) | DEX & Trading, Lending & Yield, Exchange Tokens |
+| Infrastructure & Scaling (인프라 및 확장성) | Layer 2, Oracles & Data, Storage, Compute & DePIN |
+| DeFi & Exchanges (디파이 및 거래소) | DEX & Trading, Derivatives & Perps, Lending & Yield, Liquid Staking & Restaking, Exchange Tokens |
 | Real-World Assets (실물 자산) | Tokenization, On-chain Credit, Enterprise |
-| AI, Gaming & Memes (AI, 게임 및 밈) | AI & Data, Gaming & Metaverse, Meme Coins |
+| AI, Gaming & Memes (AI, 게임 및 밈) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
 ### 스테이블코인이나 래핑 토큰은 왜 찾을 수 없나요?
 
-스테이블코인, 래핑 토큰과 유동성 스테이킹 토큰, 토큰화된 주식·원자재·펀드는 다른 자산의 가치를 추종하므로 추천, 시장의 변동 코인과 섹터, 검색, 스크리너에서 제외됩니다. 이렇게 하면 모든 추천이 그 자체로 하나의 암호화폐 자산이 되고, 섹터 수익률이 왜곡되지 않습니다.
+스테이블코인, 래핑 토큰, 스테이킹 영수증 토큰, 토큰화된 주식·원자재·펀드는 다른 자산의 가치를 추종하므로 추천, 시장의 변동 코인과 섹터, 검색, 스크리너에서 제외됩니다. 이렇게 하면 모든 추천이 그 자체로 하나의 암호화폐 자산이 되고, 섹터 수익률이 왜곡되지 않습니다. Liquid Staking & Restaking 그룹에는 스테이킹 프로토콜 자체의 토큰만 포함되며, 스테이킹된 토큰 자체는 절대 포함되지 않습니다.
 
 ### 어떤 코인을 검색할 수 있나요?
 
@@ -88,7 +88,7 @@ CryptoSift 프리미엄은 스크리너를 잠금 해제하는 선택형 자동 
 
 ### 구독은 어떻게 관리, 취소, 복원하나요?
 
-관리하거나 취소하려면 CryptoSift에서 **Settings**를 열고 프리미엄 배너에서 **Manage Subscription**(구독 관리)을 누르거나, 기기의 **설정 → Apple 계정 → 구독**으로 이동하세요. 구독은 현재 기간이 끝나기 최소 24시간 전에 취소하지 않으면 자동으로 갱신됩니다. 새 기기에서 또는 재설치 후 프리미엄을 복원하려면 같은 Apple 계정으로 플랜 화면에서 **Restore Purchases**(구매 복원)를 누르거나, Settings의 프리미엄 배너 아래에서 **Already subscribed? Restore purchases**(이미 구독하셨나요? 구매 복원)를 누르세요. 환불 요청은 Apple에서 처리합니다. 구독에 관한 자세한 내용은 [이용약관](/cryptosift/terms/ko/)을 참조하세요.
+관리하거나 취소하려면 CryptoSift에서 **Settings**를 열고 프리미엄 배너에서 **Manage Subscription**(구독 관리)을 누르거나, 기기의 **설정 → Apple 계정 → 구독**으로 이동하세요. 구독은 현재 기간이 끝나기 최소 24시간 전에 취소하지 않으면 자동으로 갱신됩니다. 새 기기에서 또는 재설치 후 프리미엄을 복원하려면 같은 Apple 계정으로 플랜 화면에서 **Restore Purchases**(구매 복원)를 누르세요. 플랜 화면을 열려면 Settings의 프리미엄 배너나 스크리너 탭을 누르세요. 환불 요청은 Apple에서 처리합니다. 구독에 관한 자세한 내용은 [이용약관](/cryptosift/terms/ko/)을 참조하세요.
 
 ### 데이터는 얼마나 최신인가요?
 

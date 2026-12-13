@@ -25,7 +25,7 @@ redirect_from:
 |---|---|
 | Briefing | 最多六則一句話的市場要點，在您的裝置上按固定規則生成 |
 | Markets | 總市值及其24小時變化、24小時交易量、比特幣和以太幣市佔率、前100個幣種中的漲幅榜和跌幅榜，以及版塊表現 |
-| Picks | 六大版塊中18個類別各自的領先幣種，以及搜尋功能 |
+| Picks | 六大版塊中22個類別各自的領先幣種，以及搜尋功能 |
 | Screener | 用您自己的篩選規則篩選市值最大的幣種（進階版） |
 | Settings | 進階版、語言（目前僅英文）、外觀、回報時間範圍、意見回饋和免責聲明 |
 
@@ -45,20 +45,20 @@ CryptoSift可免費下載，沒有廣告，也無需帳戶。簡報、市場、�
 
 ### 精選是如何挑選的？
 
-精選涵蓋六大版塊、18個類別和102個精選幣種。每個版塊依市值顯示其各個類別中最大的*流動性充足*的幣種，流動性充足是指過去24小時交易量至少達到100萬美元。如果某個類別沒有流動性充足的幣種，其位置將由該版塊中下一個最大的流動性充足幣種替代。在某個版塊上點選 **See More**（檢視更多），即可查看其每個類別中前三名流動性充足的幣種。精選依規模排名，並不代表對未來表現的任何看法。
+精選涵蓋六大版塊、22個類別和114個精選幣種。每個版塊依市值顯示其各個類別中最大的*流動性充足*的幣種，流動性充足是指過去24小時交易量至少達到100萬美元。如果某個類別沒有流動性充足的幣種，其位置將由該版塊中下一個最大的流動性充足幣種替代。在某個版塊上點選 **See More**（檢視更多），即可查看其每個類別中前三名流動性充足的幣種。精選依規模排名，並不代表對未來表現的任何看法。
 
 | 版塊 | 類別 |
 |---|---|
 | Store of Value & Payments（價值儲存與支付） | Digital Gold（數位黃金）、Payments（支付）、Privacy（隱私） |
 | Smart Contract Platforms（智慧合約平台） | Established L1（成熟L1）、Next-Gen L1（新世代L1）、Interoperability（互通性） |
-| Infrastructure & Scaling（基礎設施與擴容） | Layer 2、Oracles & Data（預言機與資料）、DePIN |
-| DeFi & Exchanges（DeFi與交易所） | DEX & Trading（DEX與交易）、Lending & Yield（借貸與收益）、Exchange Tokens（交易所代幣） |
+| Infrastructure & Scaling（基礎設施與擴容） | Layer 2、Oracles & Data（預言機與資料）、Storage（儲存）、Compute & DePIN（運算與DePIN） |
+| DeFi & Exchanges（DeFi與交易所） | DEX & Trading（DEX與交易）、Derivatives & Perps（衍生性商品與永續合約）、Lending & Yield（借貸與收益）、Liquid Staking & Restaking（流動性質押與再質押）、Exchange Tokens（交易所代幣） |
 | Real-World Assets（現實世界資產） | Tokenization（代幣化）、On-chain Credit（鏈上信貸）、Enterprise（企業） |
-| AI, Gaming & Memes（AI、遊戲與迷因） | AI & Data（AI與資料）、Gaming & Metaverse（遊戲與元宇宙）、Meme Coins（迷因幣） |
+| AI, Gaming & Memes（AI、遊戲與迷因） | AI & Data（AI與資料）、AI Agents（AI代理）、Gaming & Metaverse（遊戲與元宇宙）、Meme Coins（迷因幣） |
 
 ### 為什麼找不到穩定幣或封裝代幣？
 
-穩定幣、封裝代幣和流動性質押代幣，以及代幣化的股票、大宗商品和基金，追蹤的是另一種資產的價值，因此不會出現在精選、市場的漲跌榜和版塊、搜尋以及篩選器中。這樣可以確保每個精選本身都是一種加密資產，並防止版塊回報被扭曲。
+穩定幣、封裝代幣、質押憑證代幣，以及代幣化的股票、大宗商品和基金，追蹤的是另一種資產的價值，因此不會出現在精選、市場的漲跌榜和版塊、搜尋以及篩選器中。這樣可以確保每個精選本身都是一種加密資產，並防止版塊回報被扭曲。Liquid Staking & Restaking（流動性質押與再質押）組收錄的是質押協定本身的代幣，從不包含被質押的代幣本身。
 
 ### 我可以搜尋哪些幣種？
 
@@ -88,7 +88,7 @@ CryptoSift進階版是一項可選的自動續訂訂閱，可解鎖篩選器。C
 
 ### 如何管理、取消或恢復我的訂閱？
 
-要管理或取消，請在CryptoSift中開啟 **Settings**，點選進階版橫幅上的 **Manage Subscription**（管理訂閱），或前往裝置的 **設定 → Apple帳號 → 訂閱項目**。除非在當前訂閱期結束前至少24小時取消，否則訂閱會自動續訂。要在新裝置上或重新安裝後恢復進階版，請使用同一個Apple帳號，在方案畫面點選 **Restore Purchases**（恢復購買項目），或在Settings中進階版橫幅下方點選 **Already subscribed? Restore purchases**（已訂閱？恢復購買項目）。退款申請由Apple處理。完整的訂閱詳情請參閱[使用條款](/cryptosift/terms/zh-Hant/)。
+要管理或取消，請在CryptoSift中開啟 **Settings**，點選進階版橫幅上的 **Manage Subscription**（管理訂閱），或前往裝置的 **設定 → Apple帳號 → 訂閱項目**。除非在當前訂閱期結束前至少24小時取消，否則訂閱會自動續訂。要在新裝置上或重新安裝後恢復進階版，請使用同一個Apple帳號，在方案畫面點選 **Restore Purchases**（恢復購買項目）。要開啟方案畫面，請點選Settings中的進階版橫幅或篩選器分頁。退款申請由Apple處理。完整的訂閱詳情請參閱[使用條款](/cryptosift/terms/zh-Hant/)。
 
 ### 資料有多新？
 

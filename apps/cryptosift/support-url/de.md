@@ -25,7 +25,7 @@ Wir möchten, dass du das Beste aus CryptoSift herausholst. Durchstöbere die An
 |---|---|
 | Briefing | Bis zu sechs Ein-Satz-Notizen zum Markt, auf deinem Gerät nach festen Regeln verfasst |
 | Markets | Gesamte Marktkapitalisierung und ihre 24-Stunden-Veränderung, 24-Stunden-Volumen, Bitcoin- und Ether-Dominanz, die größten Gewinner und Verlierer unter den Top 100 sowie die Sektorperformance |
-| Picks | Der führende Coin in jeder der 18 Gruppen aus sechs Bereichen, dazu die Suche |
+| Picks | Der führende Coin in jeder der 22 Gruppen aus sechs Bereichen, dazu die Suche |
 | Screener | Deine eigenen Filterregeln über die größten Coins (Premium) |
 | Settings | Premium, Sprache (vorerst Englisch), Darstellung, Renditezeitraum, Feedback und der Haftungsausschluss |
 
@@ -45,20 +45,20 @@ CryptoSift ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Briefing,
 
 ### Wie werden die Picks ausgewählt?
 
-Picks umfassen sechs Bereiche mit 18 Gruppen und 102 kuratierten Coins. Jeder Bereich zeigt in jeder seiner Gruppen den nach Marktkapitalisierung größten *liquiden* Coin, wobei liquide mindestens 1 Million $ Handelsvolumen in den letzten 24 Stunden bedeutet. Hat eine Gruppe keinen liquiden Coin, geht ihr Platz an den nächstgrößeren liquiden Coin des Bereichs. Tippe in einem Bereich auf **See More** (mehr anzeigen), um die Top 3 liquiden Coins jeder seiner Gruppen zu sehen. Picks werden nach Größe gereiht, nicht nach einer Einschätzung der künftigen Wertentwicklung.
+Picks umfassen sechs Bereiche mit 22 Gruppen und 114 kuratierten Coins. Jeder Bereich zeigt in jeder seiner Gruppen den nach Marktkapitalisierung größten *liquiden* Coin, wobei liquide mindestens 1 Million $ Handelsvolumen in den letzten 24 Stunden bedeutet. Hat eine Gruppe keinen liquiden Coin, geht ihr Platz an den nächstgrößeren liquiden Coin des Bereichs. Tippe in einem Bereich auf **See More** (mehr anzeigen), um die Top 3 liquiden Coins jeder seiner Gruppen zu sehen. Picks werden nach Größe gereiht, nicht nach einer Einschätzung der künftigen Wertentwicklung.
 
 | Bereich | Gruppen |
 |---|---|
 | Store of Value & Payments (Wertaufbewahrung & Zahlungen) | Digital Gold, Payments, Privacy |
 | Smart Contract Platforms (Smart-Contract-Plattformen) | Established L1, Next-Gen L1, Interoperability |
-| Infrastructure & Scaling (Infrastruktur & Skalierung) | Layer 2, Oracles & Data, DePIN |
-| DeFi & Exchanges (DeFi & Börsen) | DEX & Trading, Lending & Yield, Exchange Tokens |
+| Infrastructure & Scaling (Infrastruktur & Skalierung) | Layer 2, Oracles & Data, Storage, Compute & DePIN |
+| DeFi & Exchanges (DeFi & Börsen) | DEX & Trading, Derivatives & Perps, Lending & Yield, Liquid Staking & Restaking, Exchange Tokens |
 | Real-World Assets (reale Vermögenswerte) | Tokenization, On-chain Credit, Enterprise |
-| AI, Gaming & Memes (KI, Gaming & Memes) | AI & Data, Gaming & Metaverse, Meme Coins |
+| AI, Gaming & Memes (KI, Gaming & Memes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
 ### Warum finde ich keine Stablecoins oder Wrapped Token?
 
-Stablecoins, Wrapped- und Liquid-Staking-Token sowie tokenisierte Aktien, Rohstoffe und Fonds bilden den Wert eines anderen Vermögenswerts ab und werden daher aus Picks, den Bewegungen und Sektoren in Markets, der Suche und dem Screener ausgeschlossen. So bleibt jede Auswahl ein eigenständiges Krypto-Asset, und die Sektorrenditen werden nicht verzerrt.
+Stablecoins, Wrapped-Token, Staking-Quittungstoken sowie tokenisierte Aktien, Rohstoffe und Fonds bilden den Wert eines anderen Vermögenswerts ab und werden daher aus Picks, den Bewegungen und Sektoren in Markets, der Suche und dem Screener ausgeschlossen. So bleibt jede Auswahl ein eigenständiges Krypto-Asset, und die Sektorrenditen werden nicht verzerrt. Die Gruppe Liquid Staking & Restaking enthält die eigenen Token der Staking-Protokolle, niemals die gestakten Token selbst.
 
 ### Welche Coins kann ich suchen?
 
@@ -88,7 +88,7 @@ Der Screener filtert die 300 größten Coins plus jeden kuratierten Coin nach Re
 
 ### Wie verwalte, kündige oder stelle ich mein Abo wieder her?
 
-Zum Verwalten oder Kündigen öffne **Settings** in CryptoSift und tippe im Premium-Banner auf **Manage Subscription** (Abo verwalten), oder gehe auf deinem Gerät zu **Einstellungen → Apple Account → Abonnements**. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm auf **Restore Purchases** (Käufe wiederherstellen) oder in Settings unter dem Premium-Banner auf **Already subscribed? Restore purchases** (bereits abonniert? Käufe wiederherstellen) und verwende denselben Apple Account. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/cryptosift/terms/de/).
+Zum Verwalten oder Kündigen öffne **Settings** in CryptoSift und tippe im Premium-Banner auf **Manage Subscription** (Abo verwalten), oder gehe auf deinem Gerät zu **Einstellungen → Apple Account → Abonnements**. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm auf **Restore Purchases** (Käufe wiederherstellen) und verwende denselben Apple Account. Um den Planbildschirm zu öffnen, tippe in Settings auf das Premium-Banner oder auf den Screener-Tab. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/cryptosift/terms/de/).
 
 ### Wie aktuell sind die Daten?
 

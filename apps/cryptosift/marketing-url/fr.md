@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "Un briefing crypto en langage simple, les principales cryptomonnaies de 18 groupes et les risques de chacune, avec un Screener Premium optionnel."
+app_description: "Un briefing crypto en langage simple, les principales cryptomonnaies de 22 groupes et les risques de chacune, avec un Screener Premium optionnel."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: fr
 permalink: /cryptosift/fr/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/fr/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # Distinguez le signal du bruit crypto.
 
-**Un briefing de marché en langage simple, les principales cryptomonnaies de 18 groupes et les risques derrière chacune, en quelques minutes par jour. Sans compte, sans publicité, sans connexion de portefeuille.**
+**Un briefing de marché en langage simple, les principales cryptomonnaies de 22 groupes et les risques derrière chacune, en quelques minutes par jour. Sans compte, sans publicité, sans connexion de portefeuille.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="Icône de l'app CryptoSift" width="96" height="96">
-  <span class="marketing-coming-soon-badge">Bientôt disponible</span>
-</div>
+<!--gallery-->
 
 La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la journée. À chaque ouverture, CryptoSift organise le marché en un court briefing, les principales cryptomonnaies de chaque groupe et les mouvements qui comptent. Consultez une fois, repérez la tendance et passez à autre chose.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">Briefing quotidien</span>
-  <span class="marketing-chip">18 groupes de cryptos</span>
+  <span class="marketing-chip">22 groupes de cryptos</span>
   <span class="marketing-chip">Le risque de chaque crypto</span>
   <span class="marketing-chip">Screener Premium</span>
   <span class="marketing-chip">Aucun compte requis</span>
@@ -33,12 +28,12 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">groupes de cryptomonnaies répartis en six sections, de l'or numérique et du Layer 2 aux actifs du monde réel, à l'IA et aux meme coins</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">cryptomonnaies par capitalisation, plus les 102 cryptos sélectionnées, composent la recherche et le Screener, hors stablecoins et actifs encapsulés ou tokenisés</span>
+    <span class="marketing-stat-label">cryptomonnaies par capitalisation, plus les 114 cryptos sélectionnées, composent la recherche et le Screener, hors stablecoins et actifs encapsulés ou tokenisés</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
   <p class="marketing-meta-note">Bientôt disponible sur iPhone et iPad. Téléchargement gratuit, avec un abonnement Premium optionnel pour le Screener. Nécessite iOS 18.0 ou version ultérieure.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
     </article>
     <article class="marketing-card">
       <h3>Les sélections du jour (Picks)</h3>
-      <p>La plus grande cryptomonnaie liquide de chacun des 18 groupes, organisés en six sections, pour toujours savoir quelles cryptos mènent où.</p>
+      <p>La plus grande cryptomonnaie liquide de chacun des 22 groupes, organisés en six sections, pour toujours savoir quelles cryptos mènent où.</p>
       <ul class="marketing-list">
         <li>Classées par capitalisation, en écartant les cryptos dont le volume quotidien est inférieur à 1 M$</li>
         <li>See More affiche les trois premières cryptomonnaies de chaque groupe</li>
@@ -93,7 +88,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
     </article>
     <article class="marketing-card">
       <h3>Uniquement de vrais crypto-actifs</h3>
-      <p>Les stablecoins, les jetons encapsulés (wrapped) et de staking liquide, ainsi que les actions, matières premières et fonds tokenisés sont exclus de Picks, des mouvements et secteurs de Markets, de la recherche et du Screener.</p>
+      <p>Les stablecoins, les jetons encapsulés (wrapped), les reçus de jetons stakés, ainsi que les actions, matières premières et fonds tokenisés sont exclus de Picks, des mouvements et secteurs de Markets, de la recherche et du Screener.</p>
       <ul class="marketing-list">
         <li>Chaque sélection est un crypto-actif à part entière</li>
         <li>La performance des secteurs n'est pas faussée par des jetons indexés sur autre chose</li>
@@ -130,7 +125,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
       <h3>Picks (Sélections)</h3>
       <p>La cryptomonnaie en tête de chaque groupe, plus une recherche instantanée parmi les plus grandes cryptomonnaies par nom ou par symbole.</p>
       <ul class="marketing-list">
-        <li>Six sections et 18 groupes, 102 cryptomonnaies sélectionnées</li>
+        <li>Six sections et 22 groupes, 114 cryptomonnaies sélectionnées</li>
         <li>Touchez See More pour voir les trois premières de chaque groupe</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Six sections, 18 groupes</p>
+    <p class="marketing-eyebrow">Six sections, 22 groupes</p>
     <h2 id="cs-groups-title" class="marketing-section-title">Chaque recoin de la crypto, classé selon ce que fait réellement chaque cryptomonnaie.</h2>
     <p class="marketing-section-intro">Les sections s'inspirent du Digital Asset Classification Standard (DACS) de CoinDesk, la taxonomie crypto la plus citée. Chaque cryptomonnaie sélectionnée appartient à un seul groupe, selon ce que fait sa blockchain ou son protocole, et non selon la façon dont elle est commercialisée.</p>
   </div>
@@ -162,11 +157,11 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
     </article>
     <article class="marketing-card">
       <h3>Infrastructure et mise à l'échelle</h3>
-      <p>Layer 2, oracles et données, et DePIN (Layer 2, Oracles &amp; Data, DePIN).</p>
+      <p>Layer 2, oracles et données, stockage, et calcul et DePIN (Layer 2, Oracles &amp; Data, Storage, Compute &amp; DePIN).</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi et plateformes d'échange</h3>
-      <p>DEX et trading, prêt et rendement, et jetons de plateformes d'échange (DEX &amp; Trading, Lending &amp; Yield, Exchange Tokens).</p>
+      <p>DEX et trading, dérivés et perpétuels, prêt et rendement, staking liquide et restaking, et jetons de plateformes d'échange (DEX &amp; Trading, Derivatives &amp; Perps, Lending &amp; Yield, Liquid Staking &amp; Restaking, Exchange Tokens).</p>
     </article>
     <article class="marketing-card">
       <h3>Actifs du monde réel</h3>
@@ -174,7 +169,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
     </article>
     <article class="marketing-card">
       <h3>IA, jeu vidéo et mèmes</h3>
-      <p>IA et données, jeu vidéo et métavers, et meme coins (AI &amp; Data, Gaming &amp; Metaverse, Meme Coins).</p>
+      <p>IA et données, agents IA, jeu vidéo et métavers, et meme coins (AI &amp; Data, AI Agents, Gaming &amp; Metaverse, Meme Coins).</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
     </article>
     <article class="marketing-step">
       <h3>Parcourez les Picks</h3>
-      <p>Passez en revue la cryptomonnaie en tête de chacun des 18 groupes, ou recherchez parmi les plus grandes cryptomonnaies par nom ou par symbole.</p>
+      <p>Passez en revue la cryptomonnaie en tête de chacun des 22 groupes, ou recherchez parmi les plus grandes cryptomonnaies par nom ou par symbole.</p>
     </article>
     <article class="marketing-step">
       <h3>Ouvrez n'importe quelle crypto</h3>

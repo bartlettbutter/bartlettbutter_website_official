@@ -25,7 +25,7 @@ Ouvrez simplement l'application. Il n'y a ni compte, ni inscription, ni portefeu
 |---|---|
 | Briefing | Jusqu'à six notes d'une phrase sur le marché, rédigées sur votre appareil selon des règles fixes |
 | Markets | La capitalisation totale et sa variation sur 24 heures, le volume sur 24 heures, la dominance du Bitcoin et de l'Ether, les plus fortes hausses et baisses parmi les 100 premières cryptomonnaies, et la performance des secteurs |
-| Picks | La cryptomonnaie en tête de chacun des 18 groupes répartis en six sections, plus la recherche |
+| Picks | La cryptomonnaie en tête de chacun des 22 groupes répartis en six sections, plus la recherche |
 | Screener | Vos propres règles de filtrage sur les plus grandes cryptomonnaies (Premium) |
 | Settings | Premium, langue (l'anglais pour l'instant), apparence, fenêtre de rendement, commentaires et avertissement |
 
@@ -45,20 +45,20 @@ CryptoSift est gratuit à télécharger, sans publicité et sans compte. Le Brie
 
 ### Comment les Picks sont-ils choisis ?
 
-Les Picks couvrent six sections comprenant 18 groupes et 102 cryptomonnaies sélectionnées. Chaque section affiche la plus grande cryptomonnaie *liquide* de chacun de ses groupes par capitalisation, liquide signifiant au moins 1 million de dollars de volume d'échanges sur les dernières 24 heures. Si un groupe n'a aucune cryptomonnaie liquide, sa place revient à la cryptomonnaie liquide suivante la plus grande de la section. Touchez **See More** (voir plus) sur une section pour afficher les trois premières cryptomonnaies liquides de chacun de ses groupes. Les Picks sont classés par taille, et non selon un avis sur leur performance future.
+Les Picks couvrent six sections comprenant 22 groupes et 114 cryptomonnaies sélectionnées. Chaque section affiche la plus grande cryptomonnaie *liquide* de chacun de ses groupes par capitalisation, liquide signifiant au moins 1 million de dollars de volume d'échanges sur les dernières 24 heures. Si un groupe n'a aucune cryptomonnaie liquide, sa place revient à la cryptomonnaie liquide suivante la plus grande de la section. Touchez **See More** (voir plus) sur une section pour afficher les trois premières cryptomonnaies liquides de chacun de ses groupes. Les Picks sont classés par taille, et non selon un avis sur leur performance future.
 
 | Section | Groupes |
 |---|---|
 | Store of Value & Payments (réserve de valeur et paiements) | Digital Gold, Payments, Privacy |
 | Smart Contract Platforms (plateformes de contrats intelligents) | Established L1, Next-Gen L1, Interoperability |
-| Infrastructure & Scaling (infrastructure et mise à l'échelle) | Layer 2, Oracles & Data, DePIN |
-| DeFi & Exchanges (DeFi et plateformes d'échange) | DEX & Trading, Lending & Yield, Exchange Tokens |
+| Infrastructure & Scaling (infrastructure et mise à l'échelle) | Layer 2, Oracles & Data, Storage, Compute & DePIN |
+| DeFi & Exchanges (DeFi et plateformes d'échange) | DEX & Trading, Derivatives & Perps, Lending & Yield, Liquid Staking & Restaking, Exchange Tokens |
 | Real-World Assets (actifs du monde réel) | Tokenization, On-chain Credit, Enterprise |
-| AI, Gaming & Memes (IA, jeu vidéo et mèmes) | AI & Data, Gaming & Metaverse, Meme Coins |
+| AI, Gaming & Memes (IA, jeu vidéo et mèmes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
 ### Pourquoi ne puis-je pas trouver de stablecoins ni de jetons encapsulés ?
 
-Les stablecoins, les jetons encapsulés (wrapped) et de staking liquide, ainsi que les actions, matières premières et fonds tokenisés suivent la valeur d'un autre actif ; ils sont donc exclus de Picks, des mouvements et secteurs de Markets, de la recherche et du Screener. Ainsi, chaque sélection reste un crypto-actif à part entière et les rendements des secteurs ne sont pas faussés.
+Les stablecoins, les jetons encapsulés (wrapped), les reçus de jetons stakés, ainsi que les actions, matières premières et fonds tokenisés suivent la valeur d'un autre actif ; ils sont donc exclus de Picks, des mouvements et secteurs de Markets, de la recherche et du Screener. Ainsi, chaque sélection reste un crypto-actif à part entière et les rendements des secteurs ne sont pas faussés. Le groupe Liquid Staking & Restaking regroupe les jetons propres aux protocoles de staking, jamais les jetons stakés eux-mêmes.
 
 ### Quelles cryptomonnaies puis-je rechercher ?
 
@@ -88,7 +88,7 @@ Le Screener filtre les 300 plus grandes cryptomonnaies, plus chaque cryptomonnai
 
 ### Comment gérer, résilier ou restaurer mon abonnement ?
 
-Pour gérer ou résilier, ouvrez **Settings** dans CryptoSift et touchez **Manage Subscription** (gérer l'abonnement) sur la bannière Premium, ou allez dans les **Réglages → Compte Apple → Abonnements** de votre appareil. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restore Purchases** (restaurer les achats) sur l'écran des formules, ou **Already subscribed? Restore purchases** (déjà abonné ? restaurer les achats) sous la bannière Premium dans Settings, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/cryptosift/terms/fr/) pour tous les détails sur l'abonnement.
+Pour gérer ou résilier, ouvrez **Settings** dans CryptoSift et touchez **Manage Subscription** (gérer l'abonnement) sur la bannière Premium, ou allez dans les **Réglages → Compte Apple → Abonnements** de votre appareil. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restore Purchases** (restaurer les achats) sur l'écran des formules, avec le même compte Apple. Pour ouvrir l'écran des formules, touchez la bannière Premium dans Settings ou l'onglet Screener. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/cryptosift/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Les données sont-elles à jour ?
 

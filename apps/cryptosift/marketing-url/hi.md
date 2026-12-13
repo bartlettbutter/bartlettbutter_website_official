@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "सरल भाषा में क्रिप्टो ब्रीफ़िंग, 18 समूहों के अग्रणी कॉइन और हर कॉइन के पीछे के जोखिम, साथ में वैकल्पिक प्रीमियम स्क्रीनर।"
+app_description: "सरल भाषा में क्रिप्टो ब्रीफ़िंग, 22 समूहों के अग्रणी कॉइन और हर कॉइन के पीछे के जोखिम, साथ में वैकल्पिक प्रीमियम स्क्रीनर।"
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: hi
 permalink: /cryptosift/hi/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/hi/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # क्रिप्टो के शोर में से असली संकेत छाँटें।
 
-**सरल भाषा में मार्केट ब्रीफ़िंग, 18 समूहों के अग्रणी कॉइन और हर कॉइन के पीछे के जोखिम, दिन में बस कुछ मिनटों में। कोई खाता नहीं, कोई विज्ञापन नहीं, कोई वॉलेट कनेक्शन नहीं।**
+**सरल भाषा में मार्केट ब्रीफ़िंग, 22 समूहों के अग्रणी कॉइन और हर कॉइन के पीछे के जोखिम, दिन में बस कुछ मिनटों में। कोई खाता नहीं, कोई विज्ञापन नहीं, कोई वॉलेट कनेक्शन नहीं।**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="CryptoSift ऐप आइकन" width="96" height="96">
-  <span class="marketing-coming-soon-badge">जल्द आ रहा है</span>
-</div>
+<!--gallery-->
 
 क्रिप्टो कभी नहीं सोता, लेकिन आपको दिन भर उस पर नज़र रखने की ज़रूरत नहीं है। जब भी आप इसे खोलते हैं, CryptoSift बाज़ार को एक छोटी ब्रीफ़िंग, हर समूह के अग्रणी कॉइन और मायने रखने वाले उतार-चढ़ाव में छाँट देता है। एक बार देखें, रुझान समझें, और अपने दिन में लग जाएँ।
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">दैनिक ब्रीफ़िंग</span>
-  <span class="marketing-chip">18 कॉइन समूह</span>
+  <span class="marketing-chip">22 कॉइन समूह</span>
   <span class="marketing-chip">हर कॉइन पर जोखिम</span>
   <span class="marketing-chip">प्रीमियम स्क्रीनर</span>
   <span class="marketing-chip">खाते की आवश्यकता नहीं</span>
@@ -33,12 +28,12 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">कॉइन समूह छह अनुभागों में, डिजिटल गोल्ड और लेयर 2 से लेकर वास्तविक दुनिया की संपत्तियों, AI और मीम कॉइन तक</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">शीर्ष 300</span>
-    <span class="marketing-stat-label">मार्केट कैप के हिसाब से कॉइन, साथ में सभी 102 चुने हुए कॉइन, खोज और स्क्रीनर का आधार हैं, स्टेबलकॉइन और रैप्ड या टोकनाइज़्ड संपत्तियों को छोड़कर</span>
+    <span class="marketing-stat-label">मार्केट कैप के हिसाब से कॉइन, साथ में सभी 114 चुने हुए कॉइन, खोज और स्क्रीनर का आधार हैं, स्टेबलकॉइन और रैप्ड या टोकनाइज़्ड संपत्तियों को छोड़कर</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ redirect_from:
   <p class="marketing-meta-note">iPhone और iPad पर जल्द आ रहा है। डाउनलोड करने के लिए निःशुल्क, स्क्रीनर के लिए वैकल्पिक प्रीमियम सदस्यता के साथ। iOS 18.0 या बाद का संस्करण आवश्यक है।</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>आज के चयन (Today's Picks)</h3>
-      <p>18 समूहों में से हर एक का सबसे बड़ा तरल कॉइन, छह अनुभागों में व्यवस्थित, ताकि आप हमेशा जानें कि कहाँ कौन-से कॉइन आगे हैं।</p>
+      <p>22 समूहों में से हर एक का सबसे बड़ा तरल कॉइन, छह अनुभागों में व्यवस्थित, ताकि आप हमेशा जानें कि कहाँ कौन-से कॉइन आगे हैं।</p>
       <ul class="marketing-list">
         <li>मार्केट कैप के अनुसार क्रमबद्ध, $1M से कम दैनिक वॉल्यूम वाले कॉइन छोड़ दिए जाते हैं</li>
         <li>See More (और देखें) हर समूह के शीर्ष तीन कॉइन दिखाता है</li>
@@ -93,7 +88,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>केवल असली क्रिप्टो संपत्तियाँ</h3>
-      <p>स्टेबलकॉइन, रैप्ड और लिक्विड-स्टेकिंग टोकन, और टोकनाइज़्ड शेयर, कमोडिटी व फंड को चयन (Picks), बाज़ार (Markets) के उतार-चढ़ाव और सेक्टर, खोज, और स्क्रीनर से बाहर रखा जाता है।</p>
+      <p>स्टेबलकॉइन, रैप्ड टोकन, स्टेक किए गए टोकन की रसीदें, और टोकनाइज़्ड शेयर, कमोडिटी व फंड को चयन (Picks), बाज़ार (Markets) के उतार-चढ़ाव और सेक्टर, खोज, और स्क्रीनर से बाहर रखा जाता है।</p>
       <ul class="marketing-list">
         <li>हर चयन अपने आप में एक क्रिप्टो संपत्ति है</li>
         <li>किसी और चीज़ से जुड़े (पेग्ड) कॉइन सेक्टर प्रदर्शन को नहीं बिगाड़ते</li>
@@ -130,7 +125,7 @@ redirect_from:
       <h3>Picks (चयन)</h3>
       <p>हर समूह का अग्रणी कॉइन, साथ में नाम या प्रतीक से सबसे बड़े कॉइन में तत्काल खोज।</p>
       <ul class="marketing-list">
-        <li>छह अनुभाग और 18 समूह, 102 चुने हुए कॉइन</li>
+        <li>छह अनुभाग और 22 समूह, 114 चुने हुए कॉइन</li>
         <li>हर समूह के शीर्ष तीन के लिए See More टैप करें</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ redirect_from:
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">छह अनुभाग, 18 समूह</p>
+    <p class="marketing-eyebrow">छह अनुभाग, 22 समूह</p>
     <h2 id="cs-groups-title" class="marketing-section-title">क्रिप्टो का हर कोना, इस आधार पर छाँटा गया कि हर कॉइन वास्तव में क्या करता है।</h2>
     <p class="marketing-section-intro">अनुभाग CoinDesk के डिजिटल एसेट क्लासिफ़िकेशन स्टैंडर्ड (DACS) के आधार पर बनाए गए हैं, जो सबसे व्यापक रूप से उद्धृत क्रिप्टो वर्गीकरण है। हर चुना हुआ कॉइन एक ही समूह में आता है, इस आधार पर कि उसकी चेन या प्रोटोकॉल क्या करता है, न कि उसका प्रचार कैसे किया जाता है।</p>
   </div>
@@ -162,11 +157,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>इंफ्रास्ट्रक्चर और स्केलिंग (Infrastructure &amp; Scaling)</h3>
-      <p>लेयर 2, ओरेकल और डेटा, और DePIN।</p>
+      <p>लेयर 2, ओरेकल और डेटा, स्टोरेज, और कंप्यूट व DePIN।</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi और एक्सचेंज (DeFi &amp; Exchanges)</h3>
-      <p>DEX और ट्रेडिंग, लेंडिंग और यील्ड, और एक्सचेंज टोकन।</p>
+      <p>DEX और ट्रेडिंग, डेरिवेटिव्स और परपेचुअल्स, लेंडिंग और यील्ड, लिक्विड स्टेकिंग और रीस्टेकिंग, और एक्सचेंज टोकन।</p>
     </article>
     <article class="marketing-card">
       <h3>वास्तविक दुनिया की संपत्तियाँ (Real-World Assets)</h3>
@@ -174,7 +169,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>AI, गेमिंग और मीम (AI, Gaming &amp; Memes)</h3>
-      <p>AI और डेटा, गेमिंग और मेटावर्स, और मीम कॉइन।</p>
+      <p>AI और डेटा, AI एजेंट, गेमिंग और मेटावर्स, और मीम कॉइन।</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>चयन ब्राउज़ करें</h3>
-      <p>18 समूहों में से हर एक का अग्रणी कॉइन देखें, या सबसे बड़े कॉइन को नाम या प्रतीक से खोजें।</p>
+      <p>22 समूहों में से हर एक का अग्रणी कॉइन देखें, या सबसे बड़े कॉइन को नाम या प्रतीक से खोजें।</p>
     </article>
     <article class="marketing-step">
       <h3>कोई भी कॉइन खोलें</h3>

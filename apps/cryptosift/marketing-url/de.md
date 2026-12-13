@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "Ein Krypto-Briefing in verständlicher Sprache, die führenden Coins in 18 Gruppen und die Risiken hinter jedem Coin, mit einem optionalen Premium-Screener."
+app_description: "Ein Krypto-Briefing in verständlicher Sprache, die führenden Coins in 22 Gruppen und die Risiken hinter jedem Coin, mit einem optionalen Premium-Screener."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: de
 permalink: /cryptosift/de/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/de/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # Filtere das Signal aus dem Krypto-Rauschen.
 
-**Ein Marktbriefing in verständlicher Sprache, die führenden Coins in 18 Gruppen und die Risiken hinter jedem Coin, in wenigen Minuten am Tag. Kein Konto, keine Werbung, keine Wallet-Verbindung.**
+**Ein Marktbriefing in verständlicher Sprache, die führenden Coins in 22 Gruppen und die Risiken hinter jedem Coin, in wenigen Minuten am Tag. Kein Konto, keine Werbung, keine Wallet-Verbindung.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="CryptoSift App-Symbol" width="96" height="96">
-  <span class="marketing-coming-soon-badge">Demnächst</span>
-</div>
+<!--gallery-->
 
 Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Bei jedem Öffnen ordnet CryptoSift den Markt zu einem kurzen Briefing, den führenden Coins jeder Gruppe und den Bewegungen, die zählen. Einmal reinschauen, den Trend erkennen und weiter mit deinem Tag.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">Tägliches Briefing</span>
-  <span class="marketing-chip">18 Coin-Gruppen</span>
+  <span class="marketing-chip">22 Coin-Gruppen</span>
   <span class="marketing-chip">Risiko bei jedem Coin</span>
   <span class="marketing-chip">Premium-Screener</span>
   <span class="marketing-chip">Kein Konto erforderlich</span>
@@ -33,12 +28,12 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">Coin-Gruppen in sechs Bereichen, von Digitalem Gold und Layer 2 bis zu realen Vermögenswerten, KI und Meme-Coins</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">Coins nach Marktkapitalisierung plus alle 102 kuratierten Coins bilden Suche und Screener, ohne Stablecoins sowie Wrapped- oder tokenisierte Assets</span>
+    <span class="marketing-stat-label">Coins nach Marktkapitalisierung plus alle 114 kuratierten Coins bilden Suche und Screener, ohne Stablecoins sowie Wrapped- oder tokenisierte Assets</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
   <p class="marketing-meta-note">Demnächst für iPhone und iPad. Kostenloser Download, mit einem optionalen Premium-Abo für den Screener. Erfordert iOS 18.0 oder neuer.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
     </article>
     <article class="marketing-card">
       <h3>Die heutige Auswahl (Picks)</h3>
-      <p>Der größte liquide Coin in jeder der 18 Gruppen, geordnet in sechs Bereiche, damit du immer weißt, welche Coins wo führen.</p>
+      <p>Der größte liquide Coin in jeder der 22 Gruppen, geordnet in sechs Bereiche, damit du immer weißt, welche Coins wo führen.</p>
       <ul class="marketing-list">
         <li>Nach Marktkapitalisierung gereiht, Coins mit weniger als 1 Mio. $ Tagesvolumen werden übersprungen</li>
         <li>See More zeigt die Top 3 Coins jeder Gruppe</li>
@@ -93,7 +88,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
     </article>
     <article class="marketing-card">
       <h3>Nur echte Krypto-Assets</h3>
-      <p>Stablecoins, Wrapped- und Liquid-Staking-Token sowie tokenisierte Aktien, Rohstoffe und Fonds werden aus Picks, den Bewegungen und Sektoren in Markets, der Suche und dem Screener herausgefiltert.</p>
+      <p>Stablecoins, Wrapped-Token, Staking-Quittungstoken sowie tokenisierte Aktien, Rohstoffe und Fonds werden aus Picks, den Bewegungen und Sektoren in Markets, der Suche und dem Screener herausgefiltert.</p>
       <ul class="marketing-list">
         <li>Jede Auswahl ist ein eigenständiges Krypto-Asset</li>
         <li>Die Sektorperformance wird nicht durch Coins verzerrt, die an etwas anderes gekoppelt sind</li>
@@ -130,7 +125,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
       <h3>Picks (Auswahl)</h3>
       <p>Der führende Coin jeder Gruppe, dazu eine Sofortsuche über die größten Coins nach Name oder Symbol.</p>
       <ul class="marketing-list">
-        <li>Sechs Bereiche und 18 Gruppen, 102 kuratierte Coins</li>
+        <li>Sechs Bereiche und 22 Gruppen, 114 kuratierte Coins</li>
         <li>Tippe auf See More für die Top 3 jeder Gruppe</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Sechs Bereiche, 18 Gruppen</p>
+    <p class="marketing-eyebrow">Sechs Bereiche, 22 Gruppen</p>
     <h2 id="cs-groups-title" class="marketing-section-title">Jede Ecke der Kryptowelt, sortiert danach, was jeder Coin tatsächlich tut.</h2>
     <p class="marketing-section-intro">Die Bereiche orientieren sich am Digital Asset Classification Standard (DACS) von CoinDesk, der meistzitierten Krypto-Taxonomie. Jeder kuratierte Coin gehört zu genau einer Gruppe, danach, was seine Chain oder sein Protokoll tut, nicht danach, wie er vermarktet wird.</p>
   </div>
@@ -162,11 +157,11 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
     </article>
     <article class="marketing-card">
       <h3>Infrastruktur &amp; Skalierung</h3>
-      <p>Layer 2, Orakel &amp; Daten und DePIN (Layer 2, Oracles &amp; Data, DePIN).</p>
+      <p>Layer 2, Orakel &amp; Daten, Speicher sowie Rechenleistung &amp; DePIN (Layer 2, Oracles &amp; Data, Storage, Compute &amp; DePIN).</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi &amp; Börsen</h3>
-      <p>DEX &amp; Trading, Kreditvergabe &amp; Rendite und Börsen-Token (DEX &amp; Trading, Lending &amp; Yield, Exchange Tokens).</p>
+      <p>DEX &amp; Trading, Derivate &amp; Perps, Kreditvergabe &amp; Rendite, Liquid Staking &amp; Restaking und Börsen-Token (DEX &amp; Trading, Derivatives &amp; Perps, Lending &amp; Yield, Liquid Staking &amp; Restaking, Exchange Tokens).</p>
     </article>
     <article class="marketing-card">
       <h3>Reale Vermögenswerte</h3>
@@ -174,7 +169,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
     </article>
     <article class="marketing-card">
       <h3>KI, Gaming &amp; Memes</h3>
-      <p>KI &amp; Daten, Gaming &amp; Metaverse und Meme-Coins (AI &amp; Data, Gaming &amp; Metaverse, Meme Coins).</p>
+      <p>KI &amp; Daten, KI-Agenten, Gaming &amp; Metaverse und Meme-Coins (AI &amp; Data, AI Agents, Gaming &amp; Metaverse, Meme Coins).</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
     </article>
     <article class="marketing-step">
       <h3>Die Picks durchstöbern</h3>
-      <p>Überblicke den führenden Coin in jeder der 18 Gruppen oder durchsuche die größten Coins nach Name oder Symbol.</p>
+      <p>Überblicke den führenden Coin in jeder der 22 Gruppen oder durchsuche die größten Coins nach Name oder Symbol.</p>
     </article>
     <article class="marketing-step">
       <h3>Einen beliebigen Coin öffnen</h3>

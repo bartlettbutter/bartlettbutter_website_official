@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "通俗易懂的加密市场简报、18个类别中的领先币种，以及每个币种背后的风险，另有可选的高级版筛选器。"
+app_description: "通俗易懂的加密市场简报、22个类别中的领先币种，以及每个币种背后的风险，另有可选的高级版筛选器。"
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: zh-Hans
 permalink: /cryptosift/zh-Hans/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/zh-Hans/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # 从加密市场的噪音中筛出真正的信号。
 
-**通俗易懂的市场简报、18个类别中的领先币种，以及每个币种背后的风险，每天只需几分钟。无需账户，没有广告，也无需连接钱包。**
+**通俗易懂的市场简报、22个类别中的领先币种，以及每个币种背后的风险，每天只需几分钟。无需账户，没有广告，也无需连接钱包。**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="CryptoSift 应用图标" width="96" height="96">
-  <span class="marketing-coming-soon-badge">即将推出</span>
-</div>
+<!--gallery-->
 
 加密市场从不休眠，但您不必整天盯盘。每次打开，CryptoSift都会把市场整理成一份简短的简报、每个类别中的领先币种，以及真正值得关注的涨跌币种。看一次，掌握趋势，然后继续您的一天。
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">每日简报</span>
-  <span class="marketing-chip">18个币种类别</span>
+  <span class="marketing-chip">22个币种类别</span>
   <span class="marketing-chip">每个币种都有风险指标</span>
   <span class="marketing-chip">高级版筛选器</span>
   <span class="marketing-chip">无需账户</span>
@@ -33,12 +28,12 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">个币种类别，分属六大板块，从数字黄金和Layer 2到现实世界资产、AI和Meme币</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">前300</span>
-    <span class="marketing-stat-label">个市值最大的币种加上全部102个精选币种，构成搜索和筛选器的范围，不含稳定币以及封装或代币化资产</span>
+    <span class="marketing-stat-label">个市值最大的币种加上全部114个精选币种，构成搜索和筛选器的范围，不含稳定币以及封装或代币化资产</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ redirect_from:
   <p class="marketing-meta-note">即将登陆iPhone和iPad。可免费下载，筛选器提供可选的高级版订阅。需要iOS 18.0或更高版本。</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>今日精选</h3>
-      <p>18个类别中各自流动性充足的最大币种，归入六大板块，让您始终知道各个领域由哪些币种领先。</p>
+      <p>22个类别中各自流动性充足的最大币种，归入六大板块，让您始终知道各个领域由哪些币种领先。</p>
       <ul class="marketing-list">
         <li>按市值排名，跳过每日交易量低于100万美元的币种</li>
         <li>See More（查看更多）显示每个类别的前三名币种</li>
@@ -93,7 +88,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>只有真正的加密资产</h3>
-      <p>稳定币、封装代币和流动性质押代币，以及代币化的股票、大宗商品和基金，都会从精选、市场的涨跌榜和板块、搜索以及筛选器中排除。</p>
+      <p>稳定币、封装代币、质押凭证代币，以及代币化的股票、大宗商品和基金，都会从精选、市场的涨跌榜和板块、搜索以及筛选器中排除。</p>
       <ul class="marketing-list">
         <li>每个精选本身都是一种加密资产</li>
         <li>板块表现不会被锚定其他资产的币种扭曲</li>
@@ -130,7 +125,7 @@ redirect_from:
       <h3>精选（Picks）</h3>
       <p>每个类别的领先币种，另可按名称或代码即时搜索市值最大的币种。</p>
       <ul class="marketing-list">
-        <li>六大板块、18个类别、102个精选币种</li>
+        <li>六大板块、22个类别、114个精选币种</li>
         <li>点击See More（查看更多）查看每个类别的前三名</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ redirect_from:
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">六大板块，18个类别</p>
+    <p class="marketing-eyebrow">六大板块，22个类别</p>
     <h2 id="cs-groups-title" class="marketing-section-title">覆盖加密世界的每个角落，按每个币种的实际用途分类。</h2>
     <p class="marketing-section-intro">这些板块参照CoinDesk的数字资产分类标准（DACS）设计，这是引用最广泛的加密资产分类体系。每个精选币种只归入一个类别，依据的是其区块链或协议的实际用途，而不是它的营销方式。</p>
   </div>
@@ -162,11 +157,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>基础设施与扩容</h3>
-      <p>Layer 2、预言机与数据（Oracles &amp; Data）和DePIN。</p>
+      <p>Layer 2、预言机与数据（Oracles &amp; Data）、存储（Storage）和计算与DePIN（Compute &amp; DePIN）。</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi与交易所</h3>
-      <p>DEX与交易（DEX &amp; Trading）、借贷与收益（Lending &amp; Yield）和交易所代币（Exchange Tokens）。</p>
+      <p>DEX与交易（DEX &amp; Trading）、衍生品与永续合约（Derivatives &amp; Perps）、借贷与收益（Lending &amp; Yield）、流动性质押与再质押（Liquid Staking &amp; Restaking）和交易所代币（Exchange Tokens）。</p>
     </article>
     <article class="marketing-card">
       <h3>现实世界资产</h3>
@@ -174,7 +169,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>AI、游戏与Meme</h3>
-      <p>AI与数据（AI &amp; Data）、游戏与元宇宙（Gaming &amp; Metaverse）和Meme币（Meme Coins）。</p>
+      <p>AI与数据（AI &amp; Data）、AI智能体（AI Agents）、游戏与元宇宙（Gaming &amp; Metaverse）和Meme币（Meme Coins）。</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>浏览精选</h3>
-      <p>浏览18个类别中各自的领先币种，或按名称或代码搜索市值最大的币种。</p>
+      <p>浏览22个类别中各自的领先币种，或按名称或代码搜索市值最大的币种。</p>
     </article>
     <article class="marketing-step">
       <h3>打开任意币种</h3>

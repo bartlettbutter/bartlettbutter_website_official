@@ -35,37 +35,6 @@
   z-index: -1;
 }
 
-/* Pre-launch "Coming soon" hero treatment: the app icon stacked above a pill
-   badge, both themed with the app's own accent tokens. This is the one static
-   pre-launch marker on the page (the App Store badges handle the rest via
-   subpage.js). */
-.cs-page .marketing-coming-soon {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-  margin: 32px auto 40px;
-}
-
-.cs-page .marketing-coming-soon img {
-  border-radius: 28px;
-  box-shadow: var(--app-card-shadow);
-}
-
-.cs-page .marketing-coming-soon-badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 8px 18px;
-  border-radius: 999px;
-  border: 1px solid rgba(248, 173, 4, 0.45);
-  background: var(--app-highlight);
-  color: var(--app-accent-strong);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
 .cs-page h1:first-child {
   font-size: clamp(32px, 4.6vw, 36px);
   line-height: 1.12;
@@ -181,6 +150,27 @@
   .cs-page h2 + ul {
     grid-template-columns: 1fr;
   }
+}
+
+/* Hero gallery: lavender frames and violet eyebrow. */
+.hero-gallery--cs .hero-gallery-label {
+  color: var(--app-accent-strong);
+}
+
+.hero-gallery--cs .hero-gallery-track--fallback .hero-gallery-frame,
+.hero-gallery--cs .hero-gallery-marquee .hero-gallery-frame {
+  border-color: var(--app-accent-soft);
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4F0FF 100%);
+}
+
+.hero-gallery--cs .hero-gallery-track--fallback .hero-gallery-frame img,
+.hero-gallery--cs .hero-gallery-marquee .hero-gallery-frame img {
+  border: 1px solid var(--app-accent-soft);
+}
+
+/* Give the intro paragraph more breathing room below the hero gallery. */
+.cs-page .marketing-hero-shell .hero-gallery--cs + p {
+  margin-top: clamp(32px, 5vw, 56px);
 }
 
 /* Shared marketing modules: lavender surfaces, chips edged in coin gold. */

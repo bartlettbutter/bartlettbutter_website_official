@@ -25,7 +25,7 @@ Uygulamayı açmanız yeterli. Hesap, kayıt ve bağlanacak bir cüzdan yoktur. 
 |---|---|
 | Briefing (Brifing) | Piyasa hakkında, cihazınızda sabit kurallarla yazılan en fazla altı tek cümlelik not |
 | Markets (Piyasalar) | Toplam piyasa değeri ve 24 saatlik değişimi, 24 saatlik hacim, Bitcoin ve Ether hâkimiyeti, ilk 100 içinde en çok yükselenler ve düşenler ile sektör performansı |
-| Picks (Seçimler) | Altı bölümdeki 18 grubun her birinde önde gelen coin, ayrıca arama |
+| Picks (Seçimler) | Altı bölümdeki 22 grubun her birinde önde gelen coin, ayrıca arama |
 | Screener | En büyük coin'ler genelinde kendi filtre kurallarınız (Premium) |
 | Settings (Ayarlar) | Premium, dil (şimdilik İngilizce), görünüm, getiri dönemi, geri bildirim ve sorumluluk reddi |
 
@@ -45,20 +45,20 @@ CryptoSift'i indirmek ücretsizdir; reklam ve hesap yoktur. Brifing, Piyasalar, 
 
 ### Seçimler nasıl belirlenir?
 
-Seçimler, 18 grup ve özenle seçilmiş 102 coin içeren altı bölümü kapsar. Her bölüm, gruplarının her birinde piyasa değerine göre en büyük *likit* coin'i gösterir; likit, son 24 saatte en az 1 milyon dolarlık işlem hacmi anlamına gelir. Bir grupta likit coin yoksa, onun yerini bölümün bir sonraki en büyük likit coin'i alır. Bir bölümün her grubundaki en büyük üç likit coin'i görmek için o bölümde **See More**'a (Daha Fazla Gör) dokunun. Seçimler, gelecekteki performansa dair herhangi bir görüşe göre değil, büyüklüğe göre sıralanır.
+Seçimler, 22 grup ve özenle seçilmiş 114 coin içeren altı bölümü kapsar. Her bölüm, gruplarının her birinde piyasa değerine göre en büyük *likit* coin'i gösterir; likit, son 24 saatte en az 1 milyon dolarlık işlem hacmi anlamına gelir. Bir grupta likit coin yoksa, onun yerini bölümün bir sonraki en büyük likit coin'i alır. Bir bölümün her grubundaki en büyük üç likit coin'i görmek için o bölümde **See More**'a (Daha Fazla Gör) dokunun. Seçimler, gelecekteki performansa dair herhangi bir görüşe göre değil, büyüklüğe göre sıralanır.
 
 | Bölüm | Gruplar |
 |---|---|
 | Store of Value & Payments (Değer Saklama ve Ödemeler) | Digital Gold, Payments, Privacy (Dijital Altın, Ödemeler, Gizlilik) |
 | Smart Contract Platforms (Akıllı Sözleşme Platformları) | Established L1, Next-Gen L1, Interoperability (Köklü L1, Yeni Nesil L1, Birlikte Çalışabilirlik) |
-| Infrastructure & Scaling (Altyapı ve Ölçeklendirme) | Layer 2, Oracles & Data, DePIN (Katman 2, Oracle'lar ve Veri, DePIN) |
-| DeFi & Exchanges (DeFi ve Borsalar) | DEX & Trading, Lending & Yield, Exchange Tokens (DEX ve Alım Satım, Borç Verme ve Getiri, Borsa Token'ları) |
+| Infrastructure & Scaling (Altyapı ve Ölçeklendirme) | Layer 2, Oracles & Data, Storage, Compute & DePIN (Katman 2, Oracle'lar ve Veri, Depolama, Hesaplama ve DePIN) |
+| DeFi & Exchanges (DeFi ve Borsalar) | DEX & Trading, Derivatives & Perps, Lending & Yield, Liquid Staking & Restaking, Exchange Tokens (DEX ve Alım Satım, Türevler ve Vadesiz Sözleşmeler, Borç Verme ve Getiri, Likit Staking ve Restaking, Borsa Token'ları) |
 | Real-World Assets (Gerçek Dünya Varlıkları) | Tokenization, On-chain Credit, Enterprise (Tokenizasyon, Zincir Üstü Kredi, Kurumsal) |
-| AI, Gaming & Memes (Yapay Zeka, Oyun ve Memeler) | AI & Data, Gaming & Metaverse, Meme Coins (Yapay Zeka ve Veri, Oyun ve Metaverse, Meme Coin'ler) |
+| AI, Gaming & Memes (Yapay Zeka, Oyun ve Memeler) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins (Yapay Zeka ve Veri, Yapay Zeka Ajanları, Oyun ve Metaverse, Meme Coin'ler) |
 
 ### Neden stablecoin'leri veya sarmalanmış token'ları bulamıyorum?
 
-Stablecoin'ler, sarmalanmış (wrapped) ve likit staking token'ları ile tokenize edilmiş hisseler, emtialar ve fonlar başka bir varlığın değerini takip eder; bu nedenle Seçimler, Piyasalar sekmesindeki en çok hareket edenler ve sektörler, arama ve Screener dışında tutulur. Bu sayede her seçim kendi başına bir kripto varlık olur ve sektör getirileri çarpıtılmaz.
+Stablecoin'ler, sarmalanmış (wrapped) token'lar, stake edilmiş token makbuzları ile tokenize edilmiş hisseler, emtialar ve fonlar başka bir varlığın değerini takip eder; bu nedenle Seçimler, Piyasalar sekmesindeki en çok hareket edenler ve sektörler, arama ve Screener dışında tutulur. Bu sayede her seçim kendi başına bir kripto varlık olur ve sektör getirileri çarpıtılmaz. Liquid Staking & Restaking (Likit Staking ve Restaking) grubunda staking protokollerinin kendi token'ları yer alır; stake edilmiş token'ların kendisi asla yer almaz.
 
 ### Hangi coin'leri arayabilirim?
 
@@ -88,7 +88,7 @@ Screener, en büyük 300 coin'i ve özenle seçilmiş tüm coin'leri sizin belir
 
 ### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
 
-Yönetmek veya iptal etmek için CryptoSift'te **Settings**'i açıp Premium bannerında **Manage Subscription**'a (Aboneliği Yönet) dokunun ya da cihazınızın **Ayarlar > Apple Hesabı > Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Restore Purchases**'a (Satın Alımları Geri Yükle) ya da Settings'te Premium bannerının altındaki **Already subscribed? Restore purchases** seçeneğine (Zaten abone misiniz? Satın alımları geri yükleyin) dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/cryptosift/terms/tr/) sayfasına bakın.
+Yönetmek veya iptal etmek için CryptoSift'te **Settings**'i açıp Premium bannerında **Manage Subscription**'a (Aboneliği Yönet) dokunun ya da cihazınızın **Ayarlar > Apple Hesabı > Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Restore Purchases**'a (Satın Alımları Geri Yükle) dokunun. Plan ekranını açmak için Settings'teki Premium bannerına veya Screener sekmesine dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/cryptosift/terms/tr/) sayfasına bakın.
 
 ### Veriler ne kadar güncel?
 

@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "Een begrijpelijke cryptobriefing, de toonaangevende coins in 18 groepen en de risico's achter elke coin, met een optionele Premium Screener."
+app_description: "Een begrijpelijke cryptobriefing, de toonaangevende coins in 22 groepen en de risico's achter elke coin, met een optionele Premium Screener."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: nl
 permalink: /cryptosift/nl/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/nl/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # Haal het signaal uit de cryptoruis.
 
-**Een begrijpelijke marktbriefing, de toonaangevende coins in 18 groepen en de risico's achter elke coin, in een paar minuten per dag. Geen account, geen advertenties, geen walletkoppeling.**
+**Een begrijpelijke marktbriefing, de toonaangevende coins in 22 groepen en de risico's achter elke coin, in een paar minuten per dag. Geen account, geen advertenties, geen walletkoppeling.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="CryptoSift app-icoon" width="96" height="96">
-  <span class="marketing-coming-soon-badge">Binnenkort</span>
-</div>
+<!--gallery-->
 
 Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te houden. Elke keer dat je de app opent, zet CryptoSift de markt om in een korte briefing, de toonaangevende coins in elke groep en de bewegingen die ertoe doen. Eén keer kijken, de trend zien en verder met je dag.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">Dagelijkse briefing</span>
-  <span class="marketing-chip">18 coingroepen</span>
+  <span class="marketing-chip">22 coingroepen</span>
   <span class="marketing-chip">Risico bij elke coin</span>
   <span class="marketing-chip">Premium Screener</span>
   <span class="marketing-chip">Geen account nodig</span>
@@ -33,12 +28,12 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">coingroepen in zes secties, van digitaal goud en layer 2 tot reële activa, AI en memecoins</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">coins op marktkapitalisatie plus alle 102 geselecteerde coins vormen zoeken en de Screener, zonder stablecoins en wrapped of getokeniseerde assets</span>
+    <span class="marketing-stat-label">coins op marktkapitalisatie plus alle 114 geselecteerde coins vormen zoeken en de Screener, zonder stablecoins en wrapped of getokeniseerde assets</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
   <p class="marketing-meta-note">Binnenkort op iPhone en iPad. Gratis te downloaden, met een optioneel Premium-abonnement voor de Screener. Vereist iOS 18.0 of hoger.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
     </article>
     <article class="marketing-card">
       <h3>De selecties van vandaag (Picks)</h3>
-      <p>De grootste liquide coin in elk van de 18 groepen, verdeeld over zes secties, zodat je altijd weet welke coins waar voorop lopen.</p>
+      <p>De grootste liquide coin in elk van de 22 groepen, verdeeld over zes secties, zodat je altijd weet welke coins waar voorop lopen.</p>
       <ul class="marketing-list">
         <li>Gerangschikt op marktkapitalisatie, met coins onder $1 mln dagvolume overgeslagen</li>
         <li>See More toont de top drie coins in elke groep</li>
@@ -93,7 +88,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
     </article>
     <article class="marketing-card">
       <h3>Alleen echte crypto-assets</h3>
-      <p>Stablecoins, wrapped en liquid-stakingtokens, en getokeniseerde aandelen, grondstoffen en fondsen worden uit Picks, de bewegers en sectoren in Markets, zoeken en de Screener gefilterd.</p>
+      <p>Stablecoins, wrapped tokens, ontvangstbewijzen van gestakete tokens, en getokeniseerde aandelen, grondstoffen en fondsen worden uit Picks, de bewegers en sectoren in Markets, zoeken en de Screener gefilterd.</p>
       <ul class="marketing-list">
         <li>Elke selectie is een crypto-asset op zichzelf</li>
         <li>Sectorprestaties worden niet scheefgetrokken door coins die aan iets anders gekoppeld zijn</li>
@@ -130,7 +125,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
       <h3>Picks (Selecties)</h3>
       <p>De toonaangevende coin in elke groep, plus direct zoeken in de grootste coins op naam of symbool.</p>
       <ul class="marketing-list">
-        <li>Zes secties en 18 groepen, 102 geselecteerde coins</li>
+        <li>Zes secties en 22 groepen, 114 geselecteerde coins</li>
         <li>Tik op See More voor de top drie in elke groep</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Zes secties, 18 groepen</p>
+    <p class="marketing-eyebrow">Zes secties, 22 groepen</p>
     <h2 id="cs-groups-title" class="marketing-section-title">Elke hoek van crypto, ingedeeld naar wat elke coin echt doet.</h2>
     <p class="marketing-section-intro">De secties zijn gebaseerd op de Digital Asset Classification Standard (DACS) van CoinDesk, de meest geciteerde cryptotaxonomie. Elke geselecteerde coin hoort bij één groep, op basis van wat zijn blockchain of protocol doet, niet hoe hij op de markt wordt gebracht.</p>
   </div>
@@ -162,11 +157,11 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
     </article>
     <article class="marketing-card">
       <h3>Infrastructuur &amp; schaalbaarheid</h3>
-      <p>Layer 2, orakels &amp; data en DePIN (Layer 2, Oracles &amp; Data, DePIN).</p>
+      <p>Layer 2, orakels &amp; data, opslag en rekenkracht &amp; DePIN (Layer 2, Oracles &amp; Data, Storage, Compute &amp; DePIN).</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi &amp; beurzen</h3>
-      <p>DEX &amp; trading, lenen &amp; rendement en beurstokens (DEX &amp; Trading, Lending &amp; Yield, Exchange Tokens).</p>
+      <p>DEX &amp; trading, derivaten &amp; perps, lenen &amp; rendement, liquid staking &amp; restaking en beurstokens (DEX &amp; Trading, Derivatives &amp; Perps, Lending &amp; Yield, Liquid Staking &amp; Restaking, Exchange Tokens).</p>
     </article>
     <article class="marketing-card">
       <h3>Reële activa</h3>
@@ -174,7 +169,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
     </article>
     <article class="marketing-card">
       <h3>AI, gaming &amp; memes</h3>
-      <p>AI &amp; data, gaming &amp; metaverse en memecoins (AI &amp; Data, Gaming &amp; Metaverse, Meme Coins).</p>
+      <p>AI &amp; data, AI-agents, gaming &amp; metaverse en memecoins (AI &amp; Data, AI Agents, Gaming &amp; Metaverse, Meme Coins).</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
     </article>
     <article class="marketing-step">
       <h3>Blader door de Picks</h3>
-      <p>Bekijk de toonaangevende coin in elk van de 18 groepen, of doorzoek de grootste coins op naam of symbool.</p>
+      <p>Bekijk de toonaangevende coin in elk van de 22 groepen, of doorzoek de grootste coins op naam of symbool.</p>
     </article>
     <article class="marketing-step">
       <h3>Open een willekeurige coin</h3>

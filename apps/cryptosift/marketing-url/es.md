@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "Un resumen cripto en lenguaje sencillo, las monedas líderes de 18 grupos y los riesgos detrás de cada moneda, con un Screener Premium opcional."
+app_description: "Un resumen cripto en lenguaje sencillo, las monedas líderes de 22 grupos y los riesgos detrás de cada moneda, con un Screener Premium opcional."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: es
 permalink: /cryptosift/es/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/es/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # Separa la señal del ruido cripto.
 
-**Un resumen del mercado en lenguaje sencillo, las monedas líderes de 18 grupos y los riesgos detrás de cada moneda, en unos pocos minutos al día. Sin cuenta, sin anuncios y sin conectar ninguna cartera.**
+**Un resumen del mercado en lenguaje sencillo, las monedas líderes de 22 grupos y los riesgos detrás de cada moneda, en unos pocos minutos al día. Sin cuenta, sin anuncios y sin conectar ninguna cartera.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="Icono de la app CryptoSift" width="96" height="96">
-  <span class="marketing-coming-soon-badge">Próximamente</span>
-</div>
+<!--gallery-->
 
 El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. Cada vez que la abres, CryptoSift ordena el mercado en un resumen breve, las monedas líderes de cada grupo y los movimientos que importan. Echa un vistazo una vez, ve la tendencia y sigue con tu día.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">Resumen diario</span>
-  <span class="marketing-chip">18 grupos de monedas</span>
+  <span class="marketing-chip">22 grupos de monedas</span>
   <span class="marketing-chip">Riesgo en cada moneda</span>
   <span class="marketing-chip">Screener Premium</span>
   <span class="marketing-chip">Sin necesidad de cuenta</span>
@@ -33,12 +28,12 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">grupos de monedas en seis secciones, desde el oro digital y las capas 2 hasta los activos del mundo real, la IA y las memecoins</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">monedas por capitalización de mercado más las 102 monedas curadas forman la base de la búsqueda y el Screener, sin stablecoins ni activos envueltos o tokenizados</span>
+    <span class="marketing-stat-label">monedas por capitalización de mercado más las 114 monedas curadas forman la base de la búsqueda y el Screener, sin stablecoins ni activos envueltos o tokenizados</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
   <p class="marketing-meta-note">Próximamente en iPhone y iPad. Descarga gratuita, con una suscripción Premium opcional para el Screener. Requiere iOS 18.0 o posterior.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
     </article>
     <article class="marketing-card">
       <h3>Picks de hoy</h3>
-      <p>La moneda líquida más grande de cada uno de los 18 grupos, organizados en seis secciones, para que siempre sepas qué monedas lideran en cada ámbito.</p>
+      <p>La moneda líquida más grande de cada uno de los 22 grupos, organizados en seis secciones, para que siempre sepas qué monedas lideran en cada ámbito.</p>
       <ul class="marketing-list">
         <li>Ordenadas por capitalización de mercado, descartando las monedas con menos de 1 millón de dólares de volumen diario</li>
         <li>See More (Ver más) muestra las tres primeras monedas de cada grupo</li>
@@ -93,7 +88,7 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
     </article>
     <article class="marketing-card">
       <h3>Solo criptoactivos reales</h3>
-      <p>Las stablecoins, los tokens envueltos (wrapped) y de staking líquido, y las acciones, materias primas y fondos tokenizados se excluyen de Picks, de los movimientos y sectores de Markets, de la búsqueda y del Screener.</p>
+      <p>Las stablecoins, los tokens envueltos (wrapped), los recibos de tokens en staking y las acciones, materias primas y fondos tokenizados se excluyen de Picks, de los movimientos y sectores de Markets, de la búsqueda y del Screener.</p>
       <ul class="marketing-list">
         <li>Cada selección es un criptoactivo por derecho propio</li>
         <li>El rendimiento de los sectores no se distorsiona por monedas vinculadas al valor de otra cosa</li>
@@ -130,7 +125,7 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
       <h3>Picks</h3>
       <p>La moneda líder de cada grupo, además de búsqueda instantánea entre las monedas más grandes por nombre o símbolo.</p>
       <ul class="marketing-list">
-        <li>Seis secciones y 18 grupos, 102 monedas curadas</li>
+        <li>Seis secciones y 22 grupos, 114 monedas curadas</li>
         <li>Toca See More (Ver más) para ver las tres primeras de cada grupo</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Seis secciones, 18 grupos</p>
+    <p class="marketing-eyebrow">Seis secciones, 22 grupos</p>
     <h2 id="cs-groups-title" class="marketing-section-title">Cada rincón del mundo cripto, ordenado según lo que hace realmente cada moneda.</h2>
     <p class="marketing-section-intro">Las secciones se basan en el Digital Asset Classification Standard (DACS) de CoinDesk, la taxonomía cripto más citada. Cada moneda curada pertenece a un solo grupo, según lo que hace su cadena o protocolo, no según cómo se promociona.</p>
   </div>
@@ -162,11 +157,11 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
     </article>
     <article class="marketing-card">
       <h3>Infraestructura y escalado</h3>
-      <p>Capa 2, oráculos y datos, y DePIN.</p>
+      <p>Capa 2, oráculos y datos, almacenamiento, y computación y DePIN.</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi y exchanges</h3>
-      <p>DEX y trading, préstamos y rendimiento, y tokens de exchanges.</p>
+      <p>DEX y trading, derivados y perpetuos, préstamos y rendimiento, staking líquido y restaking, y tokens de exchanges.</p>
     </article>
     <article class="marketing-card">
       <h3>Activos del mundo real</h3>
@@ -174,7 +169,7 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
     </article>
     <article class="marketing-card">
       <h3>IA, gaming y memes</h3>
-      <p>IA y datos, gaming y metaverso, y memecoins.</p>
+      <p>IA y datos, agentes de IA, gaming y metaverso, y memecoins.</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ El mercado cripto nunca duerme, pero tú no tienes que vigilarlo todo el día. C
     </article>
     <article class="marketing-step">
       <h3>Explora las Picks</h3>
-      <p>Revisa la moneda líder de cada uno de los 18 grupos, o busca entre las monedas más grandes por nombre o símbolo.</p>
+      <p>Revisa la moneda líder de cada uno de los 22 grupos, o busca entre las monedas más grandes por nombre o símbolo.</p>
     </article>
     <article class="marketing-step">
       <h3>Abre cualquier moneda</h3>

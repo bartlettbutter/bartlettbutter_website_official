@@ -25,7 +25,7 @@ Open gewoon de app. Er is geen account, geen registratie en geen wallet om te ko
 |---|---|
 | Briefing | Tot zes notities van één zin over de markt, op je apparaat geschreven volgens vaste regels |
 | Markets | Totale marktkapitalisatie en de verandering over 24 uur, 24-uursvolume, Bitcoin- en Ether-dominantie, de grootste stijgers en dalers binnen de top 100, en sectorprestaties |
-| Picks | De toonaangevende coin in elk van de 18 groepen verdeeld over zes secties, plus zoeken |
+| Picks | De toonaangevende coin in elk van de 22 groepen verdeeld over zes secties, plus zoeken |
 | Screener | Je eigen filterregels over de grootste coins (Premium) |
 | Settings | Premium, taal (voorlopig Engels), weergave, rendementsperiode, feedback en de disclaimer |
 
@@ -45,20 +45,20 @@ CryptoSift is gratis te downloaden, zonder advertenties en zonder account. De Br
 
 ### Hoe worden de Picks gekozen?
 
-Picks beslaan zes secties met 18 groepen en 102 geselecteerde coins. Elke sectie toont in elk van haar groepen de grootste *liquide* coin op marktkapitalisatie, waarbij liquide betekent: minstens $1 miljoen handelsvolume in de afgelopen 24 uur. Als een groep geen liquide coin heeft, gaat de plek naar de volgende grootste liquide coin van de sectie. Tik op **See More** (meer bekijken) bij een sectie voor de top drie liquide coins in elk van haar groepen. Picks worden gerangschikt op omvang, niet op basis van een verwachting over toekomstige prestaties.
+Picks beslaan zes secties met 22 groepen en 114 geselecteerde coins. Elke sectie toont in elk van haar groepen de grootste *liquide* coin op marktkapitalisatie, waarbij liquide betekent: minstens $1 miljoen handelsvolume in de afgelopen 24 uur. Als een groep geen liquide coin heeft, gaat de plek naar de volgende grootste liquide coin van de sectie. Tik op **See More** (meer bekijken) bij een sectie voor de top drie liquide coins in elk van haar groepen. Picks worden gerangschikt op omvang, niet op basis van een verwachting over toekomstige prestaties.
 
 | Sectie | Groepen |
 |---|---|
 | Store of Value & Payments (waardeopslag & betalingen) | Digital Gold, Payments, Privacy |
 | Smart Contract Platforms (smart-contractplatforms) | Established L1, Next-Gen L1, Interoperability |
-| Infrastructure & Scaling (infrastructuur & schaalbaarheid) | Layer 2, Oracles & Data, DePIN |
-| DeFi & Exchanges (DeFi & beurzen) | DEX & Trading, Lending & Yield, Exchange Tokens |
+| Infrastructure & Scaling (infrastructuur & schaalbaarheid) | Layer 2, Oracles & Data, Storage, Compute & DePIN |
+| DeFi & Exchanges (DeFi & beurzen) | DEX & Trading, Derivatives & Perps, Lending & Yield, Liquid Staking & Restaking, Exchange Tokens |
 | Real-World Assets (reële activa) | Tokenization, On-chain Credit, Enterprise |
-| AI, Gaming & Memes (AI, gaming & memes) | AI & Data, Gaming & Metaverse, Meme Coins |
+| AI, Gaming & Memes (AI, gaming & memes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
 ### Waarom kan ik geen stablecoins of wrapped tokens vinden?
 
-Stablecoins, wrapped en liquid-stakingtokens, en getokeniseerde aandelen, grondstoffen en fondsen volgen de waarde van een ander asset, dus worden ze uit Picks, de bewegers en sectoren in Markets, zoeken en de Screener weggelaten. Zo blijft elke selectie een crypto-asset op zichzelf en worden sectorrendementen niet scheefgetrokken.
+Stablecoins, wrapped tokens, ontvangstbewijzen van gestakete tokens, en getokeniseerde aandelen, grondstoffen en fondsen volgen de waarde van een ander asset, dus worden ze uit Picks, de bewegers en sectoren in Markets, zoeken en de Screener weggelaten. Zo blijft elke selectie een crypto-asset op zichzelf en worden sectorrendementen niet scheefgetrokken. De groep Liquid Staking & Restaking bevat de eigen tokens van de stakingprotocollen, nooit de gestakete tokens zelf.
 
 ### Welke coins kan ik zoeken?
 
@@ -88,7 +88,7 @@ De Screener filtert de 300 grootste coins plus elke geselecteerde coin op regels
 
 ### Hoe beheer, annuleer of herstel ik mijn abonnement?
 
-Om te beheren of te annuleren, open je **Settings** in CryptoSift en tik je op **Manage Subscription** (abonnement beheren) op de Premium-banner, of ga je op je apparaat naar **Instellingen → Apple-account → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij ze minstens 24 uur voor het einde van de lopende periode worden geannuleerd. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op **Restore Purchases** (aankopen herstellen) op het plannenscherm, of op **Already subscribed? Restore purchases** (al geabonneerd? aankopen herstellen) onder de Premium-banner in Settings, met hetzelfde Apple-account. Terugbetalingsverzoeken worden door Apple afgehandeld. Zie de [gebruiksvoorwaarden](/cryptosift/terms/nl/) voor alle details over abonnementen.
+Om te beheren of te annuleren, open je **Settings** in CryptoSift en tik je op **Manage Subscription** (abonnement beheren) op de Premium-banner, of ga je op je apparaat naar **Instellingen → Apple-account → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij ze minstens 24 uur voor het einde van de lopende periode worden geannuleerd. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op **Restore Purchases** (aankopen herstellen) op het plannenscherm, met hetzelfde Apple-account. Om het plannenscherm te openen, tik je op de Premium-banner in Settings of op het tabblad Screener. Terugbetalingsverzoeken worden door Apple afgehandeld. Zie de [gebruiksvoorwaarden](/cryptosift/terms/nl/) voor alle details over abonnementen.
 
 ### Hoe actueel zijn de gegevens?
 

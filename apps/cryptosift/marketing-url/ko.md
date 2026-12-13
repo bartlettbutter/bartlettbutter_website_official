@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "쉬운 말로 전하는 암호화폐 브리핑, 18개 그룹의 선두 코인, 모든 코인 뒤에 숨은 위험, 그리고 선택형 프리미엄 스크리너."
+app_description: "쉬운 말로 전하는 암호화폐 브리핑, 22개 그룹의 선두 코인, 모든 코인 뒤에 숨은 위험, 그리고 선택형 프리미엄 스크리너."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: ko
 permalink: /cryptosift/ko/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/ko/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # 암호화폐 소음 속에서 신호를 골라내세요.
 
-**쉬운 말로 전하는 시장 브리핑, 18개 그룹의 선두 코인, 모든 코인 뒤에 숨은 위험을 하루 몇 분 만에. 계정 없음, 광고 없음, 지갑 연결 없음.**
+**쉬운 말로 전하는 시장 브리핑, 22개 그룹의 선두 코인, 모든 코인 뒤에 숨은 위험을 하루 몇 분 만에. 계정 없음, 광고 없음, 지갑 연결 없음.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="CryptoSift 앱 아이콘" width="96" height="96">
-  <span class="marketing-coming-soon-badge">곧 출시</span>
-</div>
+<!--gallery-->
 
 암호화폐 시장은 잠들지 않지만, 여러분이 하루 종일 지켜볼 필요는 없습니다. 앱을 열 때마다 CryptoSift가 시장을 짧은 브리핑, 모든 그룹의 선두 코인, 눈여겨볼 변동 코인으로 정리해 드립니다. 한 번 확인하고, 흐름을 파악하고, 하루를 이어가세요.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">일일 브리핑</span>
-  <span class="marketing-chip">18개 코인 그룹</span>
+  <span class="marketing-chip">22개 코인 그룹</span>
   <span class="marketing-chip">모든 코인의 위험 정보</span>
   <span class="marketing-chip">프리미엄 스크리너</span>
   <span class="marketing-chip">계정 불필요</span>
@@ -33,12 +28,12 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">여섯 개 섹션에 걸친 코인 그룹. 디지털 골드와 레이어 2부터 실물 자산, AI, 밈 코인까지</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">상위 300</span>
-    <span class="marketing-stat-label">시가총액 기준 코인과 엄선된 102개 코인 전부가 검색과 스크리너 대상이며, 스테이블코인과 래핑·토큰화 자산은 제외</span>
+    <span class="marketing-stat-label">시가총액 기준 코인과 엄선된 114개 코인 전부가 검색과 스크리너 대상이며, 스테이블코인과 래핑·토큰화 자산은 제외</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ redirect_from:
   <p class="marketing-meta-note">iPhone과 iPad용으로 곧 출시됩니다. 무료로 다운로드할 수 있으며, 스크리너용 선택형 프리미엄 구독이 있습니다. iOS 18.0 이상이 필요합니다.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>오늘의 추천 (Today's Picks)</h3>
-      <p>18개 그룹 각각에서 유동성 있는 가장 큰 코인을 여섯 개 섹션으로 정리해, 어느 분야를 어떤 코인이 이끄는지 항상 알 수 있습니다.</p>
+      <p>22개 그룹 각각에서 유동성 있는 가장 큰 코인을 여섯 개 섹션으로 정리해, 어느 분야를 어떤 코인이 이끄는지 항상 알 수 있습니다.</p>
       <ul class="marketing-list">
         <li>시가총액 순으로 순위를 매기며, 일일 거래량이 100만 달러 미만인 코인은 제외</li>
         <li>See More(더 보기)는 모든 그룹의 상위 세 코인을 표시</li>
@@ -93,7 +88,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>진짜 암호화폐 자산만</h3>
-      <p>스테이블코인, 래핑 토큰과 유동성 스테이킹 토큰, 토큰화된 주식·원자재·펀드는 추천(Picks), 시장(Markets)의 변동 코인과 섹터, 검색, 스크리너에서 제외됩니다.</p>
+      <p>스테이블코인, 래핑 토큰, 스테이킹 영수증 토큰, 토큰화된 주식·원자재·펀드는 추천(Picks), 시장(Markets)의 변동 코인과 섹터, 검색, 스크리너에서 제외됩니다.</p>
       <ul class="marketing-list">
         <li>모든 추천은 그 자체로 하나의 암호화폐 자산</li>
         <li>다른 자산에 가치가 고정된 코인 때문에 섹터 성과가 왜곡되지 않음</li>
@@ -130,7 +125,7 @@ redirect_from:
       <h3>Picks (추천)</h3>
       <p>각 그룹의 선두 코인, 그리고 규모가 가장 큰 코인들을 이름이나 심볼로 즉시 검색.</p>
       <ul class="marketing-list">
-        <li>여섯 개 섹션과 18개 그룹, 엄선된 102개 코인</li>
+        <li>여섯 개 섹션과 22개 그룹, 엄선된 114개 코인</li>
         <li>See More를 눌러 각 그룹의 상위 세 코인 보기</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ redirect_from:
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">여섯 개 섹션, 18개 그룹</p>
+    <p class="marketing-eyebrow">여섯 개 섹션, 22개 그룹</p>
     <h2 id="cs-groups-title" class="marketing-section-title">암호화폐의 모든 영역을, 각 코인이 실제로 하는 일에 따라 정리했습니다.</h2>
     <p class="marketing-section-intro">섹션은 가장 널리 인용되는 암호화폐 분류 체계인 CoinDesk의 디지털 자산 분류 표준(DACS)을 본떠 구성했습니다. 엄선된 각 코인은 어떻게 홍보되는지가 아니라 해당 체인이나 프로토콜이 하는 일에 따라 하나의 그룹에 속합니다.</p>
   </div>
@@ -162,11 +157,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>인프라 및 확장성 (Infrastructure &amp; Scaling)</h3>
-      <p>레이어 2, 오라클 및 데이터, DePIN.</p>
+      <p>레이어 2, 오라클 및 데이터, 스토리지, 컴퓨팅 및 DePIN.</p>
     </article>
     <article class="marketing-card">
       <h3>디파이 및 거래소 (DeFi &amp; Exchanges)</h3>
-      <p>DEX 및 트레이딩, 대출 및 수익, 거래소 토큰.</p>
+      <p>DEX 및 트레이딩, 파생상품 및 무기한 선물, 대출 및 수익, 유동성 스테이킹 및 리스테이킹, 거래소 토큰.</p>
     </article>
     <article class="marketing-card">
       <h3>실물 자산 (Real-World Assets)</h3>
@@ -174,7 +169,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>AI, 게임 및 밈 (AI, Gaming &amp; Memes)</h3>
-      <p>AI 및 데이터, 게임 및 메타버스, 밈 코인.</p>
+      <p>AI 및 데이터, AI 에이전트, 게임 및 메타버스, 밈 코인.</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>추천을 둘러보세요</h3>
-      <p>18개 그룹 각각의 선두 코인을 훑어보거나, 규모가 가장 큰 코인들을 이름이나 심볼로 검색하세요.</p>
+      <p>22개 그룹 각각의 선두 코인을 훑어보거나, 규모가 가장 큰 코인들을 이름이나 심볼로 검색하세요.</p>
     </article>
     <article class="marketing-step">
       <h3>어떤 코인이든 여세요</h3>

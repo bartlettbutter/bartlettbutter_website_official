@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "موجز للعملات المشفّرة بلغة بسيطة، وأبرز العملات في 18 مجموعة، والمخاطر وراء كل عملة، مع فاحص Premium اختياري."
+app_description: "موجز للعملات المشفّرة بلغة بسيطة، وأبرز العملات في 22 مجموعة، والمخاطر وراء كل عملة، مع فاحص Premium اختياري."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: ar
 permalink: /cryptosift/ar/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/ar/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # التقط الإشارة وسط ضجيج العملات المشفّرة.
 
-**موجز للسوق بلغة بسيطة، وأبرز العملات في 18 مجموعة، والمخاطر وراء كل عملة، في دقائق قليلة يوميًا. دون حساب، ودون إعلانات، ودون ربط محفظة.**
+**موجز للسوق بلغة بسيطة، وأبرز العملات في 22 مجموعة، والمخاطر وراء كل عملة، في دقائق قليلة يوميًا. دون حساب، ودون إعلانات، ودون ربط محفظة.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="أيقونة تطبيق CryptoSift" width="96" height="96">
-  <span class="marketing-coming-soon-badge">قريبًا</span>
-</div>
+<!--gallery-->
 
 سوق العملات المشفّرة لا ينام، لكنك لست مضطرًا إلى مراقبته طوال اليوم. في كل مرة تفتحه، يرتّب CryptoSift السوق في موجز قصير، وأبرز العملات في كل مجموعة، والتحركات التي تستحق الانتباه. ألقِ نظرة واحدة، وافهم الاتجاه، وتابع يومك.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">موجز يومي</span>
-  <span class="marketing-chip">18 مجموعة عملات</span>
+  <span class="marketing-chip">22 مجموعة عملات</span>
   <span class="marketing-chip">المخاطر لكل عملة</span>
   <span class="marketing-chip">فاحص Premium</span>
   <span class="marketing-chip">لا حاجة إلى حساب</span>
@@ -33,12 +28,12 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">مجموعة عملات عبر ستة أقسام، من الذهب الرقمي والطبقة الثانية إلى الأصول الواقعية والذكاء الاصطناعي وعملات الميم</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">أكبر 300</span>
-    <span class="marketing-stat-label">عملة من حيث القيمة السوقية، إضافة إلى جميع العملات المنتقاة البالغ عددها 102، تشكّل نطاق البحث والفاحص، باستثناء العملات المستقرة والأصول المغلّفة أو المرمّزة</span>
+    <span class="marketing-stat-label">عملة من حيث القيمة السوقية، إضافة إلى جميع العملات المنتقاة البالغ عددها 114، تشكّل نطاق البحث والفاحص، باستثناء العملات المستقرة والأصول المغلّفة أو المرمّزة</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ redirect_from:
   <p class="marketing-meta-note">قريبًا على iPhone وiPad. مجاني للتنزيل، مع اشتراك Premium اختياري للفاحص. يتطلّب iOS 18.0 أو أحدث.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>اختيارات اليوم (Today's Picks)</h3>
-      <p>أكبر عملة ذات سيولة في كل مجموعة من المجموعات الـ 18، مرتّبة في ستة أقسام، لتعرف دائمًا أي العملات تتصدّر وأين.</p>
+      <p>أكبر عملة ذات سيولة في كل مجموعة من المجموعات الـ 22، مرتّبة في ستة أقسام، لتعرف دائمًا أي العملات تتصدّر وأين.</p>
       <ul class="marketing-list">
         <li>مرتّبة حسب القيمة السوقية، مع استبعاد العملات التي يقل حجم تداولها اليومي عن مليون دولار</li>
         <li>يعرض See More (عرض المزيد) أعلى ثلاث عملات في كل مجموعة</li>
@@ -93,7 +88,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>أصول مشفّرة حقيقية فقط</h3>
-      <p>تُستبعد العملات المستقرة، والرموز المغلّفة ورموز الرهن السائل، والأسهم والسلع والصناديق المرمّزة من الاختيارات (Picks)، والعملات الأكثر تحركًا والقطاعات في الأسواق (Markets)، والبحث، والفاحص.</p>
+      <p>تُستبعد العملات المستقرة، والرموز المغلّفة، وإيصالات الرموز المرهونة، والأسهم والسلع والصناديق المرمّزة من الاختيارات (Picks)، والعملات الأكثر تحركًا والقطاعات في الأسواق (Markets)، والبحث، والفاحص.</p>
       <ul class="marketing-list">
         <li>كل اختيار أصل مشفّر قائم بذاته</li>
         <li>أداء القطاعات لا تشوّهه عملات مربوطة بشيء آخر</li>
@@ -130,7 +125,7 @@ redirect_from:
       <h3>Picks (الاختيارات)</h3>
       <p>العملة المتصدّرة في كل مجموعة، إضافة إلى بحث فوري بين أكبر العملات بالاسم أو الرمز.</p>
       <ul class="marketing-list">
-        <li>ستة أقسام و18 مجموعة و102 عملة منتقاة</li>
+        <li>ستة أقسام و22 مجموعة و114 عملة منتقاة</li>
         <li>اضغط على See More لعرض أعلى ثلاث عملات في كل مجموعة</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ redirect_from:
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">ستة أقسام و18 مجموعة</p>
+    <p class="marketing-eyebrow">ستة أقسام و22 مجموعة</p>
     <h2 id="cs-groups-title" class="marketing-section-title">كل زاوية في عالم العملات المشفّرة، مصنّفة حسب ما تفعله كل عملة فعلًا.</h2>
     <p class="marketing-section-intro">صُمّمت الأقسام على غرار معيار تصنيف الأصول الرقمية (DACS) من CoinDesk، وهو أكثر تصنيفات العملات المشفّرة استشهادًا. تنتمي كل عملة منتقاة إلى مجموعة واحدة بحسب ما تفعله سلسلتها أو بروتوكولها، لا بحسب طريقة تسويقها.</p>
   </div>
@@ -162,11 +157,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>البنية التحتية والتوسّع (Infrastructure &amp; Scaling)</h3>
-      <p>الطبقة الثانية، والأوراكل والبيانات، وDePIN.</p>
+      <p>الطبقة الثانية، والأوراكل والبيانات، والتخزين، والحوسبة وDePIN.</p>
     </article>
     <article class="marketing-card">
       <h3>التمويل اللامركزي ومنصات التداول (DeFi &amp; Exchanges)</h3>
-      <p>DEX والتداول، والإقراض والعائد، ورموز منصات التداول.</p>
+      <p>DEX والتداول، والمشتقات والعقود الدائمة، والإقراض والعائد، والرهن السائل وإعادة الرهن، ورموز منصات التداول.</p>
     </article>
     <article class="marketing-card">
       <h3>الأصول الواقعية (Real-World Assets)</h3>
@@ -174,7 +169,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>الذكاء الاصطناعي والألعاب والميم (AI, Gaming &amp; Memes)</h3>
-      <p>الذكاء الاصطناعي والبيانات، والألعاب والميتافيرس، وعملات الميم.</p>
+      <p>الذكاء الاصطناعي والبيانات، ووكلاء الذكاء الاصطناعي، والألعاب والميتافيرس، وعملات الميم.</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>تصفّح الاختيارات</h3>
-      <p>استعرض العملة المتصدّرة في كل مجموعة من المجموعات الـ 18، أو ابحث بين أكبر العملات بالاسم أو الرمز.</p>
+      <p>استعرض العملة المتصدّرة في كل مجموعة من المجموعات الـ 22، أو ابحث بين أكبر العملات بالاسم أو الرمز.</p>
     </article>
     <article class="marketing-step">
       <h3>افتح أي عملة</h3>

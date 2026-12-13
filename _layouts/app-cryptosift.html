@@ -9,11 +9,6 @@ layout: default
   still comes from the translated markdown; the hero gallery is injected at the
   `<!--gallery-->` marker, and the `<!--hero-end-->` marker closes the hero
   section.
-
-  CryptoSift is pre-launch with no screenshots yet, so _data/apps/cryptosift.yml
-  carries no hero_gallery: m_gallery resolves to nil and only the bare
-  `{{ content }}` branch renders. The marketing markdown therefore authors its
-  own `<div class="marketing-hero-shell" markdown="1">` wrapper around the hero.
 {%- endcomment -%}
 {%- assign m_lang = page.lang | default: "en" -%}
 {%- assign m_data = site.data.apps.cryptosift[m_lang] | default: site.data.apps.cryptosift.en -%}

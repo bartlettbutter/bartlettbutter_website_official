@@ -24,7 +24,7 @@ Just open the app. There's no account, no sign-up, and no wallet to connect. Eac
 |---|---|
 | Briefing | Up to six one-sentence notes on the market, written on your device by fixed rules |
 | Markets | Total market cap and its 24-hour change, 24-hour volume, Bitcoin and Ether dominance, the top gainers and losers among the top 100, and sector performance |
-| Picks | The leading coin in each of 18 groups across six sections, plus search |
+| Picks | The leading coin in each of 22 groups across six sections, plus search |
 | Screener | Your own filter rules across the largest coins (Premium) |
 | Settings | Premium, language (English for now), appearance, return window, feedback, and the disclaimer |
 
@@ -44,20 +44,20 @@ CryptoSift is free to download, with no ads and no account. The Briefing, Market
 
 ### How are the Picks chosen?
 
-Picks cover six sections with 18 groups and 102 curated coins. Each section shows the largest *liquid* coin in each of its groups by market cap, where liquid means at least $1 million of trading volume in the last 24 hours. If a group has no liquid coin, its place goes to the section's next-largest liquid coin. Tap **See More** on a section for the top three liquid coins in each of its groups. Picks are ranked by size, not by any view on future performance.
+Picks cover six sections with 22 groups and 114 curated coins. Each section shows the largest *liquid* coin in each of its groups by market cap, where liquid means at least $1 million of trading volume in the last 24 hours. If a group has no liquid coin, its place goes to the section's next-largest liquid coin. Tap **See More** on a section for the top three liquid coins in each of its groups. Picks are ranked by size, not by any view on future performance.
 
 | Section | Groups |
 |---|---|
 | Store of Value & Payments | Digital Gold, Payments, Privacy |
 | Smart Contract Platforms | Established L1, Next-Gen L1, Interoperability |
-| Infrastructure & Scaling | Layer 2, Oracles & Data, DePIN |
-| DeFi & Exchanges | DEX & Trading, Lending & Yield, Exchange Tokens |
+| Infrastructure & Scaling | Layer 2, Oracles & Data, Storage, Compute & DePIN |
+| DeFi & Exchanges | DEX & Trading, Derivatives & Perps, Lending & Yield, Liquid Staking & Restaking, Exchange Tokens |
 | Real-World Assets | Tokenization, On-chain Credit, Enterprise |
-| AI, Gaming & Memes | AI & Data, Gaming & Metaverse, Meme Coins |
+| AI, Gaming & Memes | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
 ### Why can't I find stablecoins or wrapped tokens?
 
-Stablecoins, wrapped and liquid-staking tokens, and tokenized stocks, commodities, and funds track the value of another asset, so they're left out of Picks, the Markets movers and sectors, search, and the Screener. This keeps every pick a crypto asset in its own right and keeps sector returns from being skewed.
+Stablecoins, wrapped tokens, staked-token receipts, and tokenized stocks, commodities, and funds track the value of another asset, so they're left out of Picks, the Markets movers and sectors, search, and the Screener. This keeps every pick a crypto asset in its own right and keeps sector returns from being skewed. The Liquid Staking & Restaking group holds the staking protocols' own tokens, never the staked tokens themselves.
 
 ### Which coins can I search?
 
@@ -87,7 +87,7 @@ The Screener filters the 300 largest coins plus every curated coin by rules you 
 
 ### How do I manage, cancel, or restore my subscription?
 
-To manage or cancel, open **Settings** in CryptoSift and tap **Manage Subscription** on the Premium banner, or go to your device's **Settings → Apple Account → Subscriptions**. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap **Restore Purchases** on the plan screen, or **Already subscribed? Restore purchases** under the Premium banner in Settings, using the same Apple Account. Refund requests are handled by Apple. See the [Terms of Use](/cryptosift/terms/) for full subscription details.
+To manage or cancel, open **Settings** in CryptoSift and tap **Manage Subscription** on the Premium banner, or go to your device's **Settings → Apple Account → Subscriptions**. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap **Restore Purchases** on the plan screen, using the same Apple Account. To open the plan screen, tap the Premium banner in Settings or the Screener tab. Refund requests are handled by Apple. See the [Terms of Use](/cryptosift/terms/) for full subscription details.
 
 ### How fresh is the data?
 

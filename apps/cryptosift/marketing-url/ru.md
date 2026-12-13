@@ -2,7 +2,7 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "Обзор криптовалютного рынка простым языком, ведущие монеты в 18 группах и риски каждой монеты, с необязательным Премиум-скринером."
+app_description: "Обзор криптовалютного рынка простым языком, ведущие монеты в 22 группах и риски каждой монеты, с необязательным Премиум-скринером."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 lang: ru
 permalink: /cryptosift/ru/
@@ -10,22 +10,17 @@ redirect_from:
   - /cryptoscreener/ru/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # Отделяйте сигнал от криптовалютного шума.
 
-**Обзор рынка простым языком, ведущие монеты в 18 группах и риски каждой монеты — всего за несколько минут в день. Без учётной записи, без рекламы, без подключения кошелька.**
+**Обзор рынка простым языком, ведущие монеты в 22 группах и риски каждой монеты — всего за несколько минут в день. Без учётной записи, без рекламы, без подключения кошелька.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="Значок приложения CryptoSift" width="96" height="96">
-  <span class="marketing-coming-soon-badge">Скоро</span>
-</div>
+<!--gallery-->
 
 Криптовалютный рынок никогда не спит, но вам не нужно следить за ним весь день. Каждый раз, когда вы открываете CryptoSift, он раскладывает рынок по полочкам: короткий обзор, ведущие монеты в каждой группе и самые значимые движения. Загляните один раз, уловите тренд и занимайтесь своими делами.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">Ежедневный обзор</span>
-  <span class="marketing-chip">18 групп монет</span>
+  <span class="marketing-chip">22 групп монет</span>
   <span class="marketing-chip">Риски каждой монеты</span>
   <span class="marketing-chip">Премиум-скринер</span>
   <span class="marketing-chip">Учётная запись не нужна</span>
@@ -33,12 +28,12 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">групп монет в шести разделах: от цифрового золота и Layer 2 до реальных активов, ИИ и мемкоинов</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Топ-300</span>
-    <span class="marketing-stat-label">монет по рыночной капитализации плюс все 102 отобранные монеты: из них состоят поиск и скринер, за вычетом стейблкоинов, обёрнутых и токенизированных активов</span>
+    <span class="marketing-stat-label">монет по рыночной капитализации плюс все 114 отобранные монеты: из них состоят поиск и скринер, за вычетом стейблкоинов, обёрнутых и токенизированных активов</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -55,7 +50,7 @@ redirect_from:
   <p class="marketing-meta-note">Скоро на iPhone и iPad. Бесплатная загрузка, с необязательной Премиум-подпиской для скринера. Работает на iOS 18.0 или новее.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -75,7 +70,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>Подборки дня (Today's Picks)</h3>
-      <p>Крупнейшая ликвидная монета в каждой из 18 групп, распределённых по шести разделам, чтобы вы всегда знали, какие монеты где лидируют.</p>
+      <p>Крупнейшая ликвидная монета в каждой из 22 групп, распределённых по шести разделам, чтобы вы всегда знали, какие монеты где лидируют.</p>
       <ul class="marketing-list">
         <li>Ранжирование по рыночной капитализации; монеты с дневным объёмом менее $1 млн пропускаются</li>
         <li>Кнопка See More показывает три крупнейшие монеты в каждой группе</li>
@@ -93,7 +88,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>Только настоящие криптоактивы</h3>
-      <p>Стейблкоины, обёрнутые токены и токены ликвидного стейкинга, а также токенизированные акции, сырьевые товары и фонды исключены из подборок (Picks), лидеров движения и секторов на вкладке Markets, поиска и скринера (Screener).</p>
+      <p>Стейблкоины, обёрнутые токены, токены-расписки за застейканные активы, а также токенизированные акции, сырьевые товары и фонды исключены из подборок (Picks), лидеров движения и секторов на вкладке Markets, поиска и скринера (Screener).</p>
       <ul class="marketing-list">
         <li>Каждая монета в подборках — самостоятельный криптоактив</li>
         <li>Динамика секторов не искажается монетами, привязанными к стоимости чего-то другого</li>
@@ -130,7 +125,7 @@ redirect_from:
       <h3>Подборки (Picks)</h3>
       <p>Ведущая монета в каждой группе плюс мгновенный поиск среди крупнейших монет по названию или символу.</p>
       <ul class="marketing-list">
-        <li>Шесть разделов и 18 групп, 102 отобранные монеты</li>
+        <li>Шесть разделов и 22 групп, 114 отобранные монеты</li>
         <li>Нажмите See More, чтобы увидеть три крупнейшие монеты в каждой группе</li>
       </ul>
     </article>
@@ -147,7 +142,7 @@ redirect_from:
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Шесть разделов, 18 групп</p>
+    <p class="marketing-eyebrow">Шесть разделов, 22 групп</p>
     <h2 id="cs-groups-title" class="marketing-section-title">Все уголки криптовалютного мира, распределённые по тому, что на самом деле делает каждая монета.</h2>
     <p class="marketing-section-intro">Разделы построены по образцу стандарта классификации цифровых активов CoinDesk (Digital Asset Classification Standard, DACS) — наиболее часто цитируемой таксономии криптоактивов. Каждая отобранная монета относится к одной группе — по тому, что делает её блокчейн или протокол, а не по тому, как её продвигают.</p>
   </div>
@@ -162,11 +157,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>Инфраструктура и масштабирование</h3>
-      <p>Решения второго уровня, оракулы и данные, а также DePIN (Infrastructure &amp; Scaling: Layer 2, Oracles &amp; Data, DePIN).</p>
+      <p>Решения второго уровня, оракулы и данные, хранение данных, а также вычисления и DePIN (Infrastructure &amp; Scaling: Layer 2, Oracles &amp; Data, Storage, Compute &amp; DePIN).</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi и биржи</h3>
-      <p>DEX и трейдинг, кредитование и доходность, а также биржевые токены (DeFi &amp; Exchanges: DEX &amp; Trading, Lending &amp; Yield, Exchange Tokens).</p>
+      <p>DEX и трейдинг, деривативы и бессрочные фьючерсы, кредитование и доходность, ликвидный стейкинг и рестейкинг, а также биржевые токены (DeFi &amp; Exchanges: DEX &amp; Trading, Derivatives &amp; Perps, Lending &amp; Yield, Liquid Staking &amp; Restaking, Exchange Tokens).</p>
     </article>
     <article class="marketing-card">
       <h3>Реальные активы</h3>
@@ -174,7 +169,7 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>ИИ, игры и мемы</h3>
-      <p>ИИ и данные, игры и метавселенные, а также мемкоины (AI, Gaming &amp; Memes: AI &amp; Data, Gaming &amp; Metaverse, Meme Coins).</p>
+      <p>ИИ и данные, ИИ-агенты, игры и метавселенные, а также мемкоины (AI, Gaming &amp; Memes: AI &amp; Data, AI Agents, Gaming &amp; Metaverse, Meme Coins).</p>
     </article>
   </div>
 </section>
@@ -195,7 +190,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>Просмотрите подборки</h3>
-      <p>Изучите ведущую монету в каждой из 18 групп или ищите среди крупнейших монет по названию или символу.</p>
+      <p>Изучите ведущую монету в каждой из 22 групп или ищите среди крупнейших монет по названию или символу.</p>
     </article>
     <article class="marketing-step">
       <h3>Откройте любую монету</h3>

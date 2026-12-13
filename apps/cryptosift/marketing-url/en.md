@@ -2,29 +2,24 @@
 layout: app-cryptosift
 title: CryptoSift
 app_icon: /assets/app-icons/icon_CryptoSift.png
-app_description: "A plain-language crypto briefing, the leading coins in 18 groups, and the risks behind every coin, with an optional Premium Screener."
+app_description: "A plain-language crypto briefing, the leading coins in 22 groups, and the risks behind every coin, with an optional Premium Screener."
 app_store_url: "https://apps.apple.com/us/app/cryptosift/id0000000000"
 permalink: /cryptosift/
 redirect_from:
   - /cryptoscreener/
 ---
 
-<div class="marketing-hero-shell" markdown="1">
-
 # Sift the signal from the crypto noise.
 
-**A plain-language market briefing, the leading coins in 18 groups, and the risks behind every coin, in a few minutes a day. No account, no ads, no wallet connection.**
+**A plain-language market briefing, the leading coins in 22 groups, and the risks behind every coin, in a few minutes a day. No account, no ads, no wallet connection.**
 
-<div class="marketing-coming-soon" role="status">
-  <img src="/assets/app-icons/web/icon_CryptoSift.webp" alt="CryptoSift app icon" width="96" height="96">
-  <span class="marketing-coming-soon-badge">Coming soon</span>
-</div>
+<!--gallery-->
 
 Crypto never sleeps, but you don't have to watch it all day. Every time you open it, CryptoSift sorts the market into a short briefing, the leading coins in every group, and the movers that matter. Check once, see the trend, and get on with your day.
 
 <div class="marketing-chip-row" aria-label="CryptoSift highlights">
   <span class="marketing-chip">Daily briefing</span>
-  <span class="marketing-chip">18 coin groups</span>
+  <span class="marketing-chip">22 coin groups</span>
   <span class="marketing-chip">Risk on every coin</span>
   <span class="marketing-chip">Premium Screener</span>
   <span class="marketing-chip">No account required</span>
@@ -32,12 +27,12 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
 
 <div class="marketing-stat-grid" aria-label="CryptoSift at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">18</span>
+    <span class="marketing-stat-value">22</span>
     <span class="marketing-stat-label">coin groups across six sections, from Digital Gold and Layer 2 to real-world assets, AI, and meme coins</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">coins by market cap plus all 102 curated coins make up search and the Screener, minus stablecoins and wrapped or tokenized assets</span>
+    <span class="marketing-stat-label">coins by market cap plus all 114 curated coins make up search and the Screener, minus stablecoins and wrapped or tokenized assets</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -54,7 +49,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
   <p class="marketing-meta-note">Coming soon to iPhone and iPad. Free to download, with an optional Premium subscription for the Screener. Requires iOS 18.0 or later.</p>
 </div>
 
-</div>
+<!--hero-end-->
 
 <section class="marketing-band" aria-labelledby="cs-why-title">
   <div class="marketing-section-head">
@@ -74,7 +69,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
     </article>
     <article class="marketing-card">
       <h3>Today's Picks</h3>
-      <p>The largest liquid coin in each of 18 groups, organized into six sections, so you always know which coins lead where.</p>
+      <p>The largest liquid coin in each of 22 groups, organized into six sections, so you always know which coins lead where.</p>
       <ul class="marketing-list">
         <li>Ranked by market cap, skipping coins with under $1M of daily volume</li>
         <li>See More shows the top three coins in every group</li>
@@ -92,7 +87,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
     </article>
     <article class="marketing-card">
       <h3>Only real crypto assets</h3>
-      <p>Stablecoins, wrapped and liquid-staking tokens, and tokenized stocks, commodities, and funds are filtered out of Picks, the Markets movers and sectors, search, and the Screener.</p>
+      <p>Stablecoins, wrapped tokens, staked-token receipts, and tokenized stocks, commodities, and funds are filtered out of Picks, the Markets movers and sectors, search, and the Screener.</p>
       <ul class="marketing-list">
         <li>Every pick is a crypto asset in its own right</li>
         <li>Sector performance isn't skewed by coins pegged to something else</li>
@@ -129,7 +124,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
       <h3>Picks</h3>
       <p>The leading coin in each group, plus instant search across the largest coins by name or symbol.</p>
       <ul class="marketing-list">
-        <li>Six sections and 18 groups, 102 curated coins</li>
+        <li>Six sections and 22 groups, 114 curated coins</li>
         <li>Tap See More for the top three in each group</li>
       </ul>
     </article>
@@ -146,7 +141,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
 
 <section class="marketing-band" aria-labelledby="cs-groups-title">
   <div class="marketing-section-head">
-    <p class="marketing-eyebrow">Six sections, 18 groups</p>
+    <p class="marketing-eyebrow">Six sections, 22 groups</p>
     <h2 id="cs-groups-title" class="marketing-section-title">Every corner of crypto, sorted by what each coin actually does.</h2>
     <p class="marketing-section-intro">The sections are modeled on CoinDesk's Digital Asset Classification Standard (DACS), the most widely cited crypto taxonomy. Each curated coin sits in one group, by what its chain or protocol does, not how it's marketed.</p>
   </div>
@@ -161,11 +156,11 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
     </article>
     <article class="marketing-card">
       <h3>Infrastructure &amp; Scaling</h3>
-      <p>Layer 2, Oracles &amp; Data, and DePIN.</p>
+      <p>Layer 2, Oracles &amp; Data, Storage, and Compute &amp; DePIN.</p>
     </article>
     <article class="marketing-card">
       <h3>DeFi &amp; Exchanges</h3>
-      <p>DEX &amp; Trading, Lending &amp; Yield, and Exchange Tokens.</p>
+      <p>DEX &amp; Trading, Derivatives &amp; Perps, Lending &amp; Yield, Liquid Staking &amp; Restaking, and Exchange Tokens.</p>
     </article>
     <article class="marketing-card">
       <h3>Real-World Assets</h3>
@@ -173,7 +168,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
     </article>
     <article class="marketing-card">
       <h3>AI, Gaming &amp; Memes</h3>
-      <p>AI &amp; Data, Gaming &amp; Metaverse, and Meme Coins.</p>
+      <p>AI &amp; Data, AI Agents, Gaming &amp; Metaverse, and Meme Coins.</p>
     </article>
   </div>
 </section>
@@ -194,7 +189,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
     </article>
     <article class="marketing-step">
       <h3>Browse the Picks</h3>
-      <p>Scan the leading coin in each of 18 groups, or search the largest coins by name or symbol.</p>
+      <p>Scan the leading coin in each of 22 groups, or search the largest coins by name or symbol.</p>
     </article>
     <article class="marketing-step">
       <h3>Open any coin</h3>

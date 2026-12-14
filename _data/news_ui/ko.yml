@@ -1,0 +1,11 @@
+intro: "Bartlett Butter의 새로운 앱, 주요 업데이트, 곧 출시될 앱을 소개합니다."
+subscribe: "피드 구독"
+kind_launch: "새 앱"
+kind_coming_soon: "출시 예정"
+kind_update: "업데이트"
+title_launch: "%app%, App Store에 출시"
+title_coming_soon: "%app%, 곧 출시"
+title_update: "%app% %version%"
+learn_more: "%app% 더 알아보기"
+date_format: "%year%년 %month% %day%일"
+months: ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"]

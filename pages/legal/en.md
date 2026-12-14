@@ -10,11 +10,11 @@ permalink: /legal/
 
 # Privacy & Legal
 
-**Effective Date:** December 3, 2026
+**Effective date:** December 3, 2026
 
 This page covers the bartlettbutter.com website. Each of our apps has its own privacy policy, linked [below](#app-privacy-policies).
 
-## The Short Version
+## The short version
 
 | Question | Answer |
 |----------|--------|
@@ -25,7 +25,7 @@ This page covers the bartlettbutter.com website. Each of our apps has its own pr
 | Does it store anything in your browser? | No |
 | Does any third party receive requests? | Yes: our host, GitHub, and Google Fonts (details below) |
 
-## What This Website Collects
+## What this website collects
 
 Nothing. We don't run analytics, advertising, or tracking on this website, and it has no forms, accounts, or sign-ups. It doesn't set cookies or save anything in your browser's storage.
 
@@ -37,21 +37,21 @@ This website is hosted on GitHub Pages. When you visit, GitHub receives the stan
 
 Pages on this website use typefaces from Google Fonts. To display them, your browser downloads the font files from Google's servers, which receive your IP address and browser information. Google handles this information under the [Google Privacy Policy](https://policies.google.com/privacy).
 
-## Links to Other Websites
+## Links to other websites
 
 This website links to other sites, such as the App Store. When you follow a link, the other site's own privacy policy applies.
 
-## Emails You Send Us
+## Emails you send us
 
 If you email us, we use your email address and message only to reply to you. We don't add you to any mailing list.
 
-## App Privacy Policies {#app-privacy-policies}
+## App privacy policies {#app-privacy-policies}
 
 Each app handles data differently, and each has its own privacy policy:
 
 {% include legal/app-policy-list.html %}
 
-## Legal Information
+## Legal information
 
 This website and our apps are published by Bartlett Butter LLC.
 
@@ -59,14 +59,14 @@ This website and our apps are published by Bartlett Butter LLC.
 
 Apple, the Apple logo, iPhone, iPad, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries. Google Play and the Google Play logo are trademarks of Google LLC. Other product names may be trademarks of their respective owners.
 
-## About the Information on This Website
+## About the information on this website
 
 The information on this website is provided for general information only. App features, availability, and prices can change. Some of our apps show financial or market data; nothing on this website or in those apps is investment, financial, tax, or legal advice.
 
-## Changes to This Page
+## Changes to this page
 
 If we update this page, the revised version will be posted here with a new effective date.
 
-## Contact Us
+## Contact us
 
 Questions about this page? Email us at [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).

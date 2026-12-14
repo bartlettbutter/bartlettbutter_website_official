@@ -24,7 +24,7 @@ permalink: /legal/ja/
 | 広告はありますか？ | いいえ |
 | フォームやアカウントはありますか？ | いいえ |
 | ブラウザに何かを保存しますか？ | いいえ |
-| 第三者がリクエストを受け取りますか？ | はい：ホスティング事業者のGitHubと、Google Fonts（詳細は下記） |
+| 第三者がリクエストを受け取りますか？ | はい：ホスティング事業者のGitHubとGoogle Fonts（詳細は下記） |
 
 ## このウェブサイトが収集するもの
 
@@ -32,19 +32,19 @@ permalink: /legal/ja/
 
 ## ホスティング
 
-このウェブサイトはGitHub Pagesでホストされています。アクセスすると、GitHubは、サイトを配信し安全に保つために、IPアドレス、ブラウザの種類、リクエストされたページなど、あらゆるウェブサーバーが受け取る標準的な情報を受け取ります。GitHubは、[GitHub一般プライバシーステートメント](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)に基づいてこの情報を取り扱います。私たちがGitHubから訪問者のログを受け取ることはありません。
+このウェブサイトはGitHub Pagesでホストされています。このウェブサイトにアクセスすると、GitHubは、サイトを配信し安全に保つために、IPアドレス、ブラウザの種類、リクエストされたページなど、ウェブサーバーが通常受け取る標準的な情報を取得します。GitHubは、[GitHub一般プライバシーステートメント](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)に基づいてこの情報を取り扱います。当社がGitHubから訪問者のログを受け取ることはありません。
 
 ## フォント
 
-このウェブサイトのページでは、Google Fontsの書体を使用しています。これらを表示するために、ブラウザはGoogleのサーバーからフォントファイルをダウンロードし、そのサーバーはIPアドレスとブラウザの情報を受け取ります。Googleは、[Googleプライバシーポリシー](https://policies.google.com/privacy)に基づいてこの情報を取り扱います。
+このウェブサイトのページでは、Google Fontsの書体を使用しています。書体を表示するため、ブラウザはGoogleのサーバーからフォントファイルをダウンロードします。その際、GoogleのサーバーはIPアドレスとブラウザの情報を受け取ります。Googleは、[Googleプライバシーポリシー](https://policies.google.com/privacy)に基づいてこの情報を取り扱います。
 
 ## 他のウェブサイトへのリンク
 
 このウェブサイトには、App Storeなど他のサイトへのリンクがあります。リンク先に移動した場合は、そのサイト独自のプライバシーポリシーが適用されます。
 
-## お問い合わせの際の情報
+## お送りいただいたメールについて
 
-私たちにメールをお送りいただいた場合、メールアドレスとメッセージは返信のためだけに使用します。メーリングリストに追加することはありません。
+当社にメールをお送りいただいた場合、メールアドレスとメッセージは返信のためにのみ使用します。メーリングリストに追加することはありません。
 
 ## アプリのプライバシーポリシー {#app-privacy-policies}
 
@@ -54,7 +54,7 @@ permalink: /legal/ja/
 
 ## 法的情報
 
-このウェブサイトと私たちのアプリは、Bartlett Butter LLCが提供しています。
+このウェブサイトおよび当社のアプリは、Bartlett Butter LLCが提供しています。
 
 **メール：** [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com)
 
@@ -66,8 +66,8 @@ Apple、Appleのロゴ、iPhone、iPad、App Storeは、米国およびその他
 
 ## このページの変更
 
-このページを更新する場合、改訂版を新しい発効日とともにここに掲載します。
+このページを更新した場合は、改訂版を新しい発効日とともにここに掲載します。
 
 ## お問い合わせ
 
-このページについてご質問がありますか？[contact@bartlettbutter.com](mailto:contact@bartlettbutter.com) までメールでお問い合わせください。
+このページに関するご質問は、[contact@bartlettbutter.com](mailto:contact@bartlettbutter.com)までメールでお問い合わせください。

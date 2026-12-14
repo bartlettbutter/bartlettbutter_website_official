@@ -28,7 +28,7 @@ sitemap: false
     <updated>{{ n_date_iso }}T00:00:00Z</updated>
     <category term="{{ entry.kind }}" label="{{ n_kind_label }}"/>
     <summary>{{ n_summary | xml_escape }}</summary>
-    <content type="html">{% capture body %}<p>{{ n_summary | escape }}</p>{% if entry.notes %}<ul>{% for note in entry.notes %}<li>{{ note | escape }}</li>{% endfor %}</ul>{% endif %}<p><a href="{{ site.url }}{{ n_url }}">{{ n_name }}</a></p>{% endcapture %}{{ body | xml_escape }}</content>
+    <content type="html">{% capture body %}<p>{{ n_summary | escape }}</p>{% if n_notes %}<ul>{% for note in n_notes %}<li>{{ note | escape }}</li>{% endfor %}</ul>{% endif %}<p><a href="{{ site.url }}{{ n_url }}">{{ n_name }}</a></p>{% endcapture %}{{ body | xml_escape }}</content>
   </entry>
 {%- endfor %}
 </feed>

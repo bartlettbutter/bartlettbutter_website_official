@@ -1,0 +1,78 @@
+"2026-12-03-cryptosift-coming_soon":
+  summary: "Un briefing crypto en langage simple, les principales cryptomonnaies de 22 groupes et les risques de chacune, avec un Screener Premium optionnel. Bientôt disponible sur iPhone et iPad."
+
+"2026-11-22-solcast-update":
+  summary: "Solcast Premium et les alertes météo officielles font leur arrivée, Today's Briefing s'enrichit et la mise en page sur iPad est repensée."
+  notes:
+    - "Ajout de Solcast Premium, un abonnement optionnel"
+    - "Alertes météo officielles pour tous les utilisateurs, là où elles sont disponibles"
+    - "Today's Briefing affiche désormais plus de conseils chaque jour"
+    - "Mise en page iPad repensée pour toutes les tailles d'écran"
+    - "Cohérence visuelle et stabilité améliorées"
+
+"2026-11-06-trafficvibe-update":
+  summary: "Démarrage plus rapide, fiabilité accrue et accessibilité améliorée."
+  notes:
+    - "Démarrage plus rapide, surtout pour les lieux déjà consultés"
+    - "Votre point matinal se met à jour quand vous revenez dans l'app après avoir changé de lieu"
+    - "Informations cartographiques plus fiables, comme les péages, les passages à niveau et les radars, dans les grandes villes"
+    - "Correction des rappels de départ manqués et des alertes envoyées pour la mauvaise ville"
+    - "Meilleure prise en charge de VoiceOver, gestion des données plus sûre lors des mises à jour de l'app et corrections générales de stabilité"
+
+"2026-11-05-linkhq-update":
+  summary: "Les liens enregistrés sont plus faciles à parcourir et à retrouver."
+  notes:
+    - "Classement automatique des liens en 16 thèmes, directement sur l'appareil"
+    - "L'app est réorganisée en quatre onglets : Library, Favorites, Categories et Settings"
+    - "Sur iPad, une barre latérale présente votre bibliothèque par groupe"
+    - "Notez LinkHQ depuis Settings"
+    - "Détection améliorée des liens supprimés, et corrections de mise en page et de bugs"
+
+"2026-11-02-etfwise-update":
+  summary: "Le nouveau Screener, un design repensé et une couverture de fonds élargie."
+  notes:
+    - "Nouveau Screener : trouvez les fonds qui correspondent à vos propres règles, avec l'abonnement optionnel ETFWise Premium"
+    - "Un design renouvelé avec un mode sombre, une nouvelle icône d'app et un texte plus lisible"
+    - "Plus de fonds à explorer, dont des ETF value, growth et de volatilité, avec une liste de fonds à jour"
+    - "Une nouvelle section Feedback dans Settings pour laisser un avis"
+    - "Chargement plus rapide et rendements plus fiables et à jour"
+
+"2026-11-01-formulens-update":
+  summary: "FormuLens lit désormais les étiquettes K-beauty et J-beauty, avec une précision et une stabilité améliorées."
+  notes:
+    - "Lecture des étiquettes d'ingrédients en coréen, en japonais et en chinois"
+    - "Les étiquettes photographiées sous n'importe quel angle sont redressées"
+    - "Recherche d'ingrédients par nom coréen, japonais ou chinois"
+    - "Plus d'ingrédients apaisants reconnus"
+    - "Précision améliorée et corrections de bugs"
+
+"2026-10-17-barkpedia-update":
+  summary: "Un contenu plus riche dans votre langue et une expérience plus fluide."
+  notes:
+    - "Contenu des races entièrement traduit dans les 14 langues prises en charge"
+    - "Localisation améliorée pour une expérience cohérente dans une seule langue"
+    - "Stabilité et performances accrues dans toute l'app"
+
+"2026-10-06-journeyfolio-update":
+  summary: "Une nouvelle façon, plus simple, de planifier vos voyages et d'en profiter."
+  notes:
+    - "Ce qui vous attend et ce qui se passe aujourd'hui, réunis au même endroit"
+    - "Des rappels discrets pour ne rien oublier de réserver"
+    - "Prévisions météo, désormais gratuites pour tous"
+    - "Un design épuré et renouvelé dans toute l'app"
+
+"2026-09-26-nekopedia-update":
+  summary: "Plus fluide et plus simple à utiliser dans votre langue."
+  notes:
+    - "Textes et localisation affinés dans toute l'app"
+    - "Écrans principaux repensés pour une expérience plus claire et plus rapide"
+    - "Corrections de bugs et meilleure stabilité générale"
+
+"2026-07-19-huepick-update":
+  summary: "Une analyse des couleurs plus intelligente et de nouveaux outils créatifs."
+  notes:
+    - "Analyse des couleurs aux bases scientifiques, pour une précision professionnelle"
+    - "Suggestions d'outils intelligentes selon les couleurs de votre image"
+    - "Nouvelles harmonies de couleurs avec six modes classiques"
+    - "Playground créatif pour des effets photo artistiques"
+    - "Corrections de bugs et améliorations de la stabilité"

@@ -1,0 +1,16 @@
+---
+layout: default
+site_page: true
+translated: true
+title: "What's new"
+description: "New Bartlett Butter apps, notable updates, and what's coming soon."
+permalink: /news/
+extra_css: /assets/css/news.css
+---
+{%- comment -%}
+  One file per language in _data/languages.yml. Each sets only front matter
+  (title matching ui_strings.<lang>.whats_new, and the meta description) and
+  renders the shared body. Page text: _data/news_ui/<lang>.yml. Entry
+  translations: _data/news_translations/<lang>.yml.
+{%- endcomment -%}
+{% include news/page.html %}

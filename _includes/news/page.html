@@ -1,0 +1,45 @@
+{%- comment -%}
+  Body of the What's new page, shared by pages/news/<lang>.html. Entries come
+  from _data/news.yml (newest first; the same data feeds the English
+  /feed.xml) and are resolved per language by news/resolve.html.
+  Layout: a changelog timeline. On wide screens each entry has a date column,
+  a rail with a dot, and the entry body; on phones the date sits above it.
+{%- endcomment -%}
+{%- assign news_lang = page.lang | default: "en" -%}
+{%- assign news_ui = site.data.news_ui[news_lang] | default: site.data.news_ui.en -%}
+{%- assign entries = site.data.news | sort: "date" | reverse -%}
+<header class="site-page-header">
+  <h1>{{ page.title }}</h1>
+  <p class="site-page-intro">{{ news_ui.intro }}</p>
+  <a class="site-page-action" href="/feed.xml" type="application/atom+xml">
+    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 2.75A.75.75 0 0 1 2.75 2C9.51 2 14 6.49 14 13.25a.75.75 0 0 1-1.5 0C12.5 7.32 8.68 3.5 2.75 3.5A.75.75 0 0 1 2 2.75Zm0 4.5a.75.75 0 0 1 .75-.75c3.97 0 6.75 2.78 6.75 6.75a.75.75 0 0 1-1.5 0C8 10.11 5.89 8 2.75 8A.75.75 0 0 1 2 7.25ZM3.5 14a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"/></svg>
+    {{ news_ui.subscribe }}
+  </a>
+</header>
+
+<ol class="news-list">
+{%- for entry in entries %}
+  {%- include news/resolve.html entry=entry lang=news_lang %}
+  <li class="news-item news-item--{{ entry.kind | replace: '_', '-' }}" id="{{ n_anchor }}">
+    <p class="news-date"><time datetime="{{ n_date_iso }}">{{ n_date_label }}</time></p>
+    <div class="news-body">
+      <div class="news-head">
+        <a class="news-icon" href="{{ n_url }}" tabindex="-1" aria-hidden="true"><img src="{{ n_icon }}" alt="" width="48" height="48" loading="lazy"></a>
+        <div class="news-heading-group">
+          <p class="news-kind">{{ n_kind_label }}</p>
+          <h2 class="news-title"><a href="{{ n_url }}">{{ n_title | escape }}</a></h2>
+        </div>
+      </div>
+      <p class="news-summary">{{ n_summary | escape }}</p>
+      {%- if n_notes %}
+      <ul class="news-notes">
+        {%- for note in n_notes %}
+        <li>{{ note | escape }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      <a class="news-more" href="{{ n_url }}">{{ n_learn_more | escape }}<span class="news-more-arrow" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </li>
+{%- endfor %}
+</ol>

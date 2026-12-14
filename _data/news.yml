@@ -1,5 +1,6 @@
 # What's new: app launches, notable updates, and upcoming apps. Drives both
-# the /news/ page (pages/news.md) and the Atom feed (/feed.xml), newest first.
+# the /news/ pages (pages/news/<lang>.html) and the English Atom feed
+# (/feed.xml), newest first.
 #
 # Fields:
 #   date     YYYY-MM-DD. For releases, the App Store release date (Apple's
@@ -10,11 +11,13 @@
 #   kind     launch | update | coming_soon
 #   version  Optional, shown for updates ("Version 1.1.0").
 #   summary  One plain sentence. Optional for launches: when omitted, the
-#            app's own app_description is used.
+#            app's own app_description is used (in the page's language).
 #   notes    Optional bullet list, e.g. the App Store release notes.
 #
-# Entries are English only (like App Store release notes); the page chrome
-# around them is shared. Add new entries at the top.
+# This file is the English source. Translations of `summary` and `notes` live
+# in _data/news_translations/<lang>.yml, keyed by the entry's anchor
+# "<date>-<app>-<kind>" (e.g. "2026-11-22-solcast-update"); an entry with no
+# translation shows in English. Add new entries at the top.
 
 - date: 2026-12-03
   app: cryptosift

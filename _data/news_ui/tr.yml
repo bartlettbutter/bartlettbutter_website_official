@@ -1,0 +1,11 @@
+intro: "Bartlett Butter'dan yeni uygulamalar, önemli güncellemeler ve yakında gelecek olanlar."
+subscribe: "Akışa abone ol"
+kind_launch: "Yeni uygulama"
+kind_coming_soon: "Yakında"
+kind_update: "Güncelleme"
+title_launch: "%app% artık App Store'da"
+title_coming_soon: "%app% yakında geliyor"
+title_update: "%app% %version%"
+learn_more: "%app% hakkında daha fazla bilgi"
+date_format: "%day% %month% %year%"
+months: ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]

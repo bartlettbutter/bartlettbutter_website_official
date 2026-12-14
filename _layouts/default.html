@@ -205,6 +205,7 @@
   <link rel="stylesheet" href="/assets/css/subpage.css">
   {% if section == "marketing" %}<link rel="stylesheet" href="/assets/css/marketing.css">{% endif %}
   {% if app_slug and app_slug != "" %}<link rel="stylesheet" href="/assets/css/app-themes.css">{% endif %}
+  {% if page.site_page %}<link rel="stylesheet" href="/assets/css/site-page.css">{% endif %}
   {% if page.extra_css %}<link rel="stylesheet" href="{{ page.extra_css }}">{% endif %}
   {% if section == "marketing" and app_slug == "barkpedia" %}<link rel="stylesheet" href="/assets/css/apps/barkpedia.css">{% endif %}
   {% if section == "marketing" and app_slug == "etfwise" %}<link rel="stylesheet" href="/assets/css/apps/etfwise.css">{% endif %}
@@ -291,7 +292,7 @@
   {% endif %}
 
   <!-- Main content -->
-  <main id="main" class="content-body"{% if page_kind != "" or page.toc %} data-toc="true"{% endif %} tabindex="-1">
+  <main id="main" class="content-body{% if page.site_page %} content-body--site content-body--{{ url_parts[1] }}{% endif %}"{% if page_kind != "" or page.toc %} data-toc="true"{% endif %} tabindex="-1">
     {{ content }}
   </main>
 
@@ -306,7 +307,7 @@
         <span><strong>BARTLETT</strong> BUTTER</span>
       </div>
       <nav class="footer-links" aria-label="Bartlett Butter">
-        <a href="/news/">{{ ui.whats_new }}</a>
+        <a href="/news/{% if ui_lang != "en" %}{{ ui_lang }}/{% endif %}">{{ ui.whats_new }}</a>
         <a href="/legal/{% if ui_lang != "en" %}{{ ui_lang }}/{% endif %}">{{ ui.privacy_legal }}</a>
       </nav>
       <p class="footer-copy">&copy; <span data-current-year>2026</span> Bartlett Butter LLC. All rights reserved.</p>

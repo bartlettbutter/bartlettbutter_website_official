@@ -1,0 +1,11 @@
+intro: "Bartlett Butter 的新 App、重要更新與即將推出的內容。"
+subscribe: "訂閱動態"
+kind_launch: "新 App"
+kind_coming_soon: "即將推出"
+kind_update: "更新"
+title_launch: "%app% 已在 App Store 上架"
+title_coming_soon: "%app% 即將推出"
+title_update: "%app% %version%"
+learn_more: "進一步了解 %app%"
+date_format: "%year%年%month%%day%日"
+months: ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"]

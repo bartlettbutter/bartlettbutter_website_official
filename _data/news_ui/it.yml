@@ -1,0 +1,11 @@
+intro: "Nuove app, aggiornamenti importanti e prossime uscite di Bartlett Butter."
+subscribe: "Iscriviti al feed"
+kind_launch: "Nuova app"
+kind_coming_soon: "In arrivo"
+kind_update: "Aggiornamento"
+title_launch: "%app% è disponibile su App Store"
+title_coming_soon: "%app% è in arrivo"
+title_update: "%app% %version%"
+learn_more: "Scopri di più su %app%"
+date_format: "%day% %month% %year%"
+months: ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]

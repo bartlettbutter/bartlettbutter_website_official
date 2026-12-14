@@ -15,7 +15,7 @@ permalink: /legal/pt/
 
 Esta página trata do site bartlettbutter.com. Cada um dos nossos apps tem sua própria política de privacidade, com links [abaixo](#app-privacy-policies).
 
-## Versão Resumida
+## Em resumo
 
 | Pergunta | Resposta |
 |----------|----------|
@@ -24,35 +24,35 @@ Esta página trata do site bartlettbutter.com. Cada um dos nossos apps tem sua p
 | Há anúncios? | Não |
 | Há formulários ou contas? | Não |
 | Ele armazena algo no seu navegador? | Não |
-| Algum terceiro recebe solicitações? | Sim: nosso provedor de hospedagem, o GitHub, e o Google Fonts (detalhes abaixo) |
+| Algum terceiro recebe solicitações? | Sim: o GitHub, nosso provedor de hospedagem, e o Google Fonts (detalhes abaixo) |
 
-## O Que Este Site Coleta
+## O que este site coleta
 
 Nada. Não usamos ferramentas de análise, publicidade nem rastreamento neste site, e ele não tem formulários, contas nem cadastros. Ele não define cookies nem salva nada no armazenamento do seu navegador.
 
 ## Hospedagem
 
-Este site é hospedado no GitHub Pages. Quando você o visita, o GitHub recebe as informações padrão que qualquer servidor web recebe, como seu endereço IP, o tipo de navegador e a página solicitada, para entregar o site e mantê-lo seguro. O GitHub trata essas informações de acordo com a [Declaração Geral de Privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Não recebemos registros de visitantes do GitHub.
+Este site é hospedado no GitHub Pages. Quando você o visita, o GitHub recebe as informações padrão que qualquer servidor web recebe, como seu endereço IP, o tipo de navegador e a página solicitada, para disponibilizar o site e mantê-lo seguro. O GitHub trata essas informações de acordo com a [Declaração Geral de Privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Não recebemos registros de visitantes do GitHub.
 
 ## Fontes
 
 As páginas deste site usam fontes do Google Fonts. Para exibi-las, seu navegador baixa os arquivos de fonte dos servidores do Google, que recebem seu endereço IP e as informações do seu navegador. O Google trata essas informações de acordo com a [Política de Privacidade do Google](https://policies.google.com/privacy).
 
-## Links para Outros Sites
+## Links para outros sites
 
 Este site tem links para outros sites, como a App Store. Quando você segue um link, aplica-se a política de privacidade do outro site.
 
-## Quando Você Nos Contata
+## E-mails que você nos envia
 
 Se você nos enviar um e-mail, usamos seu endereço de e-mail e sua mensagem apenas para responder a você. Não incluímos você em nenhuma lista de e-mails.
 
-## Políticas de Privacidade dos Apps {#app-privacy-policies}
+## Políticas de privacidade dos apps {#app-privacy-policies}
 
 Cada app trata os dados de forma diferente, e cada um tem sua própria política de privacidade:
 
 {% include legal/app-policy-list.html %}
 
-## Informações Legais
+## Informações legais
 
 Este site e os nossos apps são publicados pela Bartlett Butter LLC.
 
@@ -60,14 +60,14 @@ Este site e os nossos apps são publicados pela Bartlett Butter LLC.
 
 Apple, o logotipo da Apple, iPhone, iPad e App Store são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. Google Play e o logotipo do Google Play são marcas comerciais da Google LLC. Outros nomes de produtos podem ser marcas comerciais de seus respectivos proprietários.
 
-## Sobre as Informações Deste Site
+## Sobre as informações deste site
 
-As informações deste site são fornecidas apenas para fins informativos gerais. Os recursos, a disponibilidade e os preços dos apps podem mudar. Alguns dos nossos apps mostram dados financeiros ou de mercado; nada neste site ou nesses apps constitui aconselhamento de investimento, financeiro, tributário ou jurídico.
+As informações deste site são fornecidas apenas para fins informativos gerais. Os recursos, a disponibilidade e os preços dos apps podem mudar. Alguns dos nossos apps mostram dados financeiros ou de mercado; nada neste site nem nesses apps constitui aconselhamento de investimento, financeiro, tributário ou jurídico.
 
-## Alterações a Esta Página
+## Alterações nesta página
 
 Se atualizarmos esta página, a versão revisada será publicada aqui com uma nova data de vigência.
 
-## Fale Conosco
+## Fale conosco
 
 Dúvidas sobre esta página? Envie-nos um e-mail para [contact@bartlettbutter.com](mailto:contact@bartlettbutter.com).

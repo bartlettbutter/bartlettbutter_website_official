@@ -68,10 +68,14 @@
 
     nav.appendChild(list);
 
-    // Insert after the first heading (the page's intro h1) if present,
-    // otherwise at the top of the content.
+    // Studio-wide pages (Privacy & Legal) open with a title, date, and intro,
+    // so the contents go right before the first section. Elsewhere, insert
+    // after the first heading (the page's intro h1) if present, otherwise at
+    // the top of the content.
     var firstHeading = body.querySelector('h1');
-    if (firstHeading && firstHeading.nextSibling) {
+    if (body.classList.contains('content-body--site')) {
+      headings[0].parentNode.insertBefore(nav, headings[0]);
+    } else if (firstHeading && firstHeading.nextSibling) {
       firstHeading.parentNode.insertBefore(nav, firstHeading.nextSibling);
     } else {
       body.insertBefore(nav, body.firstChild);

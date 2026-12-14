@@ -2,6 +2,7 @@
   The Privacy & Legal page's list of app privacy policies, in the page's
   language. Built from the English marketing pages (the ones with an
   app_store_url and no lang), so a new app appears here automatically.
+  The kramdown class line styles it as a grid (site-page.css).
 {%- endcomment -%}
 {%- assign legal_lang = page.lang | default: "en" -%}
 {%- if legal_lang == "en" %}{% assign legal_suffix = "" %}{% else %}{% assign legal_suffix = legal_lang | append: "/" %}{% endif -%}
@@ -10,3 +11,4 @@
 {%- assign slug = app_page.url | remove: "/" %}
 - [{{ app_page.title }}](/{{ slug }}/privacy/{{ legal_suffix }})
 {%- endfor %}
+{: .legal-app-list}

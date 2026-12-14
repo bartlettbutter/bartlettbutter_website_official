@@ -1,0 +1,11 @@
+intro: "Nieuwe apps, belangrijke updates en wat er binnenkort van Bartlett Butter komt."
+subscribe: "Abonneer je op de feed"
+kind_launch: "Nieuwe app"
+kind_coming_soon: "Binnenkort"
+kind_update: "Update"
+title_launch: "%app% is verschenen in de App Store"
+title_coming_soon: "%app% komt binnenkort"
+title_update: "%app% %version%"
+learn_more: "Meer over %app%"
+date_format: "%day% %month% %year%"
+months: ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"]

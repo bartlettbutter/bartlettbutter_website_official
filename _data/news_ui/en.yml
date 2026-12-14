@@ -1,0 +1,18 @@
+# Page text for the What's new page (/news/ and /news/<lang>/), one file per
+# language in _data/languages.yml. %app% and %version% are placeholders filled
+# in at build time; date_format uses %day%, %month% (a name from `months`),
+# and %year%; an optional `day_one` replaces the day number on the 1st of
+# the month (French "1er", Portuguese "1º"). The page title (matching
+# ui_strings.<lang>.whats_new) and meta description are in the front matter of
+# pages/news/<lang>.html.
+intro: "New apps, notable updates, and what's coming soon from Bartlett Butter."
+subscribe: "Subscribe to the feed"
+kind_launch: "New app"
+kind_coming_soon: "Coming soon"
+kind_update: "Update"
+title_launch: "%app% is on the App Store"
+title_coming_soon: "%app% is coming soon"
+title_update: "%app% %version%"
+learn_more: "Learn more about %app%"
+date_format: "%month% %day%, %year%"
+months: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]

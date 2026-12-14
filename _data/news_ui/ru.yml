@@ -1,0 +1,11 @@
+intro: "Новые приложения, важные обновления и анонсы от Bartlett Butter."
+subscribe: "Подписаться на ленту"
+kind_launch: "Новое приложение"
+kind_coming_soon: "Скоро"
+kind_update: "Обновление"
+title_launch: "%app% уже в App Store"
+title_coming_soon: "%app% скоро появится"
+title_update: "%app% %version%"
+learn_more: "Подробнее о приложении %app%"
+date_format: "%day% %month% %year% г."
+months: ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]

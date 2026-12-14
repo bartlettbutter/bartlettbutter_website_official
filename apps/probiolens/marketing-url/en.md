@@ -82,11 +82,11 @@ Probiotic labels are full of strain names, CFU counts, and proprietary blends th
     </article>
     <article class="marketing-card">
       <h3>Shop For Your Goal</h3>
-      <p>Tell ProbioLens what you're shopping for, such as taking antibiotics, travel, or regularity, and see which strains research has studied for that goal before you buy.</p>
+      <p>With ProbioLens Premium, the My Goals tab lets you pick what you're shopping for, such as taking antibiotics, traveling, or bowel regularity, and see which strains research has studied for each goal before you buy.</p>
       <ul class="marketing-list">
-        <li>Studied strains and amounts for your goal</li>
+        <li>Studied strains and amounts for each goal</li>
         <li>Strain codes to look for on the shelf</li>
-        <li>Every scan shows which ingredients match</li>
+        <li>Safety and fit notes from details you choose to add</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -146,8 +146,8 @@ Probiotic labels are full of strain names, CFU counts, and proprietary blends th
       <p>Start with Scan One, Compare, or a Collection depending on the decision you need to make.</p>
     </article>
     <article class="marketing-step">
-      <h3>Set your goal (optional)</h3>
-      <p>Tell ProbioLens what you're shopping for so every scan can flag the ingredients that match it.</p>
+      <h3>Check your goal guide (optional)</h3>
+      <p>With Premium, open the My Goals tab to see what to look for on the label for the goals you're shopping for.</p>
     </article>
     <article class="marketing-step">
       <h3>Capture the label</h3>

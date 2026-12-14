@@ -12,7 +12,7 @@ redirect_from:
 
 # ETF yatırımında günlük avantajınız.
 
-Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verileri, haber duygu analizi ve cihazınızdan hiç çıkmayan anlık analizle desteklenen, beş bölümde özenle seçilmiş günlük ETF seçimleri sunar. İsteğe bağlı Premium Screener ile 480'den fazla fonu kendi getiri kurallarınıza göre filtreleyin.
+Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verileri, haber duygu analizi ve cihazınızdan hiç çıkmayan anlık analizle desteklenen, beş bölümde özenle seçilmiş günlük ETF seçimleri sunar. ABD'de işlem gören 5.000'den fazla ETF'yi adına veya sembolüne göre arayın, fonlarınızı piyasa kapanışından sonra günlük özetle takip edin ve isteğe bağlı Premium ile 480 fonu kendi kurallarınıza göre filtreleyip özel uyarılar ayarlayın.
 
 <!--gallery-->
 
@@ -26,8 +26,8 @@ Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verile
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">keşfedilecek ETF; 200'den fazla özenle seçilmiş seçim ve her büyük kategoride sembolle arama</span>
+    <span class="marketing-stat-value">5.000+</span>
+    <span class="marketing-stat-label">adına veya sembolüne göre aranabilen ABD'de işlem gören ETF; her büyük kategoride 200'den fazla özenle seçilmiş seçim</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5 dk</span>
@@ -45,7 +45,7 @@ Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verile
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhone ve iPad için ücretsiz indirilir; Screener için isteğe bağlı Premium abonelik sunulur. iOS 18.0 veya sonrasında çalışır.</p>
+  <p class="marketing-meta-note">iPhone ve iPad için ücretsiz indirilir; Screener, özel uyarılar ve daha büyük bir günlük özet için isteğe bağlı Premium abonelik sunulur. iOS 18.0 veya sonrasında çalışır.</p>
 </div>
 
 <!--hero-end-->
@@ -71,7 +71,7 @@ Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verile
       <p>Rakamların ardındaki hikâyeyi, her fona eklenen duygu analizi ve görüş birliğiyle okuyun; yalnızca ham bir fiyatla yetinmeyin.</p>
       <ul class="marketing-list">
         <li>Güncel başlıklara dayanan haber duygu analizi</li>
-        <li>Bir piyasa fona atıfta bulunduğunda tahmin piyasası olasılıkları</li>
+        <li>İlgili bir piyasa varsa, tahmin piyasalarından olay olasılıkları</li>
         <li>Mevcut olduğunda tek bakışta analist al, tut ve sat görüş birliği</li>
       </ul>
     </article>
@@ -81,15 +81,16 @@ Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verile
       <ul class="marketing-list">
         <li>Analiz için buluta hiçbir şey yüklenmez</li>
         <li>Fonun temellerine dayanan, bağlamı zengin senaryolar</li>
-        <li>Piyasa verilerini almak için yalnızca hisse sembolleri ve tarih aralıkları gönderilir</li>
+        <li>Piyasa verisi istekleri fon sembollerini içerir, asla adınızı veya bir hesabı içermez</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Taze veri, reklamsız</h3>
-      <p>Düzenli olarak yenilenen fiyatlar, yüzlerce fon ve anlık arama; reklam ve hesap olmadan.</p>
+      <p>Düzenli olarak yenilenen fiyatlar, binlerce fon ve anlık arama; reklam ve hesap olmadan.</p>
       <ul class="marketing-list">
         <li>Fiyatlar uygulama açıkken her beş dakikada bir yenilenir</li>
-        <li>Sembolle aranabilen 480'den fazla ETF</li>
+        <li>Adına veya sembolüne göre aranabilen, ABD'de işlem gören 5.000'den fazla ETF</li>
+        <li>Piyasa kapanışından sonra günlük özet bildirimi, en fazla 3 fon için ücretsiz</li>
         <li>iPhone ve iPad'de açık ve koyu mod</li>
       </ul>
     </article>
@@ -121,10 +122,11 @@ Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verile
     </article>
     <article class="marketing-card">
       <h3>Screener (Premium)</h3>
-      <p>480'den fazla fonu kendi kurallarınıza göre filtreleyin; örneğin bu hafta düşen ama 3 ayda yükselen fonlar.</p>
+      <p>480 fonu kendi kurallarınıza göre filtreleyin; örneğin bu hafta düşen ama 3 ayda yükselen fonlar.</p>
       <ul class="marketing-list">
-        <li>1 haftadan 1 yıla getiri kuralları ile fon büyüklüğü ve gider oranı gibi fon bilgileri</li>
-        <li>Tümü veya Herhangi biri eşleşsin; ya da hazır bir ön ayarla başlayın</li>
+        <li>1 haftadan 1 yıla getiri kuralları, fon büyüklüğü ve gider oranı gibi fon bilgileri ile volatilite ve en büyük düşüş gibi risk ölçüleri</li>
+        <li>Tümü veya Herhangi biri eşleşsin; ya da 15 ön ayardan biriyle başlayın</li>
+        <li>Premium ayrıca en fazla 20 özel uyarı ve 25 fonluk günlük özet ekler</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -162,7 +164,7 @@ Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verile
     </article>
     <article class="marketing-step">
       <h3>Arayın veya filtreleyin</h3>
-      <p>480'den fazla fondan herhangi birini sembolle bulun veya kendi getiri kurallarınıza göre filtrelemek için Premium Screener'ı kullanın.</p>
+      <p>ABD'de işlem gören 5.000'den fazla ETF'den herhangi birini adına veya sembolüne göre bulun ya da 480 fonu kendi kurallarınıza göre filtrelemek için Premium Screener'ı kullanın.</p>
     </article>
   </div>
 </section>
@@ -198,14 +200,14 @@ Bitmeyen sembol listelerinde gezinmeyi bırakın. ETFWise, güncel piyasa verile
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Ücretsiz başlayın</span>
-      <h3 class="marketing-price-summary">Screener dışında her şey ücretsizdir.</h3>
-      <p>Günlük seçimler, piyasa brifingi, derin fon analizi, fiyat yenilemeleri, duygu analizi ve 480'den fazla fonda anlık arama; hesap ve reklam olmadan. Screener, isteğe bağlı ETFWise Premium'un bir parçasıdır.</p>
+      <h3 class="marketing-price-summary">Günlük seçimler, brifing ve araştırma ücretsizdir.</h3>
+      <p>Günlük seçimler, piyasa brifingi, derin fon analizi, fiyat yenilemeleri, duygu analizi, 5.000'den fazla ETF'de anlık arama ve en fazla 3 fonluk günlük özet; hesap ve reklam olmadan. İsteğe bağlı ETFWise Premium; Screener'ı, en fazla 20 özel uyarıyı ve en fazla 25 fonluk günlük özeti ekler.</p>
       <p class="marketing-price-note">Premium; yıllık, 6 aylık ve aylık planlarla otomatik yenilenen bir aboneliktir ve Apple Hesabınız üzerinden yönetilir. iOS 18.0 veya sonrasında iPhone ve iPad ile uyumludur.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Gizlilik duruşu</span>
       <h3 class="marketing-price-summary">Hesap yok. Analiz yok. Reklam yok.</h3>
-      <p>Analiz cihazınızda çalışır ve verileriniz sizde kalır. Piyasa fiyatlarını almak için finansal veri sağlayıcılarına yalnızca hisse sembolleri ve tarih aralıkları gönderilir.</p>
+      <p>Analiz cihazınızda çalışır ve ayarlarınız sizde kalır. Kamuya açık piyasa verisi istekleri yalnızca fon sembollerini ve genel konu etiketlerini içerir; adınızı veya bir hesabı asla içermez.</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/tr/">Gizlilik politikasını okuyun</a></p>
     </article>
   </div>

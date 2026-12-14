@@ -34,7 +34,7 @@ Hai trovato un video, un articolo, una ricetta o un post a cui vuoi tornare? Con
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 account</span>
-    <span class="marketing-stat-label">nessun accesso, nessun tracciamento, nessuna pubblicità, e la tua libreria non viene mai caricata</span>
+    <span class="marketing-stat-label">nessun accesso, nessun tracciamento, nessuna pubblicità, e la tua libreria lascia il dispositivo solo in un backup che esporti tu</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ Hai trovato un video, un articolo, una ricetta o un post a cui vuoi tornare? Con
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">Non perdere più un link</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">Fanne il backup, ricevi un promemoria e raggiungilo da ovunque.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>Backup e importazione</h3>
+      <p>Esporta la tua libreria nell'app File o in iCloud Drive come backup di LinkHQ o come segnalibri del browser.</p>
+      <ul class="marketing-list">
+        <li>Importa da un backup di LinkHQ, segnalibri del browser, Pocket, Instapaper o Raindrop.io</li>
+        <li>I link che hai già vengono saltati</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>Un promemoria settimanale</h3>
+      <p>Attivalo e, una volta a settimana, LinkHQ ti suggerisce un link che non hai ancora aperto.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Comandi Rapidi e Spotlight</h3>
+      <p>Chiedi a Siri o usa Comandi Rapidi per salvare un link, aprirne uno salvato o aprire un link non aperto a caso, e trova i tuoi link salvati direttamente dalla ricerca Spotlight.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Come funziona</p>
     <h2 id="lk-flow-title" class="marketing-section-title">Da un link condiviso a un post riaperto in cinque passaggi.</h2>
@@ -161,15 +186,15 @@ Hai trovato un video, un articolo, una ricetta o un post a cui vuoi tornare? Con
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Privata per progettazione</p>
     <h2 id="lk-audience-title" class="marketing-section-title">Pensata per iPhone e iPad, e lì resta.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>La tua libreria non lascia mai il dispositivo</h3>
-      <p>LinkHQ non ha un server proprio e la tua libreria non viene mai caricata da nessuna parte. Per mostrare titolo e anteprima di un link, e verificare che sia ancora disponibile, LinkHQ interroga il sito stesso del link, la stessa richiesta che farebbe il tuo browser. Parole chiave e ordinamento per argomento avvengono direttamente sul tuo dispositivo.</p>
+      <h3>La tua libreria resta sul tuo dispositivo</h3>
+      <p>LinkHQ non ha un server proprio e la tua libreria non viene mai caricata da nessuna parte, a meno che tu non esporti un backup. Per mostrare titolo e anteprima di un link, e verificare che sia ancora disponibile, LinkHQ interroga il sito stesso del link, la stessa richiesta che farebbe il tuo browser. Parole chiave e ordinamento per argomento avvengono direttamente sul tuo dispositivo.</p>
     </article>
     <article class="marketing-story-card">
       <h3>A suo agio su iPhone e iPad</h3>

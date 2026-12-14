@@ -12,7 +12,7 @@ redirect_from:
 
 # Dein täglicher Vorsprung beim ETF-Investieren.
 
-Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche ETF-Auswahlen in fünf Bereichen, gestützt auf aktuelle Marktdaten, Nachrichtenstimmung und sofortige Analyse, die niemals dein Gerät verlässt. Mit dem optionalen Premium-Screener filterst du über 480 Fonds nach deinen eigenen Renditeregeln.
+Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche ETF-Auswahlen in fünf Bereichen, gestützt auf aktuelle Marktdaten, Nachrichtenstimmung und sofortige Analyse, die niemals dein Gerät verlässt. Durchsuche mehr als 5.000 in den USA gelistete ETFs nach Name oder Ticker, verfolge deine Fonds nach Börsenschluss in einer täglichen Zusammenfassung und mit dem optionalen Premium filterst du 480 Fonds nach deinen eigenen Regeln und richtest eigene Benachrichtigungen ein.
 
 <!--gallery-->
 
@@ -26,8 +26,8 @@ Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche 
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">ETFs zum Entdecken, mit über 200 kuratierten Auswahlen und Suche nach Symbol in allen wichtigen Kategorien</span>
+    <span class="marketing-stat-value">5.000+</span>
+    <span class="marketing-stat-label">in den USA gelistete ETFs, durchsuchbar nach Name oder Ticker, mit über 200 kuratierten Auswahlen in allen wichtigen Kategorien</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5 Min.</span>
@@ -45,7 +45,7 @@ Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche 
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Kostenlos für iPhone und iPad herunterladen, mit einem optionalen Premium-Abo für den Screener. Funktioniert mit iOS 18.0 oder neuer.</p>
+  <p class="marketing-meta-note">Kostenlos für iPhone und iPad herunterladen, mit einem optionalen Premium-Abo für den Screener, eigene Benachrichtigungen und eine größere tägliche Zusammenfassung. Funktioniert mit iOS 18.0 oder neuer.</p>
 </div>
 
 <!--hero-end-->
@@ -71,7 +71,7 @@ Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche 
       <p>Lies die Geschichte hinter den Zahlen mit Stimmung und Konsens auf jedem Fonds, nicht nur einem reinen Preis.</p>
       <ul class="marketing-list">
         <li>Nachrichtenstimmung auf Basis aktueller Schlagzeilen</li>
-        <li>Wahrscheinlichkeiten von Prognosemärkten, wenn ein Markt den Fonds erwähnt</li>
+        <li>Ereigniswahrscheinlichkeiten aus Prognosemärkten, sofern ein passender Markt existiert</li>
         <li>Analystenkonsens aus Kaufen, Halten und Verkaufen auf einen Blick, sofern verfügbar</li>
       </ul>
     </article>
@@ -81,15 +81,16 @@ Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche 
       <ul class="marketing-list">
         <li>Nichts wird zur Analyse in eine Cloud hochgeladen</li>
         <li>Kontextreiche Szenarien, verankert in den Fundamentaldaten des Fonds</li>
-        <li>Nur Tickersymbole und Datumsbereiche werden gesendet, um Marktdaten abzurufen</li>
+        <li>Marktdatenanfragen enthalten Fonds-Ticker, nie deinen Namen oder ein Konto</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Frische Daten, keine Werbung</h3>
-      <p>Regelmäßig aktualisierte Preise, Hunderte von Fonds und sofortige Suche kommen ohne Werbung und ohne Konto.</p>
+      <p>Regelmäßig aktualisierte Preise, Tausende von Fonds und sofortige Suche kommen ohne Werbung und ohne Konto.</p>
       <ul class="marketing-list">
         <li>Preise werden alle fünf Minuten aktualisiert, solange die App geöffnet ist</li>
-        <li>Über 480 ETFs zum Entdecken, durchsuchbar nach Symbol</li>
+        <li>Über 5.000 in den USA gelistete ETFs, durchsuchbar nach Name oder Ticker</li>
+        <li>Eine tägliche Zusammenfassung als Mitteilung nach Börsenschluss, kostenlos für bis zu 3 Fonds</li>
         <li>Heller und dunkler Modus auf iPhone und iPad</li>
       </ul>
     </article>
@@ -121,10 +122,11 @@ Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche 
     </article>
     <article class="marketing-card">
       <h3>Screener (Premium)</h3>
-      <p>Filtere über 480 Fonds nach deinen eigenen Regeln, etwa diese Woche im Minus, aber über 3 Monate im Plus.</p>
+      <p>Filtere 480 Fonds nach deinen eigenen Regeln, etwa diese Woche im Minus, aber über 3 Monate im Plus.</p>
       <ul class="marketing-list">
-        <li>Renditeregeln von 1 Woche bis 1 Jahr sowie Fondsdaten wie Größe und Kostenquote</li>
-        <li>Alle Regeln oder beliebige Regel, oder starte mit einer fertigen Vorlage</li>
+        <li>Renditeregeln von 1 Woche bis 1 Jahr, Fondsdaten wie Größe und Kostenquote sowie Risikokennzahlen wie Volatilität und maximaler Rückgang</li>
+        <li>Alle Regeln oder beliebige Regel, oder starte mit einer von 15 Vorlagen</li>
+        <li>Premium bietet außerdem bis zu 20 eigene Benachrichtigungen und eine tägliche Zusammenfassung für 25 Fonds</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -162,7 +164,7 @@ Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche 
     </article>
     <article class="marketing-step">
       <h3>Suchen oder filtern</h3>
-      <p>Suche einen von über 480 Fonds nach Symbol oder filtere mit dem Premium-Screener nach deinen eigenen Renditeregeln.</p>
+      <p>Suche einen von über 5.000 in den USA gelisteten ETFs nach Name oder Ticker oder filtere mit dem Premium-Screener 480 Fonds nach deinen eigenen Regeln.</p>
     </article>
   </div>
 </section>
@@ -198,14 +200,14 @@ Hör auf, endlose Ticker zu durchscrollen. ETFWise liefert kuratierte tägliche 
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Kostenlos starten</span>
-      <h3 class="marketing-price-summary">Alles außer dem Screener ist kostenlos.</h3>
-      <p>Tägliche Auswahl, das Markt-Briefing, tiefgehende Fondsanalyse, Preisaktualisierungen, Stimmung und sofortige Suche über 480+ Fonds, ohne Konto und ohne Werbung. Der Screener gehört zum optionalen ETFWise Premium.</p>
+      <h3 class="marketing-price-summary">Tägliche Auswahl, Briefing und Recherche sind kostenlos.</h3>
+      <p>Tägliche Auswahl, das Markt-Briefing, tiefgehende Fondsanalyse, Preisaktualisierungen, Stimmung, sofortige Suche über 5.000+ ETFs und eine tägliche Zusammenfassung für bis zu 3 Fonds, ohne Konto und ohne Werbung. Das optionale ETFWise Premium bietet zusätzlich den Screener, bis zu 20 eigene Benachrichtigungen und eine tägliche Zusammenfassung für bis zu 25 Fonds.</p>
       <p class="marketing-price-note">Premium ist ein automatisch verlängerndes Abo mit Jahres-, 6-Monats- und Monatsplan, verwaltet über deine Apple-ID. Kompatibel mit iPhone und iPad ab iOS 18.0 oder neuer.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Datenschutzhaltung</span>
       <h3 class="marketing-price-summary">Keine Konten. Keine Analysen. Keine Werbung.</h3>
-      <p>Die Analyse läuft auf deinem Gerät und deine Daten bleiben bei dir. Nur Tickersymbole und Datumsbereiche werden an Finanzdatenanbieter gesendet, um Marktpreise abzurufen.</p>
+      <p>Die Analyse läuft auf deinem Gerät und deine Einstellungen bleiben bei dir. Anfragen nach öffentlichen Marktdaten enthalten nur Fonds-Tickersymbole und allgemeine Themen-Tags, nie deinen Namen oder ein Konto.</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/de/">Datenschutzrichtlinie lesen</a></p>
     </article>
   </div>

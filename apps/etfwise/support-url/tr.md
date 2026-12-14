@@ -29,7 +29,7 @@ Hayır. ETFWise yalnızca bilgilendirme ve eğitim amaçlıdır; yatırım, fina
 
 ### ETFWise ne kadar?
 
-ETFWise, App Store'dan ücretsiz indirilir; reklam ve hesap yoktur. Günlük seçimler, piyasa brifingi, arama ve fon ayrıntıları ücretsizdir. Screener, yıllık, 6 aylık ve aylık planlarla otomatik yenilenen isteğe bağlı bir abonelik olan ETFWise Premium'un bir parçasıdır. Aşağıdaki "ETFWise Premium nedir?" bölümüne bakın.
+ETFWise, App Store'dan ücretsiz indirilir; reklam ve hesap yoktur. Günlük seçimler, piyasa brifingi, arama, fon ayrıntıları ve en fazla 3 fonluk günlük özet ücretsizdir. Yıllık, 6 aylık ve aylık planlarla otomatik yenilenen isteğe bağlı bir abonelik olan ETFWise Premium; Screener'ı, özel uyarıları ve en fazla 25 fonluk günlük özeti ekler. Aşağıdaki "ETFWise Premium nedir?" bölümüne bakın.
 
 ## Sık Sorulan Sorular
 
@@ -45,15 +45,19 @@ ETFWise, App Store'dan ücretsiz indirilir; reklam ve hesap yoktur. Günlük se�
 
 ### ETFWise Premium nedir?
 
-ETFWise Premium, Screener'ın kilidini açan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. ETFWise'daki diğer her şey ücretsiz kalır. Planlar yıllık, 6 aylık ve aylıktır; fiyatlar abone olmadan önce plan ekranında yerel para biriminizde görünür, varsa size sunulan bir tanıtım teklifiyle birlikte. Ödeme, satın alma onayında Apple Hesabınızdan tahsil edilir.
+ETFWise Premium, Screener'ın ve özel uyarıların (en fazla 20) kilidini açan ve günlük özeti 3 fondan 25 fona çıkaran, isteğe bağlı ve otomatik yenilenen bir aboneliktir. ETFWise'daki diğer her şey ücretsiz kalır. Planlar yıllık, 6 aylık ve aylıktır; fiyatlar abone olmadan önce plan ekranında yerel para biriminizde görünür. Ücretsiz deneme yoktur. Ödeme, satın alma onayında Apple Hesabınızdan tahsil edilir.
 
 ### Screener nedir?
 
-Screener, 480'den fazla ETF'yi sizin belirlediğiniz kurallara göre filtreler. Bir kural, 1 haftadan 1 yıla kadar bir dönemdeki getiri (örneğin "1H en az %2 düşer") veya büyüklük, gider oranı, çıkış yılı ya da fon şirketi gibi bir fon bilgisi olabilir. Kuralları Tümü veya Herhangi biri ile birleştirin ya da hazır bir ön ayarla başlayın. Bir kuralı silmek için sola kaydırın. Sonuçlar, her fonun her kural için değerini gösterir. Screener sonuçları fonları kurallarınıza göre tanımlar ve öneri değildir.
+Screener, 480 ETF'yi sizin belirlediğiniz kurallara göre filtreler. Bir kural, 1 haftadan 1 yıla kadar bir dönemdeki getiri (örneğin "1H en az %2 düşer"), büyüklük, gider oranı, çıkış yılı ya da fon şirketi gibi bir fon bilgisi veya bir risk ölçüsü olabilir: 1 yıllık volatilite ya da 1 yıllık en büyük düşüş. Kuralları Tümü veya Herhangi biri ile birleştirin ya da 15 hazır ön ayardan biriyle başlayın. Bir kuralı silmek için sola kaydırın. Sonuçlar, her fonun her kural için değerini gösterir. Screener sonuçları fonları kurallarınıza göre tanımlar ve öneri değildir.
+
+### Günlük özet ve uyarılar nasıl çalışır?
+
+Ayarlar > Günlük Özet ve Uyarılar'ı ya da herhangi bir fon sayfasındaki zil menüsünü açın. Günlük özet ücretsiz olarak en fazla 3 fonu (Premium ile 25) takip eder ve hafta içi ABD piyasası kapandıktan sonra her fonun o seansta nasıl hareket ettiğini gösteren tek bir sessiz bildirim gönderir. Premium ile her biri tek bir fon için en fazla 20 özel uyarı da ayarlayabilirsiniz: bir günde belirlediğiniz yüzde kadar yükselme veya düşme, 52 haftalık zirvesinin belirlediğiniz yüzde kadar altına inme ya da seçtiğiniz bir seviyede veya üstünde, seviyede veya altında bir fiyat. ETFWise fiyatları iOS Arka Planda Uygulama Yenileme'yi çalıştırdığında kontrol eder; bu nedenle bildirimler gecikebilir veya atlanabilir, gerçek zamanlı değildir ve gecikmeli fiyatlar kullanır. Bildirimlere izin verin ve ETFWise için Arka Planda Uygulama Yenileme'yi açık tutun. Premium sona ererse hiçbir şey silinmez: özet ilk 3 fonu kapsar ve özel uyarılar duraklatılır.
 
 ### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
 
-Yönetmek veya iptal etmek için ETFWise'da Ayarlar'ı açıp Premium bannerında Yönet'e dokunun ya da cihazınızın Ayarlar > Apple Hesabı > Abonelikler bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için plan ekranında ya da Ayarlar'da, aynı Apple Hesabıyla Satın Alımları Geri Yükle'ye dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/etfwise/terms/tr/) sayfasına bakın.
+Yönetmek veya iptal etmek için ETFWise'da Ayarlar'ı açıp Premium bannerında Yönet'e dokunun ya da cihazınızın Ayarlar > Apple Hesabı > Abonelikler bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için plan ekranında (Ayarlar'daki Premium bannerında Yükselt ile açılır), aynı Apple Hesabıyla Satın Alımları Geri Yükle'ye dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/etfwise/terms/tr/) sayfasına bakın.
 
 ### Yükseliş ve risk senaryoları nasıl oluşturulur?
 
@@ -65,15 +69,15 @@ Uygulama, her ETF için yakın tarihli haber makalelerini analiz eder ve pozitif
 
 ### Belirli bir ETF arayabilir miyim?
 
-Evet. Herhangi bir ETF'yi hisse sembolüyle bulmak için arama çubuğunu kullanın. Arama, 200'den fazla özenle seçilmiş ETF dahil 480'den fazla ETF'yi ve ek fonlardan oluşan genişletilmiş bir kitaplığı kapsar.
+Evet. Bir ETF'yi hisse sembolü veya adıyla bulmak için arama çubuğunu kullanın. Arama, ETFWise'ın Nasdaq Trader'dan indirip yaklaşık günde bir kez yenilediği bir dizinden ABD'de işlem gören 5.000'den fazla ETF'yi ve uygulamaya yerleşik 480 fonu kapsar (dizin ilk kez indirilene kadar yalnızca bu 480 fonu). Seçimler, Genel Bakış'taki en çok yükselenler ve düşenler ile Screener yerleşik 480 fonu kapsar.
 
 ### Verilerim gizli mi?
 
-Evet. Hesap yok, analiz yok, izleme yok. Finansal veri sağlayıcılarına yalnızca hisse sembolleri ve tarih aralıkları gönderilir. Ayrıntılar için tam [Gizlilik Politikamıza](https://bartlettbutter.com/etfwise/privacy/tr/) bakın.
+Evet. Hesap yok, analiz yok, izleme yok. Kamuya açık piyasa verilerini almak için ETFWise, üçüncü taraf veri hizmetlerine yalnızca fon hisse sembollerini ve genel konu etiketlerini gönderir. Ad, hesap veya cihaz tanımlayıcısı gönderilmez. Ayrıntılar için tam [Gizlilik Politikamıza](https://bartlettbutter.com/etfwise/privacy/tr/) bakın.
 
 ### Uygulamayı silersem ne olur?
 
-ETFWise'ı kaldırmak, önbelleğe alınmış öneriler, oluşturulan analiz, ayarlarınız ve Screener kurallarınız dahil yerel olarak saklanan tüm verileri kalıcı olarak kaldırır. Bulut yedeklemesi olmadığından bu işlem geri alınamaz. Premium, uygulamaya değil Apple Hesabınıza bağlıdır; bu nedenle yeniden yükledikten sonra geri yükleyebilirsiniz.
+ETFWise'ı kaldırmak, önbelleğe alınmış öneriler, oluşturulan analiz, ayarlarınız, Screener kurallarınız ile günlük özet fonlarınız ve uyarılarınız dahil yerel olarak saklanan tüm verileri kalıcı olarak kaldırır. Bulut yedeklemesi olmadığından bu işlem geri alınamaz. Premium, uygulamaya değil Apple Hesabınıza bağlıdır; bu nedenle yeniden yükledikten sonra geri yükleyebilirsiniz.
 
 ## Sorun Giderme
 
@@ -81,9 +85,9 @@ ETFWise'ı kaldırmak, önbelleğe alınmış öneriler, oluşturulan analiz, ay
 
 Cihazınızın internete bağlı olduğunu kontrol edin. Fiyatlar her 5 dakikada bir otomatik olarak yenilenir; bir yenileme başarısız olursa, bir sonraki döngüde veya uygulamayı yeniden açtığınızda güncellenir.
 
-### "ETF verileri yüklenemiyor" hatası
+### "Yüklenemiyor" hataları
 
-Bu genellikle bir ağ isteğinin başarısız olduğu anlamına gelir. İnternet bağlantınızı kontrol edin ve "Yeniden Dene"ye dokunun.
+Bugünün seçimleri yüklenemezse ETFWise "ETF verileri yüklenemiyor. Lütfen bağlantınızı kontrol edip tekrar deneyin." mesajını gösterir. Tek bir fon yüklenemezse "[sembol] yüklenemiyor. Lütfen daha sonra tekrar deneyin." mesajı görünür. Her ikisi de genellikle bir ağ isteğinin başarısız olduğu anlamına gelir. İnternet bağlantınızı kontrol edin ve "Yeniden Dene"ye dokunun.
 
 ### Yükseliş ve risk senaryoları görünmüyor
 

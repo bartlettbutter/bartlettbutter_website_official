@@ -14,7 +14,7 @@ redirect_from:
 
 # Hören, was das Quartal bewegt.
 
-**Verfolge, wie sich die Aktien von 20 führenden Unternehmen nach den Zahlen bewegen, was das Management im Call tatsächlich sagte und wann der nächste Bericht kommt, dazu den vollständigen Earnings-Kalender für 172 der größten US-notierten Unternehmen.**
+**Sieh, wann 171 der größten US-notierten Unternehmen ihre Zahlen vorlegen, erhalte eine Erinnerung, bevor die Unternehmen, denen du folgst, berichten, und verfolge, wie sich die Aktien von 42 führenden Unternehmen nach den Zahlen bewegen und was das Management im Call tatsächlich sagte.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall App-Symbol" width="96" height="96">
@@ -32,11 +32,11 @@ Jede Berichtssaison wirft dieselben drei Fragen zu einem Unternehmen auf: Wie be
 
 <div class="marketing-stat-grid" aria-label="EarnCall auf einen Blick">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">führende Unternehmen im Detail, von Apple und NVIDIA bis TSMC und SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">führende Unternehmen im Detail, von Apple und JPMorgan bis Eli Lilly und Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">US-notierte Unternehmen aus den Top 100 des S&amp;P 500, den DJIA 30 und dem Nasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ Jede Berichtssaison wirft dieselben drei Fragen zu einem Unternehmen auf: Wie be
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Laden im App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Kostenlos auf iPhone und iPad.</p>
+  <p class="marketing-meta-note">Kostenlos auf iPhone und iPad. Funktioniert mit iOS 26.2 oder neuer.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ Jede Berichtssaison wirft dieselben drei Fragen zu einem Unternehmen auf: Wie be
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard &amp; Ranglisten</h3>
-      <p>Sieh den Marktpuls für das aktuelle Quartal auf einen Blick: wie viele Unternehmen Analysten bullish oder bearish bewerten, das durchschnittliche Umsatzwachstum und die durchschnittliche Bruttomarge.</p>
+      <h3>Earnings-Kalender &amp; Watchlist</h3>
+      <p>Die App öffnet mit dem Earnings-Kalender: Sieh, welche Unternehmen an einem beliebigen Tag berichten, oder wähle ein Unternehmen, um seinen nächsten Call und seine vergangenen Calls zu sehen. Markiere die Unternehmen, denen du folgst, mit einem Stern, um nur ihre Calls zu sehen.</p>
       <ul class="marketing-list">
-        <li>Bullische versus bearische Stimmung über die verfolgte Gruppe</li>
-        <li>Ranglisten für Top-Umsatz, schnellstes Wachstum und höchste Marge</li>
-        <li>Ein klares Bild des Quartals, bevor du tiefer gehst</li>
+        <li>Nach Datum als Monatsraster oder Tagesliste</li>
+        <li>Nach Unternehmen, mit bis zu drei Jahren vergangener Calls</li>
+        <li>Eine Erinnerung am Vorabend, bevor ein Unternehmen, dem du folgst, berichtet</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ Jede Berichtssaison wirft dieselben drei Fragen zu einem Unternehmen auf: Wie be
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard</h3>
-      <p>Starte mit Marktpuls und Ranglisten für das aktuelle Quartal und gehe dann in jeden Namen.</p>
+      <h3>Kalender</h3>
+      <p>Hier öffnet die App: der Earnings-Kalender vom letzten Monat bis zu den nächsten drei, nach Datum oder nach Unternehmen.</p>
       <ul class="marketing-list">
-        <li>Stimmung, durchschnittliches Wachstum und durchschnittliche Marge</li>
-        <li>Top-Umsatz, schnellstes Wachstum und höchste Marge</li>
+        <li>Jeder Call als Gemeldet, Heute oder Bevorstehend markiert</li>
+        <li>Gemeldete Calls zeigen tatsächliches versus erwartetes EPS</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ Jede Berichtssaison wirft dieselben drei Fragen zu einem Unternehmen auf: Wie be
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Kalender</h3>
-      <p>Der Earnings-Kalender vom letzten Monat bis zu den nächsten drei, als Monatsraster oder gruppierte Liste.</p>
+      <h3>Watchlist</h3>
+      <p>Markiere die Unternehmen, denen du folgst, mit einem Stern, um den Kalender auf ihre Calls zu filtern und rechtzeitig vor ihren Zahlen erinnert zu werden.</p>
       <ul class="marketing-list">
-        <li>Jeder Call als Gemeldet, Heute oder Bevorstehend markiert</li>
-        <li>Gemeldete Calls zeigen tatsächliches versus erwartetes EPS</li>
+        <li>Ein Stern filtert Nach Datum und Nach Unternehmen</li>
+        <li>Eine Erinnerung um 18 Uhr ET am Vorabend jedes Calls</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ Jede Berichtssaison wirft dieselben drei Fragen zu einem Unternehmen auf: Wie be
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Briefing öffnen</h3>
-      <p>Starte ins Dashboard für den Marktpuls oder durchstöbere das gesamte Unternehmensuniversum.</p>
+      <h3>Kalender öffnen</h3>
+      <p>Starte in den Earnings-Kalender, um zu sehen, wer wann berichtet, oder durchstöbere die ausgewählten Unternehmen.</p>
     </article>
     <article class="marketing-step">
       <h3>Unternehmen wählen</h3>
@@ -196,13 +196,13 @@ Jede Berichtssaison wirft dieselben drei Fragen zu einem Unternehmen auf: Wie be
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Informativ, keine Beratung</span>
       <h3 class="marketing-price-summary">Es zeigt die Daten; es sagt dir nie, was du kaufen sollst.</h3>
-      <p>EarnCall dient nur zu Informationszwecken und ist keine Anlageberatung. Daten können verzögert oder unvollständig sein; recherchiere vor Anlageentscheidungen stets selbst.</p>
+      <p>EarnCall dient nur zu Informationszwecken und ist keine Anlageberatung. EarnCall ist mit keinem seiner Datenanbieter verbunden und wird von keinem von ihnen unterstützt. Daten können verzögert oder unvollständig sein; recherchiere vor Anlageentscheidungen stets selbst.</p>
       <p class="marketing-price-note">Gebaut für iPhone und iPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Datenschutzhaltung</span>
       <h3 class="marketing-price-summary">Kein Konto. Kein Tracking. Keine Werbung.</h3>
-      <p>Keine Anmeldung nötig, und die Call-Erkenntnisse werden direkt auf deinem Gerät erstellt. Die App ruft nur öffentliche Marktdaten ab.</p>
+      <p>Keine Anmeldung nötig. Die Call-Erkenntnisse werden direkt auf deinem Gerät erstellt, und deine Watchlist und Erinnerungen bleiben ebenfalls dort. Die App ruft nur öffentliche Marktdaten ab.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/de/">Datenschutzerklärung lesen</a></p>
     </article>
   </div>

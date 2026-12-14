@@ -103,7 +103,7 @@ O Solcast lê a previsão por você e diz o que ela significa para o seu dia: o 
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Até seis dicas para o seu dia, as mais importantes primeiro, assim que você abre o app.</p>
+      <p>Até 10 dicas para o seu dia (16 com o Premium), as mais importantes primeiro, assim que você abre o app.</p>
       <ul class="marketing-list">
         <li>Alertas de tempestade, calor, frio, qualidade do ar, alergia e gripe</li>
         <li>Feriados em muitos países</li>
@@ -198,8 +198,8 @@ O Solcast lê a previsão por você e diz o que ela significa para o seu dia: o 
       <h3 class="marketing-price-summary">Pólen, informações de saúde e ao ar livre, e cidades ilimitadas.</h3>
       <ul class="marketing-list">
         <li>Previsão de pólen de gramíneas, árvores e ervas daninhas em muitos países, com 5 dias de previsão para o pólen ao qual você reage</li>
-        <li>A atividade de gripe, COVID-19 e VSR desta semana nos EUA, na Inglaterra e em grande parte da Europa</li>
-        <li>Previsões de mofo, asma e dor nas articulações, além da atividade de mosquitos e carrapatos</li>
+        <li>A atividade de gripe, COVID-19 e VSR desta semana nos EUA, no Japão, em Hong Kong e em grande parte da Europa</li>
+        <li>Previsões de mofo, asma, dor nas articulações e enxaqueca, além da atividade de mosquitos e carrapatos</li>
         <li>Dicas de rega para o seu jardim e condições de praia para cidades litorâneas</li>
         <li>Cidades salvas ilimitadas</li>
       </ul>

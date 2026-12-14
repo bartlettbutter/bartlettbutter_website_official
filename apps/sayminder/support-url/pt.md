@@ -39,7 +39,7 @@ Sim. O Sayminder é gratuito para baixar e usar, sem anúncios. Podemos introduz
 
 ### O Sayminder coleta meus dados?
 
-Não. Não há contas de usuário, nem análises, nem rastreamento, nem publicidade. Os lembretes, o agendamento e a conversão de texto em fala funcionam todos localmente e são armazenados apenas no seu dispositivo. Na camada opcional de feriados, a Apple converte sua localização aproximada em um país e, em seguida, apenas o código do país é enviado a um serviço público de feriados. Consulte nossa [Política de Privacidade](https://bartlettbutter.com/sayminder/privacy/pt/) completa para mais detalhes.
+Não. Não há contas de usuário, nem análises, nem rastreamento, nem publicidade. Os lembretes, o agendamento e a conversão de texto em fala funcionam todos localmente e são armazenados apenas no seu dispositivo. Sua fala é transcrita no seu dispositivo quando há um modelo no dispositivo disponível para o seu idioma; caso contrário, seu áudio é enviado à Apple para transcrição. Na camada opcional de feriados, a Apple converte sua localização aproximada em um país e, em seguida, apenas o código do país é enviado a um serviço público de feriados. Consulte nossa [Política de Privacidade](https://bartlettbutter.com/sayminder/privacy/pt/) completa para mais detalhes.
 
 ### Os lembretes funcionam quando meu telefone está no silencioso ou em Foco?
 
@@ -77,7 +77,7 @@ A interface do app e a compreensão de horários falados estão atualmente em in
 
 ### Por que o Sayminder precisa do microfone e do reconhecimento de fala?
 
-Eles impulsionam o recurso principal: capturar um lembrete por voz e transcrevê-lo. O reconhecimento de fala prefere o processamento no dispositivo quando o seu modelo de idioma está instalado.
+Eles impulsionam o recurso principal: capturar um lembrete por voz e transcrevê-lo. O reconhecimento de fala é executado no seu dispositivo quando há um modelo no dispositivo disponível para o seu idioma; caso contrário, seu áudio é enviado à Apple para transcrição.
 
 ### Por que o Sayminder pede permissão de alarme e de notificação?
 

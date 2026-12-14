@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/it/
 ---
 
-**Data di entrata in vigore:** 15 novembre 2026
+**Data di entrata in vigore:** 13 dicembre 2026
 
 Solcast («l'App») è un'app di meteo e consigli quotidiani per iPhone e iPad, da scaricare gratis con un abbonamento Premium facoltativo. Questa informativa spiega quali dati entrano in gioco quando usi Solcast, dove vanno e cosa non raccogliamo mai.
 
@@ -79,8 +79,13 @@ Non viene chiesta nessun'altra autorizzazione: né fotocamera, foto, contatti, m
 | [Google](https://policies.google.com/privacy) | Previsioni dei pollini | La posizione che stai guardando e la lingua dell'app |
 | Centers for Disease Control and Prevention degli USA (CDC) | Attività delle malattie respiratorie negli USA | Solo il nome del tuo stato USA |
 | UK Health Security Agency (UKHSA) | Attività delle malattie respiratorie in Inghilterra | Niente sulla tua posizione |
-| Centro europeo per la prevenzione e il controllo delle malattie (ECDC), pubblicato su GitHub | Attività delle malattie respiratorie nell'UE/SEE | Niente sulla tua posizione |
-| Servizi nazionali oceanografici e meteorologici: National Oceanic and Atmospheric Administration degli USA (NOAA), Autorità cartografica norvegese (Kartverket), Marine Institute irlandese, Land Information New Zealand (LINZ), Istituto meteorologico danese (DMI) e Pacific Islands Ocean Observing System (PacIOOS) | Maree, temperatura dell'acqua e onde per le città costiere | La stazione più vicina o una piccola area attorno alla città. Alcuni non ricevono niente sulla tua posizione |
+| Public Health Scotland | Attività delle malattie respiratorie in Scozia | Niente sulla tua posizione |
+| Ufficio federale della sanità pubblica svizzero (UFSP) | Attività delle malattie respiratorie in Svizzera | Niente sulla tua posizione |
+| Centre for Health Protection di Hong Kong (CHP) | Attività delle malattie respiratorie a Hong Kong | Niente sulla tua posizione |
+| Japan Institute for Health Security (JIHS) | Attività delle malattie respiratorie in Giappone | Niente sulla tua posizione (la tua prefettura viene scelta sul tuo dispositivo) |
+| Istituto Robert Koch (RKI), pubblicato su GitHub | Attività delle malattie respiratorie in Germania | Niente sulla tua posizione |
+| Centro europeo per la prevenzione e il controllo delle malattie (ECDC), pubblicato su GitHub | Attività delle malattie respiratorie negli altri paesi dell'UE/SEE | Niente sulla tua posizione |
+| Servizi nazionali oceanografici e meteorologici: National Oceanic and Atmospheric Administration degli USA (NOAA), Autorità cartografica norvegese (Kartverket), Marine Institute irlandese, Land Information New Zealand (LINZ), Agenzia federale marittima e idrografica tedesca (BSH), Rijkswaterstaat dei Paesi Bassi, Agenzia meteorologica giapponese (JMA), Istituto meteorologico danese (DMI) e Pacific Islands Ocean Observing System (PacIOOS) | Maree, temperatura dell'acqua e onde per le città costiere | La stazione più vicina o una piccola area attorno alla città. Alcuni non ricevono niente sulla tua posizione |
 
 **Nome, account, identificativo del dispositivo, ID pubblicitario o preferenze non vengono mai inviati a questi servizi.** Come per qualsiasi connessione internet, ogni servizio può vedere l'indirizzo IP del dispositivo quando l'app lo contatta. Il modo in cui lo trattano è regolato dalle loro informative sulla privacy.
 

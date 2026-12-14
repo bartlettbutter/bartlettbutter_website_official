@@ -21,11 +21,11 @@ Barkpedia utilise une intelligence embarquée avancée pour analyser votre photo
 
 ### Ai-je besoin d'une connexion internet ?
 
-Pas pour la majeure partie de l'expérience. L'identification des races, les favoris enregistrés, la recherche de races, la carte du monde et les Anecdotes Canines fonctionnent toutes entièrement hors ligne. Les pages de détail des races (tempérament, histoire, photos) et le Quiz des Races nécessitent une connexion internet pour charger le contenu.
+Pas pour la majeure partie de l'expérience. L'identification des races, les favoris enregistrés, la recherche de races et les Anecdotes canines fonctionnent toutes entièrement hors ligne. Les pages de détail des races (tempérament, histoire, photos) et le Quiz des races nécessitent une connexion internet pour charger le contenu, et la carte du monde charge ses fonds de carte depuis Apple Plans.
 
 ### Barkpedia est-il vraiment gratuit ?
 
-Oui. Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des Races, les Anecdotes Canines et votre meilleur résultat Race sur mesure sont tous gratuits. Barkpedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Barkpedia Premium ? » ci-dessous.
+Oui. Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des races, les Anecdotes canines et votre meilleur résultat Race sur mesure sont tous gratuits. Barkpedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Barkpedia Premium ? » ci-dessous.
 
 ### Qu'est-ce que Barkpedia Premium ?
 
@@ -33,7 +33,7 @@ Barkpedia Premium est un abonnement optionnel à renouvellement automatique, pro
 
 ### Comment gérer, annuler ou restaurer mon abonnement ?
 
-Pour gérer ou annuler, ouvrez les **Réglages** de Barkpedia et touchez **Gérer l'abonnement**, ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restaurer les achats** sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/barkpedia/terms/fr/) pour tous les détails sur l'abonnement.
+Pour gérer ou annuler, ouvrez les **Réglages** de Barkpedia et touchez **Gérer l’abonnement**, ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restaurer les achats** sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/barkpedia/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Combien de races Barkpedia peut-il reconnaître ?
 
@@ -48,18 +48,18 @@ Explorer vous offre deux façons de découvrir les races :
 - **Recherche** : tapez n'importe quel nom de race pour un filtrage instantané parmi les 147 races.
 - **Carte du Monde** : parcourez une carte interactive montrant les origines des races par pays. Touchez un repère pour voir quelles races proviennent de cette région. Utilisez le bouton d'agrandissement pour afficher la carte en plein écran.
 
-La recherche et la carte fonctionnent toutes deux hors ligne.
+La recherche fonctionne hors ligne. Les origines des races affichées sur la carte sont intégrées à l'application, tandis que les fonds de carte se chargent depuis Apple Plans via internet.
 
 ### Comment fonctionnent les jeux Quiz et Anecdotes ?
 
-- **Quiz des Races** : on vous montre une photo de chien et vous choisissez la bonne race parmi quatre choix. Chaque manche comporte 10 questions. Gagnez des titres de récompense en fonction de votre score.
-- **Anecdotes Canines** : affirmations vrai ou faux mêlant de vrais faits sur les chiens à des mythes plausibles. Également 10 questions par manche avec des titres de récompense.
+- **Quiz des races** : on vous montre une photo de chien et vous choisissez la bonne race parmi quatre choix. Chaque manche comporte 10 questions. Gagnez des titres de récompense en fonction de votre score.
+- **Anecdotes canines** : affirmations vrai ou faux mêlant de vrais faits sur les chiens à des mythes plausibles. Également 10 questions par manche avec des titres de récompense.
 
-Le Quiz des Races nécessite une connexion internet pour charger les photos. Les Anecdotes Canines fonctionnent entièrement hors ligne.
+Le Quiz des races nécessite une connexion internet pour charger les photos. Les Anecdotes canines fonctionnent entièrement hors ligne.
 
 ### Barkpedia fonctionne-t-il sur iPad ?
 
-Oui. Barkpedia adapte automatiquement sa mise en page, avec une navigation par onglets sur iPhone et une navigation par barre latérale sur iPad. Les cinq sections (Scanner, Favoris, Explorer, Quiz et Anecdotes) sont entièrement optimisées pour les deux appareils.
+Oui. Barkpedia adapte automatiquement sa mise en page, avec une navigation par onglets sur iPhone et une navigation par barre latérale sur iPad. Sur iPhone, cinq onglets (Scanner, Favoris, Explorer, Art IA et Jouer) regroupent tout, avec Race sur mesure, Ma collection, le Quiz des races et les Anecdotes canines dans Jouer. Sur iPad, la barre latérale affiche directement les huit sections. Chaque section est entièrement optimisée pour les deux appareils.
 
 ## Confidentialité et Données
 
@@ -87,11 +87,11 @@ L'accès à l'appareil photo vous permet de photographier des chiens directement
 
 ### Barkpedia a-t-il besoin de l'accès à la photothèque ?
 
-Non. Pour utiliser une photo existante, Barkpedia ouvre le sélecteur de photos standard d'iOS. Vous choisissez la photo, et l'application ne reçoit que cette photo, jamais le reste de votre photothèque. Aucune autorisation d'accès à la photothèque n'est donc demandée.
+Uniquement pour enregistrer les portraits Art IA, et seulement si vous le souhaitez. Pour utiliser une photo existante, Barkpedia ouvre le sélecteur de photos standard d'iOS. Vous choisissez la photo, et l'application ne reçoit que cette photo, jamais le reste de votre photothèque. Aucune autorisation de lecture de votre photothèque n'est donc demandée. Lorsque vous touchez **Enregistrer dans Photos** sur un portrait Art IA, iOS vous demande si Barkpedia peut ajouter des photos à votre photothèque. Cet accès en ajout seul est facultatif et ne permet pas à l'application de voir vos photos existantes.
 
 ### Barkpedia accède-t-il à ma localisation ou à d'autres données ?
 
-Non. L'accès à l'appareil photo est la seule autorisation demandée par Barkpedia. Il n'utilise pas les services de localisation, les contacts, le microphone, les notifications ni aucune autre autorisation sensible.
+Non. Barkpedia demande uniquement l'accès à l'appareil photo et, si vous enregistrez un portrait Art IA, l'accès en ajout seul à Photos. Il n'utilise pas les services de localisation, les contacts, le microphone, les notifications ni aucune autre autorisation sensible.
 
 ## Dépannage
 
@@ -101,9 +101,9 @@ Allez dans Réglages → Barkpedia et confirmez que l'accès à l'appareil photo
 
 ### Le détail des races ou le contenu du quiz ne se charge pas
 
-Les pages de détail des races et le Quiz des Races nécessitent une connexion internet active. Vérifiez votre connexion Wi-Fi ou cellulaire et réessayez. Si le problème persiste, le service de contenu peut être temporairement indisponible. Attendez quelques minutes et réessayez. (Les Anecdotes Canines fonctionnent hors ligne et ne devraient pas être affectées.)
+Les pages de détail des races et le Quiz des races nécessitent une connexion internet active. Vérifiez votre connexion Wi-Fi ou cellulaire et réessayez. Si le problème persiste, le service de contenu peut être temporairement indisponible. Attendez quelques minutes et réessayez. (Les Anecdotes canines fonctionnent hors ligne et ne devraient pas être affectées.)
 
-### L'application affiche « Pas un chien »
+### L'application affiche « Ce n'est pas un chien »
 
 Barkpedia vérifie la présence d'un chien sur la photo avant d'identifier la race. Si l'image est trop floue, mal éclairée ou si le chien est trop petit dans le cadre, il se peut qu'il ne le détecte pas. Essayez une photo plus nette avec le chien comme sujet principal.
 

@@ -17,7 +17,7 @@ We willen dat Huepick prachtig voor je werkt. Als iets niet helemaal klopt of je
 
 ### Hoe haal ik kleuren uit een foto?
 
-Open het tabblad Analyseren, maak een foto of kies er een uit je bibliotheek, en Huepick identificeert automatisch tot 12 dominante kleuren. Geen installatie vereist.
+Tik in de Galerij op de knop + (of op "Eerste collectie maken" als je galerij leeg is) om een nieuwe collectie te starten. Maak een foto of kies er een uit je bibliotheek, en Huepick identificeert automatisch 12 belangrijke kleuren. Geen installatie vereist.
 
 ### Moet ik een account aanmaken?
 
@@ -25,7 +25,7 @@ Nee. Huepick heeft geen accounts, geen aanmelding en geen login. Open gewoon de 
 
 ### Is een internetverbinding vereist?
 
-Nee. Alles werkt offline, waaronder kleurextractie, kleuranalyse, creatieve hulpmiddelen en opslaan.
+Nee. Kleurextractie, scenariopaletten, harmonieën, eigen paletten en opslaan werken allemaal offline. De enige functie die internet gebruikt, is het automatisch opzoeken van een plaatsnaam voor foto's met locatiegegevens, en dat wordt gewoon overgeslagen als je offline bent.
 
 ### Is Huepick echt gratis?
 
@@ -33,50 +33,58 @@ Ja. Huepick is gratis te downloaden en elke huidige functie is beschikbaar vanaf
 
 ## De App Gebruiken
 
-### Wat zijn de drie tabbladen?
+### Hoe is de app opgebouwd?
 
-- **Analyseren**: maak of kies een foto, haal een palet van 12 kleuren eruit, bekijk een gedetailleerde kleuranalyse en krijg gepersonaliseerde suggesties voor creatieve hulpmiddelen
-- **Playground**: transformeer je foto met zes creatieve hulpmiddelen (Isoleren, Duotoon, Tritoon, Pixeliseren, Vervagen, Glitch)
-- **Galerij**: blader, bewerk opnieuw, download of deel je opgeslagen creaties
+- **Galerij**: je startpunt, waar bewaarde paletten gegroepeerd zijn per foto waar ze vandaan komen
+- **Nieuwe collectie**: maak of kies een foto, extraheer een palet van 12 kleuren en tik op "Paletten genereren"
+- **Scenariopaletten**: paletten van 6 kleuren voor Woninginrichting, Auto-interieur, Make-up, Mode en UI- & grafisch ontwerp
+- **Harmonieverkenner**: bouw paletten rond elke kleur met zes klassieke harmonieën
+- **Paleteditor**: stel je eigen paletten samen, rangschik, benoem, bewaar en deel ze
 
-### Hoe werkt de kleuranalyse?
+### Hoe worden de scenariopaletten gemaakt?
 
-Nadat Huepick je palet van 12 kleuren heeft geëxtraheerd, splitst het tabblad Analyseren het uit met visuele kaarten: een overzicht (kleurvariatie, diversiteitsscore, tintspreiding), tintverdeling, kleurtemperatuur (warm/koel/neutraal), helderheid en contrast, verzadiging, en een uitsplitsing per kleur met hexwaarden. Op basis van je palet stelt Huepick ook voor welke creatieve hulpmiddelen het best bij je foto passen.
+Huepick beoordeelt de 12 kleuren van je foto volgens de principes van elk project en maakt voor elk een palet van 6 kleuren. Woninginrichting combineert een passende muurverf en vloertint met vier gedempte, warme accenten. Auto-interieur combineert een kleur voor de dashboardbekleding en stoelen met donkere neutrale tinten en aardetinten. Make-up stemt een huidskleur af op warme tinten voor lippen, ogen, blush, contouring en highlighter. Mode stemt een haarkleur en huidskleur af op uitgesproken, contrasterende kleuren. UI- & grafisch ontwerp maakt een primaire, secundaire en accentkleur en voegt daarna drie kleuren uit je foto toe.
 
 ### Hoe kopieer ik een hexcode?
 
-Tik op een willekeurig kleurstaal. Er verschijnt een korte bevestiging om je te laten weten dat de hexcode op je klembord staat.
+Tik op een kleurstaal om de hexcode naar je klembord te kopiëren. In een scenariopalet kun je een staal ook ingedrukt houden en "Hex kopiëren" kiezen.
 
-### Wat zijn de creatieve hulpmiddelen in Playground?
+### Wat zijn de kleurharmonieën?
 
-- **Isoleren**: houd geselecteerde kleuren levendig terwijl de rest grijstinten wordt (of andersom)
-- **Duotoon**: zet je afbeelding om naar twee tinten voor een gedurfde, redactionele look
-- **Tritoon**: zet je afbeelding om naar drie tinten voor een rijkere, gradueel verlopende look
-- **Pixeliseren**: transformeer naar een mozaïek van geometrische tegels met aanpasbare tegelgrootte
-- **Vervagen**: voeg een zachte, dromerige focus toe met een keuze aan vervagingsstijlen en aanpasbare intensiteit
-- **Glitch**: pas RGB-kanaalscheiding en digitale vervorming toe
+Houd een kleur in een scenariopalet ingedrukt en kies "Harmonieën verkennen". Kies een van de zes harmonieën om paletten van 8 kleuren rond die kleur te zien:
 
-### Hoe bewaar ik een creatie?
+- **Complementair**: je kleur plus de tegenovergestelde kleur op de kleurencirkel
+- **Analoog**: nabije buren aan weerszijden van je kleur
+- **Triadisch**: drie tinten gelijkmatig verdeeld over de kleurencirkel
+- **Gesplitst complementair**: je kleur plus de twee tinten naast de tegenovergestelde kleur
+- **Tetradisch**: vier tinten gelijkmatig verdeeld over de kleurencirkel
+- **Monochroom**: één tint in wisselende verzadiging en helderheid
 
-Wanneer je een hulpmiddel in de Playground gebruikt, zie je knoppen om op te slaan in je Galerij, te downloaden naar je Foto's-bibliotheek of direct te delen. Je kunt ook resetten en een andere look proberen.
+### Hoe maak ik een eigen palet?
 
-### Kan ik iets dat ik heb bewaard opnieuw bewerken?
+Tik op het scherm met scenariopaletten op "Eigen palet maken", of tik op de bewerkknop van een scenariokaart. Tik op de kleuren van je foto om ze toe te voegen (maximaal zes), gebruik "Eigen kleur toevoegen" om zelf een kleur te kiezen, tik op de X van een kleur om die te verwijderen en sleep om de volgorde te wijzigen. Geef je palet een naam en tik op "Palet bewaren". Je kunt het ook delen als afbeelding van een paletkaart.
 
-Ja. Houd in de Galerij een willekeurige creatie ingedrukt en kies "Bewerken in Playground" om deze opnieuw te openen met de creatieve hulpmiddelen.
+### Kan ik een bewaard palet bewerken?
 
-### Hoe verwijder ik een creatie?
+Ja. Tik in de Galerij op een palet om het opnieuw te openen in de editor, breng je wijzigingen aan en tik op "Palet bijwerken". Je kunt een palet ook ingedrukt houden en "Palet bewerken" kiezen.
 
-Houd de creatie in de Galerij ingedrukt en kies "Verwijderen". Je wordt gevraagd te bevestigen.
+### Hoe zet ik een collectie vast of wijzig ik de weergave?
+
+Veeg naar rechts over een collectie, of houd deze ingedrukt, en kies "Vastzetten" om haar bovenaan je galerij te houden. Tik op de weergaveknop in de kop van de Galerij om te wisselen tussen de weergaven Compact, Standaard en Groot.
+
+### Hoe verwijder ik een palet of een collectie?
+
+Houd een palet ingedrukt en kies "Palet verwijderen". Om alle paletten te verwijderen die van dezelfde foto zijn gemaakt, veeg je naar links over de collectie, of houd je deze ingedrukt en kies je "Collectie verwijderen". Je wordt gevraagd dit te bevestigen.
 
 ## Privacy en Gegevens
 
 ### Waar worden mijn gegevens opgeslagen?
 
-Alles, waaronder je opgeslagen creaties, wordt lokaal op je apparaat opgeslagen. We hebben geen servers, geen cloudopslag en geen toegang tot je gegevens.
+Alles, inclusief je bewaarde paletten en een kopie van elke bronfoto, wordt lokaal op je apparaat opgeslagen. We hebben geen servers, geen cloudopslag en geen toegang tot je gegevens.
 
 ### Worden mijn foto's ergens geüpload?
 
-Nooit. Alle verwerking gebeurt volledig op je apparaat.
+Nooit. Kleurextractie en het samenstellen van paletten gebeuren volledig op je apparaat. Als een foto locatiegegevens bevat, stuurt Huepick alleen de coördinaten naar Apple om een plaatsnaam op te zoeken, die daarna bij het palet op je apparaat wordt opgeslagen. De foto zelf wordt nooit verzonden.
 
 ### Welke gegevens verzamelen jullie?
 
@@ -84,7 +92,7 @@ Geen. Geen persoonsgegevens, geen gebruiksanalyse, geen apparaat-ID's. Zie ons v
 
 ### Wat gebeurt er als ik de app verwijder?
 
-Het de-installeren van Huepick verwijdert permanent alle opgeslagen creaties van je apparaat. Omdat er geen cloudback-up of -synchronisatie is, kan dit niet ongedaan worden gemaakt.
+Als je Huepick verwijdert, worden alle bewaarde paletten permanent van je apparaat verwijderd. Omdat Huepick geen accounts of cloudsynchronisatie heeft, kunnen wij ze niet voor je herstellen.
 
 ## Probleemoplossing
 
@@ -96,9 +104,9 @@ Ga naar de Instellingen van je apparaat → Huepick en bevestig dat cameratoegan
 
 Kleurextractie werkt het beste met goed belichte, scherp gefocuste foto's. Probeer natuurlijk licht, vermijd extreme schaduwen of overbelichte hooglichten, en streef naar een verscheidenheid aan tinten in het kader.
 
-### Een creatief hulpmiddel lijkt traag
+### Ik kan een bewaard palet niet vinden
 
-Alle verwerking draait op de hardware van je apparaat. Grotere foto's met een hogere resolutie kunnen even duren; dit is verwacht gedrag, geen bug.
+Paletten zijn gegroepeerd per foto waarvan ze zijn gemaakt, dus zoek in de Galerij naar de collectie van die foto. Vastgezette collecties verschijnen eerst, gevolgd door de rest, van nieuw naar oud.
 
 ### De app blijft crashen
 

@@ -12,7 +12,7 @@ redirect_from:
 
 # Jouw dagelijkse voordeel bij ETF-beleggen.
 
-Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijkse ETF-selecties in vijf secties, ondersteund door actuele marktgegevens, nieuwssentiment en directe analyse die nooit je apparaat verlaat. Filter meer dan 480 fondsen met je eigen rendementsregels met de optionele Premium Screener.
+Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijkse ETF-selecties in vijf secties, ondersteund door actuele marktgegevens, nieuwssentiment en directe analyse die nooit je apparaat verlaat. Zoek in meer dan 5.000 in de VS genoteerde ETF's op naam of ticker, volg je fondsen na het sluiten van de beurs in een dagelijkse samenvatting en met het optionele Premium filter je 480 fondsen op je eigen regels en stel je eigen meldingen in.
 
 <!--gallery-->
 
@@ -26,8 +26,8 @@ Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijks
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">ETF's om te verkennen, met 200+ samengestelde selecties en zoeken op symbool in elke grote categorie</span>
+    <span class="marketing-stat-value">5.000+</span>
+    <span class="marketing-stat-label">in de VS genoteerde ETF's om te doorzoeken op naam of ticker, met 200+ samengestelde selecties in elke grote categorie</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5 min</span>
@@ -45,7 +45,7 @@ Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijks
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Gratis te downloaden op iPhone en iPad, met een optioneel Premium-abonnement voor de Screener. Werkt op iOS 18.0 of hoger.</p>
+  <p class="marketing-meta-note">Gratis te downloaden op iPhone en iPad, met een optioneel Premium-abonnement voor de Screener, eigen meldingen en een grotere dagelijkse samenvatting. Werkt op iOS 18.0 of hoger.</p>
 </div>
 
 <!--hero-end-->
@@ -71,7 +71,7 @@ Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijks
       <p>Lees het verhaal achter de cijfers met sentiment en consensus toegevoegd aan elk fonds, niet alleen een kale prijs.</p>
       <ul class="marketing-list">
         <li>Nieuwssentiment op basis van recente koppen</li>
-        <li>Waarschijnlijkheden van voorspellingsmarkten wanneer een markt naar het fonds verwijst</li>
+        <li>Kansen op gebeurtenissen uit voorspellingsmarkten, waar een gerelateerde markt bestaat</li>
         <li>Kopen-, houden- en verkopen-consensus van analisten in één oogopslag, waar beschikbaar</li>
       </ul>
     </article>
@@ -81,15 +81,16 @@ Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijks
       <ul class="marketing-list">
         <li>Niets wordt naar een cloud geüpload voor analyse</li>
         <li>Contextrijke scenario's gebaseerd op de fundamenten van het fonds</li>
-        <li>Alleen tickersymbolen en datumbereiken worden verzonden om marktgegevens op te halen</li>
+        <li>Verzoeken om marktgegevens bevatten fondstickers, nooit je naam of een account</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Verse data, geen advertenties</h3>
-      <p>Regelmatig ververste prijzen, honderden fondsen en directe zoekfunctie komen zonder advertenties en zonder account.</p>
+      <p>Regelmatig ververste prijzen, duizenden fondsen en directe zoekfunctie komen zonder advertenties en zonder account.</p>
       <ul class="marketing-list">
         <li>Prijzen worden elke vijf minuten ververst zolang de app geopend is</li>
-        <li>480+ ETF's om te verkennen, doorzoekbaar op symbool</li>
+        <li>5.000+ in de VS genoteerde ETF's, doorzoekbaar op naam of ticker</li>
+        <li>Een dagelijkse samenvatting als melding na het sluiten van de beurs, gratis voor maximaal 3 fondsen</li>
         <li>Lichte en donkere modus op iPhone en iPad</li>
       </ul>
     </article>
@@ -121,10 +122,11 @@ Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijks
     </article>
     <article class="marketing-card">
       <h3>Screener (Premium)</h3>
-      <p>Filter meer dan 480 fondsen met je eigen regels, zoals deze week gedaald maar over 3 maanden gestegen.</p>
+      <p>Filter 480 fondsen met je eigen regels, zoals deze week gedaald maar over 3 maanden gestegen.</p>
       <ul class="marketing-list">
-        <li>Rendementsregels van 1 week tot 1 jaar, plus fondsgegevens zoals omvang en kostenratio</li>
-        <li>Alle regels of een van de regels, of begin met een kant-en-klare voorinstelling</li>
+        <li>Rendementsregels van 1 week tot 1 jaar, fondsgegevens zoals omvang en kostenratio, en risicomaatstaven zoals volatiliteit en maximale daling</li>
+        <li>Alle regels of een van de regels, of begin met een van de 15 voorinstellingen</li>
+        <li>Premium voegt ook maximaal 20 eigen meldingen en een dagelijkse samenvatting van 25 fondsen toe</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -162,7 +164,7 @@ Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijks
     </article>
     <article class="marketing-step">
       <h3>Zoek of filter</h3>
-      <p>Zoek een van de 480+ fondsen op symbool op, of gebruik de Premium Screener om te filteren met je eigen rendementsregels.</p>
+      <p>Zoek een van de 5.000+ in de VS genoteerde ETF's op naam of ticker op, of gebruik de Premium Screener om 480 fondsen te filteren met je eigen regels.</p>
     </article>
   </div>
 </section>
@@ -198,14 +200,14 @@ Stop met eindeloos door tickers scrollen. ETFWise levert samengestelde dagelijks
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Gratis om te beginnen</span>
-      <h3 class="marketing-price-summary">Alles is gratis, behalve de Screener.</h3>
-      <p>Dagelijkse selecties, de marktbriefing, diepgaande fondsanalyse, prijsverversingen, sentiment en directe zoekfunctie in 480+ fondsen, zonder account en zonder advertenties. De Screener maakt deel uit van het optionele ETFWise Premium.</p>
+      <h3 class="marketing-price-summary">Dagelijkse selecties, briefing en onderzoek zijn gratis.</h3>
+      <p>Dagelijkse selecties, de marktbriefing, diepgaande fondsanalyse, prijsverversingen, sentiment, directe zoekfunctie in 5.000+ ETF's en een dagelijkse samenvatting van maximaal 3 fondsen, zonder account en zonder advertenties. Het optionele ETFWise Premium voegt de Screener, maximaal 20 eigen meldingen en een dagelijkse samenvatting van maximaal 25 fondsen toe.</p>
       <p class="marketing-price-note">Premium is een automatisch verlengend abonnement met jaar-, halfjaar- en maandplannen, beheerd via je Apple-account. Compatibel met iPhone en iPad op iOS 18.0 of hoger.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacyhouding</span>
       <h3 class="marketing-price-summary">Geen accounts. Geen analyse. Geen advertenties.</h3>
-      <p>Analyse draait op je apparaat en je gegevens blijven bij jou. Alleen tickersymbolen en datumbereiken worden naar financiële dataproviders verzonden om marktprijzen op te halen.</p>
+      <p>Analyse draait op je apparaat en je instellingen blijven bij jou. Verzoeken om openbare marktgegevens bevatten alleen tickersymbolen van fondsen en algemene onderwerptags, nooit je naam of een account.</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/nl/">Privacybeleid lezen</a></p>
     </article>
   </div>

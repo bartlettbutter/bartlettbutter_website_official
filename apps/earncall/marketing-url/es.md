@@ -14,7 +14,7 @@ redirect_from:
 
 # Escucha lo que mueve el trimestre.
 
-**Sigue cómo se mueven las acciones de 20 empresas líderes tras los resultados, qué dijo realmente la dirección en la llamada y cuándo llega el próximo informe, además del calendario completo de resultados de 172 de las mayores empresas cotizadas en EE. UU.**
+**Mira cuándo publican resultados 171 de las mayores empresas cotizadas en EE. UU., recibe un recordatorio antes de que lo hagan las que sigues y sigue cómo se mueven las acciones de 42 empresas líderes tras los resultados y qué dijo realmente la dirección en la llamada.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="Icono de la app EarnCall" width="96" height="96">
@@ -32,11 +32,11 @@ Cada temporada de resultados plantea las mismas tres preguntas sobre una empresa
 
 <div class="marketing-stat-grid" aria-label="EarnCall de un vistazo">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">empresas líderes con perfil en profundidad, de Apple y NVIDIA a TSMC y SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">empresas líderes con perfil en profundidad, de Apple y JPMorgan a Eli Lilly y Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">empresas cotizadas en EE. UU. del top 100 del S&amp;P 500, el DJIA 30 y el Nasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ Cada temporada de resultados plantea las mismas tres preguntas sobre una empresa
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Descargar en el App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Gratis en iPhone y iPad.</p>
+  <p class="marketing-meta-note">Gratis en iPhone y iPad. Requiere iOS 26.2 o posterior.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ Cada temporada de resultados plantea las mismas tres preguntas sobre una empresa
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Panel y clasificaciones</h3>
-      <p>Mira el pulso del mercado del último trimestre de un vistazo: cuántas empresas califican los analistas como alcistas o bajistas, el crecimiento medio de ingresos y el margen bruto medio.</p>
+      <h3>Calendario de resultados y lista de seguimiento</h3>
+      <p>La app se abre en el calendario de resultados: mira qué empresas publican cada día o elige una empresa para ver su próxima llamada y sus llamadas anteriores. Marca con una estrella las empresas que sigues para ver solo sus llamadas.</p>
       <ul class="marketing-list">
-        <li>Sentimiento alcista frente a bajista en el conjunto seguido</li>
-        <li>Clasificaciones por mayores ingresos, mayor crecimiento y mayor margen</li>
-        <li>Una lectura clara del trimestre antes de profundizar</li>
+        <li>Por fecha, en cuadrícula mensual o lista día a día</li>
+        <li>Por empresa, con hasta tres años de llamadas anteriores</li>
+        <li>Un recordatorio la víspera de que publique cada empresa que sigues</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ Cada temporada de resultados plantea las mismas tres preguntas sobre una empresa
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Panel</h3>
-      <p>Empieza con el pulso del mercado y las clasificaciones del último trimestre, y luego profundiza en cualquier nombre.</p>
+      <h3>Calendario</h3>
+      <p>La app se abre aquí: el calendario de resultados desde el mes pasado hasta los próximos tres, por fecha o por empresa.</p>
       <ul class="marketing-list">
-        <li>Sentimiento, crecimiento medio y margen medio</li>
-        <li>Mayores ingresos, mayor crecimiento y mayor margen</li>
+        <li>Cada llamada marcada como Publicada, Hoy o Próxima</li>
+        <li>Las llamadas publicadas muestran el BPA real frente al estimado</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ Cada temporada de resultados plantea las mismas tres preguntas sobre una empresa
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Calendario</h3>
-      <p>El calendario de resultados desde el mes pasado hasta los próximos tres, en cuadrícula mensual o lista agrupada.</p>
+      <h3>Lista de seguimiento</h3>
+      <p>Marca con una estrella las empresas que sigues para filtrar el calendario a sus llamadas y recibir un aviso antes de que publiquen.</p>
       <ul class="marketing-list">
-        <li>Cada llamada marcada como Publicada, Hoy o Próxima</li>
-        <li>Las llamadas publicadas muestran el BPA real frente al estimado</li>
+        <li>Una sola estrella filtra Por fecha y Por empresa</li>
+        <li>Un recordatorio a las 18:00 (hora del este de EE. UU.) la víspera de cada llamada</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ Cada temporada de resultados plantea las mismas tres preguntas sobre una empresa
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Abre el informe</h3>
-      <p>Entra al Panel para ver el pulso del mercado o explora todo el universo de empresas.</p>
+      <h3>Abre el calendario</h3>
+      <p>Entra al calendario de resultados para ver quién publica y cuándo, o explora las empresas destacadas.</p>
     </article>
     <article class="marketing-step">
       <h3>Elige una empresa</h3>
@@ -196,13 +196,13 @@ Cada temporada de resultados plantea las mismas tres preguntas sobre una empresa
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Informativo, no asesoramiento</span>
       <h3 class="marketing-price-summary">Muestra los datos; nunca te dice qué comprar.</h3>
-      <p>EarnCall tiene fines meramente informativos y no es asesoramiento de inversión. Los datos pueden estar retrasados o incompletos; investiga siempre por tu cuenta antes de decidir invertir.</p>
+      <p>EarnCall tiene fines meramente informativos y no es asesoramiento de inversión. EarnCall no está afiliado a ninguno de sus proveedores de datos ni cuenta con su respaldo. Los datos pueden estar retrasados o incompletos; investiga siempre por tu cuenta antes de decidir invertir.</p>
       <p class="marketing-price-note">Hecho para iPhone y iPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Postura de privacidad</span>
       <h3 class="marketing-price-summary">Sin cuenta. Sin rastreo. Sin anuncios.</h3>
-      <p>No requiere registro, y las conclusiones de la llamada se preparan directamente en tu dispositivo. La app solo obtiene datos de mercado públicos.</p>
+      <p>No requiere registro. Las conclusiones de la llamada se preparan directamente en tu dispositivo, y tu lista de seguimiento y tus recordatorios también se quedan ahí. La app solo obtiene datos de mercado públicos.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/es/">Leer política de privacidad</a></p>
     </article>
   </div>

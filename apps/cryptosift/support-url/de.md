@@ -122,7 +122,7 @@ Chart und Risikokennzahlen eines Coins benötigen seine Preishistorie. Wenn die 
 
 ### Der Screener zeigt einen Planbildschirm statt Ergebnissen
 
-Der Screener gehört zu CryptoSift Premium. Wenn du bereits abonniert hast, tippe auf dem Planbildschirm auf **Restore Purchases** und verwende den Apple Account, mit dem du abonniert hast. Wenn du „Plans couldn't be loaded" (Pläne konnten nicht geladen werden) siehst, prüfe deine Verbindung und tippe auf **Try Again** (erneut versuchen).
+Der Screener gehört zu CryptoSift Premium. Wenn du bereits abonniert hast, tippe auf dem Planbildschirm auf **Restore Purchases** und verwende den Apple Account, mit dem du abonniert hast. Wenn du „Couldn't load plans" (Pläne konnten nicht geladen werden) siehst, prüfe deine Verbindung und tippe auf **Try Again** (erneut versuchen).
 
 ### Der Screener zeigt keine Treffer
 

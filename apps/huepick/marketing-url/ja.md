@@ -2,7 +2,7 @@
 layout: app-huepick
 title: Huepick
 app_icon: /assets/app-icons/icon_Huepick.png
-app_description: "写真からパレットを抽出し、クリエイティブツールで画像を変換。無料、プライベート、アカウント不要。"
+app_description: "どんな写真も12色のパレットと、実際のプロジェクトにすぐ使えるパレットに。無料、プライベート、アカウント不要。"
 app_store_url: "https://apps.apple.com/us/app/huepick/id6770318535"
 lang: ja
 permalink: /huepick/ja/
@@ -12,13 +12,13 @@ redirect_from:
 
 # 色を違った視点で見る。どんな写真もパレットに。
 
-インスピレーションを与えるものを何でも撮影すると、Huepickがその中に隠れたパレットを明らかにします。最大12色を、コピーして、理解して、クリエイティブツールで作り変えられる状態で。入力も、検索も、アカウントも、費用も不要です。
+インスピレーションを感じたものを撮るだけで、Huepickがその中にある12の主要な色を見つけ出し、インテリア、車の内装、メイク、ファッション、デザイン向けの6色パレットに変えます。入力も検索もアカウントも費用も不要です。
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Huepick highlights">
   <span class="marketing-chip">12色のパレット</span>
-  <span class="marketing-chip">6つのクリエイティブツール</span>
+  <span class="marketing-chip">5つの実用シナリオ</span>
   <span class="marketing-chip">ダウンロード無料</span>
   <span class="marketing-chip">アカウント不要</span>
 </div>
@@ -29,12 +29,12 @@ redirect_from:
     <span class="marketing-stat-label">どんな写真からも抽出される主要な色。タップひとつで16進数コードにアクセス</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">6</span>
-    <span class="marketing-stat-label">クリエイティブツール：分離、デュオトーン、トリトーン、ピクセル化、ぼかし、グリッチ</span>
+    <span class="marketing-stat-value">5</span>
+    <span class="marketing-stat-label">シナリオ別パレット：インテリア、車の内装、メイク、ファッション、UI・グラフィックデザイン</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">プライベートかつオフライン。写真も作品もあなたのデバイス上に保たれます</span>
+    <span class="marketing-stat-value">6</span>
+    <span class="marketing-stat-label">クラシックな配色ハーモニー。補色からモノクロマティックまで</span>
   </article>
 </div>
 
@@ -52,42 +52,43 @@ redirect_from:
 <section class="marketing-band" aria-labelledby="hp-why-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">色を愛する人が選ぶ理由</p>
-    <h2 id="hp-why-title" class="marketing-section-title">色を捉えて、色で創る。穏やかで、すべてが揃った方法。</h2>
-    <p class="marketing-section-intro">Huepickはインスピレーションの瞬間を、実際に使えるパレットに変えます。さらに明快な分析とクリエイティブツールへと続いていきます。サインアップも通信も一切不要で。</p>
+    <h2 id="hp-why-title" class="marketing-section-title">色をとらえて実際に活かすための、穏やかで実用的な方法。</h2>
+    <p class="marketing-section-intro">Huepickはインスピレーションの瞬間を、実際のプロジェクトで本当に使えるパレットに変えます。登録は一切不要です。</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
       <h3>数秒でパレットを抽出</h3>
-      <p>カメラを何かに向けるか、ライブラリから写真を選ぶだけで、Huepickが最大12色の主要な色を一瞬で引き出します。</p>
+      <p>カメラを何かに向けるか、ライブラリから写真を選ぶだけで、Huepickがその12の主要な色を一瞬で引き出します。</p>
       <ul class="marketing-list">
+        <li>最も大きな色の領域に加えて、最も明るいハイライトと最も深いシャドウ</li>
         <li>任意のスウォッチをタップすると16進数コードをすぐにコピー</li>
-        <li>色を目で見当をつけたり、フレームの中身を当てずっぽうにしたりする必要はもうありません</li>
-        <li>完全オフラインで動作。インスピレーションが湧いた場所ならどこでも</li>
+        <li>抽出はデバイス上で行われ、オフラインでも動作</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>捉えた色を理解する</h3>
-      <p>各パレットは明快なビジュアル内訳を開き、どの色があるかだけでなく、画像を魅力的にしている要素を教えてくれます。</p>
+      <h3>実際のプロジェクトのためのパレット</h3>
+      <p>Huepickは写真の色を各プロジェクトの原則に照らして評価し、それぞれに6色のパレットを作成します。</p>
       <ul class="marketing-list">
-        <li>色の多様性、彩度、明度、コントラストがひと目でわかる</li>
-        <li>多様性スコア、色相の広がり、色ごとの内訳</li>
-        <li>あなたの特定の写真に合わせたスマートなツール推奨</li>
+        <li>インテリアと車の内装は、合う壁と床の色、またはトリムとシートの色と組み合わせ</li>
+        <li>メイクとファッションは、肌のトーンと髪の色に合わせて</li>
+        <li>UI・グラフィックデザインは、メイン、サブ、アクセントの明確な階層で</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>写真をアートに変える</h3>
-      <p>6つのクリエイティブツールで、あなた自身のパレットの色を使ってどんな画像も作り変えられます。</p>
+      <h3>自分好みに</h3>
+      <p>提案に縛られることはありません。カスタムパレットを作り、すっきりとしたパレットカードとして共有できます。</p>
       <ul class="marketing-list">
-        <li>分離、デュオトーン、トリトーン、ピクセル化、ぼかし、グリッチ</li>
-        <li>強度、スタイル、方向などのコントロールで各効果を微調整</li>
-        <li>作品を保存したり、「写真」にダウンロードしたり、共有したり</li>
+        <li>写真の色から選ぶか、カラーピッカーで自分の色を追加</li>
+        <li>不要な色を削除し、スウォッチを好きな順番にドラッグ</li>
+        <li>パレットに名前を付けて、画像として共有</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>デフォルトでプライベート</h3>
-      <p>アカウントなし、分析なし、広告なし。あなたの写真がデバイスから出ることは一切なく、すべてが接続なしで動作します。</p>
+      <p>アカウントなし、分析なし、広告なし。写真とパレットはデバイスに保存されたままです。</p>
       <ul class="marketing-list">
-        <li>保存した作品はローカルに保存されたまま</li>
+        <li>ギャラリーはデバイス上にローカル保存</li>
+        <li>写真に位置情報がある場合、地名を調べるためにその座標だけがAppleに送信されます</li>
         <li>サインアップ不要で、無料で使えます</li>
       </ul>
     </article>
@@ -98,31 +99,31 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">プロダクトの構成</p>
     <h2 id="hp-modes-title" class="marketing-section-title">3つの作業スペース、そして全体を貫く一貫したカラーフロー。</h2>
-    <p class="marketing-section-intro">Huepickの各パートは、同じ明快で手触りのあるスタイルを保ちながら、色を引き出す、色で遊ぶ、作ったものに戻るという異なる目的に応えます。</p>
+    <p class="marketing-section-intro">同じわかりやすく触感のあるスタイルのまま、Huepickの各パートは異なる目的に応えます。写真から始める、ひとつの色を軸に探る、保存したものに戻る。</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>分析</h3>
-      <p>12色のパレットを抽出し、詳細なビジュアル内訳とツールの提案とともに探索します。</p>
+      <h3>新規コレクション</h3>
+      <p>写真を撮るか選び、その12色を確認したら、5つの実用シナリオ向けのパレットを生成します。</p>
       <ul class="marketing-list">
-        <li>多様性スコアと色相の広がりを示す概要</li>
-        <li>色温度、明度、コントラスト、彩度の読み取り</li>
+        <li>いつでも撮り直しや写真の変更が可能</li>
+        <li>「パレットを生成」で5つのシナリオを一度に作成</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Playground</h3>
-      <p>6つのクリエイティブツールで画像を作り変えます。あなたの写真に合わせた提案がガイドします。</p>
+      <h3>配色ハーモニー</h3>
+      <p>シナリオパレットの任意の色を長押しすると、その色を軸にした完全なパレットを作成できます。</p>
       <ul class="marketing-list">
-        <li>分離、デュオトーン、トリトーン、ピクセル化、ぼかし、グリッチ</li>
-        <li>強度、スタイル、方向などのコントロールで各効果を調整</li>
+        <li>補色、類似色、トライアド、スプリット補色、テトラード、モノクロマティック</li>
+        <li>各ハーモニーで8色のセットが得られます</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>ギャラリー</h3>
-      <p>保存した作品はすべてここにあり、インスピレーションが戻ったらいつでも見返せます。</p>
+      <p>保存したパレットはすべてここに集まり、インスピレーションのもとになった写真ごとにまとめられます。</p>
       <ul class="marketing-list">
-        <li>保存した作品をいつでも再編集</li>
-        <li>タップひとつで「写真」にダウンロードまたは共有</li>
+        <li>お気に入りのコレクションを上部にピン留め</li>
+        <li>コンパクト、標準、大のレイアウトを切り替え</li>
       </ul>
     </article>
   </div>
@@ -131,28 +132,28 @@ redirect_from:
 <section class="marketing-band" aria-labelledby="hp-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">使い方</p>
-    <h2 id="hp-flow-title" class="marketing-section-title">写真から完成した作品まで、簡単な5ステップ。</h2>
+    <h2 id="hp-flow-title" class="marketing-section-title">写真から保存済みパレットまで、5つの簡単なステップで。</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
       <h3>写真を撮るか選ぶ</h3>
-      <p>インスピレーションを与えるものにカメラを向けるか、ライブラリから既存の写真を選びます。アカウントも設定も不要。</p>
+      <p>新規コレクションを始め、インスピレーションを感じたものにカメラを向けるか、ライブラリから写真を選びます。アカウントも設定も不要です。</p>
     </article>
     <article class="marketing-step">
       <h3>パレットを見る</h3>
-      <p>最大12色の主要な色が瞬時に抽出されます。任意のスウォッチをタップして16進数コードをコピー。</p>
+      <p>12の主要な色が一瞬で抽出されます。任意のスウォッチをタップすると16進数コードをコピーできます。</p>
     </article>
     <article class="marketing-step">
-      <h3>分析を探る</h3>
-      <p>色相、色温度、明度、コントラスト、彩度を確認し、Huepickが推奨するツールを見てみましょう。</p>
+      <h3>パレットを生成</h3>
+      <p>各シナリオに6色のパレットが届きます：インテリア、車の内装、メイク、ファッション、UI・グラフィックデザイン。</p>
     </article>
     <article class="marketing-step">
-      <h3>ツールで遊ぶ</h3>
-      <p>あなたの画像に合わせたスマートな提案にガイドされながら、6つのクリエイティブツールで写真を変換します。</p>
+      <h3>探索してカスタマイズ</h3>
+      <p>色を長押ししてハーモニーを探るか、カスタムパレットを作って自分らしく並べましょう。</p>
     </article>
     <article class="marketing-step">
       <h3>保存して共有</h3>
-      <p>作品をギャラリーに保存したり、「写真」にダウンロードしたり、直接共有したり、すべてオフラインで行えます。</p>
+      <p>パレットに名前を付けてギャラリーに保存するか、パレットカードの画像として共有します。</p>
     </article>
   </div>
 </section>
@@ -165,15 +166,15 @@ redirect_from:
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
       <h3>好きなルックのライブラリを作る</h3>
-      <p>どんな作品も保存して、いつでも見返したり再編集したりできます。どのパレットの正確な16進数コードもタップひとつでコピーして、作品全体で再利用できます。</p>
+      <p>保存したパレットはすべて元の写真とまとめて保管され、いつでも開き直して編集できます。正確な16進数コードをタップひとつでコピーし、あらゆる作品で再利用しましょう。</p>
     </article>
     <article class="marketing-story-card">
       <h3>クリエイティブな人のために</h3>
       <ul class="marketing-list">
-        <li>ブランドパレットを選び、練り上げるデザイナー</li>
-        <li>ムードボードを探るフォトグラファーやアーティスト</li>
-        <li>トーンを合わせるDIYデコレーターやメイクアップアーティスト</li>
-        <li>アクセシブルでブランドに沿ったインターフェースを構築する開発者</li>
+        <li>塗料、床材、アクセントを選ぶ住まいの持ち主やデコレーター</li>
+        <li>色味を合わせるファッション好きやメイクアップアーティスト</li>
+        <li>ブランドに沿ったインターフェースを作るデザイナーや開発者</li>
+        <li>車内のカラースキームを考える車好き</li>
       </ul>
     </article>
   </div>
@@ -187,14 +188,14 @@ redirect_from:
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">今すぐ使える</span>
-      <h3 class="marketing-price-summary">現在のすべての機能を無料で利用できます。</h3>
-      <p>パレットの抽出、完全な分析の探索、6つすべてのクリエイティブツールの利用、ギャラリーの保管を、アカウントなしで。</p>
+      <h3 class="marketing-price-summary">すべての機能を無料で利用できます。</h3>
+      <p>パレットの抽出、5つのシナリオパレットの生成、ハーモニーの探索、カスタムパレットの作成、ギャラリーの保存まで、アカウントなしで。</p>
       <p class="marketing-price-note">iOS 18.6以降のiPhoneおよびiPadに対応。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">プライバシーの姿勢</span>
-      <h3 class="marketing-price-summary">サーバーなし。クラウドなし。トラッキングなし。</h3>
-      <p>あなたの写真がデバイスから出ることは一切ありません。抽出、分析、そしてすべてのクリエイティブツールがローカルで動作します。</p>
+      <h3 class="marketing-price-summary">アカウントなし。クラウドなし。トラッキングなし。</h3>
+      <p>写真がデバイスから出ることはありません。色の抽出とパレット作成はローカルで行われ、写真に位置座標がある場合に限り、地名を調べるためにその座標だけがAppleに送信されます。</p>
       <p class="marketing-price-note"><a href="/huepick/privacy/ja/">プライバシーポリシーを読む</a></p>
     </article>
   </div>
@@ -202,7 +203,7 @@ redirect_from:
 
 <section class="marketing-cta-panel" aria-labelledby="hp-next-title">
   <h2 id="hp-next-title">あなたの周りの色を見てみませんか？</h2>
-  <p>Huepickをダウンロードして、すぐにパレットの抽出を始めましょう。インスピレーションが湧いたときにいつでもクリエイティブツールを手元に。</p>
+  <p>Huepickをダウンロードして今すぐパレットの抽出を始め、インスピレーションが訪れたときに次のプロジェクトのパレットをいつでも手元に。</p>
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/huepick/support/ja/">サポートを見る</a>
     <a class="marketing-inline-link" href="/huepick/privacy/ja/">プライバシーポリシーを読む</a>

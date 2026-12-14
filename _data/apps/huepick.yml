@@ -17,13 +17,6 @@ en:
     # languages (see the layout's en fallback), so it carries no translatable
     # copy. `alt` is a generic, per-screen accessible description.
     alt: "Huepick app screen"
-    shots:
-      - /assets/screenshots/huepick/01-inspiration.png
-      - /assets/screenshots/huepick/02-welcome.png
-      - /assets/screenshots/huepick/03-capture.png
-      - /assets/screenshots/huepick/04-palette.png
-      - /assets/screenshots/huepick/05-analysis.png
-      - /assets/screenshots/huepick/06-isolate.png
-      - /assets/screenshots/huepick/07-pixelize.png
-      - /assets/screenshots/huepick/08-blur.png
-      - /assets/screenshots/huepick/09-gallery.png
+    # Hidden until screenshots of the current (1.0.3) app are added: the
+    # earlier set showed the removed Analyze and Playground screens.
+    shots: []

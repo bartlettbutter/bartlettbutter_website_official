@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/sayminder/de/
 ---
 
-**Gültig ab:** 8. November 2026
+**Gültig ab:** 13. Dezember 2026
 
 Sayminder („die App") ist eine kostenlose, sprachgesteuerte Erinnerungs-App für iPhone und iPad. Der Datenschutz steht im Mittelpunkt ihrer Entwicklung. Diese Erklärung erläutert genau, welche Daten bei der Nutzung von Sayminder eine Rolle spielen und, noch wichtiger, welche nicht.
 
@@ -25,7 +25,7 @@ Sayminder („die App") ist eine kostenlose, sprachgesteuerte Erinnerungs-App f�
 | Werden meine Daten verkauft oder weitergegeben? | Nein |
 | Ist die App für Kinder sicher? | Ja |
 
-Ihre Erinnerungen, der von Ihnen gesprochene Text, Ihre Terminplanung und die Sprachausgabe bleiben alle auf Ihrem Gerät. Wir betreiben keine Server, die Ihre Daten empfangen.
+Ihre Erinnerungen, deren Transkripte, Ihre Terminplanung und die Sprachausgabe bleiben alle auf Ihrem Gerät. Ihre Sprache wird auf Ihrem Gerät transkribiert, wenn für Ihre Sprache ein geräteinternes Sprachmodell verfügbar ist; andernfalls wird Ihr Audio zur Transkription an Apple gesendet, wie unten beschrieben. Wir betreiben keine Server, die Ihre Daten empfangen.
 
 ## Welche Daten werden erhoben
 
@@ -35,7 +35,7 @@ Ihre Erinnerungen, der von Ihnen gesprochene Text, Ihre Terminplanung und die Sp
 
 ### Mikrofon & Spracherkennung
 
-Wenn Sie die Berechtigung für Mikrofon und Spracherkennung erteilen, wird Ihre Sprache transkribiert, damit daraus eine Erinnerung werden kann. Die Erkennung bevorzugt Apples geräteinterne Spracherkennung, sofern Ihr Sprachmodell verfügbar ist; ist dieses Modell nicht verfügbar, wird der standardmäßige Spracherkennungspfad des Systems verwendet, um Ihr Audio zu transkribieren. Sayminder sendet Ihr Audio oder Ihre Transkripte an keinen von uns kontrollierten Server.
+Wenn Sie die Berechtigung für Mikrofon und Spracherkennung erteilen, wird Ihre Sprache transkribiert, damit daraus eine Erinnerung werden kann. Ist Apples geräteinternes Sprachmodell für Ihre Sprache verfügbar, verlangt Sayminder die Erkennung auf dem Gerät, sodass Ihr Audio auf Ihrem Gerät bleibt. Ist es nicht verfügbar, wird Ihr Audio an Apple gesendet, das es auf seinen Servern transkribiert und den Text zurückgibt, gemäß der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/). Sayminder sendet Ihr Audio oder Ihre Transkripte an keinen von uns kontrollierten Server.
 
 ### Erinnerungen & Notizen
 
@@ -69,11 +69,11 @@ Es werden keine weiteren Berechtigungen angefordert: weder Kamera, Kontakte, Fot
 
 ## Dienste von Drittanbietern
 
-Sayminder bindet keine Analyse-, Werbe- oder Tracking-Dienste von Drittanbietern ein. Die Spracherkennung nutzt Apples geräteinterne und systemeigene Spracherkennungs-Frameworks; Terminplanung und Sprachausgabe nutzen Apples System-Frameworks. Diese laufen als Teil des Betriebssystems auf Ihrem Gerät. Die optionale Feiertagsebene nutzt Apples MapKit, um Ihr Land zu ermitteln, und den öffentlichen Dienst Nager.Date, um Feiertage abzurufen; Nager.Date erhält nur einen Ländercode.
+Sayminder bindet keine Analyse-, Werbe- oder Tracking-Dienste von Drittanbietern ein. Die Spracherkennung nutzt Apples Spracherkennungs-Framework, das auf Ihrem Gerät läuft, wenn für Ihre Sprache ein geräteinternes Modell verfügbar ist, und Ihr Audio andernfalls zur Transkription an Apple sendet. Terminplanung und Sprachausgabe nutzen Apples System-Frameworks, die als Teil des Betriebssystems auf Ihrem Gerät laufen. Die optionale Feiertagsebene nutzt Apples MapKit, um Ihr Land zu ermitteln, und den öffentlichen Dienst Nager.Date, um Feiertage abzurufen; Nager.Date erhält nur einen Ländercode.
 
 ## Weitergabe von Daten
 
-Wir verkaufen, vermieten, lizenzieren oder teilen Ihre Daten mit niemandem. Sayminder erzeugt keinen Netzwerkverkehr, der Ihre Erinnerungen, Ihre Stimme, Ihre Transkripte oder Ihre Kalenderdaten überträgt. Der einzige Drittanbieterdienst, den die App kontaktiert, ist Nager.Date, für die oben beschriebene optionale Feiertagsabfrage, und er erhält lediglich einen Ländercode.
+Wir verkaufen, vermieten, lizenzieren oder teilen Ihre Daten mit niemandem. Sayminder erzeugt keinen Netzwerkverkehr, der Ihre Erinnerungen, Ihre Transkripte oder Ihre Kalenderdaten überträgt. Ihre Stimme wird nur an Apple gesendet, und nur wenn für Ihre Sprache kein geräteinternes Sprachmodell verfügbar ist, wie oben beschrieben. Der einzige Drittanbieterdienst, den die App kontaktiert, ist Nager.Date, für die oben beschriebene optionale Feiertagsabfrage, und er erhält lediglich einen Ländercode.
 
 ## Aufbewahrung & Löschung von Daten
 

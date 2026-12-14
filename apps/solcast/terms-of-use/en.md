@@ -16,7 +16,7 @@ Solcast is licensed to you, not sold, under Apple's [Licensed Application End Us
 
 ## Free and Premium Features
 
-Solcast is free to download, with no ads and no account. The 7-day and hourly forecasts, Today's Briefing and outfit picks, all 16 everyday indices, official weather warnings, weather-change alerts, and up to 4 saved cities are free. Solcast Premium adds pollen forecasts for the pollen you react to; health insights such as flu, COVID-19, and RSV activity and mold, asthma, and joint-pain risk; mosquito and tick activity and garden advice; beach and water conditions for coastal cities; and unlimited saved cities. If your subscription ends, the Premium features stop; cities beyond the free limit stay saved, but you can't add more.
+Solcast is free to download, with no ads and no account. The 7-day and hourly forecasts, Today's Briefing and outfit picks, all 16 everyday indices, official weather warnings, weather-change alerts, and up to 4 saved cities are free. Solcast Premium adds pollen forecasts for the pollen you react to; health insights such as flu, COVID-19, and RSV activity and mold, asthma, joint-pain, and migraine risk; mosquito and tick activity and garden advice; beach and water conditions for coastal cities; and unlimited saved cities. If your subscription ends, the Premium features stop; cities beyond the free limit stay saved, but you can't add more.
 
 ## Auto-Renewable Subscriptions
 

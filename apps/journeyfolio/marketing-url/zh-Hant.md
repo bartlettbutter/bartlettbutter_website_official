@@ -85,10 +85,10 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>預設私密</h3>
-      <p>沒有賬戶，沒有分析，沒有廣告。一切都儲存在你的裝置上，即使訊號微弱或全無也依然可用。</p>
+      <p>沒有賬戶，沒有分析，沒有廣告。行程和文件透過你自己的iCloud在你的裝置之間同步，即使訊號微弱或全無也依然可用。</p>
       <ul class="marketing-list">
         <li>當你已在路上時可離線使用</li>
-        <li>個人行程資料採用簡單的所有權模式</li>
+        <li>與你邀請的人共享行程，一起規劃</li>
       </ul>
     </article>
   </div>

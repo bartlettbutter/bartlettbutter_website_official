@@ -103,7 +103,7 @@ Solcast legge il meteo per te e ti dice cosa significa per la tua giornata: cosa
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Fino a sei consigli per la tua giornata, i più importanti per primi, appena apri l'app.</p>
+      <p>Fino a 10 consigli per la tua giornata (16 con Premium), i più importanti per primi, appena apri l'app.</p>
       <ul class="marketing-list">
         <li>Avvisi per temporali, caldo, freddo, qualità dell'aria, allergie e influenza</li>
         <li>Festività in molti paesi</li>
@@ -198,8 +198,8 @@ Solcast legge il meteo per te e ti dice cosa significa per la tua giornata: cosa
       <h3 class="marketing-price-summary">Pollini, informazioni su salute e attività all'aperto, e città illimitate.</h3>
       <ul class="marketing-list">
         <li>Previsioni dei pollini di graminacee, alberi ed erbe infestanti in molti paesi, con 5 giorni di previsioni per i pollini a cui reagisci</li>
-        <li>L'attività di influenza, COVID-19 e RSV di questa settimana negli USA, in Inghilterra e in gran parte d'Europa</li>
-        <li>Previsioni per muffe, asma e dolori articolari, più l'attività di zanzare e zecche</li>
+        <li>L'attività di influenza, COVID-19 e RSV di questa settimana negli USA, in Giappone, a Hong Kong e in gran parte d'Europa</li>
+        <li>Previsioni per muffe, asma, dolori articolari ed emicrania, più l'attività di zanzare e zecche</li>
         <li>Consigli per annaffiare il giardino e condizioni del mare per le città costiere</li>
         <li>Città salvate illimitate</li>
       </ul>

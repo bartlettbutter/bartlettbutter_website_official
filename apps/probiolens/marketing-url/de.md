@@ -83,11 +83,11 @@ Probiotika-Etiketten stecken voller Stammnamen, KBE-Angaben und proprietärer Mi
     </article>
     <article class="marketing-card">
       <h3>Für dein Ziel einkaufen</h3>
-      <p>Sag ProbioLens, wofür du einkaufst – etwa Antibiotika-Einnahme, Reisen oder Regelmäßigkeit – und sieh vor dem Kauf, welche Stämme die Forschung dafür untersucht hat.</p>
+      <p>Mit ProbioLens Premium wählst du im Tab My Goals, wofür du einkaufst – etwa Antibiotika-Einnahme, Reisen oder einen regelmäßigen Stuhlgang – und siehst vor dem Kauf, welche Stämme die Forschung für jedes Ziel untersucht hat.</p>
       <ul class="marketing-list">
-        <li>Untersuchte Stämme und Mengen für dein Ziel</li>
+        <li>Untersuchte Stämme und Mengen für jedes Ziel</li>
         <li>Stammcodes, auf die du im Regal achten solltest</li>
-        <li>Jeder Scan zeigt, welche Inhaltsstoffe passen</li>
+        <li>Hinweise zu Sicherheit und Eignung aus Angaben, die du selbst hinzufügst</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ Probiotika-Etiketten stecken voller Stammnamen, KBE-Angaben und proprietärer Mi
       <p>Starte mit Ein Produkt, Vergleichen oder einer Sammlung – je nach anstehender Entscheidung.</p>
     </article>
     <article class="marketing-step">
-      <h3>Setze dein Ziel (optional)</h3>
-      <p>Sag ProbioLens, wofür du einkaufst, damit jeder Scan die passenden Inhaltsstoffe hervorheben kann.</p>
+      <h3>Prüfe deinen Ziel-Leitfaden (optional)</h3>
+      <p>Öffne mit Premium den Tab My Goals, um zu sehen, worauf du auf dem Etikett für deine Einkaufsziele achten solltest.</p>
     </article>
     <article class="marketing-step">
       <h3>Erfasse das Etikett</h3>

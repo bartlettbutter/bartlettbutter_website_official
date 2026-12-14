@@ -14,7 +14,7 @@ redirect_from:
 
 # Hoor wat het kwartaal beweegt.
 
-**Volg hoe de aandelen van 20 toonaangevende bedrijven na de cijfers bewegen, wat het management echt zei in de call en wanneer het volgende rapport komt, plus de volledige cijferagenda van 172 van de grootste in de VS genoteerde bedrijven.**
+**Zie wanneer 171 van de grootste in de VS genoteerde bedrijven cijfers publiceren, krijg een herinnering voordat de bedrijven die je volgt dat doen, en volg hoe de aandelen van 42 toonaangevende bedrijven na de cijfers bewegen en wat het management echt zei in de call.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall app-icoon" width="96" height="96">
@@ -32,11 +32,11 @@ Elk cijferseizoen roept dezelfde drie vragen op over een bedrijf: hoe bewoog het
 
 <div class="marketing-stat-grid" aria-label="EarnCall in één oogopslag">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">toonaangevende bedrijven uitgebreid geprofileerd, van Apple en NVIDIA tot TSMC en SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">toonaangevende bedrijven uitgebreid geprofileerd, van Apple en JPMorgan tot Eli Lilly en Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">in de VS genoteerde bedrijven uit de top 100 van de S&amp;P 500, de DJIA 30 en de Nasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ Elk cijferseizoen roept dezelfde drie vragen op over een bedrijf: hoe bewoog het
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download in de App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Gratis op iPhone en iPad.</p>
+  <p class="marketing-meta-note">Gratis op iPhone en iPad. Werkt op iOS 26.2 of later.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ Elk cijferseizoen roept dezelfde drie vragen op over een bedrijf: hoe bewoog het
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard en ranglijsten</h3>
-      <p>Zie de marktpols voor het laatste kwartaal in één oogopslag: hoeveel bedrijven analisten bullish of bearish beoordelen, de gemiddelde omzetgroei en de gemiddelde brutomarge.</p>
+      <h3>Cijferagenda en volglijst</h3>
+      <p>De app opent op de cijferagenda: zie welke bedrijven op een bepaalde dag rapporteren, of kies een bedrijf voor zijn volgende call en zijn eerdere calls. Geef de bedrijven die je volgt een ster om alleen hun calls te zien.</p>
       <ul class="marketing-list">
-        <li>Bullish versus bearish sentiment over de gevolgde set</li>
-        <li>Ranglijsten voor hoogste omzet, snelste groei en hoogste marge</li>
-        <li>Een helder beeld van het kwartaal voordat je de diepte ingaat</li>
+        <li>Op datum als maandrooster of lijst per dag</li>
+        <li>Per bedrijf, met tot drie jaar aan eerdere calls</li>
+        <li>Een herinnering de avond voordat een bedrijf dat je volgt rapporteert</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ Elk cijferseizoen roept dezelfde drie vragen op over een bedrijf: hoe bewoog het
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard</h3>
-      <p>Begin met de marktpols en ranglijsten van het laatste kwartaal en duik dan in elke naam.</p>
+      <h3>Agenda</h3>
+      <p>Hier opent de app: de cijferagenda van de afgelopen maand tot de komende drie, op datum of per bedrijf.</p>
       <ul class="marketing-list">
-        <li>Sentiment, gemiddelde groei en gemiddelde marge</li>
-        <li>Hoogste omzet, snelste groei en hoogste marge</li>
+        <li>Elke call gemarkeerd als Gerapporteerd, Vandaag of Aankomend</li>
+        <li>Gerapporteerde calls tonen werkelijke versus verwachte WPA</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ Elk cijferseizoen roept dezelfde drie vragen op over een bedrijf: hoe bewoog het
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Agenda</h3>
-      <p>De cijferagenda van de afgelopen maand tot de komende drie, als maandrooster of gegroepeerde lijst.</p>
+      <h3>Volglijst</h3>
+      <p>Geef de bedrijven die je volgt een ster om de agenda op hun calls te filteren en een seintje te krijgen voordat ze rapporteren.</p>
       <ul class="marketing-list">
-        <li>Elke call gemarkeerd als Gerapporteerd, Vandaag of Aankomend</li>
-        <li>Gerapporteerde calls tonen werkelijke versus verwachte WPA</li>
+        <li>Eén ster filtert zowel Op datum als Per bedrijf</li>
+        <li>Een herinnering om 18.00 uur ET de avond vóór elke call</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ Elk cijferseizoen roept dezelfde drie vragen op over een bedrijf: hoe bewoog het
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Open de briefing</h3>
-      <p>Start in het Dashboard voor de marktpols, of blader door het hele bedrijfsuniversum.</p>
+      <h3>Open de agenda</h3>
+      <p>Start in de cijferagenda om te zien wie wanneer rapporteert, of blader door de uitgelichte bedrijven.</p>
     </article>
     <article class="marketing-step">
       <h3>Kies een bedrijf</h3>
@@ -196,13 +196,13 @@ Elk cijferseizoen roept dezelfde drie vragen op over een bedrijf: hoe bewoog het
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Informatief, geen advies</span>
       <h3 class="marketing-price-summary">Het toont de data; het zegt nooit wat je moet kopen.</h3>
-      <p>EarnCall is uitsluitend informatief en is geen beleggingsadvies. Data kan vertraagd of onvolledig zijn; doe altijd je eigen onderzoek voordat je beleggingsbeslissingen neemt.</p>
+      <p>EarnCall is uitsluitend informatief en is geen beleggingsadvies. EarnCall is niet gelieerd aan een van zijn data-aanbieders en wordt door geen van hen onderschreven. Data kan vertraagd of onvolledig zijn; doe altijd je eigen onderzoek voordat je beleggingsbeslissingen neemt.</p>
       <p class="marketing-price-note">Gebouwd voor iPhone en iPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacyhouding</span>
       <h3 class="marketing-price-summary">Geen account. Geen tracking. Geen advertenties.</h3>
-      <p>Geen registratie nodig, en de kern van de call wordt direct op je toestel voorbereid. De app haalt alleen openbare marktdata op.</p>
+      <p>Geen registratie nodig. De kern van de call wordt direct op je toestel voorbereid, en je volglijst en herinneringen blijven daar ook. De app haalt alleen openbare marktdata op.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/nl/">Lees het privacybeleid</a></p>
     </article>
   </div>

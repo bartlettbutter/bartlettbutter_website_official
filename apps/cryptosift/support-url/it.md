@@ -122,7 +122,7 @@ Il grafico e i dati di rischio di una moneta richiedono il suo storico dei prezz
 
 ### Lo Screener mostra una schermata dei piani invece dei risultati
 
-Lo Screener fa parte di CryptoSift Premium. Se ti sei già abbonato, tocca **Restore Purchases** nella schermata dei piani con l'Account Apple usato per l'abbonamento. Se vedi "Plans couldn't be loaded" (impossibile caricare i piani), controlla la connessione e tocca **Try Again** (riprova).
+Lo Screener fa parte di CryptoSift Premium. Se ti sei già abbonato, tocca **Restore Purchases** nella schermata dei piani con l'Account Apple usato per l'abbonamento. Se vedi "Couldn't load plans" (impossibile caricare i piani), controlla la connessione e tocca **Try Again** (riprova).
 
 ### Lo Screener non mostra corrispondenze
 

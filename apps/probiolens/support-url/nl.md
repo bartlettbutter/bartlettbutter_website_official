@@ -18,7 +18,7 @@ We willen dat ProbioLens geweldig voor je werkt. Blader door de onderwerpen hier
 ### Hoe scan ik een etiket?
 
 1. Open ProbioLens en kies hoe je wilt scannen: **Eén product scannen**, **Producten vergelijken** of **Een collectie scannen**.
-2. Stel eventueel je winkeldoelen in zodat elke scan de passende ingrediënten kan markeren.
+2. Open eventueel met Premium eerst het tabblad **My Goals** om te zien waar je op een etiket op moet letten voor je winkeldoelen.
 3. Fotografeer het Supplement Facts-paneel of upload een foto uit je bibliotheek.
 4. Draai of snijd de afbeelding bij zodat alleen het feitenpaneel wordt gelezen.
 5. Bekijk het snelle koopoverzicht en open daarna de diepe educatieve analyse voor meer.
@@ -90,9 +90,9 @@ Onderzoek naar probiotica is vaak stamspecifiek. ProbioLens koppelt een onderzoc
 
 Waar referentiehoeveelheden beschikbaar zijn, wordt de etikethoeveelheid getoond als onder, binnen of boven het veelal onderzochte bereik, met een duidelijke opmerking over hoeveelheden per portie versus per dag.
 
-### Hoe werkt Koop voor je doel?
+### Hoe werkt het tabblad My Goals?
 
-Stel een doel in, zoals antibioticagebruik, reizen, regelmaat, een opgeblazen gevoel of lactosevertering. Vóór het kopen somt ProbioLens op wat onderzoek voor dat doel heeft bestudeerd en de stamcodes om op te letten; daarna toont elk gescand etiket welke van zijn ingrediënten passen. Het toont wat is onderzocht, niet wat voor jou werkt, en alles blijft op je apparaat.
+Het tabblad **My Goals** maakt deel uit van ProbioLens Premium. Kies een of meer van de 12 winkeldoelen, zoals antibioticagebruik, reizen, een regelmatige stoelgang, een opgeblazen gevoel of lactosevertering, en voeg eventueel gegevens toe onder **About you** (over jou). Open daarna **What to Look For** (waar je op let): een gids over wat onderzoek voor elk doel heeft bestudeerd, in welke hoeveelheden, en op welke stamcodes je op een etiket kunt letten, plus opmerkingen voor jou op basis van je gegevens. Je doelen en gegevens verschijnen alleen op het tabblad My Goals, niet in scanresultaten of vergelijkingen. Het toont wat is onderzocht, niet wat voor jou werkt, en alles blijft op je apparaat.
 
 ### Hoe bewaar ik een scan?
 
@@ -128,7 +128,7 @@ Geen. ProbioLens heeft geen accounts, geen analyse, geen tracking en geen advert
 
 ### Hoe verwijder ik mijn gegevens?
 
-Wis bewaarde scans via Instellingen → Scangeschiedenis wissen en wis je doelen via Instellingen → Je doelen. Om alles te verwijderen, verwijder je ProbioLens van je apparaat.
+Wis bewaarde scans via Instellingen → Privacy & Data (privacy en gegevens) → Clear scan history (scangeschiedenis wissen) en wis je doelen en gegevens via Instellingen → Privacy & Data (privacy en gegevens) → Clear goals and details (doelen en gegevens wissen), wat ook kan op het tabblad My Goals. Om alles te verwijderen, verwijder je ProbioLens van je apparaat.
 
 ## Machtigingen
 

@@ -38,7 +38,7 @@ All purchases are processed by Apple, so we cannot issue refunds directly. To re
 
 ## Not Investment Advice
 
-ETFWise is for informational and educational purposes only and is not investment, financial, or tax advice. Its daily picks and Screener results are not personalized recommendations to buy or sell any security. Market data and news come from third-party services and may be delayed, incomplete, or inaccurate, and past performance does not guarantee future results. Do your own research or consult a licensed financial professional before investing.
+ETFWise is for informational and educational purposes only and is not investment, financial, or tax advice. Its daily picks and Screener results are not personalized recommendations to buy or sell any security. Market data and news come from third-party services that are not affiliated with ETFWise and do not endorse it, and may be delayed, incomplete, or inaccurate, and past performance does not guarantee future results. Do your own research or consult a licensed financial professional before investing.
 
 ## Changes to These Terms
 

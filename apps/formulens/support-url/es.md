@@ -111,7 +111,7 @@ Elige **Revisar mi rutina** y añade un producto por paso en el orden en que los
 
 ### ¿Cómo guardo un escaneo?
 
-Toca el botón de guardar después de analizar un producto y añade un nombre personalizado, etiquetas y notas. FormuLens sugiere un nombre a partir de tu foto y conserva una pequeña miniatura de ella. El producto aparecerá en la pestaña **Guardados**, donde puedes buscar por nombre, etiqueta o ingrediente y filtrar por etiqueta.
+Toca el botón de guardar después de analizar un producto y añade un nombre personalizado, etiquetas y notas. FormuLens sugiere un nombre a partir de tu foto y conserva una pequeña miniatura de ella. El producto aparecerá en la pestaña **My Shelf**, donde puedes buscar por nombre, etiqueta o ingrediente y filtrar por etiqueta.
 
 ## Solución de Problemas
 

@@ -85,10 +85,10 @@ Stop met jongleren met screenshots, verspreide e-mails en halfafgemaakte spreads
     </article>
     <article class="marketing-card">
       <h3>Standaard privé</h3>
-      <p>Geen accounts, geen analyse, geen advertenties. Alles leeft op je apparaat en blijft bruikbaar, zelfs als het signaal zwak of onbestaand is.</p>
+      <p>Geen accounts, geen analyse, geen advertenties. Reizen en documenten worden via je eigen iCloud op je apparaten gesynchroniseerd en blijven bruikbaar, zelfs als het signaal zwak of onbestaand is.</p>
       <ul class="marketing-list">
         <li>Klaar voor offline gebruik wanneer je al onderweg bent</li>
-        <li>Eenvoudig eigendomsmodel voor persoonlijke reisgegevens</li>
+        <li>Deel een reis met de mensen die je uitnodigt en plan samen</li>
       </ul>
     </article>
   </div>

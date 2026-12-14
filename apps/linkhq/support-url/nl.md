@@ -43,7 +43,7 @@ Ja. LinkHQ is gratis te downloaden en te gebruiken, zonder advertenties en zonde
 
 ### Verzamelt LinkHQ mijn gegevens?
 
-Nee. Er zijn geen accounts, geen analyses, geen tracking en geen advertenties. Je bibliotheek wordt alleen op je apparaat opgeslagen en nooit geüpload. Zie ons volledige [Privacybeleid](https://bartlettbutter.com/linkhq/privacy/nl/) voor details.
+Nee. Er zijn geen accounts, geen analyses, geen tracking en geen advertenties. Je bibliotheek wordt alleen op je apparaat opgeslagen en nooit geüpload, tenzij je zelf een back-up exporteert. Zie ons volledige [Privacybeleid](https://bartlettbutter.com/linkhq/privacy/nl/) voor details.
 
 ### Hoe sorteert LinkHQ mijn links in categorieën?
 
@@ -93,25 +93,37 @@ Ga naar Settings en tik op Rate LinkHQ. De App Store-pagina van LinkHQ opent, wa
 
 Ga naar Settings en tik op Delete All Links. Na bevestiging wordt elke bewaarde link van je apparaat verwijderd. Dit kan niet ongedaan worden gemaakt.
 
+### Hoe maak ik een back-up van mijn links of zet ik ze over naar een nieuw apparaat?
+
+Ga naar Settings en tik onder Backup op Export Links. Kies LinkHQ Backup, dat alles bewaart, ook notities, tags, favorieten en wat je al hebt geopend, of Browser Bookmarks (HTML) voor browsers en andere apps, en kies dan in Bestanden waar je het bestand opslaat, bijvoorbeeld in iCloud Drive. Tik op je nieuwe apparaat op Import Links en kies de back-up.
+
+### Kan ik links importeren uit een andere app?
+
+Ja. Tik in Settings onder Backup op Import Links en kies een LinkHQ-back-up, een bladwijzerbestand uit je browser of een CSV-export uit Pocket, Instapaper of Raindrop.io. Links die je al hebt bewaard, worden overgeslagen. Een .zip-export moet je eerst uitpakken in Bestanden.
+
+### Kan LinkHQ me herinneren aan links die ik nog niet heb geopend?
+
+Ja. Schakel in Settings onder Reminders Weekly Reminder in en kies de dag en het tijdstip. Eén keer per week stelt LinkHQ een van de links voor die je nog niet hebt geopend, en als je op de melding tikt, opent hij in LinkHQ. LinkHQ vraagt toestemming voor meldingen wanneer je dit de eerste keer inschakelt, en de herinneringen worden op je apparaat gepland.
+
+### Kan ik Siri, Opdrachten of Spotlight gebruiken met LinkHQ?
+
+Ja. Zeg tegen Siri bijvoorbeeld "Save a link to LinkHQ" of "Surprise me with LinkHQ", of gebruik de Opdrachten-app om een link te bewaren, een bewaarde link te openen of een willekeurige ongeopende link te openen. Je bewaarde links verschijnen ook in Spotlight: zoek vanaf het beginscherm naar een titel, notitie, tag of trefwoord en tik op het resultaat om de link in LinkHQ te openen. De Spotlight-index blijft op je apparaat.
+
 ## Toestemmingen
 
 ### Heeft LinkHQ bijzondere toestemmingen nodig?
 
-Nee. LinkHQ vraagt niet om de microfoon, camera, contacten, foto's, gezondheidsgegevens of locatie. Links bewaren vanuit het deelmenu en ze opnieuw openen bij de bron vereist die toestemmingen niet.
+Alleen meldingen, en alleen als je de wekelijkse herinnering inschakelt. LinkHQ vraagt niet om de microfoon, camera, contacten, foto's, gezondheidsgegevens of locatie. Links bewaren vanuit het deelmenu, ze opnieuw openen bij de bron, back-up en importeren, Siri en Opdrachten, en zoeken met Spotlight vereisen geen toestemming.
 
 ### Waarom gebruikt LinkHQ het netwerk?
 
-Alleen om de links op te zoeken die je bewaart. Om de titel en voorvertoning van een link te tonen, en te controleren of hij nog beschikbaar is, vraagt LinkHQ het de eigen site van de link, hetzelfde verzoek dat je browser zou doen, en laadt het de voorvertoning van waar die site naar verwijst. Trefwoorden en sorteren op onderwerp gebeuren op je apparaat. Je bibliotheek zelf wordt nooit geüpload.
+Alleen om de links op te zoeken die je bewaart. Om de titel en voorvertoning van een link te tonen, en te controleren of hij nog beschikbaar is, vraagt LinkHQ het de eigen site van de link, hetzelfde verzoek dat je browser zou doen, en laadt het de voorvertoning van waar die site naar verwijst. Trefwoorden en sorteren op onderwerp gebeuren op je apparaat. Je bibliotheek zelf wordt nooit geüpload, tenzij je zelf een back-up exporteert.
 
 ## Probleemoplossing
 
 ### Een link kreeg geen echte titel
 
 Sommige sites vereisen aanmelding om hun inhoud te tonen, dus kan LinkHQ alleen de tekst gebruiken die met de link werd gedeeld, en een handmatig geplakte link houdt zijn webadres als titel tot je hem bewerkt. Sommige sites beperken ook hoe vaak ze kunnen worden opgevraagd. LinkHQ probeert het opnieuw de volgende keer dat je de app opent, dus een ontbrekende titel vult zich vaak vanzelf in. Je kunt de titel altijd zelf bewerken.
-
-### Een bewaarde link verschijnt niet meteen
-
-Een link die je vanuit het deelmenu bewaart terwijl LinkHQ op de achtergrond open is, verschijnt mogelijk pas nadat je de app sluit en opnieuw opent.
 
 ### Open Original opende de browser in plaats van de app
 

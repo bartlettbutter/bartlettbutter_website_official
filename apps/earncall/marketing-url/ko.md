@@ -14,7 +14,7 @@ redirect_from:
 
 # 분기를 움직이는 신호를 들으세요.
 
-**주요 20개 기업의 주가가 실적 발표 후 어떻게 움직이는지, 콜에서 경영진이 실제로 무엇을 말했는지, 다음 보고가 언제 나오는지 추적하세요. 여기에 미국 상장 대형 172개 기업의 전체 실적 일정까지 담았습니다.**
+**미국 상장 대형 171개 기업이 언제 실적을 발표하는지 확인하고, 팔로우하는 기업이 발표하기 전에 알림을 받으세요. 주요 42개 기업의 주가가 실적 발표 후 어떻게 움직이는지, 콜에서 경영진이 실제로 무엇을 말했는지도 추적할 수 있습니다.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall 앱 아이콘" width="96" height="96">
@@ -32,11 +32,11 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="한눈에 보는 EarnCall">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">주요 기업을 깊이 있게 프로파일링, Apple과 NVIDIA부터 TSMC와 SAP까지</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">주요 기업을 깊이 있게 프로파일링, Apple과 JPMorgan부터 Eli Lilly와 Exxon Mobil까지</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">미국 상장 기업 추적, S&amp;P 500 상위 100, DJIA 30, Nasdaq-100에서</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="App Store에서 다운로드">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhone과 iPad에서 무료.</p>
+  <p class="marketing-meta-note">iPhone과 iPad에서 무료. iOS 26.2 이상 필요.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>대시보드 및 리더보드</h3>
-      <p>최신 분기의 시장 맥박을 한눈에. 애널리스트가 강세 또는 약세로 평가한 기업 수, 평균 매출 성장률, 평균 총이익률을 확인하세요.</p>
+      <h3>실적 캘린더 및 관심 목록</h3>
+      <p>앱을 열면 바로 실적 일정이 나타납니다. 어느 날 어떤 기업이 발표하는지 보거나, 기업을 골라 다음 콜과 과거 콜을 확인하세요. 팔로우하는 기업에 별을 표시하면 그 기업들의 콜만 볼 수 있습니다.</p>
       <ul class="marketing-list">
-        <li>추적 대상 전반의 강세 대 약세 심리</li>
-        <li>매출 최상위, 가장 빠른 성장, 최고 마진 리더보드</li>
-        <li>파고들기 전에 분기를 명확하게 파악</li>
+        <li>날짜별: 월 그리드 또는 일별 목록</li>
+        <li>기업별: 최대 3년간의 과거 콜</li>
+        <li>팔로우하는 각 기업의 실적 발표 전날 저녁에 알림</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>대시보드</h3>
-      <p>최신 분기의 시장 맥박과 리더보드로 시작해 어떤 종목이든 파고드세요.</p>
+      <h3>캘린더</h3>
+      <p>앱이 처음 열리는 곳. 지난달부터 향후 3개월까지의 실적 일정을 날짜별 또는 기업별로.</p>
       <ul class="marketing-list">
-        <li>심리, 평균 성장률, 평균 마진</li>
-        <li>매출 최상위, 가장 빠른 성장, 최고 마진</li>
+        <li>각 콜에 보고 완료, 오늘, 예정 표시</li>
+        <li>보고 완료된 콜은 실제 대 예상 EPS 표시</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ redirect_from:
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>캘린더</h3>
-      <p>지난달부터 향후 3개월까지의 실적 일정을 월 그리드 또는 그룹 목록으로.</p>
+      <h3>관심 목록</h3>
+      <p>팔로우하는 기업에 별을 표시하면 캘린더를 그 기업들의 콜로 좁히고, 발표 전에 미리 알림을 받을 수 있습니다.</p>
       <ul class="marketing-list">
-        <li>각 콜에 보고 완료, 오늘, 예정 표시</li>
-        <li>보고 완료된 콜은 실제 대 예상 EPS 표시</li>
+        <li>별 하나로 날짜별과 기업별 모두 필터링</li>
+        <li>각 콜 전날 미국 동부 시간 오후 6시에 알림</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ redirect_from:
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>브리핑 열기</h3>
-      <p>시장 맥박을 보려면 대시보드로, 또는 전체 기업 유니버스를 둘러보세요.</p>
+      <h3>캘린더 열기</h3>
+      <p>실적 캘린더로 바로 들어가 누가 언제 발표하는지 보거나, 주요 기업을 둘러보세요.</p>
     </article>
     <article class="marketing-step">
       <h3>기업 선택</h3>
@@ -196,13 +196,13 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">정보 제공일 뿐, 조언 아님</span>
       <h3 class="marketing-price-summary">데이터를 보여줄 뿐, 무엇을 사라고 말하지 않습니다.</h3>
-      <p>EarnCall은 정보 제공 목적일 뿐이며 투자 조언이 아닙니다. 데이터는 지연되거나 불완전할 수 있습니다. 투자 결정 전에 항상 직접 조사하세요.</p>
+      <p>EarnCall은 정보 제공 목적일 뿐이며 투자 조언이 아닙니다. EarnCall은 어떤 데이터 제공업체와도 제휴 관계가 없으며 그들의 보증을 받지도 않습니다. 데이터는 지연되거나 불완전할 수 있습니다. 투자 결정 전에 항상 직접 조사하세요.</p>
       <p class="marketing-price-note">iPhone과 iPad를 위해 제작.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">개인정보 보호 태도</span>
       <h3 class="marketing-price-summary">계정 없음. 추적 없음. 광고 없음.</h3>
-      <p>가입이 필요 없으며, 콜의 핵심은 기기에서 직접 준비됩니다. 앱은 공개 시장 데이터만 가져옵니다.</p>
+      <p>가입이 필요 없습니다. 콜의 핵심은 기기에서 직접 준비되며, 관심 목록과 알림도 기기에 머뭅니다. 앱은 공개 시장 데이터만 가져옵니다.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/ko/">개인정보처리방침 읽기</a></p>
     </article>
   </div>

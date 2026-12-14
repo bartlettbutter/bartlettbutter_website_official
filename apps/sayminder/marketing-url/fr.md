@@ -68,9 +68,9 @@ Le rappel le plus rapide est celui que vous prononcez. Touchez le micro, dites q
     </article>
     <article class="marketing-card">
       <h3>Il vous parvient vraiment</h3>
-      <p>Les rappels se déclenchent en alarmes prioritaires qui percent le mode silencieux et Concentration, avec un compte à rebours sur l'écran verrouillé et l'îlot dynamique.</p>
+      <p>Les rappels ponctuels, quotidiens et hebdomadaires se déclenchent en alarmes prioritaires qui percent le mode silencieux et Concentration, avec un compte à rebours sur l'écran verrouillé et l'îlot dynamique.</p>
       <ul class="marketing-list">
-        <li>Bascule vers une notification urgente au besoin</li>
+        <li>Les rappels mensuels arrivent en notifications urgentes, tout comme les autres quand les alarmes ne sont pas autorisées</li>
         <li>Reportez depuis l'alerte selon l'intervalle choisi (5 à 60 min)</li>
         <li>Un rappel n'est jamais ignoré en silence</li>
       </ul>
@@ -86,7 +86,7 @@ Le rappel le plus rapide est celui que vous prononcez. Touchez le micro, dites q
     </article>
     <article class="marketing-card">
       <h3>Privé par défaut</h3>
-      <p>La reconnaissance vocale s'exécute sur l'appareil quand votre langue le permet, et les rappels ne sont stockés que sur votre appareil.</p>
+      <p>La reconnaissance vocale s'exécute sur l'appareil quand le modèle de votre langue est disponible (sinon, c'est Apple qui transcrit), et les rappels ne sont stockés que sur votre appareil.</p>
       <ul class="marketing-list">
         <li>Sans compte, sans analytique, sans publicité</li>
         <li>Les jours fériés optionnels ne partagent qu'un code pays avec le service de jours fériés</li>
@@ -175,7 +175,7 @@ Le rappel le plus rapide est celui que vous prononcez. Touchez le micro, dites q
       <h3>Pensé pour de vraies routines quotidiennes</h3>
       <ul class="marketing-list">
         <li>Rappels de médicaments et de rendez-vous qui percent le silencieux</li>
-        <li>Routines récurrentes qui se répètent chaque jour, semaine ou mois</li>
+        <li>Routines qui se répètent chaque jour ou semaine en alarmes, ou chaque mois en notifications</li>
         <li>Une vue optionnelle en lecture seule de vos événements de calendrier existants</li>
         <li>Quiconque trouve taper des rappels plus lent que les dire</li>
       </ul>

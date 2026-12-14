@@ -39,7 +39,7 @@ Alle Käufe werden von Apple abgewickelt, daher können wir Rückerstattungen ni
 
 ## Keine Anlageberatung
 
-ETFWise dient ausschließlich Informations- und Bildungszwecken und ist keine Anlage-, Finanz- oder Steuerberatung. Die täglichen Auswahlen und Screener-Ergebnisse sind keine persönlichen Empfehlungen zum Kauf oder Verkauf von Wertpapieren. Marktdaten und Nachrichten stammen von Drittanbieterdiensten und können verzögert, unvollständig oder ungenau sein, und die Wertentwicklung in der Vergangenheit ist keine Garantie für künftige Ergebnisse. Recherchieren Sie selbst oder wenden Sie sich an eine zugelassene Finanzfachperson, bevor Sie investieren.
+ETFWise dient ausschließlich Informations- und Bildungszwecken und ist keine Anlage-, Finanz- oder Steuerberatung. Die täglichen Auswahlen und Screener-Ergebnisse sind keine persönlichen Empfehlungen zum Kauf oder Verkauf von Wertpapieren. Marktdaten und Nachrichten stammen von Drittanbieterdiensten, die weder mit ETFWise verbunden sind noch ETFWise befürworten, und können verzögert, unvollständig oder ungenau sein, und die Wertentwicklung in der Vergangenheit ist keine Garantie für künftige Ergebnisse. Recherchieren Sie selbst oder wenden Sie sich an eine zugelassene Finanzfachperson, bevor Sie investieren.
 
 ## Änderungen dieser Bedingungen
 

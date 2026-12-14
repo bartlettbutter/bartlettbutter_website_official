@@ -43,7 +43,7 @@ Ja. LinkHQ ist kostenlos zum Herunterladen und Nutzen, ohne Werbung und ohne Kon
 
 ### Erfasst LinkHQ meine Daten?
 
-Nein. Es gibt keine Konten, keine Analyse, kein Tracking und keine Werbung. Deine Bibliothek wird nur auf deinem Gerät gespeichert und nie hochgeladen. Einzelheiten findest du in unserer vollständigen [Datenschutzerklärung](https://bartlettbutter.com/linkhq/privacy/de/).
+Nein. Es gibt keine Konten, keine Analyse, kein Tracking und keine Werbung. Deine Bibliothek wird nur auf deinem Gerät gespeichert und nie hochgeladen, es sei denn, du exportierst selbst ein Backup. Einzelheiten findest du in unserer vollständigen [Datenschutzerklärung](https://bartlettbutter.com/linkhq/privacy/de/).
 
 ### Wie sortiert LinkHQ meine Links in Kategorien?
 
@@ -93,25 +93,37 @@ Ja. Aller Text folgt der Textgröße deines Geräts, bis zu den größten Größ
 
 Öffne Settings und tippe auf Delete All Links. Nach deiner Bestätigung wird jeder gesicherte Link von deinem Gerät entfernt. Das lässt sich nicht rückgängig machen.
 
+### Wie sichere ich meine Links oder übertrage sie auf ein neues Gerät?
+
+Öffne Settings und tippe unter Backup auf Export Links. Wähle LinkHQ Backup, das alles behält, auch Notizen, Tags, Favoriten und was du schon geöffnet hast, oder Browser Bookmarks (HTML) für Browser und andere Apps, und wähle dann in der Dateien-App, wo die Datei gespeichert wird, etwa in iCloud Drive. Tippe auf deinem neuen Gerät auf Import Links und wähle das Backup.
+
+### Kann ich Links aus einer anderen App importieren?
+
+Ja. Tippe in Settings unter Backup auf Import Links und wähle ein LinkHQ-Backup, eine Lesezeichendatei aus dem Browser oder einen CSV-Export aus Pocket, Instapaper oder Raindrop.io. Bereits gesicherte Links werden übersprungen. Einen .zip-Export musst du zuerst in der Dateien-App entpacken.
+
+### Kann LinkHQ mich an Links erinnern, die ich noch nicht geöffnet habe?
+
+Ja. Aktiviere in Settings unter Reminders die Option Weekly Reminder und wähle Tag und Uhrzeit. Einmal pro Woche schlägt LinkHQ einen der Links vor, die du noch nicht geöffnet hast, und ein Tippen auf die Mitteilung öffnet ihn in LinkHQ. Beim ersten Aktivieren fragt LinkHQ nach der Berechtigung für Mitteilungen, und die Erinnerungen werden auf deinem Gerät geplant.
+
+### Kann ich Siri, Kurzbefehle oder Spotlight mit LinkHQ nutzen?
+
+Ja. Sag Siri zum Beispiel „Save a link to LinkHQ“ oder „Surprise me with LinkHQ“, oder nutze die Kurzbefehle-App, um einen Link zu sichern, einen gesicherten Link zu öffnen oder einen zufälligen ungeöffneten Link zu öffnen. Deine gesicherten Links erscheinen auch in Spotlight: Suche auf dem Home-Bildschirm nach einem Titel, einer Notiz, einem Tag oder einem Schlagwort und tippe auf das Ergebnis, um den Link in LinkHQ zu öffnen. Der Spotlight-Index bleibt auf deinem Gerät.
+
 ## Berechtigungen
 
 ### Braucht LinkHQ besondere Berechtigungen?
 
-Nein. LinkHQ fragt nicht nach Mikrofon, Kamera, Kontakten, Fotos, Gesundheitsdaten oder Standort. Links aus dem Teilen-Menü zu sichern und an ihrer Quelle wieder zu öffnen, braucht diese Berechtigungen nicht.
+Nur Mitteilungen, und nur wenn du die wöchentliche Erinnerung aktivierst. LinkHQ fragt nicht nach Mikrofon, Kamera, Kontakten, Fotos, Gesundheitsdaten oder Standort. Links aus dem Teilen-Menü zu sichern, sie an ihrer Quelle wieder zu öffnen, Backup und Import, Siri und Kurzbefehle sowie die Spotlight-Suche brauchen keine Berechtigung.
 
 ### Warum nutzt LinkHQ das Netzwerk?
 
-Nur um die Links nachzuschlagen, die du sicherst. Um Titel und Vorschau eines Links zu zeigen und zu prüfen, ob er noch verfügbar ist, fragt LinkHQ die Website des Links selbst, dieselbe Anfrage, die dein Browser stellen würde, und lädt das Vorschaubild von dort, wohin diese Website verweist. Schlagwörter und Themensortierung entstehen auf deinem Gerät. Deine Bibliothek selbst wird nie hochgeladen.
+Nur um die Links nachzuschlagen, die du sicherst. Um Titel und Vorschau eines Links zu zeigen und zu prüfen, ob er noch verfügbar ist, fragt LinkHQ die Website des Links selbst, dieselbe Anfrage, die dein Browser stellen würde, und lädt das Vorschaubild von dort, wohin diese Website verweist. Schlagwörter und Themensortierung entstehen auf deinem Gerät. Deine Bibliothek selbst wird nie hochgeladen, es sei denn, du exportierst selbst ein Backup.
 
 ## Fehlerbehebung
 
 ### Ein Link hat keinen echten Titel bekommen
 
 Manche Websites verlangen eine Anmeldung, um ihre Inhalte zu zeigen. Dann kann LinkHQ nur den Text nutzen, der mit dem Link geteilt wurde, und ein von Hand eingefügter Link behält seine Webadresse als Titel, bis du ihn bearbeitest. Manche Websites begrenzen auch, wie oft sie abgefragt werden können. LinkHQ versucht es beim nächsten Öffnen der App erneut, sodass sich ein fehlender Titel oft von selbst ergänzt. Den Titel kannst du jederzeit selbst bearbeiten.
-
-### Ein gesicherter Link erscheint nicht sofort
-
-Ein Link, den du aus dem Teilen-Menü sicherst, während LinkHQ im Hintergrund geöffnet ist, erscheint unter Umständen erst, wenn du die App schließt und neu öffnest.
 
 ### Open Original hat den Browser statt der App geöffnet
 

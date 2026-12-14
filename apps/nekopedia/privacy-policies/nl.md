@@ -10,9 +10,9 @@ redirect_from:
 ---
 
 
-**Ingangsdatum:** 8 november 2026
+**Ingangsdatum:** 13 december 2026
 
-Nekopedia ("de App") is een gratis iOS-applicatie die kattenrassen identificeert aan de hand van foto's. Privacy is hier geen bijzaak, maar de manier waarop de App vanaf dag één is gebouwd. Dit beleid legt in gewone taal precies uit hoe uw informatie wordt verwerkt. Kort samengevat: die blijft bij u.
+Nekopedia ("de App") is een iOS-applicatie die gratis te downloaden is, met een optioneel Premium-abonnement, en die kattenrassen identificeert aan de hand van foto's. Privacy is hier geen bijzaak, maar de manier waarop de App vanaf dag één is gebouwd. Dit beleid legt in gewone taal precies uit hoe uw informatie wordt verwerkt. Kort samengevat: die blijft bij u.
 
 ## Korte Versie
 
@@ -26,7 +26,7 @@ Nekopedia ("de App") is een gratis iOS-applicatie die kattenrassen identificeert
 | Worden mijn gegevens verkocht of gedeeld? | Nee |
 | Kunnen kinderen de app veilig gebruiken? | Ja |
 
-Uw foto's worden volledig op uw apparaat verwerkt en verlaten het nooit. Rasherkenning werkt volledig offline. De enige netwerkverzoeken die de App doet zijn voor het ophalen van rasinformatie, afbeeldingen en spelinhoud voor weergave.
+Uw foto's worden volledig op uw apparaat verwerkt en verlaten het nooit. Rasherkenning werkt volledig offline. Afgezien van de App Store- en Kaarten-diensten van Apple zijn de enige netwerkverzoeken die de App doet bedoeld voor het ophalen van rasinformatie, afbeeldingen en spelinhoud voor weergave.
 
 ## Gegevens die We Verzamelen
 
@@ -34,7 +34,7 @@ Geen. We verzamelen, bewaren of verzenden geen persoonlijke gegevens. De App bev
 
 ## Foto's en Camera-/Bibliotheektoegang
 
-De App vraagt camerarechten uitsluitend om u in staat te stellen foto's van katten te maken voor rasidentificatie. Om een bestaande foto te gebruiken, opent de App de standaard fotokiezer van iOS. U kiest de foto en de App ontvangt alleen die foto, zonder toegang tot de rest van uw fotobibliotheek. Foto's die u maakt of selecteert worden volledig op uw apparaat geanalyseerd met behulp van on-device intelligentie. Uw foto's worden nooit geüpload naar een server.
+De App vraagt camerarechten uitsluitend om u in staat te stellen foto's van katten te maken voor rasidentificatie. Om een bestaande foto te gebruiken, opent de App de standaard fotokiezer van iOS. U kiest de foto en de App ontvangt alleen die foto, zonder toegang tot de rest van uw fotobibliotheek. Foto's die u maakt of selecteert worden volledig op uw apparaat geanalyseerd met behulp van on-device intelligentie. Als u AI-kunstportretten maakt (een Premium-functie), worden die op uw apparaat gegenereerd door Apples Image Playground, onderdeel van Apple Intelligence, op basis van uw foto en de stijl die u kiest. De App bewaart de portretten niet. Als u op 'Bewaar in Foto's' tikt, vraagt de App om toegang voor alleen toevoegen om dat portret in uw fotobibliotheek te bewaren; uw bibliotheek kan de App niet lezen. Uw foto's worden nooit geüpload naar een server.
 
 ## Lokaal Opgeslagen Gegevens
 
@@ -42,9 +42,20 @@ Rasscan-resultaten die u opslaat in Favorieten worden alleen op uw apparaat opge
 
 ## Diensten van Derden
 
-De App maakt uitsluitend verbinding met externe kattenreferentiediensten om weergave-inhoud op te halen: rasinformatie (temperament, statistieken, geschiedenis), ras- en quizafbeeldingen, en weetjes.
+De App maakt uitsluitend verbinding met deze diensten om weergave-inhoud op te halen:
+
+- **The Cat API** (thecatapi.com): rasfoto's, foto's en antwoordkeuzes voor de Fotoquiz, en Engelstalige details voor rassen buiten de 48 ingebouwde profielen. De verzoeken vragen de rassenlijst of foto's van een bepaald ras op.
+- **catfact.ninja**: kattenfeiten voor Kattenweetjes en de weetjes bij elk ras, alleen als de App op Engels is ingesteld. De verzoeken bevatten alleen een paginanummer.
+- **Wikimedia Commons** (wikimedia.org): de rasfoto van de Lykoi. Het verzoek vraagt alleen die afbeelding op.
+- **Apple Kaarten**: kaarttegels voor het gebied dat op de Ontdekken-kaart wordt getoond.
+
+Zoals bij elke internetverbinding kunnen deze diensten het IP-adres van uw apparaat zien.
 
 **Er worden geen persoonlijke gegevens, apparaat-ID's of trackinginformatie in enig verzoek opgenomen.** Geen enkel verzoek identificeert u, en er worden nooit analyse- of advertentiegegevens verzonden.
+
+## Premium-abonnement
+
+Nekopedia Premium is een optioneel, automatisch verlengd abonnement. Aankopen, verlengingen en herstelacties worden door Apple via de App Store (StoreKit) onder uw Apple-account verwerkt, zodat uw betaalgegevens ons nooit bereiken. De App controleert uw abonnementsstatus bij Apple om Premium-functies te ontgrendelen, en die controles sturen ons geen persoonlijke informatie. Zie de [Gebruiksvoorwaarden](/nekopedia/terms/nl/) voor de details van het abonnement.
 
 ## Gegevens Delen
 
@@ -55,12 +66,13 @@ We verkopen, verhuren of delen geen gebruikersgegevens met derden. Er zijn geen 
 | Machtiging | Waarom We het Vragen | Vereist? |
 |------------|---------------------|----------|
 | Camera | Om katten te fotograferen voor rasidentificatie | Optioneel (u kunt uw fotobibliotheek gebruiken) |
+| Foto's (alleen toevoegen) | Om AI-kunstportretten die u maakt in uw fotobibliotheek te bewaren | Optioneel (wordt alleen gevraagd als u op 'Bewaar in Foto's' tikt) |
 
-Er worden geen andere machtigingen gevraagd of gebruikt. De App gebruikt geen locatie, contacten, microfoon, tracking, meldingen of andere gevoelige toegang.
+Er worden geen andere machtigingen gevraagd of gebruikt, en de App kan uw fotobibliotheek niet lezen. De App gebruikt geen locatie, contacten, microfoon, tracking, meldingen of andere gevoelige toegang.
 
 ## Gegevensbewaring en -verwijdering
 
-Aangezien we geen gegevens verzamelen op onze servers, is er niets om te bewaren of te verwijderen aan onze kant. Alle lokaal opgeslagen gegevens, inclusief favorieten en scangeschiedenis, worden automatisch verwijderd wanneer u de App van uw apparaat verwijdert.
+Aangezien we geen gegevens verzamelen op onze servers, is er niets om te bewaren of te verwijderen aan onze kant. Alle lokaal opgeslagen gegevens, inclusief favorieten en scangeschiedenis, worden automatisch verwijderd wanneer u de App van uw apparaat verwijdert. AI-kunstportretten die u in Foto's hebt bewaard, blijven in uw fotobibliotheek staan tot u ze daar verwijdert.
 
 ## Uw Rechten
 

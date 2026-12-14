@@ -17,7 +17,7 @@ L'application Barkpedia vous est concédée sous licence, et non vendue, conform
 
 ## Fonctionnalités Gratuites et Premium
 
-Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des Races, les Anecdotes Canines et votre meilleur résultat Race sur mesure sont gratuits. Barkpedia Premium ajoute vos cinq meilleurs résultats Race sur mesure, avec les pourcentages de correspondance et les jauges de traits, ainsi que des portraits Art IA de votre chien dans six styles : Anime, Royal, Super-héros, Astronaute, Chef cuisinier et Détective. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend les résultats complets de Race sur mesure.
+Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des races, les Anecdotes canines et votre meilleur résultat Race sur mesure sont gratuits. Barkpedia Premium ajoute vos cinq meilleurs résultats Race sur mesure, avec les pourcentages de correspondance et les jauges de traits, ainsi que des portraits Art IA de votre chien dans six styles : Anime, Royal, Super-héros, Astronaute, Chef cuisinier et Détective. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend les résultats complets de Race sur mesure.
 
 ## Abonnements à Renouvellement Automatique
 
@@ -31,7 +31,7 @@ Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scan
 
 ## Gérer et Annuler votre Abonnement
 
-Vous pouvez changer de forfait ou annuler à tout moment dans **Réglages → votre nom → Abonnements** sur votre appareil, ou en ouvrant les **Réglages** de Barkpedia et en touchant **Gérer l'abonnement**. L'annulation arrête le prochain renouvellement ; Premium reste actif jusqu'à la fin de la période de facturation en cours. Supprimer l'application n'annule pas votre abonnement.
+Vous pouvez changer de forfait ou annuler à tout moment dans **Réglages → votre nom → Abonnements** sur votre appareil, ou en ouvrant les **Réglages** de Barkpedia et en touchant **Gérer l’abonnement**. L'annulation arrête le prochain renouvellement ; Premium reste actif jusqu'à la fin de la période de facturation en cours. Supprimer l'application n'annule pas votre abonnement.
 
 ## Remboursements
 

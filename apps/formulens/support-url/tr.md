@@ -111,7 +111,7 @@ Evet. Herhangi bir bileşene dokunarak ne işe yaradığına dair sade bir açı
 
 ### Bir taramayı nasıl kaydederim?
 
-Bir ürünü analiz ettikten sonra kaydet düğmesine dokunun ve özel bir ad, etiketler ve notlar ekleyin. FormuLens fotoğrafınızdan bir ad önerir ve küçük bir önizlemesini saklar. Ürününüz, ada, etikete veya içeriğe göre arama yapabileceğiniz ve etikete göre filtreleyebileceğiniz **Kaydedilenler** sekmesinde görünür.
+Bir ürünü analiz ettikten sonra kaydet düğmesine dokunun ve özel bir ad, etiketler ve notlar ekleyin. FormuLens fotoğrafınızdan bir ad önerir ve küçük bir önizlemesini saklar. Ürününüz, ada, etikete veya içeriğe göre arama yapabileceğiniz ve etikete göre filtreleyebileceğiniz **My Shelf** (Rafım) sekmesinde görünür.
 
 ## Sorun giderme
 

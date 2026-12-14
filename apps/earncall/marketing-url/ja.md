@@ -14,7 +14,7 @@ redirect_from:
 
 # 四半期を動かす声を聞く。
 
-**主要20社の株価が決算後にどう動くか、コールで経営陣が実際に何を語ったか、次の発表がいつ来るかを追跡。さらに米国上場の主要172社の決算スケジュールもまるごと把握できます。**
+**米国上場の主要171社がいつ決算を発表するかを確認し、フォロー中の企業の発表前にはリマインダーを受け取れます。さらに主要42社の株価が決算後にどう動くか、コールで経営陣が実際に何を語ったかも追跡できます。**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall アプリアイコン" width="96" height="96">
@@ -32,11 +32,11 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="EarnCall をひと目で">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">主要企業を詳細にプロファイル。Apple や NVIDIA から TSMC、SAP まで</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">主要企業を詳細にプロファイル。Apple や JPMorgan から Eli Lilly、Exxon Mobil まで</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">米国上場企業を追跡。S&amp;P 500 上位100、DJIA 30、Nasdaq-100 から</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="App Store でダウンロード">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhone と iPad で無料。</p>
+  <p class="marketing-meta-note">iPhone と iPad で無料。iOS 26.2 以降が必要です。</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>ダッシュボードとランキング</h3>
-      <p>最新四半期の市場の脈動をひと目で。アナリストが強気・弱気と評価する企業数、平均売上成長率、平均粗利率がわかります。</p>
+      <h3>決算カレンダーとウォッチリスト</h3>
+      <p>アプリを開くとまず決算スケジュール。どの日にどの企業が発表するかを確認したり、企業を選んで次回と過去のコールを見たりできます。フォローする企業に星を付ければ、そのコールだけを表示できます。</p>
       <ul class="marketing-list">
-        <li>追跡対象全体の強気対弱気のセンチメント</li>
-        <li>売上トップ、成長最速、粗利最高のランキング</li>
-        <li>掘り下げる前に四半期を明快に把握</li>
+        <li>「日付別」は月グリッドまたは日ごとのリストで</li>
+        <li>「企業別」では最大3年分の過去のコールを</li>
+        <li>フォロー中の各企業の決算発表前日の夕方にリマインダー</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>ダッシュボード</h3>
-      <p>最新四半期の市場の脈動とランキングから始め、どの企業にも掘り下げられます。</p>
+      <h3>カレンダー</h3>
+      <p>アプリの起動先。先月から今後3か月までの決算スケジュールを、日付別または企業別に表示。</p>
       <ul class="marketing-list">
-        <li>センチメント、平均成長率、平均利益率</li>
-        <li>売上トップ、成長最速、粗利最高</li>
+        <li>各コールに「報告済み」「本日」「予定」を表示</li>
+        <li>報告済みのコールは実績 EPS と予想 EPS を表示</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ redirect_from:
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>カレンダー</h3>
-      <p>先月から今後3か月までの決算スケジュールを、月グリッドまたはグループ化リストで表示。</p>
+      <h3>ウォッチリスト</h3>
+      <p>フォローする企業に星を付けると、カレンダーをそのコールだけに絞り込め、発表前にリマインダーを受け取れます。</p>
       <ul class="marketing-list">
-        <li>各コールに「報告済み」「本日」「予定」を表示</li>
-        <li>報告済みのコールは実績 EPS と予想 EPS を表示</li>
+        <li>1つの星で「日付別」と「企業別」の両方を絞り込み</li>
+        <li>各コールの前日、米国東部時間午後6時にリマインダー</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ redirect_from:
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>ブリーフィングを開く</h3>
-      <p>市場の脈動を見るならダッシュボードへ。企業ユニバース全体を見渡すこともできます。</p>
+      <h3>カレンダーを開く</h3>
+      <p>決算カレンダーを開いて誰がいつ発表するかを確認するか、注目企業を見て回れます。</p>
     </article>
     <article class="marketing-step">
       <h3>企業を選ぶ</h3>
@@ -196,13 +196,13 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">情報提供であり助言ではない</span>
       <h3 class="marketing-price-summary">データを示すだけで、何を買うべきかは決して伝えません。</h3>
-      <p>EarnCall は情報提供のみを目的とし、投資助言ではありません。データは遅延または不完全な場合があります。投資判断の前に必ずご自身で調べてください。</p>
+      <p>EarnCall は情報提供のみを目的とし、投資助言ではありません。EarnCall は、いずれのデータ提供元とも提携関係になく、その推奨を受けているものでもありません。データは遅延または不完全な場合があります。投資判断の前に必ずご自身で調べてください。</p>
       <p class="marketing-price-note">iPhone と iPad 向けに構築。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">プライバシーの姿勢</span>
       <h3 class="marketing-price-summary">アカウントなし。トラッキングなし。広告なし。</h3>
-      <p>サインアップ不要で、コールの要点は端末内で直接作成されます。アプリが取得するのは公開市場データのみです。</p>
+      <p>サインアップ不要。コールの要点は端末内で直接作成され、ウォッチリストとリマインダーも端末内にとどまります。アプリが取得するのは公開市場データのみです。</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/ja/">プライバシーポリシーを読む</a></p>
     </article>
   </div>

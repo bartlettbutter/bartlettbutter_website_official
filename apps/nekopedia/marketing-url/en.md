@@ -11,7 +11,7 @@ redirect_from:
 
 # Every cat has a story. Discover it instantly.
 
-Snap a photo of any cat and Nekopedia names the breed, then opens the whole story behind it: temperament, history, origin, and fun facts. No typing, no searching, and no cost, and breed ID works even offline.
+Snap a photo of any cat and Nekopedia names the breed, then opens the whole story behind it: temperament, history, origin, and fun facts. No typing, no searching, and free to download, and breed ID works even offline.
 
 <!--gallery-->
 
@@ -29,7 +29,7 @@ Snap a photo of any cat and Nekopedia names the breed, then opens the whole stor
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">game modes, Breed Quiz and Cat Trivia, that grow your cat knowledge</span>
+    <span class="marketing-stat-label">game modes, Photo Quiz and Cat Trivia, that grow your cat knowledge</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -77,7 +77,7 @@ Snap a photo of any cat and Nekopedia names the breed, then opens the whole stor
       <h3>Learn and play</h3>
       <p>Put yourself to the test with two modes designed to grow real cat knowledge.</p>
       <ul class="marketing-list">
-        <li>Breed Quiz: guess the breed from a photo</li>
+        <li>Photo Quiz: guess the breed from a photo</li>
         <li>Cat Trivia: true-or-false myths and facts</li>
         <li>Fresh photos and facts, loaded online</li>
       </ul>
@@ -120,7 +120,7 @@ Snap a photo of any cat and Nekopedia names the breed, then opens the whole stor
       <h3>Play</h3>
       <p>Test your knowledge with two game modes that mix photos, facts, and myths.</p>
       <ul class="marketing-list">
-        <li>Breed Quiz with reward titles to earn</li>
+        <li>Photo Quiz with reward titles to earn</li>
         <li>Cat Trivia for quick true-or-false rounds</li>
       </ul>
     </article>
@@ -151,7 +151,7 @@ Snap a photo of any cat and Nekopedia names the breed, then opens the whole stor
     </article>
     <article class="marketing-step">
       <h3>Keep exploring</h3>
-      <p>Search breeds, browse the world map, or play Breed Quiz and Cat Trivia whenever you like.</p>
+      <p>Search breeds, browse the world map, or play Photo Quiz and Cat Trivia whenever you like.</p>
     </article>
   </div>
 </section>

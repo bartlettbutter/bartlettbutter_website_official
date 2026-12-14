@@ -17,19 +17,19 @@ Wir möchten, dass EarnCall hervorragend für dich funktioniert. Stöbere unten 
 
 ### Wie fange ich mit EarnCall an?
 
-Beim ersten Start bietet ein Willkommensbildschirm zwei Einstiege: **Briefing-Raum betreten**, das das Dashboard öffnet, und **Unternehmensuniversum durchsuchen**, das die Unternehmensliste öffnet. Deine Wahl wird gemerkt, sodass spätere Starts direkt in die App führen. Kein Konto und keine Anmeldung nötig.
+Beim Start der App bietet ein Willkommensbildschirm zwei Einstiege: **Earnings-Kalender öffnen**, das den Kalender öffnet, und **Ausgewählte Unternehmen durchsuchen**, das die Unternehmensliste öffnet. Kehrst du aus dem Hintergrund zur App zurück, wird der Willkommensbildschirm übersprungen. Kein Konto und keine Anmeldung nötig.
 
 ### Was sind die fünf Tabs?
 
-- **Dashboard**: der Marktpuls für das aktuelle Quartal plus Ranglisten.
+- **Kalender**: hier öffnet die App, mit dem Earnings-Kalender nach Datum oder nach Unternehmen.
 - **Unternehmen**: eine durchsuchbare, filterbare Liste der profilierten Unternehmen.
 - **Impact**: eine unternehmensübergreifende Rangliste der Kursbewegungen nach Zahlen.
-- **Kalender**: der Earnings-Kalender als Monatsraster oder gruppierte Liste.
 - **Vergleichen**: wähle bis zu fünf Unternehmen und vergleiche sie nebeneinander.
+- **Einstellungen**: Sprache, Erscheinungsbild, Über EarnCall und der Haftungsausschluss.
 
 ### Welche Unternehmen deckt EarnCall ab?
 
-EarnCall profiliert 20 führende Unternehmen im Detail, von Apple, Microsoft und NVIDIA bis TSMC, SAP und Uber, und verfolgt den Earnings-Kalender für 172 der größten US-notierten Unternehmen aus den Top 100 des S&P 500, den DJIA 30 und dem Nasdaq-100.
+EarnCall profiliert 42 führende Unternehmen im Detail, von Apple, JPMorgan und Walmart bis Eli Lilly, Exxon Mobil und Boeing, und verfolgt den Earnings-Kalender für 171 der größten US-notierten Unternehmen aus den Top 100 des S&P 500, den DJIA 30 und dem Nasdaq-100.
 
 ### Ist EarnCall kostenlos?
 
@@ -37,9 +37,9 @@ Ja. EarnCall ist kostenlos und alle aktuellen Funktionen sind ohne Kosten verfü
 
 ## Die App nutzen
 
-### Was zeigt das Dashboard?
+### Wie funktionieren Watchlist und Erinnerungen?
 
-Das Dashboard fasst das aktuelle Quartal zusammen: wie viele Unternehmen verfolgt werden, wie viele Analysten bullish oder bearish bewerten, das durchschnittliche Umsatzwachstum und die durchschnittliche Bruttomarge. Ranglisten reihen Top-Umsatz, schnellstes Wachstum und höchste Bruttomarge.
+Tippe auf den Stern auf der Seite eines Unternehmens, um ihm zu folgen. Im Kalender tippst du auf den Stern-Button, um nur die Calls der Unternehmen zu zeigen, denen du folgst, sowohl unter Nach Datum als auch unter Nach Unternehmen. Wenn du zum ersten Mal einem Unternehmen folgst, fragt iOS, ob EarnCall Mitteilungen senden darf; erlaubst du es, erhältst du um 18 Uhr US-Ostküstenzeit am Vorabend eine Erinnerung, bevor ein Unternehmen, dem du folgst, seine Zahlen vorlegt. Deine Watchlist und Erinnerungen bleiben auf deinem Gerät.
 
 ### Wie finde ich ein Unternehmen?
 
@@ -55,11 +55,11 @@ Für jeden der letzten Calls vergleicht EarnCall den durchschnittlichen Schlussk
 
 ### Was rangiert der Impact-Tab?
 
-Impact reiht jedes profilierte Unternehmen nach seiner jüngsten Reaktion nach Zahlen, mit einer Zusammenfassung von Gewinnern versus Verlierern und einer Beats-vs.-Misses-Karte. Sortiere nach jüngster Bewegung, Bewegung gegenüber dem S&P 500, durchschnittlicher Bewegung, Volatilität oder Ticker.
+Impact reiht jedes profilierte Unternehmen nach seiner jüngsten Reaktion nach Zahlen, mit einer Zusammenfassung von Gewinnern versus Verlierern und einer Beats-vs.-Misses-Karte. Sortiere nach jüngster Bewegung, Bewegung gegenüber dem S&P 500, durchschnittlicher Bewegung, durchschnittlichem Ausschlag oder A bis Z.
 
 ### Wie lese ich den Kalender?
 
-Der Kalender zeigt den Earnings-Kalender vom letzten Monat bis zu den nächsten drei, als Monatsraster oder gruppierte Liste. Jeder Call ist als Gemeldet, Heute oder Bevorstehend markiert, und gemeldete Calls zeigen tatsächliches versus erwartetes EPS.
+Nach Datum zeigt den Earnings-Kalender vom letzten Monat bis zu den nächsten drei, als Monatsraster oder gruppierte Liste. Unter Nach Unternehmen suchst du jedes erfasste Unternehmen und siehst seinen nächsten Call und bis zu drei Jahre vergangener Calls. Jeder Call ist als Gemeldet, Heute oder Bevorstehend markiert, und gemeldete Calls zeigen tatsächliches versus erwartetes EPS.
 
 ### Wie funktioniert Vergleichen?
 
@@ -99,17 +99,17 @@ Nein. Es gibt kein Konto und keine Anmeldung, und EarnCall sammelt keine persone
 
 ### Was verlässt mein Gerät?
 
-Nur Anfragen nach öffentlichen Marktdaten: Ticker und Daten, die an Yahoo Finance, SEC EDGAR, Finnhub und den eigenen Transkript-Proxy der App gesendet werden, um öffentliche Finanzdaten, Kurse, den Earnings-Kalender und Call-Transkripte abzurufen. Es werden keine personenbezogenen Informationen und keine Nutzerkennung gesendet. Siehe unsere vollständige [Datenschutzerklärung](https://bartlettbutter.com/earncall/privacy/de/).
+Nur Anfragen nach öffentlichen Marktdaten: Tickersymbole, Daten und Quartale, die an externe Datenanbieter gesendet werden, um öffentliche Finanzdaten, Kurse, den Earnings-Kalender, Analystenbewertungen und Call-Transkripte abzurufen. Es werden keine personenbezogenen Informationen und keine Nutzerkennung gesendet, und deine Watchlist verlässt nie dein Gerät. Siehe unsere vollständige [Datenschutzerklärung](https://bartlettbutter.com/earncall/privacy/de/).
 
 ### Werden meine Daten irgendwo online gespeichert?
 
-Nein. Die zuletzt erfolgreich abgerufenen Unternehmensdaten und der Kalender werden nur auf deinem Gerät zwischengespeichert, damit die App beim nächsten Start etwas zeigen kann. Das Deinstallieren der App entfernt sie.
+Nein. Deine Watchlist und Einstellungen werden nur auf deinem Gerät gespeichert, und die zuletzt erfolgreich abgerufenen Unternehmensdaten und der Kalender werden dort zwischengespeichert, damit die App beim nächsten Start etwas zeigen kann. Das Deinstallieren der App entfernt all das.
 
 ## Berechtigungen
 
 ### Welche Berechtigungen verlangt EarnCall?
 
-Keine. EarnCall verlangt keinen Zugriff auf Kamera, Standort, Kontakte, Mikrofon oder Fotos. Es stellt gewöhnliche ausgehende Anfragen nach öffentlichen Marktdaten über das Netzwerk, wofür iOS nicht nachfragt.
+Nur eine, und sie ist optional: **Mitteilungen**, angefragt, wenn du zum ersten Mal einem Unternehmen folgst, damit EarnCall dich am Vorabend erinnern kann, bevor ein Unternehmen, dem du folgst, seine Zahlen vorlegt. Lehnst du ab, funktioniert das Folgen trotzdem, und du kannst Mitteilungen später in den iOS-Einstellungen einschalten. EarnCall verlangt keinen Zugriff auf Kamera, Standort, Kontakte, Mikrofon oder Fotos. Seine gewöhnlichen ausgehenden Anfragen nach öffentlichen Marktdaten brauchen keine Berechtigung, und iOS fragt dafür nicht nach.
 
 ## Kompatibilität
 

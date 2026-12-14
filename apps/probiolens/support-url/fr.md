@@ -18,7 +18,7 @@ Nous voulons que ProbioLens fonctionne parfaitement pour vous. Parcourez les suj
 ### Comment scanner une étiquette ?
 
 1. Ouvrez ProbioLens et choisissez le mode de scan : **Scanner un produit**, **Comparer des produits** ou **Scanner une collection**.
-2. Définissez éventuellement vos objectifs d'achat pour que chaque scan mette en avant les ingrédients correspondants.
+2. Si vous le souhaitez, avec Premium, ouvrez d'abord l'onglet **My Goals** (Mes objectifs) pour voir ce qu'il faut rechercher sur une étiquette selon vos objectifs d'achat.
 3. Photographiez le panneau de valeurs nutritionnelles ou importez une photo depuis votre bibliothèque.
 4. Faites pivoter ou recadrez l'image pour ne lire que le panneau de valeurs.
 5. Consultez le résumé rapide pour l'achat, puis ouvrez l'analyse pédagogique approfondie pour en voir plus.
@@ -90,9 +90,9 @@ La recherche sur les probiotiques est souvent spécifique à la souche. ProbioLe
 
 Lorsque des quantités de référence sont disponibles, la quantité de l'étiquette est affichée comme inférieure, dans ou au-dessus de la plage couramment étudiée, avec une note claire sur les quantités par portion par rapport à par jour.
 
-### Comment fonctionne Achetez selon votre objectif ?
+### Comment fonctionne l'onglet My Goals ?
 
-Définissez un objectif, comme la prise d'antibiotiques, un voyage, la régularité, les ballonnements ou la digestion du lactose. Avant l'achat, ProbioLens liste ce que la recherche a étudié pour cet objectif et les codes de souche à rechercher ; ensuite chaque étiquette scannée montre lesquels de ses ingrédients correspondent. Il montre ce qui a été étudié, pas ce qui marchera pour vous, et tout reste sur votre appareil.
+L'onglet **My Goals** (Mes objectifs) fait partie de ProbioLens Premium. Choisissez parmi 12 objectifs d'achat, comme la prise d'antibiotiques, les voyages, la régularité intestinale, les ballonnements ou la digestion du lactose, et ajoutez si vous le souhaitez des informations dans **About you** (À propos de vous). Ouvrez ensuite **What to Look For** (Ce qu'il faut rechercher) : un guide de ce que la recherche a étudié pour chaque objectif, à quelles quantités, et des codes de souche à rechercher sur une étiquette, ainsi que des notes pour vous selon vos informations. Vos objectifs et informations n'apparaissent que dans l'onglet My Goals, pas dans les résultats de scan ni dans les comparaisons. Il montre ce qui a été étudié, pas ce qui marchera pour vous, et tout reste sur votre appareil.
 
 ### Comment enregistrer un scan ?
 
@@ -128,7 +128,7 @@ Aucune. ProbioLens n'a pas de comptes, pas d'analytique, pas de suivi et pas de 
 
 ### Comment supprimer mes données ?
 
-Effacez les scans enregistrés dans Réglages → Effacer l'historique des scans et effacez vos objectifs dans Réglages → Vos objectifs. Pour tout retirer, désinstallez ProbioLens de votre appareil.
+Effacez les scans enregistrés dans Réglages → Privacy & Data (Confidentialité et données) → Clear scan history (Effacer l'historique des scans), et effacez vos objectifs et informations dans Réglages → Privacy & Data → Clear goals and details (Effacer les objectifs et informations), également disponible dans l'onglet My Goals. Pour tout retirer, désinstallez ProbioLens de votre appareil.
 
 ## Autorisations
 

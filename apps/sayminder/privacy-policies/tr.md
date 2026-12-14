@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/sayminder/tr/
 ---
 
-**Yürürlük Tarihi:** 8 Kasım 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
 Sayminder ("Uygulama"), iPhone ve iPad için ücretsiz, sese öncelik veren bir hatırlatıcı uygulamasıdır. Gizlilik, onu geliştirme biçimimizin merkezindedir. Bu politika, Sayminder'ı kullanırken hangi verilerin söz konusu olduğunu ve daha da önemlisi hangilerinin olmadığını tam olarak açıklar.
 
@@ -25,7 +25,7 @@ Sayminder ("Uygulama"), iPhone ve iPad için ücretsiz, sese öncelik veren bir 
 | Verilerim satılıyor veya paylaşılıyor mu? | Hayır |
 | Uygulama çocuklar için güvenli mi? | Evet |
 
-Hatırlatıcılarınız, söylediğiniz metin, planlamanız ve metin okuma özelliğinin tamamı cihazınızda kalır. Verilerinizi alan hiçbir sunucu işletmiyoruz.
+Hatırlatıcılarınız, bunların deşifre metinleri, planlamanız ve metin okuma özelliğinin tamamı cihazınızda kalır. Diliniz için cihaz üzerinde bir konuşma modeli mevcut olduğunda konuşmanız cihazınızda deşifre edilir; aksi takdirde sesiniz, aşağıda açıklandığı gibi deşifre için Apple'a gönderilir. Verilerinizi alan hiçbir sunucu işletmiyoruz.
 
 ## Hangi Veriler Toplanıyor
 
@@ -35,7 +35,7 @@ Hatırlatıcılarınız, söylediğiniz metin, planlamanız ve metin okuma özel
 
 ### Mikrofon ve Konuşma Tanıma
 
-Mikrofon ve konuşma tanıma iznini verdiğinizde, konuşmanız bir hatırlatıcıya dönüşebilmesi için deşifre edilir. Dil modeliniz mevcut olduğunda tanıma, Apple'ın cihaz üzerindeki konuşma tanımasını tercih eder; bu model kullanılamıyorsa sesinizi deşifre etmek için sistemin varsayılan konuşma tanıma yolu kullanılır. Sayminder sesinizi veya deşifre metinlerinizi kontrol ettiğimiz herhangi bir sunucuya göndermez.
+Mikrofon ve konuşma tanıma iznini verdiğinizde, konuşmanız bir hatırlatıcıya dönüşebilmesi için deşifre edilir. Diliniz için Apple'ın cihaz üzerindeki konuşma modeli mevcut olduğunda Sayminder cihaz üzerinde tanımayı zorunlu kılar, böylece sesiniz cihazınızda kalır. Mevcut olmadığında sesiniz Apple'a gönderilir; Apple onu kendi sunucularında deşifre eder ve metni geri döndürür; bu işlem [Apple'ın Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamındadır. Sayminder sesinizi veya deşifre metinlerinizi kontrol ettiğimiz herhangi bir sunucuya göndermez.
 
 ### Hatırlatıcılar ve Notlar
 
@@ -69,11 +69,11 @@ Başka hiçbir izin istenmez: kamera, kişiler, fotoğraflar veya sağlık veril
 
 ## Üçüncü Taraf Hizmetleri
 
-Sayminder herhangi bir üçüncü taraf analiz, reklam veya izleme hizmetini entegre etmez. Konuşma tanıma, Apple'ın cihaz üzerindeki ve sistem konuşma tanıma çerçevelerini kullanır; planlama ve metin okuma, Apple'ın sistem çerçevelerini kullanır. Bunlar cihazınızda işletim sisteminin bir parçası olarak çalışır. İsteğe bağlı tatil katmanı, ülkenizi belirlemek için Apple'ın MapKit'ini, tatilleri sorgulamak için de herkese açık Nager.Date hizmetini kullanır; Nager.Date yalnızca bir ülke kodu alır.
+Sayminder herhangi bir üçüncü taraf analiz, reklam veya izleme hizmetini entegre etmez. Konuşma tanıma, Apple'ın konuşma tanıma çerçevesini kullanır; bu çerçeve diliniz için cihaz üzerinde bir model mevcut olduğunda cihazınızda çalışır, aksi takdirde sesinizi deşifre için Apple'a gönderir. Planlama ve metin okuma, cihazınızda işletim sisteminin bir parçası olarak çalışan Apple'ın sistem çerçevelerini kullanır. İsteğe bağlı tatil katmanı, ülkenizi belirlemek için Apple'ın MapKit'ini, tatilleri sorgulamak için de herkese açık Nager.Date hizmetini kullanır; Nager.Date yalnızca bir ülke kodu alır.
 
 ## Veri Paylaşımı
 
-Verilerinizi kimseye satmaz, kiralamaz, lisanslamaz veya paylaşmayız. Sayminder hatırlatıcılarınızı, sesinizi, deşifre metinlerinizi veya takvim verilerinizi ileten hiçbir ağ trafiği oluşturmaz. İletişim kurduğu tek üçüncü taraf hizmet, yukarıda açıklanan isteğe bağlı tatil sorgusu için Nager.Date'tir ve bu hizmet yalnızca bir ülke kodu alır.
+Verilerinizi kimseye satmaz, kiralamaz, lisanslamaz veya paylaşmayız. Sayminder hatırlatıcılarınızı, deşifre metinlerinizi veya takvim verilerinizi ileten hiçbir ağ trafiği oluşturmaz. Sesiniz yalnızca Apple'a ve yalnızca diliniz için cihaz üzerinde bir konuşma modeli mevcut olmadığında, yukarıda açıklandığı gibi gönderilir. İletişim kurduğu tek üçüncü taraf hizmet, yukarıda açıklanan isteğe bağlı tatil sorgusu için Nager.Date'tir ve bu hizmet yalnızca bir ülke kodu alır.
 
 ## Verilerin Saklanması ve Silinmesi
 

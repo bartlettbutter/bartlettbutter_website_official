@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/etfwise/nl/
 ---
 
-**Ingangsdatum:** 8 november 2026
+**Ingangsdatum:** 13 december 2026
 
 ETFWise ("de App") is een iOS-applicatie die gratis te downloaden is en een optioneel Premium-abonnement biedt. De app biedt dagelijkse ETF-selecties met marktgegevens en directe analyse op het apparaat. Uw privacy staat centraal in de manier waarop we deze app hebben gebouwd. Hier leest u precies hoe uw informatie wordt behandeld.
 
@@ -26,7 +26,7 @@ ETFWise ("de App") is een iOS-applicatie die gratis te downloaden is en een opti
 | Ontvangen jullie mijn betaalgegevens? | Nee. Premium-aankopen worden door Apple afgehandeld |
 | Kunnen kinderen de app veilig gebruiken? | Ja |
 
-De enige gegevens die de app naar financiële dataproviders verzendt zijn ETF-tickersymbolen en datumbereiken om marktgegevens op te halen. Premium-aankopen worden door Apple verwerkt.
+De app vraagt de hieronder genoemde diensten om openbare marktgegevens. Die verzoeken bevatten tickersymbolen van fondsen en vergelijkbare verzoekgegevens, maar geen naam, account of andere persoonsgegevens. Premium-aankopen worden door Apple verwerkt.
 
 ## Welke Gegevens We Verzamelen
 
@@ -38,24 +38,31 @@ Alle appgegevens worden lokaal op uw apparaat opgeslagen:
 
 - Dagelijkse ETF-aanbevelingen en marktprijzen in cache
 - Sentimentscores van nieuws en gegenereerde analyse
-- Uw instellingen, zoals weergave en prestatieperiode
+- Uw instellingen, zoals weergave en prestatieperiode, en een paar gebruikstellers die alleen bepalen wanneer de beoordelingsvraag van Apple mag verschijnen
 - Uw Screener-regels en de overeenkomstmodus
+- De fondsen in uw dagelijkse samenvatting en uw eigen meldingsregels, plus een overzicht van welke meldingen al zijn verzonden
+- Een kopie van de lijst van in de VS genoteerde ETF's van Nasdaq Trader, gebruikt voor zoeken
 
-Marktgegevens worden regelmatig vernieuwd en geen van deze gegevens wordt naar externe servers geüpload.
+Niets hiervan wordt naar ons of naar anderen geüpload. Om prijzen te controleren, vraagt de app de tickersymbolen van de fondsen in uw dagelijkse samenvatting en meldingen op bij Yahoo Finance, maar uw meldingsvoorwaarden, drempelwaarden en Screener-regels verlaten uw apparaat nooit.
 
 ## Diensten van Derden
 
-ETFWise maakt uitsluitend verbinding met externe financiële dataproviders om marktgegevens op te halen voor weergave.
+ETFWise heeft geen eigen server. Uw apparaat maakt rechtstreeks verbinding met de hieronder genoemde diensten om openbare marktgegevens op te halen, en zoals elke website kunnen zij het IP-adres van uw apparaat zien.
 
-| Verzonden Gegevens | Persoonsgegevens Inbegrepen |
-|---|---|
-| ETF-tickersymbolen en datumbereiken | Geen |
+| Dienst | Gebruikt voor | Wat het verzoek bevat |
+|---|---|---|
+| [Yahoo Finance](https://legal.yahoo.com/us/en/yahoo/privacy/index.html) | Prijzen, koersgeschiedenis, fondsgegevens, posities, prestaties, analistenoordelen, recente koppen en de nieuwssentimentscore, en de controles voor de dagelijkse samenvatting en meldingen | Een tickersymbool, een grafiekperiode en standaardcookies die de dienst plaatst |
+| [Polymarket](https://polymarket.com/privacy) | Kansen op gebeurtenissen op de detailpagina van een fonds | Een algemene onderwerptag, zoals "finance" of "crypto". Geen ticker: het koppelen van gebeurtenissen aan het fonds gebeurt op uw apparaat |
+| [Nasdaq Trader](https://www.nasdaq.com/privacy-statement) | Het downloaden van de lijst van in de VS genoteerde ETF's voor zoeken, hooguit ongeveer eenmaal per dag | Alleen het vaste adres van het bestand. De site kan cookies plaatsen, die bij de volgende download worden teruggestuurd |
+| [Apple App Store](https://www.apple.com/legal/privacy/) | Premium-plannen, aankopen, herstellen en de beoordelingsvraag | Afgehandeld door Apple met uw Apple-account |
 
-Er worden geen apparaat-ID's, locatie of trackinggegevens opgenomen in enig verzoek.
+
+
+Er worden geen apparaat-ID's, locatie of trackinggegevens opgenomen in enig verzoek. Omdat verzoeken voor fondsdetails, nieuws, zoeken en de dagelijkse samenvatting en meldingen specifieke fondsen noemen, kan Yahoo samen met uw IP-adres zien welke fondsen u bekijkt of volgt. Links die u in de app aantikt, zoals een nieuwskop, openen in uw browser en vallen onder het beleid van die sites.
 
 ## Premium-abonnement
 
-ETFWise biedt een optioneel automatisch verlengend Premium-abonnement dat de Screener ontgrendelt. Aankopen, facturering, verlengingen, herstellen en annuleringen worden volledig door Apple afgehandeld via uw Apple-account. Wij ontvangen uw naam, betaalgegevens of Apple-accountgegevens niet, en de App heeft geen eigen accounts. De App controleert de status van uw abonnement op uw apparaat aan de hand van de aankoopgegevens van Apple. U kunt uw abonnement op elk moment beheren of annuleren via Instellingen > Apple-account > Abonnementen. Hoe Apple met uw gegevens omgaat, staat beschreven in het [Privacybeleid van Apple](https://www.apple.com/legal/privacy/).
+ETFWise biedt een optioneel automatisch verlengend Premium-abonnement dat de Screener en eigen meldingen ontgrendelt en de dagelijkse samenvatting uitbreidt van 3 naar 25 fondsen. Aankopen, facturering, verlengingen, herstellen en annuleringen worden volledig door Apple afgehandeld via uw Apple-account. Wij ontvangen uw naam, betaalgegevens of Apple-accountgegevens niet, en de App heeft geen eigen accounts. De App controleert de status van uw abonnement op uw apparaat aan de hand van de aankoopgegevens van Apple. U kunt uw abonnement op elk moment beheren of annuleren via Instellingen > Apple-account > Abonnementen. Hoe Apple met uw gegevens omgaat, staat beschreven in het [Privacybeleid van Apple](https://www.apple.com/legal/privacy/).
 
 ## Analyse op het Apparaat
 
@@ -67,11 +74,11 @@ We verkopen, verhuren of delen uw gegevens niet met derden. We hebben geen overe
 
 ## Toestemmingen
 
-ETFWise vraagt geen toegang tot uw camera, locatie, contacten, microfoon, gezondheidsgegevens, foto's of App-trackingtransparantie. Er zijn geen speciale toestemmingen vereist om de app te gebruiken.
+ETFWise vraagt geen toegang tot uw camera, locatie, contacten, microfoon, gezondheidsgegevens, foto's of App-trackingtransparantie. Wanneer u voor het eerst een fonds aan de dagelijkse samenvatting toevoegt of een melding instelt, vraagt de app toestemming om meldingen te sturen. Deze meldingen worden op uw apparaat aangemaakt; er is geen pushserver bij betrokken. De controles voor de samenvatting en meldingen verlopen via Ververs op achtergrond van iOS. U kunt beide op elk moment uitschakelen in de Instellingen van uw apparaat; alleen de dagelijkse samenvatting en meldingen zijn ervan afhankelijk.
 
 ## Bewaring en Verwijdering van Gegevens
 
-Omdat we geen persoonsgegevens op onze servers verzamelen, is er aan onze kant niets te bewaren of te verwijderen. Alle lokaal opgeslagen gegevens, waaronder aanbevelingen, prijzen in cache, instellingen, Screener-regels en gegenereerde analyse, worden permanent verwijderd wanneer u de app van uw apparaat verwijdert. Het verwijderen van de app annuleert een Premium-abonnement niet; beheer dat in de instellingen van uw Apple-account.
+Omdat we geen persoonsgegevens op onze servers verzamelen, is er aan onze kant niets te bewaren of te verwijderen. Alle lokaal opgeslagen gegevens, waaronder aanbevelingen, prijzen in cache, instellingen, Screener-regels, de fondsen in uw dagelijkse samenvatting, meldingsregels, de ETF-lijst en gegenereerde analyse, worden permanent verwijderd wanneer u de app van uw apparaat verwijdert. Het verwijderen van de app annuleert een Premium-abonnement niet; beheer dat in de instellingen van uw Apple-account.
 
 ## Uw Rechten
 
@@ -83,7 +90,7 @@ ETFWise verzamelt niet bewust persoonlijke informatie van iemand, ook niet van k
 
 ## Internationale Gebruikers
 
-Omdat ETFWise geen persoonsgegevens verzamelt, vindt er geen grensoverschrijdende overdracht van persoonsgegevens plaats. Verzoeken om tickersymbolen aan financiële dataproviders bevatten geen persoonsgegevens of apparaat-ID's, ongeacht uw locatie.
+Omdat ETFWise geen persoonsgegevens verzamelt, vindt er geen grensoverschrijdende overdracht van persoonsgegevens plaats. Verzoeken aan de hierboven genoemde diensten bevatten geen naam, account of apparaat-ID's, ongeacht uw locatie. Zoals bij elke internetverbinding kunnen die diensten uw IP-adres zien.
 
 ## Wijzigingen in Dit Beleid
 

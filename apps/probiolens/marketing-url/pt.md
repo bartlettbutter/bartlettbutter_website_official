@@ -83,11 +83,11 @@ Os rótulos de probióticos estão cheios de nomes de cepas, contagens de UFC e 
     </article>
     <article class="marketing-card">
       <h3>Compre para o seu objetivo</h3>
-      <p>Diga ao ProbioLens o que você procura, como tomar antibióticos, viajar ou regularidade, e veja quais cepas a pesquisa estudou para esse objetivo antes de comprar.</p>
+      <p>Com o ProbioLens Premium, a aba My Goals permite escolher o que você procura, como tomar antibióticos, viajar ou regularidade intestinal, e ver quais cepas a pesquisa estudou para cada objetivo antes de comprar.</p>
       <ul class="marketing-list">
-        <li>Cepas e quantidades estudadas para o seu objetivo</li>
+        <li>Cepas e quantidades estudadas para cada objetivo</li>
         <li>Códigos de cepa para procurar na prateleira</li>
-        <li>Cada escaneamento mostra quais ingredientes combinam</li>
+        <li>Notas de segurança e adequação com base nos dados que você escolher adicionar</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ Os rótulos de probióticos estão cheios de nomes de cepas, contagens de UFC e 
       <p>Comece com Escanear um, Comparar ou uma Coleção conforme a decisão que precisa tomar.</p>
     </article>
     <article class="marketing-step">
-      <h3>Defina seu objetivo (opcional)</h3>
-      <p>Diga ao ProbioLens o que você procura para que cada escaneamento destaque os ingredientes que combinam.</p>
+      <h3>Confira o guia do seu objetivo (opcional)</h3>
+      <p>Com o Premium, abra a aba My Goals para ver o que procurar no rótulo para os objetivos da sua compra.</p>
     </article>
     <article class="marketing-step">
       <h3>Capture o rótulo</h3>

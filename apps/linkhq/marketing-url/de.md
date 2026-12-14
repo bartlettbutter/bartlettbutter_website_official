@@ -34,7 +34,7 @@ Ein Video, ein Artikel, ein Rezept oder ein Beitrag, zu dem du zurückkehren wil
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 Konten</span>
-    <span class="marketing-stat-label">keine Anmeldung, kein Tracking, keine Werbung, und deine Bibliothek wird nie hochgeladen</span>
+    <span class="marketing-stat-label">keine Anmeldung, kein Tracking, keine Werbung, und deine Bibliothek verlässt dein Gerät nur in einem Backup, das du exportierst</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ Ein Video, ein Artikel, ein Rezept oder ein Beitrag, zu dem du zurückkehren wil
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">Nie wieder einen Link verlieren</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">Sichere ihn, lass dich erinnern und erreiche ihn von überall.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>Backup und Import</h3>
+      <p>Exportiere deine Bibliothek als LinkHQ-Backup oder als Browser-Lesezeichen in die Dateien-App oder in iCloud Drive.</p>
+      <ul class="marketing-list">
+        <li>Importiere aus einem LinkHQ-Backup, Browser-Lesezeichen, Pocket, Instapaper oder Raindrop.io</li>
+        <li>Links, die du schon hast, werden übersprungen</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>Eine wöchentliche Erinnerung</h3>
+      <p>Schalte sie ein, und einmal pro Woche schlägt LinkHQ einen Link vor, den du noch nicht geöffnet hast.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Kurzbefehle und Spotlight</h3>
+      <p>Frag Siri oder nutze Kurzbefehle, um einen Link zu sichern, einen gesicherten zu öffnen oder einen zufälligen ungeöffneten Link zu öffnen, und finde deine gesicherten Links direkt über die Spotlight-Suche.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">So funktioniert es</p>
     <h2 id="lk-flow-title" class="marketing-section-title">Vom geteilten Link zum wieder geöffneten Beitrag in fünf Schritten.</h2>
@@ -161,15 +186,15 @@ Ein Video, ein Artikel, ein Rezept oder ein Beitrag, zu dem du zurückkehren wil
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Privat von Grund auf</p>
     <h2 id="lk-audience-title" class="marketing-section-title">Gemacht für iPhone und iPad, und dort bleibt alles.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Deine Bibliothek verlässt nie dein Gerät</h3>
-      <p>LinkHQ hat keinen eigenen Server, und deine Bibliothek wird nirgendwohin hochgeladen. Um Titel und Vorschau eines Links zu zeigen und zu prüfen, ob er noch verfügbar ist, fragt LinkHQ die Website des Links selbst, dieselbe Anfrage, die dein Browser stellen würde. Schlagwörter und Themensortierung entstehen direkt auf deinem Gerät.</p>
+      <h3>Deine Bibliothek bleibt auf deinem Gerät</h3>
+      <p>LinkHQ hat keinen eigenen Server, und deine Bibliothek wird nirgendwohin hochgeladen, es sei denn, du exportierst selbst ein Backup. Um Titel und Vorschau eines Links zu zeigen und zu prüfen, ob er noch verfügbar ist, fragt LinkHQ die Website des Links selbst, dieselbe Anfrage, die dein Browser stellen würde. Schlagwörter und Themensortierung entstehen direkt auf deinem Gerät.</p>
     </article>
     <article class="marketing-story-card">
       <h3>Zuhause auf iPhone und iPad</h3>

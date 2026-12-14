@@ -21,7 +21,7 @@ Barkpedia verwendet fortschrittliche geräteinterne Intelligenz, um dein Foto zu
 
 ### Brauche ich eine Internetverbindung?
 
-Nicht für den Großteil des Erlebnisses. Rassenerkennung, gespeicherte Favoriten, Rassensuche, die Weltkarte und die Hunde-Trivia funktionieren alle vollständig offline. Die Rassendetailseiten (Temperament, Geschichte, Fotos) und das Rassen-Quiz benötigen eine Internetverbindung, um Inhalte zu laden.
+Nicht für den Großteil des Erlebnisses. Rassenerkennung, gespeicherte Favoriten, Rassensuche und Hunde-Wissen funktionieren alle vollständig offline. Die Rassendetailseiten (Temperament, Geschichte, Fotos) und das Rassen-Quiz benötigen eine Internetverbindung, um Inhalte zu laden, und die Weltkarte lädt ihre Kartenkacheln von Apple Karten.
 
 ### Ist Barkpedia wirklich kostenlos?
 
@@ -48,18 +48,18 @@ Entdecken bietet dir zwei Möglichkeiten, Rassen zu entdecken:
 - **Suche**: Gib einen beliebigen Rassennamen ein, um sofort unter allen 147 Rassen zu filtern.
 - **Weltkarte**: Durchstöbere eine interaktive Karte, die die Rassenursprünge nach Land zeigt. Tippe auf eine Markierung, um zu sehen, welche Rassen aus dieser Region stammen. Verwende die Erweiterungsschaltfläche, um die Karte im Vollbild anzuzeigen.
 
-Sowohl die Suche als auch die Karte funktionieren offline.
+Die Suche funktioniert offline. Die Rassenursprünge auf der Karte sind in der App enthalten, die Kartenkacheln werden jedoch über das Internet von Apple Karten geladen.
 
-### Wie funktionieren die Quiz- und Trivia-Spiele?
+### Wie funktionieren Rassen-Quiz und Hunde-Wissen?
 
 - **Rassen-Quiz**: Dir wird ein Hundefoto gezeigt und du wählst die richtige Rasse aus vier Auswahlmöglichkeiten. Jede Runde hat 10 Fragen. Verdiene Belohnungstitel basierend auf deiner Punktzahl.
-- **Hunde-Trivia**: Richtig-oder-Falsch-Aussagen, die echte Hundefakten mit plausiblen Mythen mischen. Ebenfalls 10 Fragen pro Runde mit Belohnungstiteln.
+- **Hunde-Wissen**: Richtig-oder-Falsch-Aussagen, die echte Hundefakten mit plausiblen Mythen mischen. Ebenfalls 10 Fragen pro Runde mit Belohnungstiteln.
 
-Das Rassen-Quiz benötigt eine Internetverbindung, um Fotos zu laden. Die Hunde-Trivia funktioniert vollständig offline.
+Das Rassen-Quiz benötigt eine Internetverbindung, um Fotos zu laden. Hunde-Wissen funktioniert vollständig offline.
 
 ### Funktioniert Barkpedia auf dem iPad?
 
-Ja. Barkpedia passt sein Layout automatisch an, mit Tab-Navigation auf dem iPhone und Seitenleisten-Navigation auf dem iPad. Alle fünf Bereiche (Scannen, Favoriten, Entdecken, Quiz und Trivia) sind für beide Geräte vollständig optimiert.
+Ja. Barkpedia passt sein Layout automatisch an, mit Tab-Navigation auf dem iPhone und Seitenleisten-Navigation auf dem iPad. Auf dem iPhone findest du alles in fünf Tabs (Scannen, Favoriten, Entdecken, KI-Kunst und Spielen), wobei Lebensstil-Match, Meine Sammlung, Rassen-Quiz und Hunde-Wissen unter Spielen liegen. Auf dem iPad listet die Seitenleiste alle acht Bereiche direkt auf. Jeder Bereich ist für beide Geräte vollständig optimiert.
 
 ## Datenschutz und Daten
 
@@ -87,11 +87,11 @@ Der Kamerazugriff ermöglicht es dir, Hunde direkt in der App für die Rassenerk
 
 ### Benötigt Barkpedia Zugriff auf die Fotomediathek?
 
-Nein. Um ein vorhandenes Foto zu verwenden, öffnet Barkpedia die standardmäßige iOS-Fotoauswahl. Du wählst das Foto aus, und die App erhält nur dieses Foto, nie den Rest deiner Mediathek. Deshalb wird keine Berechtigung für die Fotomediathek angefordert.
+Nur zum Sichern von KI-Kunst-Porträts, und nur, wenn du das möchtest. Um ein vorhandenes Foto zu verwenden, öffnet Barkpedia die standardmäßige iOS-Fotoauswahl. Du wählst das Foto aus, und die App erhält nur dieses Foto, nie den Rest deiner Mediathek. Deshalb wird keine Berechtigung zum Lesen deiner Mediathek angefordert. Wenn du bei einem KI-Kunst-Porträt auf **In Fotos sichern** tippst, fragt iOS, ob Barkpedia Fotos zu deiner Mediathek hinzufügen darf. Dieser Nur-Hinzufügen-Zugriff ist optional und erlaubt der App nicht, deine vorhandenen Fotos zu sehen.
 
 ### Greift Barkpedia auf meinen Standort oder andere Daten zu?
 
-Nein. Der Kamerazugriff ist die einzige Berechtigung, die Barkpedia anfordert. Es verwendet keine Ortungsdienste, Kontakte, Mikrofon, Benachrichtigungen oder andere sensible Berechtigungen.
+Nein. Barkpedia fordert nur den Kamerazugriff an und, wenn du ein KI-Kunst-Porträt sicherst, Nur-Hinzufügen-Zugriff auf Fotos. Es verwendet keine Ortungsdienste, Kontakte, Mikrofon, Benachrichtigungen oder andere sensible Berechtigungen.
 
 ## Fehlerbehebung
 
@@ -101,7 +101,7 @@ Gehe zu Einstellungen → Barkpedia und bestätige, dass der Kamerazugriff aktiv
 
 ### Rassendetails oder Quiz-Inhalte werden nicht geladen
 
-Die Rassendetailseiten und das Rassen-Quiz erfordern eine aktive Internetverbindung. Überprüfe deine WLAN- oder Mobilfunkverbindung und versuche es erneut. Wenn das Problem weiterhin besteht, ist der Inhaltsdienst möglicherweise vorübergehend nicht verfügbar. Warte ein paar Minuten und versuche es erneut. (Die Hunde-Trivia funktioniert offline und sollte nicht betroffen sein.)
+Die Rassendetailseiten und das Rassen-Quiz erfordern eine aktive Internetverbindung. Überprüfe deine WLAN- oder Mobilfunkverbindung und versuche es erneut. Wenn das Problem weiterhin besteht, ist der Inhaltsdienst möglicherweise vorübergehend nicht verfügbar. Warte ein paar Minuten und versuche es erneut. (Hunde-Wissen funktioniert offline und sollte nicht betroffen sein.)
 
 ### Die App sagt „Kein Hund"
 

@@ -17,7 +17,7 @@ Vogliamo che Huepick funzioni magnificamente per te. Se qualcosa non va del tutt
 
 ### Come estraggo i colori da una foto?
 
-Apri la scheda Analizza, scatta una foto o scegline una dalla tua libreria, e Huepick identificherà automaticamente fino a 12 colori dominanti. Nessuna configurazione richiesta.
+Nella Galleria, tocca il pulsante + (o "Crea la prima raccolta" se la galleria è vuota) per avviare una nuova raccolta. Scatta una foto o scegline una dalla tua libreria, e Huepick identificherà automaticamente 12 colori chiave. Nessuna configurazione richiesta.
 
 ### Devo creare un account?
 
@@ -25,7 +25,7 @@ No. Huepick non ha account, registrazione né accesso. Basta aprire l'app e iniz
 
 ### È richiesta una connessione internet?
 
-No. Tutto funziona offline, tra cui estrazione dei colori, analisi del colore, strumenti creativi e salvataggio.
+No. L'estrazione dei colori, le palette di scenario, le armonie, le palette personalizzate e il salvataggio funzionano tutti offline. L'unica funzione che usa internet è la ricerca automatica del nome del luogo per le foto che contengono dati di posizione, e viene semplicemente saltata quando sei offline.
 
 ### Huepick è davvero gratuito?
 
@@ -33,50 +33,58 @@ Sì. Huepick è gratuito da scaricare e ogni funzione attuale è disponibile dal
 
 ## Utilizzo dell'App
 
-### Cosa sono le tre schede?
+### Com'è organizzata l'app?
 
-- **Analizza**: scatta o scegli una foto, estrai una palette di 12 colori, visualizza un'analisi cromatica dettagliata e ottieni suggerimenti personalizzati sugli strumenti creativi
-- **Playground**: trasforma la tua foto con sei strumenti creativi (Isola, Duotone, Tritone, Pixelizza, Sfoca, Glitch)
-- **Galleria**: sfoglia, rimodifica, scarica o condividi le tue creazioni salvate
+- **Galleria**: il tuo punto di partenza, dove le palette salvate sono raggruppate in base alla foto da cui provengono
+- **Nuova raccolta**: scatta o scegli una foto, estrai una palette di 12 colori e tocca "Genera palette"
+- **Palette di scenario**: palette di 6 colori per Arredamento casa, Interni auto, Trucco, Moda e Design UI e grafico
+- **Esploratore di armonie**: crea palette attorno a qualsiasi colore con sei armonie classiche
+- **Editor di palette**: crea, riordina, assegna un nome, salva e condividi le tue palette
 
-### Come funziona l'analisi dei colori?
+### Come vengono create le palette di scenario?
 
-Dopo che Huepick ha estratto la tua palette di 12 colori, la scheda Analizza la scompone con schede visive: una panoramica (varietà di colori, punteggio di diversità, ampiezza delle tonalità), distribuzione delle tonalità, temperatura del colore (calda/fredda/neutra), luminosità e contrasto, saturazione e una scomposizione colore per colore con i valori esadecimali. In base alla tua palette, Huepick suggerisce anche quali strumenti creativi si adattano meglio alla tua foto.
+Huepick valuta i 12 colori della tua foto secondo i principi di ogni progetto e crea una palette di 6 colori per ciascuno. Arredamento casa abbina una pittura per pareti e una tonalità di pavimento coordinate a quattro accenti tenui e caldi. Interni auto abbina un colore per le finiture del cruscotto e per i sedili a neutri scuri e toni terra. Trucco abbina un tono di pelle a tonalità calde per labbra, occhi, blush, contouring e illuminante. Moda abbina un colore di capelli e un tono di pelle a colori decisi e contrastanti. Design UI e grafico crea un colore primario, uno secondario e uno d'accento, poi aggiunge tre colori dalla tua foto.
 
 ### Come copio un codice esadecimale?
 
-Tocca un qualsiasi campione di colore. Appare una breve conferma per farti sapere che il codice esadecimale è nei tuoi appunti.
+Tocca qualsiasi campione di colore per copiarne il codice esadecimale negli appunti. In una palette di scenario puoi anche tenere premuto un campione e scegliere "Copia hex".
 
-### Quali sono gli strumenti creativi nel Playground?
+### Cosa sono le armonie di colore?
 
-- **Isola**: mantieni vivaci i colori selezionati mentre il resto diventa in scala di grigi (o viceversa)
-- **Duotone**: rimappa la tua immagine su due toni per un look audace ed editoriale
-- **Tritone**: rimappa la tua immagine su tre toni per un look più ricco e sfumato
-- **Pixelizza**: trasforma in un mosaico di tessere geometriche con dimensione delle tessere regolabile
-- **Sfoca**: aggiungi una messa a fuoco morbida e onirica con una scelta di stili di sfocatura e intensità regolabile
-- **Glitch**: applica la separazione dei canali RGB e la distorsione digitale
+Tieni premuto qualsiasi colore in una palette di scenario e scegli "Esplora armonie". Scegli una delle sei armonie per vedere palette di 8 colori costruite attorno a quel colore:
 
-### Come salvo una creazione?
+- **Complementare**: il tuo colore più il suo opposto sulla ruota dei colori
+- **Analoga**: colori vicini su entrambi i lati del tuo colore
+- **Triadica**: tre tonalità distribuite in modo uniforme sulla ruota dei colori
+- **Complementare divisa**: il tuo colore più le due tonalità accanto al suo opposto
+- **Tetradica**: quattro tonalità distribuite in modo uniforme sulla ruota dei colori
+- **Monocromatica**: un'unica tonalità con saturazione e luminosità variabili
 
-Quando usi un qualsiasi strumento nel Playground, vedrai pulsanti per salvare nella tua Galleria, scaricare nella tua libreria Foto o condividere direttamente. Puoi anche reimpostare e provare un look diverso.
+### Come creo una palette personalizzata?
 
-### Posso rimodificare qualcosa che ho salvato?
+Nella schermata delle palette di scenario, tocca "Crea palette personalizzata" oppure il pulsante di modifica su qualsiasi scheda di scenario. Tocca i colori della tua foto per aggiungerli (fino a sei), usa "Aggiungi colore personalizzato" per sceglierne di tuoi, tocca la X su un colore per rimuoverlo e trascina per riordinare. Dai un nome alla palette e tocca "Salva palette". Puoi anche condividerla come immagine della scheda palette.
 
-Sì. Nella Galleria, tieni premuta una qualsiasi creazione e scegli "Modifica in Playground" per riaprirla con gli strumenti creativi.
+### Posso modificare una palette che ho salvato?
 
-### Come elimino una creazione?
+Sì. Nella Galleria, tocca qualsiasi palette per riaprirla nell'editor, apporta le modifiche e tocca "Aggiorna palette". Puoi anche tenere premuta una palette e scegliere "Modifica palette".
 
-Tieni premuta la creazione nella Galleria e scegli "Elimina". Ti verrà chiesto di confermare.
+### Come fisso una raccolta o cambio il layout?
+
+Scorri verso destra su una raccolta, oppure tienila premuta, e scegli "Fissa" per mantenerla in cima alla galleria. Tocca il pulsante del layout nell'intestazione della Galleria per passare tra le viste Compatta, Standard e Grande.
+
+### Come elimino una palette o una raccolta?
+
+Tieni premuta una palette e scegli "Elimina palette". Per rimuovere tutte le palette create dalla stessa foto, scorri verso sinistra sulla raccolta, oppure tienila premuta e scegli "Elimina raccolta". Ti verrà chiesta una conferma.
 
 ## Privacy e Dati
 
 ### Dove vengono memorizzati i miei dati?
 
-Tutto, comprese le tue creazioni salvate, viene memorizzato localmente sul tuo dispositivo. Non abbiamo server, archiviazione sul cloud né accesso ai tuoi dati.
+Tutto, comprese le palette salvate e una copia di ogni foto di origine, è archiviato localmente sul tuo dispositivo. Non abbiamo server, né archiviazione cloud, né accesso ai tuoi dati.
 
 ### Le mie foto vengono caricate da qualche parte?
 
-Mai. Tutta l'elaborazione avviene interamente sul tuo dispositivo.
+Mai. L'estrazione dei colori e la creazione delle palette avvengono interamente sul tuo dispositivo. Se una foto contiene dati di posizione, Huepick invia solo le sue coordinate ad Apple per trovare il nome del luogo, che viene poi salvato con la palette sul tuo dispositivo. La foto in sé non viene mai inviata.
 
 ### Quali dati raccogliete?
 
@@ -84,7 +92,7 @@ Nessuno. Nessun dato personale, nessuna analisi di utilizzo, nessun identificato
 
 ### Cosa succede se elimino l'app?
 
-La disinstallazione di Huepick rimuove definitivamente tutte le creazioni salvate dal tuo dispositivo. Poiché non esiste backup o sincronizzazione sul cloud, questa operazione non può essere annullata.
+Disinstallare Huepick rimuove definitivamente tutte le palette salvate dal tuo dispositivo. Poiché Huepick non ha account né sincronizzazione cloud, non possiamo recuperarle per te.
 
 ## Risoluzione dei Problemi
 
@@ -96,9 +104,9 @@ Vai nelle Impostazioni del tuo dispositivo → Huepick e conferma che l'accesso 
 
 L'estrazione dei colori funziona meglio con foto ben illuminate e chiaramente a fuoco. Prova con luce naturale, evita ombre estreme o alte luci sovraesposte e cerca una varietà di toni nell'inquadratura.
 
-### Uno strumento creativo sembra lento
+### Non trovo una palette che ho salvato
 
-Tutta l'elaborazione viene eseguita sull'hardware del tuo dispositivo. Foto più grandi e ad alta risoluzione potrebbero richiedere un momento; questo è un comportamento previsto, non un bug.
+Le palette sono raggruppate in base alla foto da cui sono state create, quindi cerca la raccolta di quella foto nella Galleria. Le raccolte fissate compaiono per prime, seguite dalle altre, dalla più recente alla meno recente.
 
 ### L'app continua a bloccarsi
 

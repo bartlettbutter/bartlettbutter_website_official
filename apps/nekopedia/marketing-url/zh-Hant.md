@@ -12,7 +12,7 @@ redirect_from:
 
 # 每隻貓都有一個故事。即刻探索它。
 
-對準任何一隻貓拍下照片，Nekopedia便會叫出品種的名字，接著展開牠背後的完整故事：性格、歷史、起源與趣聞。無需打字、無需搜尋，也無需花費，品種識別離線也能用。
+對準任何一隻貓拍下照片，Nekopedia便會叫出品種的名字，接著展開牠背後的完整故事：性格、歷史、起源與趣聞。無需打字、無需搜尋，且可免費下載，品種識別離線也能用。
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">種遊戲模式，品種測驗與貓咪問答，讓您的貓咪知識日益增長</span>
+    <span class="marketing-stat-label">種遊戲模式，看圖測驗與貓咪趣聞，讓您的貓咪知識日益增長</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,8 +78,8 @@ redirect_from:
       <h3>學習與遊玩</h3>
       <p>透過兩種模式挑戰自我，培養真正的貓咪知識。</p>
       <ul class="marketing-list">
-        <li>品種測驗：從照片中猜出品種</li>
-        <li>貓咪問答：真假判斷的謬誤與事實</li>
+        <li>看圖測驗：從照片中猜出品種</li>
+        <li>貓咪趣聞：真假判斷的謬誤與事實</li>
         <li>連網載入全新照片與趣聞</li>
       </ul>
     </article>
@@ -121,8 +121,8 @@ redirect_from:
       <h3>遊玩</h3>
       <p>透過兩種融合照片、事實與謬誤的遊戲模式測試您的知識。</p>
       <ul class="marketing-list">
-        <li>品種測驗，可贏取獎勵稱號</li>
-        <li>貓咪問答，快速的真假判斷回合</li>
+        <li>看圖測驗，可贏取獎勵稱號</li>
+        <li>貓咪趣聞，快速的真假判斷回合</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>持續探索</h3>
-      <p>隨時搜尋品種、瀏覽世界地圖，或遊玩品種測驗與貓咪問答。</p>
+      <p>隨時搜尋品種、瀏覽世界地圖，或遊玩看圖測驗與貓咪趣聞。</p>
     </article>
   </div>
 </section>

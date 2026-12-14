@@ -38,7 +38,7 @@ Yes. Sayminder is free to download and use, with no ads. We may introduce option
 
 ### Does Sayminder collect my data?
 
-No. There are no user accounts, no analytics, no tracking, and no advertising. Reminders, scheduling, and text-to-speech all run locally and are stored only on your device. The optional holiday layer has Apple resolve your approximate location to a country, then sends only the country code to a public holiday service. See our full [Privacy Policy](https://bartlettbutter.com/sayminder/privacy/) for details.
+No. There are no user accounts, no analytics, no tracking, and no advertising. Reminders, scheduling, and text-to-speech all run locally and are stored only on your device. Your speech is transcribed on your device when an on-device model is available for your language; otherwise your audio is sent to Apple for transcription. The optional holiday layer has Apple resolve your approximate location to a country, then sends only the country code to a public holiday service. See our full [Privacy Policy](https://bartlettbutter.com/sayminder/privacy/) for details.
 
 ### Do reminders work when my phone is on silent or in Focus?
 
@@ -76,7 +76,7 @@ The app's interface and spoken-time understanding are currently in English, with
 
 ### Why does Sayminder need the microphone and speech recognition?
 
-They power the core feature: capturing a reminder by voice and transcribing it. Speech recognition prefers on-device processing when your language model is installed.
+They power the core feature: capturing a reminder by voice and transcribing it. Speech recognition runs on your device when an on-device model is available for your language; otherwise your audio is sent to Apple for transcription.
 
 ### Why does Sayminder ask for alarm and notification permission?
 

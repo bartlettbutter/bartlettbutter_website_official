@@ -11,7 +11,7 @@ redirect_from:
 
 # Your daily edge in ETF investing.
 
-Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks across five sections, backed by fresh market data, news sentiment, and instant analysis that never leaves your device. Screen 480+ funds with your own return rules using the optional Premium Screener.
+Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks across five sections, backed by fresh market data, news sentiment, and instant analysis that never leaves your device. Search more than 5,000 US-listed ETFs by name or ticker, follow your funds in a Daily Digest after the close, and, with optional Premium, screen 480 funds by your own rules and set custom alerts.
 
 <!--gallery-->
 
@@ -25,8 +25,8 @@ Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">ETFs to explore, with 200+ curated picks and search by symbol across every major category</span>
+    <span class="marketing-stat-value">5,000+</span>
+    <span class="marketing-stat-label">US-listed ETFs to search by name or ticker, with 200+ curated picks across every major category</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5 min</span>
@@ -44,7 +44,7 @@ Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Free to download on iPhone and iPad, with an optional Premium subscription for the Screener. Works on iOS 18.0 or later.</p>
+  <p class="marketing-meta-note">Free to download on iPhone and iPad, with an optional Premium subscription for the Screener, custom alerts, and a larger Daily Digest. Works on iOS 18.0 or later.</p>
 </div>
 
 <!--hero-end-->
@@ -70,7 +70,7 @@ Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks
       <p>Read the story behind the numbers with sentiment and consensus layered onto every fund, not just a raw price.</p>
       <ul class="marketing-list">
         <li>News sentiment drawn from recent headlines</li>
-        <li>Prediction market probabilities when a market references the fund</li>
+        <li>Event probabilities from prediction markets, where a related market exists</li>
         <li>Analyst buy, hold, and sell consensus where available</li>
       </ul>
     </article>
@@ -80,15 +80,16 @@ Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks
       <ul class="marketing-list">
         <li>Nothing uploaded to a cloud for analysis</li>
         <li>Context-rich cases grounded in fund fundamentals</li>
-        <li>Only ticker symbols and date ranges are sent to fetch market data</li>
+        <li>Market data requests carry fund tickers, never your name or an account</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Fresh data, no ads</h3>
-      <p>Regularly refreshed prices, hundreds of funds, and instant search come with no advertising and no account.</p>
+      <p>Regularly refreshed prices, thousands of funds, and instant search come with no advertising and no account.</p>
       <ul class="marketing-list">
         <li>Prices refresh every five minutes while the app is open</li>
-        <li>480+ ETFs to explore, searchable by symbol</li>
+        <li>5,000+ US-listed ETFs, searchable by name or ticker</li>
+        <li>A Daily Digest notification after the close, free for up to 3 funds</li>
         <li>Light and dark mode on iPhone and iPad</li>
       </ul>
     </article>
@@ -120,10 +121,11 @@ Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks
     </article>
     <article class="marketing-card">
       <h3>Screener (Premium)</h3>
-      <p>Filter 480+ funds by your own rules, such as down this week but up over 3 months.</p>
+      <p>Filter 480 funds by your own rules, such as down this week but up over 3 months.</p>
       <ul class="marketing-list">
-        <li>Return rules from 1 week to 1 year, plus fund facts like size and expense ratio</li>
-        <li>Match all or Match any, or start from a ready-made preset</li>
+        <li>Return rules from 1 week to 1 year, fund facts like size and expense ratio, and risk figures like volatility and max drawdown</li>
+        <li>Match all or Match any, or start from one of 15 presets</li>
+        <li>Premium also adds up to 20 custom alerts and a 25-fund Daily Digest</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -161,7 +163,7 @@ Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks
     </article>
     <article class="marketing-step">
       <h3>Search or screen</h3>
-      <p>Look up any of 480+ funds by symbol, or use the Premium Screener to filter by your own return rules.</p>
+      <p>Look up any of 5,000+ US-listed ETFs by name or ticker, or use the Premium Screener to filter 480 funds by your own rules.</p>
     </article>
   </div>
 </section>
@@ -197,14 +199,14 @@ Stop scrolling through endless tickers. ETFWise delivers curated daily ETF picks
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Free to start</span>
-      <h3 class="marketing-price-summary">Everything except the Screener is free.</h3>
-      <p>Daily picks, the market briefing, deep fund analysis, price refreshes, sentiment, and instant search across 480+ funds, with no account and no ads. The Screener is part of optional ETFWise Premium.</p>
+      <h3 class="marketing-price-summary">Daily picks, briefing, and research are free.</h3>
+      <p>Daily picks, the market briefing, deep fund analysis, price refreshes, sentiment, instant search across 5,000+ ETFs, and a Daily Digest of up to 3 funds, with no account and no ads. Optional ETFWise Premium adds the Screener, up to 20 custom alerts, and a Daily Digest of up to 25 funds.</p>
       <p class="marketing-price-note">Premium is an auto-renewing subscription with yearly, 6-month, and monthly plans, managed through your Apple Account. Compatible with iPhone and iPad on iOS 18.0 or later.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacy posture</span>
       <h3 class="marketing-price-summary">No accounts. No analytics. No ads.</h3>
-      <p>Analysis runs on your device and your data stays with you. Only ticker symbols and date ranges are sent to financial data providers to fetch market prices.</p>
+      <p>Analysis runs on your device and your settings stay with you. Requests for public market data carry only fund tickers and broad topic tags, never your name or an account.</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/">Read privacy policy</a></p>
     </article>
   </div>

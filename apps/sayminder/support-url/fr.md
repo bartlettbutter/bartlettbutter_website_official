@@ -39,7 +39,7 @@ Oui. Sayminder est gratuit à télécharger et à utiliser, sans publicité. Nou
 
 ### Sayminder collecte-t-il mes données ?
 
-Non. Aucun compte utilisateur, aucune analyse, aucun suivi et aucune publicité. Les rappels, la planification et la synthèse vocale s'exécutent tous localement et ne sont stockés que sur votre appareil. Avec la couche optionnelle des jours fériés, Apple détermine le pays à partir de votre position approximative, puis seul le code pays est envoyé à un service public de jours fériés. Consultez notre [Politique de confidentialité](https://bartlettbutter.com/sayminder/privacy/fr/) complète pour plus de détails.
+Non. Aucun compte utilisateur, aucune analyse, aucun suivi et aucune publicité. Les rappels, la planification et la synthèse vocale s'exécutent tous localement et ne sont stockés que sur votre appareil. Votre parole est transcrite sur votre appareil lorsqu'un modèle sur l'appareil est disponible pour votre langue ; sinon, votre audio est envoyé à Apple pour être transcrit. Avec la couche optionnelle des jours fériés, Apple détermine le pays à partir de votre position approximative, puis seul le code pays est envoyé à un service public de jours fériés. Consultez notre [Politique de confidentialité](https://bartlettbutter.com/sayminder/privacy/fr/) complète pour plus de détails.
 
 ### Les rappels fonctionnent-ils lorsque mon téléphone est en silencieux ou en mode Concentration ?
 
@@ -77,7 +77,7 @@ L'interface de l'app et la compréhension des horaires dictés sont actuellement
 
 ### Pourquoi Sayminder a-t-il besoin du microphone et de la reconnaissance vocale ?
 
-Ils font fonctionner la fonctionnalité principale : capturer un rappel par la voix et le transcrire. La reconnaissance vocale privilégie le traitement sur l'appareil lorsque votre modèle de langue est installé.
+Ils font fonctionner la fonctionnalité principale : capturer un rappel par la voix et le transcrire. La reconnaissance vocale s'exécute sur votre appareil lorsqu'un modèle sur l'appareil est disponible pour votre langue ; sinon, votre audio est envoyé à Apple pour être transcrit.
 
 ### Pourquoi Sayminder demande-t-il l'autorisation d'alarme et de notification ?
 

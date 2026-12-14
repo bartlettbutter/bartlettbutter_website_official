@@ -68,9 +68,9 @@ De snelste herinnering is degene die je uitspreekt. Tik op de microfoon, zeg wat
     </article>
     <article class="marketing-card">
       <h3>Het bereikt je echt</h3>
-      <p>Herinneringen gaan af als doorbrekende wekkers die de stille modus en Focus doorbreken, met een aftelling op het toegangsscherm en de Dynamic Island.</p>
+      <p>Eenmalige, dagelijkse en wekelijkse herinneringen gaan af als doorbrekende wekkers die de stille modus en Focus doorbreken, met een aftelling op het toegangsscherm en de Dynamic Island.</p>
       <ul class="marketing-list">
-        <li>Valt terug op een tijdgevoelige melding wanneer nodig</li>
+        <li>Maandelijkse herinneringen komen als tijdgevoelige meldingen, net als andere wanneer wekkers niet zijn toegestaan</li>
         <li>Sluimer vanaf de melding met een interval naar keuze (5–60 min)</li>
         <li>Een herinnering wordt nooit stilletjes genegeerd</li>
       </ul>
@@ -86,7 +86,7 @@ De snelste herinnering is degene die je uitspreekt. Tik op de microfoon, zeg wat
     </article>
     <article class="marketing-card">
       <h3>Privé als standaard</h3>
-      <p>Spraakherkenning draait op het apparaat wanneer je taal dat ondersteunt, en herinneringen worden alleen op je apparaat bewaard.</p>
+      <p>Spraakherkenning draait op het apparaat wanneer het model voor je taal beschikbaar is (anders transcribeert Apple), en herinneringen worden alleen op je apparaat bewaard.</p>
       <ul class="marketing-list">
         <li>Geen accounts, geen analyses, geen advertenties</li>
         <li>Optionele feestdagen delen alleen een landcode met de feestdagendienst</li>
@@ -175,7 +175,7 @@ De snelste herinnering is degene die je uitspreekt. Tik op de microfoon, zeg wat
       <h3>Gemaakt voor echte dagelijkse routines</h3>
       <ul class="marketing-list">
         <li>Herinneringen voor medicijnen en afspraken die door stil heen breken</li>
-        <li>Terugkerende routines die zich dagelijks, wekelijks of maandelijks herhalen</li>
+        <li>Routines die zich dagelijks of wekelijks herhalen als wekker, of maandelijks als melding</li>
         <li>Een optionele alleen-lezen weergave van je bestaande agenda-afspraken</li>
         <li>Iedereen die herinneringen typen trager vindt dan ze zeggen</li>
       </ul>

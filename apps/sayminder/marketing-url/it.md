@@ -68,9 +68,9 @@ Il promemoria più rapido è quello che pronunci. Tocca il microfono, di' cosa e
     </article>
     <article class="marketing-card">
       <h3>Ti raggiunge davvero</h3>
-      <p>I promemoria suonano come allarmi prioritari che superano la modalità silenziosa e Full Immersion, con un conto alla rovescia sulla schermata di blocco e nella Dynamic Island.</p>
+      <p>I promemoria singoli, giornalieri e settimanali suonano come allarmi prioritari che superano la modalità silenziosa e Full Immersion, con un conto alla rovescia sulla schermata di blocco e nella Dynamic Island.</p>
       <ul class="marketing-list">
-        <li>Ripiega su una notifica urgente quando serve</li>
+        <li>I promemoria mensili arrivano come notifiche urgenti, così come gli altri quando gli allarmi non sono consentiti</li>
         <li>Posticipa dall'avviso per l'intervallo che scegli (5–60 min)</li>
         <li>Un promemoria non viene mai ignorato in silenzio</li>
       </ul>
@@ -86,7 +86,7 @@ Il promemoria più rapido è quello che pronunci. Tocca il microfono, di' cosa e
     </article>
     <article class="marketing-card">
       <h3>Privato per impostazione predefinita</h3>
-      <p>Il riconoscimento vocale gira sul dispositivo quando la tua lingua lo supporta, e i promemoria sono archiviati solo sul tuo dispositivo.</p>
+      <p>Il riconoscimento vocale gira sul dispositivo quando il modello della tua lingua è disponibile (altrimenti la trascrizione è fatta da Apple), e i promemoria sono archiviati solo sul tuo dispositivo.</p>
       <ul class="marketing-list">
         <li>Nessun account, nessuna analisi, nessuna pubblicità</li>
         <li>Le festività facoltative condividono solo un codice paese con il servizio di festività</li>
@@ -175,7 +175,7 @@ Il promemoria più rapido è quello che pronunci. Tocca il microfono, di' cosa e
       <h3>Fatto per vere routine quotidiane</h3>
       <ul class="marketing-list">
         <li>Promemoria di farmaci e appuntamenti che superano il silenzioso</li>
-        <li>Routine ricorrenti che si ripetono ogni giorno, settimana o mese</li>
+        <li>Routine che si ripetono ogni giorno o settimana come allarmi, oppure ogni mese come notifiche</li>
         <li>Una vista opzionale di sola lettura dei tuoi eventi di calendario esistenti</li>
         <li>Chiunque trovi più lento digitare i promemoria che dirli</li>
       </ul>

@@ -34,7 +34,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 個帳號</span>
-    <span class="marketing-stat-label">不需登入，沒有追蹤和廣告，你的收藏也絕不會被上傳</span>
+    <span class="marketing-stat-label">不需登入，沒有追蹤和廣告，你的收藏只會透過你自己匯出的備份離開裝置</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">一個連結都不漏</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">備份妥當，定期提醒，隨處都能找到。</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>備份與匯入</h3>
+      <p>把收藏庫匯出到「檔案」App 或 iCloud 雲碟，儲存為 LinkHQ 備份或瀏覽器書籤。</p>
+      <ul class="marketing-list">
+        <li>可從 LinkHQ 備份、瀏覽器書籤、Pocket、Instapaper 或 Raindrop.io 匯入</li>
+        <li>已有的連結會被略過</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>每週提醒</h3>
+      <p>開啟後，LinkHQ 每週會推薦一個你還沒開啟過的連結。</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri、捷徑與 Spotlight</h3>
+      <p>用 Siri 或捷徑儲存連結、開啟已儲存的連結，或隨機開啟一個未開啟的連結，還能直接在 Spotlight 搜尋中找到你儲存的連結。</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">如何使用</p>
     <h2 id="lk-flow-title" class="marketing-section-title">從分享一個連結到重新開啟貼文，只需五步。</h2>
@@ -161,15 +186,15 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">從設計上保護隱私</p>
     <h2 id="lk-audience-title" class="marketing-section-title">為 iPhone 和 iPad 打造，也只留在它們上面。</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>你的收藏從不離開裝置</h3>
-      <p>LinkHQ 沒有自己的伺服器，你的收藏也不會上傳到任何地方。為了顯示連結的標題和預覽圖，並檢查它是否仍可瀏覽，LinkHQ 會向連結所在的網站發出請求，和你的瀏覽器發出的請求一樣。關鍵字和主題歸類都直接在你的裝置上完成。</p>
+      <h3>你的收藏留在你的裝置上</h3>
+      <p>LinkHQ 沒有自己的伺服器，除非你自己匯出備份，你的收藏也不會上傳到任何地方。為了顯示連結的標題和預覽圖，並檢查它是否仍可瀏覽，LinkHQ 會向連結所在的網站發出請求，和你的瀏覽器發出的請求一樣。關鍵字和主題歸類都直接在你的裝置上完成。</p>
     </article>
     <article class="marketing-story-card">
       <h3>在 iPhone 和 iPad 上都順手</h3>

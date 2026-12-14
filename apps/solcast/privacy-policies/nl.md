@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/nl/
 ---
 
-**Ingangsdatum:** 15 november 2026
+**Ingangsdatum:** 13 december 2026
 
 Solcast ('de App') is een weer- en dagelijkse adviesapp voor iPhone en iPad, gratis te downloaden met een optioneel Premium-abonnement. Dit beleid legt uit welke gegevens een rol spelen als je Solcast gebruikt, waar ze naartoe gaan en wat we nooit verzamelen.
 
@@ -79,8 +79,13 @@ Er worden geen andere toestemmingen gevraagd: geen camera, foto's, contacten, mi
 | [Google](https://policies.google.com/privacy) | Pollenverwachtingen | De locatie die je bekijkt en de taal van de app |
 | US Centers for Disease Control and Prevention (CDC) | Activiteit van luchtweginfecties in de VS | Alleen de naam van je Amerikaanse staat |
 | UK Health Security Agency (UKHSA) | Activiteit van luchtweginfecties in Engeland | Niets over je locatie |
-| Europees Centrum voor ziektepreventie en -bestrijding (ECDC), gepubliceerd op GitHub | Activiteit van luchtweginfecties in de EU/EER | Niets over je locatie |
-| Nationale zee- en weerdiensten: US National Oceanic and Atmospheric Administration (NOAA), Noorse kartografische dienst (Kartverket), Marine Institute (Ierland), Land Information New Zealand (LINZ), Deens Meteorologisch Instituut (DMI) en Pacific Islands Ocean Observing System (PacIOOS) | Getijden, watertemperatuur en golven voor kuststeden | Het dichtstbijzijnde station of een klein gebied rond de stad. Sommige ontvangen niets over je locatie |
+| Public Health Scotland | Activiteit van luchtweginfecties in Schotland | Niets over je locatie |
+| Zwitsers Federaal Bureau voor Volksgezondheid (FOPH) | Activiteit van luchtweginfecties in Zwitserland | Niets over je locatie |
+| Centre for Health Protection Hongkong (CHP) | Activiteit van luchtweginfecties in Hongkong | Niets over je locatie |
+| Japan Institute for Health Security (JIHS) | Activiteit van luchtweginfecties in Japan | Niets over je locatie (je prefectuur wordt op je apparaat gekozen) |
+| Robert Koch Institut (RKI), gepubliceerd op GitHub | Activiteit van luchtweginfecties in Duitsland | Niets over je locatie |
+| Europees Centrum voor ziektepreventie en -bestrijding (ECDC), gepubliceerd op GitHub | Activiteit van luchtweginfecties in andere landen van de EU/EER | Niets over je locatie |
+| Nationale zee- en weerdiensten: US National Oceanic and Atmospheric Administration (NOAA), Noorse kartografische dienst (Kartverket), Marine Institute (Ierland), Land Information New Zealand (LINZ), Duits Bundesamt für Seeschifffahrt und Hydrographie (BSH), Rijkswaterstaat, Japans Meteorologisch Agentschap (JMA), Deens Meteorologisch Instituut (DMI) en Pacific Islands Ocean Observing System (PacIOOS) | Getijden, watertemperatuur en golven voor kuststeden | Het dichtstbijzijnde station of een klein gebied rond de stad. Sommige ontvangen niets over je locatie |
 
 **Naam, account, apparaat-ID, advertentie-ID of voorkeuren worden nooit naar deze diensten gestuurd.** Zoals bij elke internetverbinding kan elke dienst het IP-adres van je apparaat zien als de app contact maakt. Hoe zij daarmee omgaan, staat in hun eigen privacybeleid.
 

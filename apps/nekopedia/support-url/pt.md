@@ -21,7 +21,7 @@ O Nekopedia usa inteligência no dispositivo para analisar sua foto e identifica
 
 ### Preciso de conexão com a internet?
 
-A identificação de raças, os favoritos e os perfis integrados das 48 raças funcionam totalmente offline, sem necessidade de internet. No entanto, as fotos das raças e o Quiz de Raças buscam conteúdo na internet e exigem conexão. As Curiosidades Felinas e as curiosidades de cada raça usam conteúdo ao vivo em inglês (exige conexão) e conteúdo integrado, que funciona offline, em todos os outros idiomas.
+A identificação de raças, os favoritos e os perfis integrados das 48 raças funcionam totalmente offline, sem necessidade de internet. No entanto, as fotos das raças e o Quiz de fotos buscam conteúdo na internet e exigem conexão. O Trivia de gatos e as curiosidades de cada raça usam conteúdo ao vivo em inglês (exige conexão) e conteúdo integrado, que funciona offline, em todos os outros idiomas.
 
 ### O Nekopedia é gratuito?
 
@@ -67,7 +67,7 @@ A aba Explorar permite buscar todas as 48 raças por nome ou navegar por um mapa
 
 ### Como funcionam os jogos de Quiz e Curiosidades?
 
-O Quiz de Raças exige conexão com a internet; as Curiosidades Felinas só precisam dela quando o app está em inglês. O Quiz de Raças mostra uma foto de gato e pede que você escolha a raça correta entre quatro opções, com 10 perguntas por rodada. As Curiosidades Felinas apresentam afirmações de verdadeiro ou falso sobre gatos, também 10 perguntas por rodada. Ambos os jogos concedem um título de recompensa com base na sua pontuação.
+O Quiz de fotos exige conexão com a internet; o Trivia de gatos só precisa dela quando o app está em inglês. O Quiz de fotos mostra uma foto de gato e pede que você escolha a raça correta entre quatro opções, com 10 perguntas por rodada. O Trivia de gatos apresenta afirmações de verdadeiro ou falso sobre gatos, também 10 perguntas por rodada. Ambos os jogos concedem um título de recompensa com base na sua pontuação.
 
 ### O Nekopedia funciona no iPad?
 
@@ -85,11 +85,11 @@ O acesso à câmera permite que você tire fotos de gatos diretamente no aplicat
 
 ### O Nekopedia precisa de acesso à biblioteca de fotos?
 
-Não. Para usar uma foto existente, o Nekopedia abre o seletor de fotos padrão do iOS. Você escolhe a foto, e o aplicativo recebe apenas essa foto, nunca o restante da sua biblioteca. Por isso, nenhuma permissão de acesso à biblioteca de fotos é solicitada.
+Somente para salvar retratos de Arte IA, e somente se você quiser. Para usar uma foto existente, o Nekopedia abre o seletor de fotos padrão do iOS. Você escolhe a foto, e o aplicativo recebe apenas essa foto, nunca o restante da sua biblioteca. Por isso, nenhuma permissão para ler a sua biblioteca é solicitada. Quando você toca em **Salvar em Fotos** em um retrato de Arte IA, o iOS pergunta se o Nekopedia pode adicionar fotos à sua biblioteca. Esse acesso somente para adicionar é opcional e não permite que o aplicativo veja suas fotos existentes.
 
 ### O Nekopedia acessa minha localização ou outros dados?
 
-Não. O acesso à câmera é a única permissão que o Nekopedia solicita. Ele não acessa sua localização, contatos, microfone ou qualquer outra informação sensível.
+Não. O Nekopedia solicita apenas acesso à câmera e, se você salvar um retrato de Arte IA, acesso somente para adicionar ao app Fotos. Ele não acessa sua localização, contatos, microfone ou qualquer outra informação sensível.
 
 ## Solução de Problemas
 
@@ -97,9 +97,9 @@ Não. O acesso à câmera é a única permissão que o Nekopedia solicita. Ele n
 
 Abra Ajustes, navegue até o Nekopedia e verifique se o acesso à Câmera está ativado. Se já estiver ativado, tente forçar o encerramento e reabrir o aplicativo.
 
-### As informações de raças, o quiz ou as curiosidades não carregam
+### As informações de raças, o quiz ou o trivia não carregam
 
-As fotos das raças e o Quiz de Raças exigem conexão com a internet, assim como as Curiosidades Felinas e as curiosidades de cada raça quando o app está em inglês. Os perfis integrados das raças funcionam offline. Confirme que você está conectado ao Wi-Fi ou aos dados móveis e tente novamente. Se o problema persistir, o serviço pode estar temporariamente indisponível. Aguarde alguns minutos e tente de novo.
+As fotos das raças e o Quiz de fotos exigem conexão com a internet, assim como o Trivia de gatos e as curiosidades de cada raça quando o app está em inglês. Os perfis integrados das raças funcionam offline. Confirme que você está conectado ao Wi-Fi ou aos dados móveis e tente novamente. Se o problema persistir, o serviço pode estar temporariamente indisponível. Aguarde alguns minutos e tente de novo.
 
 ### O aplicativo diz "Não é um gato"
 

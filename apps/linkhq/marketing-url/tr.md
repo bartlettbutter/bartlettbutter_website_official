@@ -34,7 +34,7 @@ Geri dönmek istediğiniz bir video, makale, tarif ya da gönderi mi buldunuz? B
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 hesap</span>
-    <span class="marketing-stat-label">oturum açma, izleme ve reklam yok; kitaplığınız asla yüklenmez</span>
+    <span class="marketing-stat-label">oturum açma, izleme ve reklam yok; kitaplığınız cihazınızdan yalnızca sizin dışa aktardığınız bir yedekle çıkar</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ Geri dönmek istediğiniz bir video, makale, tarif ya da gönderi mi buldunuz? B
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">Hiçbir bağlantıyı kaybetmeyin</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">Yedekleyin, hatırlatılın ve her yerden ulaşın.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>Yedekleme ve içe aktarma</h3>
+      <p>Kitaplığınızı bir LinkHQ yedeği veya tarayıcı yer imleri olarak Dosyalar'a ya da iCloud Drive'a aktarın.</p>
+      <ul class="marketing-list">
+        <li>Bir LinkHQ yedeğinden, tarayıcı yer imlerinden, Pocket, Instapaper veya Raindrop.io'dan içe aktarın</li>
+        <li>Zaten sahip olduğunuz bağlantılar atlanır</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>Haftalık hatırlatıcı</h3>
+      <p>Açın; LinkHQ haftada bir, henüz açmadığınız bir bağlantıyı önersin.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Kestirmeler ve Spotlight</h3>
+      <p>Bir bağlantı kaydetmek, kayıtlı birini açmak veya rastgele açılmamış bir bağlantıyı açmak için Siri'ye sorun ya da Kestirmeler'i kullanın; kayıtlı bağlantılarınızı doğrudan Spotlight aramasından bulun.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Nasıl çalışır</p>
     <h2 id="lk-flow-title" class="marketing-section-title">Paylaşılan bir bağlantıdan yeniden açılan bir gönderiye beş adımda.</h2>
@@ -161,15 +186,15 @@ Geri dönmek istediğiniz bir video, makale, tarif ya da gönderi mi buldunuz? B
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Tasarımı gereği gizli</p>
     <h2 id="lk-audience-title" class="marketing-section-title">iPhone ve iPad için yapıldı ve orada kalır.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Kitaplığınız cihazınızdan hiç çıkmaz</h3>
-      <p>LinkHQ'nun kendine ait bir sunucusu yoktur ve kitaplığınız hiçbir yere yüklenmez. Bir bağlantının başlığını ve önizlemesini göstermek ve hâlâ erişilebilir olup olmadığını kontrol etmek için LinkHQ, tarayıcınızın yapacağı isteğin aynısıyla bağlantının kendi sitesine sorar. Anahtar kelimeler ve konuya göre sıralama doğrudan cihazınızda yapılır.</p>
+      <h3>Kitaplığınız cihazınızda kalır</h3>
+      <p>LinkHQ'nun kendine ait bir sunucusu yoktur ve kitaplığınız, kendiniz bir yedek dışa aktarmadığınız sürece hiçbir yere yüklenmez. Bir bağlantının başlığını ve önizlemesini göstermek ve hâlâ erişilebilir olup olmadığını kontrol etmek için LinkHQ, tarayıcınızın yapacağı isteğin aynısıyla bağlantının kendi sitesine sorar. Anahtar kelimeler ve konuya göre sıralama doğrudan cihazınızda yapılır.</p>
     </article>
     <article class="marketing-story-card">
       <h3>iPhone ve iPad'de rahat</h3>

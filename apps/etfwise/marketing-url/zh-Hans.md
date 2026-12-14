@@ -12,7 +12,7 @@ redirect_from:
 
 # 您在ETF投资中的每日优势。
 
-不必再刷个不停的代码列表。ETFWise 提供覆盖五大板块的每日ETF精选，背后有最新市场数据、新闻情绪，以及绝不离开您设备的即时分析。借助可选的高级版筛选器，您还可以用自己的回报规则筛选480多只基金。
+不必再刷个不停的代码列表。ETFWise 提供覆盖五大板块的每日ETF精选，背后有最新市场数据、新闻情绪，以及绝不离开您设备的即时分析。您可以按名称或代码搜索5,000多只美国上市ETF，在收盘后通过每日摘要关注您的基金；借助可选的高级版，还能按自己的规则筛选480只基金并设置自定义提醒。
 
 <!--gallery-->
 
@@ -26,8 +26,8 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">可浏览的ETF，包含200多个精选，并支持在所有主要类别中按代码搜索</span>
+    <span class="marketing-stat-value">5,000+</span>
+    <span class="marketing-stat-label">可按名称或代码搜索的美国上市ETF，并在所有主要类别中提供200多个精选</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5分钟</span>
@@ -45,7 +45,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">可在iPhone和iPad上免费下载，筛选器提供可选的高级版订阅。支持iOS 18.0或更高版本。</p>
+  <p class="marketing-meta-note">可在iPhone和iPad上免费下载，并提供可选的高级版订阅，用于筛选器、自定义提醒和更大的每日摘要。支持iOS 18.0或更高版本。</p>
 </div>
 
 <!--hero-end-->
@@ -71,7 +71,7 @@ redirect_from:
       <p>每只基金都叠加了情绪和共识，而不只是一个原始价格，帮助您读懂数字背后的故事。</p>
       <ul class="marketing-list">
         <li>基于近期新闻标题的新闻情绪</li>
-        <li>当预测市场提及某只基金时，显示相应概率</li>
+        <li>来自预测市场的事件概率（如有相关市场）</li>
         <li>在可用时，一目了然地查看分析师买入、持有和卖出共识</li>
       </ul>
     </article>
@@ -81,15 +81,16 @@ redirect_from:
       <ul class="marketing-list">
         <li>不会把任何内容上传到云端进行分析</li>
         <li>基于基金基本面、内容丰富的理由</li>
-        <li>仅发送代码和日期范围以获取市场数据</li>
+        <li>市场数据请求只携带基金代码，绝不包含您的姓名或账户</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>新鲜数据，没有广告</h3>
-      <p>定期刷新的价格、数百只基金和即时搜索，没有广告，也无需账户。</p>
+      <p>定期刷新的价格、数千只基金和即时搜索，没有广告，也无需账户。</p>
       <ul class="marketing-list">
         <li>应用打开期间，价格每五分钟刷新一次</li>
-        <li>480多只可按代码搜索的ETF</li>
+        <li>5,000多只美国上市ETF，可按名称或代码搜索</li>
+        <li>收盘后发送每日摘要通知，最多3只基金免费</li>
         <li>在iPhone和iPad上支持浅色和深色模式</li>
       </ul>
     </article>
@@ -121,10 +122,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>筛选器（高级版）</h3>
-      <p>用您自己的规则筛选480多只基金，例如本周下跌但3个月内上涨。</p>
+      <p>用您自己的规则筛选480只基金，例如本周下跌但3个月内上涨。</p>
       <ul class="marketing-list">
-        <li>1周到1年的回报规则，以及规模、费用率等基金信息</li>
-        <li>全部匹配或任一匹配，或从现成预设开始</li>
+        <li>1周到1年的回报规则、规模和费用率等基金信息，以及波动率和最大回撤等风险指标</li>
+        <li>全部匹配或任一匹配，或从15个预设之一开始</li>
+        <li>高级版还增加最多20条自定义提醒和25只基金的每日摘要</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -162,7 +164,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>搜索或筛选</h3>
-      <p>按代码查找480多只基金中的任意一只，或使用高级版筛选器按您自己的回报规则筛选。</p>
+      <p>按名称或代码查找5,000多只美国上市ETF中的任意一只，或使用高级版筛选器按您自己的规则筛选480只基金。</p>
     </article>
   </div>
 </section>
@@ -198,14 +200,14 @@ redirect_from:
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">免费开始</span>
-      <h3 class="marketing-price-summary">除筛选器外，其余一切均免费。</h3>
-      <p>每日精选、市场简报、深入的基金分析、价格刷新、情绪以及对480多只基金的即时搜索，无需账户，没有广告。筛选器属于可选的ETFWise高级版。</p>
+      <h3 class="marketing-price-summary">每日精选、简报和研究均免费。</h3>
+      <p>每日精选、市场简报、深入的基金分析、价格刷新、情绪、对5,000多只ETF的即时搜索，以及最多3只基金的每日摘要，无需账户，没有广告。可选的ETFWise高级版增加筛选器、最多20条自定义提醒，以及最多25只基金的每日摘要。</p>
       <p class="marketing-price-note">高级版是自动续订的订阅，提供年度、6个月和月度方案，通过您的Apple账户管理。兼容iOS 18.0或更高版本的iPhone和iPad。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隐私姿态</span>
       <h3 class="marketing-price-summary">没有账户。没有分析。没有广告。</h3>
-      <p>分析在您的设备上运行，您的数据留在您手中。仅将代码和日期范围发送给金融数据提供商以获取市场价格。</p>
+      <p>分析在您的设备上运行，您的设置留在您手中。公开市场数据请求仅包含基金代码和宽泛的主题标签，绝不包含您的姓名或账户。</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/zh-Hans/">阅读隐私政策</a></p>
     </article>
   </div>

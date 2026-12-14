@@ -122,7 +122,7 @@ CryptoSift를 삭제하면 화면 모드 및 수익률 기간 설정, 스크리�
 
 ### 스크리너에 결과 대신 플랜 화면이 표시돼요
 
-스크리너는 CryptoSift 프리미엄에 포함됩니다. 이미 구독하셨다면 구독에 사용한 Apple 계정으로 플랜 화면에서 **Restore Purchases**를 누르세요. "Plans couldn't be loaded"(플랜을 불러올 수 없음)가 표시되면 연결을 확인하고 **Try Again**(다시 시도)을 누르세요.
+스크리너는 CryptoSift 프리미엄에 포함됩니다. 이미 구독하셨다면 구독에 사용한 Apple 계정으로 플랜 화면에서 **Restore Purchases**를 누르세요. "Couldn't load plans"(플랜을 불러올 수 없음)가 표시되면 연결을 확인하고 **Try Again**(다시 시도)을 누르세요.
 
 ### 스크리너에 일치하는 항목이 없어요
 

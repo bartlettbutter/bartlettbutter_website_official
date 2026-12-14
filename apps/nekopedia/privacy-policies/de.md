@@ -10,9 +10,9 @@ redirect_from:
 ---
 
 
-**Gültig ab:** 8. November 2026
+**Gültig ab:** 13. Dezember 2026
 
-Nekopedia („die App") ist eine kostenlose iOS-Anwendung, die Katzenrassen anhand von Fotos identifiziert. Datenschutz ist hier kein nachträglicher Gedanke, sondern die Art und Weise, wie die App von Anfang an entwickelt wurde. Diese Richtlinie erklärt in klarer Sprache genau, wie Ihre Informationen behandelt werden. Kurz gesagt: Sie bleiben bei Ihnen.
+Nekopedia („die App") ist eine iOS-Anwendung, die kostenlos heruntergeladen werden kann, ein optionales Premium-Abonnement bietet und Katzenrassen anhand von Fotos identifiziert. Datenschutz ist hier kein nachträglicher Gedanke, sondern die Art und Weise, wie die App von Anfang an entwickelt wurde. Diese Richtlinie erklärt in klarer Sprache genau, wie Ihre Informationen behandelt werden. Kurz gesagt: Sie bleiben bei Ihnen.
 
 ## Kurzversion
 
@@ -26,7 +26,7 @@ Nekopedia („die App") ist eine kostenlose iOS-Anwendung, die Katzenrassen anha
 | Werden meine Daten verkauft oder geteilt? | Nein |
 | Können Kinder die App sicher nutzen? | Ja |
 
-Ihre Fotos werden vollständig auf Ihrem Gerät verarbeitet und verlassen es nie. Die Rassenerkennung funktioniert vollständig offline. Die einzigen Netzwerkanfragen, die die App stellt, dienen dem Abruf von Rasseninformationen, Bildern und Spielinhalten zur Anzeige.
+Ihre Fotos werden vollständig auf Ihrem Gerät verarbeitet und verlassen es nie. Die Rassenerkennung funktioniert vollständig offline. Abgesehen von Apples App-Store- und Karten-Diensten dienen die einzigen Netzwerkanfragen, die die App stellt, dem Abruf von Rasseninformationen, Bildern und Spielinhalten zur Anzeige.
 
 ## Daten, die wir sammeln
 
@@ -34,7 +34,7 @@ Keine. Wir sammeln, speichern oder übertragen keine persönlichen Daten. Die Ap
 
 ## Fotos und Kamera-/Bibliothekszugang
 
-Die App fordert die Kamera-Berechtigung ausschließlich an, damit Sie Katzen für die Rassenerkennung fotografieren können. Um ein vorhandenes Foto zu verwenden, öffnet die App die standardmäßige iOS-Fotoauswahl. Sie wählen das Foto aus, und die App erhält nur dieses Foto, ohne Zugriff auf den Rest Ihrer Fotobibliothek. Die von Ihnen aufgenommenen oder ausgewählten Fotos werden vollständig auf Ihrem Gerät mithilfe geräteeigener Intelligenz analysiert. Ihre Fotos werden niemals auf einen Server hochgeladen.
+Die App fordert die Kamera-Berechtigung ausschließlich an, damit Sie Katzen für die Rassenerkennung fotografieren können. Um ein vorhandenes Foto zu verwenden, öffnet die App die standardmäßige iOS-Fotoauswahl. Sie wählen das Foto aus, und die App erhält nur dieses Foto, ohne Zugriff auf den Rest Ihrer Fotobibliothek. Die von Ihnen aufgenommenen oder ausgewählten Fotos werden vollständig auf Ihrem Gerät mithilfe geräteeigener Intelligenz analysiert. Wenn Sie KI-Kunst-Porträts erstellen (eine Premium-Funktion), werden diese auf Ihrem Gerät von Apples Image Playground, einem Teil von Apple Intelligence, aus Ihrem Foto und dem gewählten Stil erzeugt. Die App bewahrt die Porträts nicht auf. Wenn Sie auf „In Fotos sichern" tippen, bittet die App um Nur-Hinzufügen-Zugriff, um dieses Porträt in Ihrer Fotobibliothek zu sichern; Ihre Bibliothek kann sie nicht lesen. Ihre Fotos werden niemals auf einen Server hochgeladen.
 
 ## Lokal gespeicherte Daten
 
@@ -42,9 +42,20 @@ Die Rassenscan-Ergebnisse, die Sie in den Favoriten speichern, werden nur auf Ih
 
 ## Dienste von Drittanbietern
 
-Die App verbindet sich mit Katzen-Referenzdiensten von Drittanbietern ausschließlich zum Abruf von Anzeigeinhalten: Rasseninformationen (Temperament, Statistiken, Geschichte), Rassen- und Quiz-Bilder sowie Wissenswertes.
+Die App verbindet sich mit diesen Diensten ausschließlich zum Abruf von Anzeigeinhalten:
+
+- **The Cat API** (thecatapi.com): Rassenfotos, Fotos und Antwortmöglichkeiten für das Foto-Quiz sowie englische Details zu Rassen außerhalb der 48 integrierten Profile. Die Anfragen rufen die Rassenliste oder Fotos einer bestimmten Rasse ab.
+- **catfact.ninja**: Katzenfakten für Katzenwissen und die Rassenfakten, nur wenn die App auf Englisch eingestellt ist. Die Anfragen enthalten nur eine Seitennummer.
+- **Wikimedia Commons** (wikimedia.org): das Rassenfoto der Lykoi. Die Anfrage ruft nur dieses Bild ab.
+- **Apple Karten**: Kartenkacheln für den auf der Entdecken-Karte angezeigten Bereich.
+
+Wie bei jeder Internetverbindung können diese Dienste die IP-Adresse Ihres Geräts sehen.
 
 **Es werden keine persönlichen Daten, Gerätekennungen oder Tracking-Informationen in einer Anfrage übermittelt.** Keine Anfrage identifiziert Sie, und es werden niemals Analyse- oder Werbedaten übertragen.
+
+## Premium-Abonnement
+
+Nekopedia Premium ist ein optionales, automatisch verlängertes Abonnement. Käufe, Verlängerungen und Wiederherstellungen werden von Apple über den App Store (StoreKit) unter Ihrem Apple Account abgewickelt, sodass Ihre Zahlungsdaten uns nie erreichen. Die App prüft Ihren Abonnementstatus bei Apple, um Premium-Funktionen freizuschalten, und diese Prüfungen übermitteln uns keine persönlichen Informationen. Einzelheiten zum Abonnement finden Sie in den [Nutzungsbedingungen](/nekopedia/terms/de/).
 
 ## Datenweitergabe
 
@@ -55,12 +66,13 @@ Wir verkaufen, vermieten oder teilen keine Benutzerdaten mit Dritten. Es gibt ke
 | Berechtigung | Warum wir fragen | Erforderlich? |
 |--------------|-----------------|---------------|
 | Kamera | Um Katzen für die Rassenerkennung zu fotografieren | Optional (Sie können Ihre Fotobibliothek verwenden) |
+| Fotos (nur hinzufügen) | Um von Ihnen erstellte KI-Kunst-Porträts in Ihrer Fotobibliothek zu sichern | Optional (wird nur abgefragt, wenn Sie auf „In Fotos sichern" tippen) |
 
-Keine weiteren Berechtigungen werden angefordert oder genutzt. Die App verwendet weder Standort, Kontakte, Mikrofon, Tracking, Benachrichtigungen noch anderen sensiblen Zugriff.
+Keine weiteren Berechtigungen werden angefordert oder genutzt, und die App kann Ihre Fotobibliothek nicht lesen. Die App verwendet weder Standort, Kontakte, Mikrofon, Tracking, Benachrichtigungen noch anderen sensiblen Zugriff.
 
 ## Datenspeicherung und -löschung
 
-Da wir keine Daten auf unseren Servern sammeln, gibt es nichts, was auf unserer Seite aufbewahrt oder gelöscht werden müsste. Alle lokal gespeicherten Daten, einschließlich Favoriten und Scanverlauf, werden automatisch entfernt, wenn Sie die App von Ihrem Gerät löschen.
+Da wir keine Daten auf unseren Servern sammeln, gibt es nichts, was auf unserer Seite aufbewahrt oder gelöscht werden müsste. Alle lokal gespeicherten Daten, einschließlich Favoriten und Scanverlauf, werden automatisch entfernt, wenn Sie die App von Ihrem Gerät löschen. KI-Kunst-Porträts, die Sie in Fotos gesichert haben, bleiben in Ihrer Fotobibliothek, bis Sie sie dort löschen.
 
 ## Ihre Rechte
 

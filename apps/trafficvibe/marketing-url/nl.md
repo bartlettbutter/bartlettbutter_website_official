@@ -53,7 +53,7 @@ Ga ik nu of wacht ik? TrafficVibe beantwoordt die vraag voordat je je sleutels p
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Waarom forensen ervoor kiezen</p>
     <h2 id="tv-why-title" class="marketing-section-title">Eén blik, en je weet precies wat je te wachten staat.</h2>
-    <p class="marketing-section-intro">TrafficVibe verandert een drukke ochtend in één rustige check: hoe je woon-werkrit loopt, wat hem vertraagt en wanneer je moet vertrekken, allemaal zonder aanmelding en zonder dat je gegevens het apparaat verlaten.</p>
+    <p class="marketing-section-intro">TrafficVibe verandert een drukke ochtend in één rustige check: hoe je woon-werkrit loopt, wat hem vertraagt en wanneer je moet vertrekken, allemaal zonder aanmelding, account of tracking.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ Ga ik nu of wacht ik? TrafficVibe beantwoordt die vraag voordat je je sleutels p
       <ul class="marketing-list">
         <li>De spitsuren van vandaag, ochtend en middag, aangegeven</li>
         <li>Een seintje wanneer het drukste moment van de spits nadert</li>
-        <li>Optionele herinneringen een gekozen tijd vóór de spits</li>
+        <li>Optionele herinneringen een gekozen tijd vóór de spits, met live verkeer en wegmeldingen wanneer beschikbaar</li>
       </ul>
     </article>
     <article class="marketing-card">

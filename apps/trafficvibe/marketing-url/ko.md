@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">출퇴근하는 사람들이 선택하는 이유</p>
     <h2 id="tv-why-title" class="marketing-section-title">한눈에, 앞으로 무엇이 기다리는지 정확히 알게 됩니다.</h2>
-    <p class="marketing-section-intro">TrafficVibe는 어수선한 아침을 단 한 번의 차분한 확인으로 바꿔줍니다. 출근길이 어떻게 흐르는지, 무엇이 그것을 늦추는지, 그리고 언제 나서야 하는지를, 가입도, 데이터가 기기를 벗어나는 일도 없이 알려드립니다.</p>
+    <p class="marketing-section-intro">TrafficVibe는 어수선한 아침을 단 한 번의 차분한 확인으로 바꿔줍니다. 출근길이 어떻게 흐르는지, 무엇이 그것을 늦추는지, 그리고 언제 나서야 하는지를, 가입도, 계정도, 추적도 없이 알려드립니다.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>오늘 아침과 오후의 혼잡 시간대를 콕 짚어 표시</li>
         <li>혼잡이 가장 심한 때가 다가오면 미리 알림</li>
-        <li>혼잡 시간 전 원하는 시간에 받는 선택형 리마인더</li>
+        <li>혼잡 시간 전 원하는 시간에 받는 선택형 리마인더(가능한 경우 실시간 교통 상황과 도로 알림 포함)</li>
       </ul>
     </article>
     <article class="marketing-card">

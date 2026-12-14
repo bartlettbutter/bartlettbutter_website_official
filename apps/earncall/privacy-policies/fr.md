@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/earncall/fr/
 ---
 
-**Date d'entrée en vigueur :** 18 octobre 2026
+**Date d'entrée en vigueur :** 13 décembre 2026
 
 EarnCall est publié par Bartlett Butter LLC (« nous »). EarnCall vous aide à suivre les résultats des entreprises, les instantanés financiers, les tendances trimestrielles, les points forts des conférences de résultats et un calendrier des prochains résultats. Nous l'avons conçu en privilégiant la confidentialité : nous ne collectons pas vos données parce que nous n'en avons pas besoin.
 
@@ -32,14 +32,14 @@ Rien de personnel. EarnCall n'a pas de système de comptes, pas d'inscription et
 
 ## Comment les données circulent
 
-EarnCall récupère des **données de marché publiques** pour que les chiffres de l'app soient réels. Ce sont des requêtes sortantes vers des informations financières publiques, pas des envois de quoi que ce soit vous concernant :
+EarnCall récupère des **données de marché publiques** directement auprès de ces fournisseurs pour que les chiffres de l'app soient réels. Ce sont des requêtes sortantes vers des informations financières publiques, pas des envois de quoi que ce soit vous concernant :
 
-- **Yahoo Finance** pour les finances des entreprises, les cours quotidiens, les dates de résultats et le BPA réel par rapport au consensus.
-- **SEC EDGAR** pour les dates de publication plus anciennes issues des dépôts publics.
-- **Finnhub** pour le sentiment des analystes et le calendrier des résultats.
-- **Le proxy de transcription de l'app** (un Cloudflare Worker qui conserve la clé du fournisseur de données côté serveur) pour les transcriptions des conférences de résultats d'Alpha Vantage.
+- **[Yahoo Finance](https://legal.yahoo.com/us/en/yahoo/privacy/index.html)** pour les finances des entreprises, les cours quotidiens, les dates de résultats et le BPA réel par rapport au consensus. L'app envoie des symboles boursiers et des plages de dates.
+- **[SEC EDGAR](https://www.sec.gov/privacy.htm)** pour les dates de publication plus anciennes issues des dépôts publics. L'app demande la liste publique des sociétés de la SEC et la liste des dépôts de chaque société, à partir de son numéro d'identification SEC.
+- **[Finnhub](https://finnhub.io/terms-of-service)** pour le sentiment des analystes et le calendrier des résultats. L'app envoie des plages de dates pour le calendrier et des symboles boursiers pour les avis des analystes.
+- **[Alpha Vantage](https://www.alphavantage.co/privacy/)** pour les transcriptions des conférences de résultats. L'app envoie un symbole boursier et un trimestre fiscal, par exemple AAPL et 2026Q3.
 
-Ces requêtes envoient des symboles et des dates, pas d'informations personnelles. Aucun compte, aucun identifiant d'utilisateur et rien vous concernant n'est inclus, et aucun de ces services ne reçoit quoi que ce soit qui vous identifie.
+Ces requêtes ne contiennent que des symboles, des dates et des trimestres : aucun compte, aucun identifiant d'utilisateur et aucune information personnelle. Votre liste de suivi n'est jamais envoyée. Comme pour toute requête sur Internet, chaque fournisseur peut voir l'adresse IP de votre appareil et la traite selon sa propre politique de confidentialité (liée ci-dessus ; celle de Finnhub fait partie de ses conditions d'utilisation). Certains fournisseurs peuvent également déposer des cookies standard.
 
 ## Résumé sur l'appareil
 
@@ -47,14 +47,15 @@ Les enseignements des conférences de résultats, les points forts, les prévisi
 
 ## Ce qui est stocké localement
 
-Pour vous montrer quelque chose immédiatement au prochain lancement, EarnCall met en cache les dernières données d'entreprises et le calendrier des résultats récupérés avec succès sous forme de fichiers sur votre appareil. Ce cache réside uniquement sur votre appareil, n'est jamais envoyé nulle part et est supprimé lorsque vous désinstallez l'app.
+Pour vous montrer quelque chose immédiatement au prochain lancement, EarnCall met en cache les dernières données d'entreprises et le calendrier des résultats récupérés avec succès sous forme de fichiers sur votre appareil. Votre liste de suivi (les entreprises que vous suivez) et les réglages de l'app sont aussi enregistrés sur votre appareil, et les rappels de résultats sont programmés localement par iOS. Tout cela réside uniquement sur votre appareil, n'est jamais envoyé nulle part et est supprimé lorsque vous désinstallez l'app.
 
 ## Autorisations
 
-EarnCall ne demande **aucune autorisation système** : ni appareil photo, ni localisation, ni contacts, ni micro, ni photos. L'app effectue des requêtes sortantes ordinaires vers des données de marché publiques sur le réseau, et iOS ne demande pas d'autorisation pour les connexions sortantes ordinaires.
+EarnCall demande une seule autorisation, facultative : **Notifications**, la première fois que vous suivez une entreprise, afin de pouvoir vous rappeler la veille de la publication des résultats de chaque entreprise suivie. Les rappels sont des notifications locales programmées sur votre appareil ; rien n'est envoyé à un serveur. Si vous refusez, le suivi fonctionne quand même, et vous pouvez modifier ce choix à tout moment dans les Réglages d'iOS. EarnCall ne demande ni l'appareil photo, ni la localisation, ni les contacts, ni le micro, ni les photos. Ses requêtes sortantes ordinaires vers des données de marché publiques ne nécessitent aucune autorisation, et iOS ne demande rien pour elles.
 
 | Autorisation | Demandée ? |
 |--------------|-----------|
+| Notifications | Facultatif, pour les rappels de la liste de suivi |
 | Appareil photo | Non |
 | Localisation | Non |
 | Contacts | Non |
@@ -71,7 +72,7 @@ EarnCall ne demande **aucune autorisation système** : ni appareil photo, ni loc
 
 ## Pas un conseil en investissement
 
-EarnCall est fourni à titre informatif uniquement et ne constitue pas un conseil en investissement. Les données peuvent être différées ou incomplètes ; faites toujours vos propres recherches avant toute décision d'investissement.
+EarnCall est fourni à titre informatif uniquement et ne constitue pas un conseil en investissement. EarnCall n'est affilié à aucun de ses fournisseurs de données ni approuvé par eux. Les données peuvent être différées ou incomplètes ; faites toujours vos propres recherches avant toute décision d'investissement.
 
 ## Vos droits
 

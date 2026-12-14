@@ -14,7 +14,7 @@ redirect_from:
 
 # Écoutez ce qui fait bouger le trimestre.
 
-**Suivez comment les actions de 20 grandes entreprises évoluent après les résultats, ce que la direction a réellement dit pendant la conférence et quand tombe le prochain rapport, ainsi que le calendrier complet des résultats de 172 des plus grandes sociétés cotées aux États-Unis.**
+**Voyez quand publient 171 des plus grandes sociétés cotées aux États-Unis, recevez un rappel avant celles que vous suivez, et suivez comment les actions de 42 grandes entreprises évoluent après les résultats et ce que la direction a réellement dit pendant la conférence.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="Icône de l'app EarnCall" width="96" height="96">
@@ -32,11 +32,11 @@ Chaque saison de résultats pose les trois mêmes questions sur une entreprise :
 
 <div class="marketing-stat-grid" aria-label="EarnCall en un coup d'œil">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">grandes entreprises profilées en détail, d'Apple et NVIDIA à TSMC et SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">grandes entreprises profilées en détail, d'Apple et JPMorgan à Eli Lilly et Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">sociétés cotées aux États-Unis parmi le top 100 du S&amp;P 500, le DJIA 30 et le Nasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ Chaque saison de résultats pose les trois mêmes questions sur une entreprise :
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Télécharger dans l'App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Gratuit sur iPhone et iPad.</p>
+  <p class="marketing-meta-note">Gratuit sur iPhone et iPad. Nécessite iOS 26.2 ou version ultérieure.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ Chaque saison de résultats pose les trois mêmes questions sur une entreprise :
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Tableau de bord et classements</h3>
-      <p>Voyez le pouls du marché pour le dernier trimestre d'un coup d'œil : combien d'entreprises les analystes jugent haussières ou baissières, la croissance moyenne du chiffre d'affaires et la marge brute moyenne.</p>
+      <h3>Calendrier des résultats et liste de suivi</h3>
+      <p>L'app s'ouvre sur le calendrier des résultats : voyez quelles entreprises publient chaque jour, ou choisissez une entreprise pour voir sa prochaine conférence et ses conférences passées. Mettez une étoile aux entreprises que vous suivez pour n'afficher que leurs conférences.</p>
       <ul class="marketing-list">
-        <li>Sentiment haussier contre baissier sur l'ensemble suivi</li>
-        <li>Classements par meilleur chiffre d'affaires, plus forte croissance et meilleure marge</li>
-        <li>Une lecture claire du trimestre avant de creuser</li>
+        <li>Par date, en grille mensuelle ou liste jour par jour</li>
+        <li>Par entreprise, avec jusqu'à trois ans de conférences passées</li>
+        <li>Un rappel la veille de la publication de chaque entreprise suivie</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ Chaque saison de résultats pose les trois mêmes questions sur une entreprise :
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Tableau de bord</h3>
-      <p>Commencez par le pouls du marché et les classements du dernier trimestre, puis creusez n'importe quel nom.</p>
+      <h3>Calendrier</h3>
+      <p>L'app s'ouvre ici : le calendrier des résultats du mois dernier aux trois prochains, par date ou par entreprise.</p>
       <ul class="marketing-list">
-        <li>Sentiment, croissance moyenne et marge moyenne</li>
-        <li>Meilleur chiffre d'affaires, plus forte croissance et meilleure marge</li>
+        <li>Chaque conférence marquée Publiée, Aujourd'hui ou À venir</li>
+        <li>Les conférences publiées montrent le BPA réel contre estimé</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ Chaque saison de résultats pose les trois mêmes questions sur une entreprise :
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Calendrier</h3>
-      <p>Le calendrier des résultats du mois dernier aux trois prochains, en grille mensuelle ou liste groupée.</p>
+      <h3>Liste de suivi</h3>
+      <p>Mettez une étoile aux entreprises que vous suivez pour filtrer le calendrier sur leurs conférences et être prévenu avant leur publication.</p>
       <ul class="marketing-list">
-        <li>Chaque conférence marquée Publiée, Aujourd'hui ou À venir</li>
-        <li>Les conférences publiées montrent le BPA réel contre estimé</li>
+        <li>Une seule étoile filtre Par date et Par entreprise</li>
+        <li>Un rappel à 18 h (heure de l'Est des États-Unis) la veille de chaque conférence</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ Chaque saison de résultats pose les trois mêmes questions sur une entreprise :
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Ouvrez le briefing</h3>
-      <p>Lancez-vous dans le Tableau de bord pour le pouls du marché, ou parcourez tout l'univers des entreprises.</p>
+      <h3>Ouvrez le calendrier</h3>
+      <p>Lancez-vous dans le calendrier des résultats pour voir qui publie quand, ou parcourez les entreprises à la une.</p>
     </article>
     <article class="marketing-step">
       <h3>Choisissez une entreprise</h3>
@@ -196,13 +196,13 @@ Chaque saison de résultats pose les trois mêmes questions sur une entreprise :
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Informatif, pas un conseil</span>
       <h3 class="marketing-price-summary">Il montre les données ; il ne vous dit jamais quoi acheter.</h3>
-      <p>EarnCall est fourni à titre informatif uniquement et ne constitue pas un conseil en investissement. Les données peuvent être différées ou incomplètes ; faites toujours vos propres recherches avant toute décision d'investissement.</p>
+      <p>EarnCall est fourni à titre informatif uniquement et ne constitue pas un conseil en investissement. EarnCall n'est affilié à aucun de ses fournisseurs de données ni approuvé par eux. Les données peuvent être différées ou incomplètes ; faites toujours vos propres recherches avant toute décision d'investissement.</p>
       <p class="marketing-price-note">Conçu pour iPhone et iPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Posture de confidentialité</span>
       <h3 class="marketing-price-summary">Aucun compte. Aucun suivi. Aucune pub.</h3>
-      <p>Aucune inscription requise, et les enseignements de la conférence sont préparés directement sur votre appareil. L'app ne récupère que des données de marché publiques.</p>
+      <p>Aucune inscription requise. Les enseignements de la conférence sont préparés directement sur votre appareil, et votre liste de suivi et vos rappels y restent aussi. L'app ne récupère que des données de marché publiques.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/fr/">Lire la politique de confidentialité</a></p>
     </article>
   </div>

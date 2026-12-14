@@ -14,7 +14,7 @@ redirect_from:
 
 # Çeyreği neyin hareket ettirdiğini duyun.
 
-**20 lider şirketin hisselerinin bilanço sonrası nasıl hareket ettiğini, yönetimin telekonferansta gerçekte ne söylediğini ve bir sonraki raporun ne zaman geleceğini izleyin; ayrıca ABD'de işlem gören en büyük 172 şirketin tam bilanço takvimini takip edin.**
+**ABD'de işlem gören en büyük 171 şirketin bilançolarını ne zaman açıklayacağını görün, takip ettiklerinizden önce bir hatırlatma alın ve 42 lider şirketin hisselerinin bilanço sonrası nasıl hareket ettiğini ve yönetimin telekonferansta gerçekte ne söylediğini izleyin.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall uygulama simgesi" width="96" height="96">
@@ -32,11 +32,11 @@ Her bilanço sezonu bir şirket hakkında aynı üç soruyu gündeme getirir: hi
 
 <div class="marketing-stat-grid" aria-label="Bir bakışta EarnCall">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">lider şirket derinlemesine profillenir, Apple ve NVIDIA'dan TSMC ve SAP'a</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">lider şirket derinlemesine profillenir, Apple ve JPMorgan'dan Eli Lilly ve Exxon Mobil'e</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">ABD'de işlem gören şirket; S&amp;P 500 ilk 100, DJIA 30 ve Nasdaq-100'den</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ Her bilanço sezonu bir şirket hakkında aynı üç soruyu gündeme getirir: hi
       <img src="/assets/badges/download-on-the-app-store.svg" alt="App Store'dan indir">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhone ve iPad'de ücretsiz.</p>
+  <p class="marketing-meta-note">iPhone ve iPad'de ücretsiz. iOS 26.2 veya üstünü gerektirir.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ Her bilanço sezonu bir şirket hakkında aynı üç soruyu gündeme getirir: hi
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Pano ve lider tabloları</h3>
-      <p>Son çeyreğin piyasa nabzını bir bakışta görün: analistlerin kaç şirketi yükseliş ya da düşüş olarak değerlendirdiği, ortalama gelir büyümesi ve ortalama brüt marj.</p>
+      <h3>Bilanço takvimi ve izleme listesi</h3>
+      <p>Uygulama bilanço takvimiyle açılır: herhangi bir günde hangi şirketlerin açıklama yaptığını görün veya bir şirket seçip bir sonraki ve geçmiş telekonferanslarını inceleyin. Yalnızca onların telekonferanslarını görmek için takip ettiğiniz şirketleri yıldızlayın.</p>
       <ul class="marketing-list">
-        <li>İzlenen küme genelinde yükseliş ve düşüş duyarlılığı</li>
-        <li>En yüksek gelir, en hızlı büyüme ve en yüksek marj lider tabloları</li>
-        <li>Derinleşmeden önce çeyreğe dair net bir okuma</li>
+        <li>Aylık ızgarada veya gün gün listede Tarihe Göre</li>
+        <li>Üç yıla kadar geçmiş telekonferanslarla Şirkete Göre</li>
+        <li>Takip edilen her şirket açıklama yapmadan önceki akşam bir hatırlatma</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ Her bilanço sezonu bir şirket hakkında aynı üç soruyu gündeme getirir: hi
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Pano</h3>
-      <p>Son çeyreğin piyasa nabzı ve lider tablolarıyla başlayın, sonra herhangi bir şirkete derinlemesine inin.</p>
+      <h3>Takvim</h3>
+      <p>Uygulama burada açılır: geçen aydan önümüzdeki üç aya kadar bilanço takvimi, tarihe veya şirkete göre.</p>
       <ul class="marketing-list">
-        <li>Duyarlılık, ortalama büyüme ve ortalama marj</li>
-        <li>En yüksek gelir, en hızlı büyüme ve en yüksek marj</li>
+        <li>Her telekonferans Açıklandı, Bugün veya Yaklaşan olarak işaretlenir</li>
+        <li>Açıklananlar gerçekleşen ile tahmini HBK'yi gösterir</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ Her bilanço sezonu bir şirket hakkında aynı üç soruyu gündeme getirir: hi
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Takvim</h3>
-      <p>Geçen aydan önümüzdeki üç aya kadar bilanço takvimi, aylık ızgara veya gruplanmış liste olarak.</p>
+      <h3>İzleme listesi</h3>
+      <p>Takvimi takip ettiğiniz şirketlerin telekonferanslarına göre filtrelemek ve açıklama yapmadan önce haberdar olmak için onları yıldızlayın.</p>
       <ul class="marketing-list">
-        <li>Her telekonferans Açıklandı, Bugün veya Yaklaşan olarak işaretlenir</li>
-        <li>Açıklananlar gerçekleşen ile tahmini HBK'yi gösterir</li>
+        <li>Tek yıldız hem Tarihe Göre hem Şirkete Göre görünümünü filtreler</li>
+        <li>Her telekonferanstan önceki akşam ET 18.00'de bir hatırlatma</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ Her bilanço sezonu bir şirket hakkında aynı üç soruyu gündeme getirir: hi
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Brifingi açın</h3>
-      <p>Piyasa nabzı için Pano'ya girin veya tüm şirket evrenine göz atın.</p>
+      <h3>Takvimi açın</h3>
+      <p>Kimin ne zaman açıklama yapacağını görmek için bilanço takvimine girin veya öne çıkan şirketlere göz atın.</p>
     </article>
     <article class="marketing-step">
       <h3>Bir şirket seçin</h3>
@@ -196,13 +196,13 @@ Her bilanço sezonu bir şirket hakkında aynı üç soruyu gündeme getirir: hi
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Bilgilendirme amaçlı, tavsiye değil</span>
       <h3 class="marketing-price-summary">Veriyi gösterir; ne alacağını asla söylemez.</h3>
-      <p>EarnCall yalnızca bilgilendirme amaçlıdır ve yatırım tavsiyesi değildir. Veriler gecikmeli veya eksik olabilir; yatırım kararı vermeden önce her zaman kendi araştırmanızı yapın.</p>
+      <p>EarnCall yalnızca bilgilendirme amaçlıdır ve yatırım tavsiyesi değildir. EarnCall, veri sağlayıcılarının hiçbiriyle bağlantılı değildir ve onlar tarafından onaylanmamıştır. Veriler gecikmeli veya eksik olabilir; yatırım kararı vermeden önce her zaman kendi araştırmanızı yapın.</p>
       <p class="marketing-price-note">iPhone ve iPad için yapıldı.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Gizlilik duruşu</span>
       <h3 class="marketing-price-summary">Hesap yok. Takip yok. Reklam yok.</h3>
-      <p>Kayıt gerekmez ve telekonferans çıkarımları doğrudan cihazınızda hazırlanır. Uygulama yalnızca kamuya açık piyasa verilerini çeker.</p>
+      <p>Kayıt gerekmez. Telekonferans çıkarımları doğrudan cihazınızda hazırlanır; izleme listeniz ve hatırlatıcılarınız da orada kalır. Uygulama yalnızca kamuya açık piyasa verilerini çeker.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/tr/">Gizlilik politikasını okuyun</a></p>
     </article>
   </div>

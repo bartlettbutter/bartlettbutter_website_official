@@ -21,11 +21,11 @@ Nekopedia verwendet geräteinterne Intelligenz, um dein Foto zu analysieren und 
 
 ### Brauche ich eine Internetverbindung?
 
-Die Rassenerkennung, die Favoriten und die integrierten Profile aller 48 Rassen funktionieren vollständig offline, ohne Internet. Rassenfotos und das Rassen-Quiz rufen jedoch Inhalte aus dem Internet ab und benötigen eine Verbindung. Katzen-Trivia und die spannenden Rassenfakten nutzen auf Englisch Live-Inhalte (Verbindung nötig) und in allen anderen Sprachen integrierte Inhalte, die offline funktionieren.
+Die Rassenerkennung, die Favoriten und die integrierten Profile aller 48 Rassen funktionieren vollständig offline, ohne Internet. Rassenfotos und das Foto-Quiz rufen jedoch Inhalte aus dem Internet ab und benötigen eine Verbindung. Katzenwissen und die spannenden Rassenfakten nutzen auf Englisch Live-Inhalte (Verbindung nötig) und in allen anderen Sprachen integrierte Inhalte, die offline funktionieren.
 
 ### Ist Nekopedia kostenlos?
 
-Ja. Nekopedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassendetails, Favoriten, Entdecken, Meine Sammlung, das Quiz und Trivia sind kostenlos. Nekopedia Premium ist ein optionales Abonnement, das noch mehr bietet. Siehe „Was ist Nekopedia Premium?" weiter unten.
+Ja. Nekopedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassendetails, Favoriten, Entdecken, Meine Sammlung, das Foto-Quiz und Katzenwissen sind kostenlos. Nekopedia Premium ist ein optionales Abonnement, das noch mehr bietet. Siehe „Was ist Nekopedia Premium?" weiter unten.
 
 ### Was ist Nekopedia Premium?
 
@@ -65,9 +65,9 @@ Die Deinstallation von Nekopedia entfernt dauerhaft alle gespeicherten Favoriten
 
 Im Entdecken-Tab kannst du alle 48 Rassen nach Namen durchsuchen oder eine interaktive Weltkarte durchstöbern, die zeigt, wo jede Rasse ihren Ursprung hat. Tippe auf eine Ländermarkierung auf der Karte, um alle Rassen dieses Landes zu sehen, und tippe dann auf eine beliebige Rasse, um alle ihre Details anzuzeigen.
 
-### Wie funktionieren die Quiz- und Trivia-Spiele?
+### Wie funktionieren Foto-Quiz und Katzenwissen?
 
-Das Rassen-Quiz benötigt eine Internetverbindung, Katzen-Trivia nur, wenn die App auf Englisch eingestellt ist. Das Rassen-Quiz zeigt dir ein Katzenfoto und bittet dich, die richtige Rasse aus vier Auswahlmöglichkeiten zu wählen, mit 10 Fragen pro Runde. Katzen-Trivia präsentiert Richtig-oder-Falsch-Aussagen über Katzen, ebenfalls 10 Fragen pro Runde. Beide Spiele vergeben einen Belohnungstitel basierend auf deiner Punktzahl.
+Das Foto-Quiz benötigt eine Internetverbindung, Katzenwissen nur, wenn die App auf Englisch eingestellt ist. Das Foto-Quiz zeigt dir ein Katzenfoto und bittet dich, die richtige Rasse aus vier Auswahlmöglichkeiten zu wählen, mit 10 Fragen pro Runde. Katzenwissen präsentiert Richtig-oder-Falsch-Aussagen über Katzen, ebenfalls 10 Fragen pro Runde. Beide Spiele vergeben einen Belohnungstitel basierend auf deiner Punktzahl.
 
 ### Funktioniert Nekopedia auf dem iPad?
 
@@ -85,11 +85,11 @@ Der Kamerazugriff ermöglicht es dir, Fotos von Katzen direkt in der App für di
 
 ### Benötigt Nekopedia Zugriff auf die Fotomediathek?
 
-Nein. Um ein vorhandenes Foto zu verwenden, öffnet Nekopedia die standardmäßige iOS-Fotoauswahl. Du wählst das Foto aus, und die App erhält nur dieses Foto, nie den Rest deiner Mediathek. Deshalb wird keine Berechtigung für die Fotomediathek angefordert.
+Nur zum Sichern von KI-Kunst-Porträts, und nur, wenn du das möchtest. Um ein vorhandenes Foto zu verwenden, öffnet Nekopedia die standardmäßige iOS-Fotoauswahl. Du wählst das Foto aus, und die App erhält nur dieses Foto, nie den Rest deiner Mediathek. Deshalb wird keine Berechtigung zum Lesen deiner Mediathek angefordert. Wenn du bei einem KI-Kunst-Porträt auf **In Fotos sichern** tippst, fragt iOS, ob Nekopedia Fotos zu deiner Mediathek hinzufügen darf. Dieser Nur-Hinzufügen-Zugriff ist optional und erlaubt der App nicht, deine vorhandenen Fotos zu sehen.
 
 ### Greift Nekopedia auf meinen Standort oder andere Daten zu?
 
-Nein. Der Kamerazugriff ist die einzige Berechtigung, die Nekopedia anfordert. Es greift nicht auf deinen Standort, deine Kontakte, dein Mikrofon oder andere sensible Informationen zu.
+Nein. Nekopedia fordert nur den Kamerazugriff an und, wenn du ein KI-Kunst-Porträt sicherst, Nur-Hinzufügen-Zugriff auf Fotos. Es greift nicht auf deinen Standort, deine Kontakte, dein Mikrofon oder andere sensible Informationen zu.
 
 ## Fehlerbehebung
 
@@ -99,7 +99,7 @@ Nein. Der Kamerazugriff ist die einzige Berechtigung, die Nekopedia anfordert. E
 
 ### Rasseninfos, Quiz- oder Trivia-Inhalte werden nicht geladen
 
-Rassenfotos und das Rassen-Quiz benötigen eine Internetverbindung, Katzen-Trivia und die Rassenfakten ebenfalls, wenn die App auf Englisch eingestellt ist. Die integrierten Rassenprofile funktionieren offline. Vergewissere dich, dass du mit WLAN oder Mobilfunkdaten verbunden bist, und versuche es erneut. Wenn das Problem weiterhin besteht, ist der Dienst möglicherweise vorübergehend nicht verfügbar. Warte ein paar Minuten und versuche es erneut.
+Rassenfotos und das Foto-Quiz benötigen eine Internetverbindung, Katzenwissen und die Rassenfakten ebenfalls, wenn die App auf Englisch eingestellt ist. Die integrierten Rassenprofile funktionieren offline. Vergewissere dich, dass du mit WLAN oder Mobilfunkdaten verbunden bist, und versuche es erneut. Wenn das Problem weiterhin besteht, ist der Dienst möglicherweise vorübergehend nicht verfügbar. Warte ein paar Minuten und versuche es erneut.
 
 ### Die App sagt „Keine Katze"
 

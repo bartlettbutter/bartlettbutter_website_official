@@ -111,7 +111,7 @@ Choisissez **Vérifier ma routine** et ajoutez un produit par étape dans l'ordr
 
 ### Comment enregistrer un scan ?
 
-Touchez le bouton d'enregistrement après l'analyse d'un produit, puis ajoutez un nom personnalisé, des étiquettes et des notes. FormuLens suggère un nom à partir de votre photo et en conserve une petite miniature. Votre produit apparaît dans l'onglet **Enregistrés**, où vous pouvez rechercher par nom, étiquette ou ingrédient et filtrer par étiquette.
+Touchez le bouton d'enregistrement après l'analyse d'un produit, puis ajoutez un nom personnalisé, des étiquettes et des notes. FormuLens suggère un nom à partir de votre photo et en conserve une petite miniature. Votre produit apparaît dans l'onglet **My Shelf** (Mon étagère), où vous pouvez rechercher par nom, étiquette ou ingrédient et filtrer par étiquette.
 
 ## Dépannage
 

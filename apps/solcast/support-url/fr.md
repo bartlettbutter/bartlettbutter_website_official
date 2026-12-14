@@ -44,8 +44,8 @@ Oui. Solcast se télécharge gratuitement, sans publicité ni compte. La formule
 ### Que comprend Solcast Premium ?
 
 - **Prévisions de pollen** : niveaux de graminées, d'arbres et d'herbacées dans de nombreux pays, les principales plantes et 5 jours de prévisions pour les pollens auxquels vous réagissez
-- **Maladies respiratoires** : l'activité de la grippe, du COVID-19 et du VRS cette semaine dans la région de votre ville (États-Unis, Angleterre et une grande partie de l'Europe)
-- **Moisissures, asthme et douleurs articulaires** : niveaux de risque estimés à partir des prévisions pour les jours à venir
+- **Maladies respiratoires** : l'activité de la grippe, du COVID-19 et du VRS cette semaine dans la région de votre ville (États-Unis, Japon, Hong Kong et une grande partie de l'Europe)
+- **Moisissures, asthme, douleurs articulaires et migraine** : niveaux de risque estimés à partir des prévisions pour les jours à venir (la migraine si vous avez indiqué une sensibilité aux migraines dans About You)
 - **Moustiques et tiques** : activité des piqûres jour par jour, avec un répulsif ajouté à votre tenue quand elle est élevée
 - **My Garden** : conseils d'arrosage et de gel pour votre pelouse, votre potager et vos plantes en pot
 - **Plage et baignade** : température de l'eau, vagues, marées et tenue pour l'eau, pour les villes côtières
@@ -79,7 +79,7 @@ Lorsqu'un service météorologique national émet une alerte pour votre ville, p
 
 ### Qu'est-ce que Today's Briefing ?
 
-Une carte en haut du tableau de bord avec jusqu'à 6 conseils pour votre journée, le plus important d'abord, selon vos réglages et les prévisions. Elle vous prévient des changements dans la journée (par exemple « Matinée sèche, mais la pluie arrive l'après-midi ») et vous rappelle les jours fériés de la ville consultée.
+Une carte en haut du tableau de bord avec jusqu'à 10 conseils pour votre journée (16 avec Premium), le plus important d'abord, selon vos réglages et les prévisions. Elle vous prévient des changements dans la journée (par exemple « Matinée sèche, mais la pluie arrive l'après-midi ») et vous rappelle les jours fériés de la ville consultée. Elle vous demande aussi de temps en temps comment vous vous êtes senti dans votre tenue (**Too Cold**, **Just Right** ou **Too Warm**), et les idées de tenue suivantes s'adaptent à votre réponse.
 
 ### Solcast collecte-t-il mes données ?
 

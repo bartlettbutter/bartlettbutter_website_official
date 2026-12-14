@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/sayminder/nl/
 ---
 
-**Ingangsdatum:** 8 november 2026
+**Ingangsdatum:** 13 december 2026
 
 Sayminder ("de App") is een gratis, spraakgestuurde herinneringsapp voor iPhone en iPad. Privacy staat centraal in de manier waarop we hem hebben gebouwd. Dit beleid legt precies uit welke gegevens betrokken zijn wanneer je Sayminder gebruikt en, nog belangrijker, welke niet.
 
@@ -25,7 +25,7 @@ Sayminder ("de App") is een gratis, spraakgestuurde herinneringsapp voor iPhone 
 | Worden mijn gegevens verkocht of gedeeld? | Nee |
 | Is de app veilig voor kinderen? | Ja |
 
-Je herinneringen, de tekst die je inspreekt, je planning en tekst-naar-spraak blijven allemaal op je apparaat. Wij beheren geen servers die je gegevens ontvangen.
+Je herinneringen, hun transcripties, je planning en tekst-naar-spraak blijven allemaal op je apparaat. Je spraak wordt op je apparaat getranscribeerd wanneer er voor jouw taal een spraakmodel op het apparaat beschikbaar is; anders wordt je audio voor transcriptie naar Apple gestuurd, zoals hieronder beschreven. Wij beheren geen servers die je gegevens ontvangen.
 
 ## Welke gegevens worden verzameld
 
@@ -35,7 +35,7 @@ Je herinneringen, de tekst die je inspreekt, je planning en tekst-naar-spraak bl
 
 ### Microfoon en spraakherkenning
 
-Wanneer je toestemming geeft voor de microfoon en spraakherkenning, wordt je spraak getranscribeerd zodat deze een herinnering kan worden. De herkenning geeft de voorkeur aan Apple's spraakherkenning op het apparaat wanneer jouw taalmodel beschikbaar is; als dat model niet beschikbaar is, wordt het standaardpad voor spraakherkenning van het systeem gebruikt om je audio te transcriberen. Sayminder verstuurt je audio of transcripties niet naar een server die wij beheren.
+Wanneer je toestemming geeft voor de microfoon en spraakherkenning, wordt je spraak getranscribeerd zodat deze een herinnering kan worden. Wanneer Apple's spraakmodel op het apparaat beschikbaar is voor jouw taal, vereist Sayminder herkenning op het apparaat, zodat je audio op je apparaat blijft. Is het niet beschikbaar, dan wordt je audio naar Apple gestuurd, dat het op zijn servers transcribeert en de tekst terugstuurt, onder het [Privacybeleid van Apple](https://www.apple.com/legal/privacy/). Sayminder verstuurt je audio of transcripties niet naar een server die wij beheren.
 
 ### Herinneringen en notities
 
@@ -69,11 +69,11 @@ Er worden geen andere rechten aangevraagd: geen camera, contacten, foto's of gez
 
 ## Diensten van derden
 
-Sayminder integreert geen analyse-, advertentie- of trackingdiensten van derden. Spraakherkenning gebruikt Apple's spraakherkenningsframeworks op het apparaat en van het systeem; planning en tekst-naar-spraak gebruiken Apple's systeemframeworks. Deze draaien als onderdeel van het besturingssysteem op je apparaat. De optionele feestdagenlaag gebruikt Apple's MapKit om je land te bepalen en de openbare dienst Nager.Date om feestdagen op te zoeken; Nager.Date ontvangt alleen een landcode.
+Sayminder integreert geen analyse-, advertentie- of trackingdiensten van derden. Spraakherkenning gebruikt Apple's spraakherkenningsframework, dat op je apparaat draait wanneer er voor jouw taal een model op het apparaat beschikbaar is en anders je audio voor transcriptie naar Apple stuurt. Planning en tekst-naar-spraak gebruiken Apple's systeemframeworks, die als onderdeel van het besturingssysteem op je apparaat draaien. De optionele feestdagenlaag gebruikt Apple's MapKit om je land te bepalen en de openbare dienst Nager.Date om feestdagen op te zoeken; Nager.Date ontvangt alleen een landcode.
 
 ## Delen van gegevens
 
-We verkopen, verhuren, licentiëren of delen je gegevens met niemand. Sayminder genereert geen netwerkverkeer waarmee je herinneringen, stem, transcripties of agendagegevens worden verzonden. De enige dienst van derden waarmee de app contact maakt, is Nager.Date, voor de hierboven beschreven optionele opzoeking van feestdagen, en die ontvangt alleen een landcode.
+We verkopen, verhuren, licentiëren of delen je gegevens met niemand. Sayminder genereert geen netwerkverkeer waarmee je herinneringen, transcripties of agendagegevens worden verzonden. Je stem wordt alleen naar Apple gestuurd, en alleen wanneer er voor jouw taal geen spraakmodel op het apparaat beschikbaar is, zoals hierboven beschreven. De enige dienst van derden waarmee de app contact maakt, is Nager.Date, voor de hierboven beschreven optionele opzoeking van feestdagen, en die ontvangt alleen een landcode.
 
 ## Bewaring en verwijdering van gegevens
 

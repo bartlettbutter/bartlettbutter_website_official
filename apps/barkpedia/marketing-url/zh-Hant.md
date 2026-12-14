@@ -12,7 +12,7 @@ redirect_from:
 
 # 每隻狗都有故事。即刻發現它。
 
-拍攝任何一隻狗的照片，Barkpedia 即可辨識其品種，並開啟牠背後的完整故事：性格、歷史、起源與趣聞。無需打字、無需搜尋，也無需付費，品種識別即使沒有訊號也能使用。
+拍攝任何一隻狗的照片，Barkpedia 即可辨識其品種，並開啟牠背後的完整故事：性格、歷史、起源與趣聞。無需打字、無需搜尋，且可免費下載，品種識別即使沒有訊號也能使用。
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">種遊戲模式：品種測驗與狗狗問答，助您增長狗狗知識</span>
+    <span class="marketing-stat-label">種遊戲模式：品種問答與狗狗冷知識，助您增長狗狗知識</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,9 +78,9 @@ redirect_from:
       <h3>學習與遊玩</h3>
       <p>將您掃描過的一切變成遊戲，兩種模式專為增長真正的狗狗知識而設計。</p>
       <ul class="marketing-list">
-        <li>品種測驗：從照片中猜出品種</li>
-        <li>狗狗問答：真假迷思與事實</li>
-        <li>狗狗問答隨時離線暢玩</li>
+        <li>品種問答：從照片中猜出品種</li>
+        <li>狗狗冷知識：真假迷思與事實</li>
+        <li>狗狗冷知識隨時離線暢玩</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -121,8 +121,8 @@ redirect_from:
       <h3>遊玩</h3>
       <p>透過兩種遊戲模式檢驗您的知識，融合照片、事實與迷思。</p>
       <ul class="marketing-list">
-        <li>品種測驗，附有可贏取的獎勵稱號</li>
-        <li>狗狗問答，快速的真假回合</li>
+        <li>品種問答，附有可贏取的獎勵稱號</li>
+        <li>狗狗冷知識，快速的真假回合</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>繼續探索</h3>
-      <p>隨時搜尋品種、瀏覽世界地圖，或遊玩品種測驗與狗狗問答。</p>
+      <p>隨時搜尋品種、瀏覽世界地圖，或遊玩品種問答與狗狗冷知識。</p>
     </article>
   </div>
 </section>
@@ -194,7 +194,7 @@ redirect_from:
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隱私姿態</span>
       <h3 class="marketing-price-summary">不上傳。無需帳戶。沒有追蹤。</h3>
-      <p>您的照片永遠不會離開您的裝置。品種識別完全在裝置上進行，品種資料與測驗照片則從公開的犬種資料來源載入，不附帶任何個人資料。</p>
+      <p>您的照片永遠不會離開您的裝置。品種識別完全在裝置上進行，品種資料與品種問答照片則從公開的犬種資料來源載入，不附帶任何個人資料。</p>
       <p class="marketing-price-note"><a href="/barkpedia/privacy/zh-Hant/">閱讀隱私政策</a></p>
     </article>
   </div>

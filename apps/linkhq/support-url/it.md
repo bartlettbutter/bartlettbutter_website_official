@@ -43,7 +43,7 @@ Sì. LinkHQ è gratuita da scaricare e usare, senza pubblicità e senza account.
 
 ### LinkHQ raccoglie i miei dati?
 
-No. Non ci sono account, analisi, tracciamento né pubblicità. La tua libreria è salvata solo sul tuo dispositivo e non viene mai caricata. Consulta la nostra [Informativa sulla privacy](https://bartlettbutter.com/linkhq/privacy/it/) completa per i dettagli.
+No. Non ci sono account, analisi, tracciamento né pubblicità. La tua libreria è salvata solo sul tuo dispositivo e non viene mai caricata, a meno che tu non esporti un backup. Consulta la nostra [Informativa sulla privacy](https://bartlettbutter.com/linkhq/privacy/it/) completa per i dettagli.
 
 ### Come ordina LinkHQ i miei link in categorie?
 
@@ -93,25 +93,37 @@ Vai in Settings e tocca Rate LinkHQ. Si apre la pagina di LinkHQ sull'App Store,
 
 Vai in Settings e tocca Delete All Links. Dopo la conferma, tutti i link salvati vengono rimossi dal tuo dispositivo. L'operazione non si può annullare.
 
+### Come faccio il backup dei miei link o li trasferisco su un nuovo dispositivo?
+
+Vai in Settings e, sotto Backup, tocca Export Links. Scegli LinkHQ Backup, che conserva tutto, incluse note, tag, preferiti e ciò che hai già aperto, oppure Browser Bookmarks (HTML) per i browser e le altre app, poi scegli dove salvare il file nell'app File, per esempio in iCloud Drive. Sul nuovo dispositivo, tocca Import Links e scegli il backup.
+
+### Posso importare link da un'altra app?
+
+Sì. Tocca Import Links in Settings, sotto Backup, e scegli un backup di LinkHQ, un file di segnalibri del browser o un'esportazione CSV da Pocket, Instapaper o Raindrop.io. I link che hai già salvato vengono saltati. Un'esportazione .zip va prima decompressa nell'app File.
+
+### LinkHQ può ricordarmi i link che non ho aperto?
+
+Sì. In Settings, sotto Reminders, attiva Weekly Reminder e scegli giorno e ora. Una volta a settimana, LinkHQ ti suggerisce uno dei link che non hai ancora aperto, e toccando la notifica lo apri in LinkHQ. La prima volta che lo attivi, LinkHQ chiede l'autorizzazione alle notifiche, e i promemoria vengono programmati sul tuo dispositivo.
+
+### Posso usare Siri, Comandi Rapidi o Spotlight con LinkHQ?
+
+Sì. Chiedi a Siri, per esempio, «Save a link to LinkHQ» o «Surprise me with LinkHQ», oppure usa l'app Comandi Rapidi per salvare un link, aprire un link salvato o aprire un link non aperto a caso. I tuoi link salvati compaiono anche in Spotlight: dalla schermata Home cerca un titolo, una nota, un tag o una parola chiave e tocca il risultato per aprire il link in LinkHQ. L'indice di Spotlight resta sul tuo dispositivo.
+
 ## Autorizzazioni
 
 ### LinkHQ ha bisogno di autorizzazioni particolari?
 
-No. LinkHQ non richiede microfono, fotocamera, contatti, foto, dati sulla salute o posizione. Salvare link dal foglio di condivisione e riaprirli alla fonte non richiede queste autorizzazioni.
+Solo le notifiche, e solo se attivi il promemoria settimanale. LinkHQ non richiede microfono, fotocamera, contatti, foto, dati sulla salute o posizione. Salvare link dal foglio di condivisione, riaprirli alla fonte, backup e importazione, Siri e Comandi Rapidi e la ricerca Spotlight non richiedono alcuna autorizzazione.
 
 ### Perché LinkHQ usa la rete?
 
-Solo per consultare i link che salvi. Per mostrare titolo e anteprima di un link, e verificare che sia ancora disponibile, LinkHQ interroga il sito stesso del link, la stessa richiesta che farebbe il tuo browser, e carica l'immagine di anteprima da dove indica quel sito. Parole chiave e ordinamento per argomento avvengono sul tuo dispositivo. La tua libreria non viene mai caricata.
+Solo per consultare i link che salvi. Per mostrare titolo e anteprima di un link, e verificare che sia ancora disponibile, LinkHQ interroga il sito stesso del link, la stessa richiesta che farebbe il tuo browser, e carica l'immagine di anteprima da dove indica quel sito. Parole chiave e ordinamento per argomento avvengono sul tuo dispositivo. La tua libreria non viene mai caricata, a meno che tu non esporti un backup.
 
 ## Risoluzione dei problemi
 
 ### Un link non ha ottenuto un titolo reale
 
 Alcuni siti richiedono l'accesso per mostrare i contenuti, quindi LinkHQ può usare solo il testo condiviso con il link, e un link incollato a mano mantiene il suo indirizzo web come titolo finché non lo modifichi. Alcuni siti limitano anche quanto spesso possono essere consultati. LinkHQ riprova la prossima volta che apri l'app, quindi un titolo mancante spesso si completa da solo. Puoi sempre modificare il titolo tu stesso.
-
-### Un link salvato non appare subito
-
-Un link salvato dal foglio di condivisione mentre LinkHQ è aperta in background potrebbe non apparire finché non chiudi e riapri l'app.
 
 ### Open Original ha aperto il browser invece dell'app
 

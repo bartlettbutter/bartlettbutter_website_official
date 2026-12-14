@@ -103,7 +103,7 @@ Solcastは天気を読み解き、あなたの一日にとっての意味を伝�
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>アプリを開くとすぐ、その日のヒントを重要な順に最大6件表示します。</p>
+      <p>アプリを開くとすぐ、その日のヒントを重要な順に最大10件（Premiumでは16件）表示します。</p>
       <ul class="marketing-list">
         <li>雷雨、猛暑、寒さ、空気の質、アレルギー、インフルエンザの注意</li>
         <li>多くの国の祝日</li>
@@ -198,8 +198,8 @@ Solcastは天気を読み解き、あなたの一日にとっての意味を伝�
       <h3 class="marketing-price-summary">花粉、健康とアウトドアの情報、都市の保存数無制限。</h3>
       <ul class="marketing-list">
         <li>多くの国でイネ科・樹木・雑草の花粉予報。反応する花粉の5日間予報つき</li>
-        <li>米国、イングランド、ヨーロッパの大部分における今週のインフルエンザ、COVID-19、RSウイルスの流行状況</li>
-        <li>カビ、ぜんそく、関節痛の見通しと、蚊やマダニの活動</li>
+        <li>米国、日本、香港、ヨーロッパの大部分における今週のインフルエンザ、COVID-19、RSウイルスの流行状況</li>
+        <li>カビ、ぜんそく、関節痛、片頭痛の見通しと、蚊やマダニの活動</li>
         <li>庭の水やりアドバイスと、沿岸都市のビーチの状況</li>
         <li>都市の保存数無制限</li>
       </ul>

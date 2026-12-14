@@ -122,7 +122,7 @@ Le graphique et les chiffres de risque d'une cryptomonnaie nécessitent son hist
 
 ### Le Screener affiche un écran de formules au lieu des résultats
 
-Le Screener fait partie de CryptoSift Premium. Si vous êtes déjà abonné, touchez **Restore Purchases** sur l'écran des formules avec le compte Apple utilisé pour l'abonnement. Si vous voyez « Plans couldn't be loaded » (les formules n'ont pas pu être chargées), vérifiez votre connexion et touchez **Try Again** (réessayer).
+Le Screener fait partie de CryptoSift Premium. Si vous êtes déjà abonné, touchez **Restore Purchases** sur l'écran des formules avec le compte Apple utilisé pour l'abonnement. Si vous voyez « Couldn't load plans » (les formules n'ont pas pu être chargées), vérifiez votre connexion et touchez **Try Again** (réessayer).
 
 ### Le Screener n'affiche aucun résultat
 

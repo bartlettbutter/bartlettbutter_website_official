@@ -34,7 +34,7 @@ Encontrou um vídeo, artigo, receita ou post para ver depois? Compartilhe com o 
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 contas</span>
-    <span class="marketing-stat-label">sem login, sem rastreamento e sem anúncios, e sua biblioteca nunca é enviada</span>
+    <span class="marketing-stat-label">sem login, sem rastreamento e sem anúncios, e sua biblioteca só sai do seu dispositivo em um backup que você mesmo exporta</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ Encontrou um vídeo, artigo, receita ou post para ver depois? Compartilhe com o 
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">Nunca perca um link</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">Faça backup, receba um lembrete e acesse seus links de qualquer lugar.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>Backup e importação</h3>
+      <p>Exporte sua biblioteca para o app Arquivos ou para o iCloud Drive como backup do LinkHQ ou como favoritos do navegador.</p>
+      <ul class="marketing-list">
+        <li>Importe de um backup do LinkHQ, favoritos do navegador, Pocket, Instapaper ou Raindrop.io</li>
+        <li>Os links que você já tem são ignorados</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>Um lembrete semanal</h3>
+      <p>Ative e, uma vez por semana, o LinkHQ sugere um link que você ainda não abriu.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Atalhos e Spotlight</h3>
+      <p>Peça à Siri ou use o Atalhos para salvar um link, abrir um salvo ou abrir um link não aberto aleatório, e encontre seus links salvos direto na busca do Spotlight.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Como funciona</p>
     <h2 id="lk-flow-title" class="marketing-section-title">De um link compartilhado a um post reaberto em cinco passos.</h2>
@@ -161,15 +186,15 @@ Encontrou um vídeo, artigo, receita ou post para ver depois? Compartilhe com o 
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Privado por design</p>
     <h2 id="lk-audience-title" class="marketing-section-title">Feito para iPhone e iPad, e fica neles.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Sua biblioteca nunca sai do dispositivo</h3>
-      <p>O LinkHQ não tem servidor próprio, e sua biblioteca nunca é enviada para lugar nenhum. Para mostrar o título e a prévia de um link, e verificar se ele continua disponível, o LinkHQ consulta o próprio site do link, a mesma solicitação que seu navegador faria. Palavras-chave e organização por tema acontecem direto no seu dispositivo.</p>
+      <h3>Sua biblioteca fica no seu dispositivo</h3>
+      <p>O LinkHQ não tem servidor próprio, e sua biblioteca nunca é enviada para lugar nenhum, a menos que você mesmo exporte um backup. Para mostrar o título e a prévia de um link, e verificar se ele continua disponível, o LinkHQ consulta o próprio site do link, a mesma solicitação que seu navegador faria. Palavras-chave e organização por tema acontecem direto no seu dispositivo.</p>
     </article>
     <article class="marketing-story-card">
       <h3>À vontade no iPhone e no iPad</h3>

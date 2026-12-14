@@ -12,7 +12,7 @@ redirect_from:
 
 # Her köpeğin bir hikayesi vardır. Onu anında keşfedin.
 
-Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve ardından ardındaki tüm hikayeyi açsın: mizaç, tarihçe, köken ve eğlenceli gerçekler. Yazma yok, arama yok, ücret yok; üstelik ırk tanımlama çekim olmasa bile çalışır.
+Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve ardından ardındaki tüm hikayeyi açsın: mizaç, tarihçe, köken ve eğlenceli gerçekler. Yazma yok, arama yok, indirmesi ücretsiz; üstelik ırk tanımlama çekim olmasa bile çalışır.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">köpek bilginizi geliştiren oyun modu: Irk Yarışması ve Köpek Bilgi Yarışması</span>
+    <span class="marketing-stat-label">köpek bilginizi geliştiren oyun modu: Irk bilgi yarışması ve İlginç köpek bilgileri</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,9 +78,9 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
       <h3>Öğrenin ve oynayın</h3>
       <p>Taradığınız her şeyi, gerçek köpek bilgisini geliştirmek için tasarlanmış iki modla bir oyuna dönüştürün.</p>
       <ul class="marketing-list">
-        <li>Irk Yarışması: bir fotoğraftan ırkı tahmin edin</li>
-        <li>Köpek Bilgi Yarışması: doğru-yanlış efsaneler ve gerçekler</li>
-        <li>Köpek Bilgi Yarışması her zaman çevrimdışı oynanır</li>
+        <li>Irk bilgi yarışması: bir fotoğraftan ırkı tahmin edin</li>
+        <li>İlginç köpek bilgileri: doğru-yanlış efsaneler ve gerçekler</li>
+        <li>İlginç köpek bilgileri her zaman çevrimdışı oynanır</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -121,8 +121,8 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
       <h3>Oyna</h3>
       <p>Fotoğrafları, gerçekleri ve efsaneleri harmanlayan iki oyun moduyla bilginizi sınayın.</p>
       <ul class="marketing-list">
-        <li>Kazanılacak ödül unvanlarıyla Irk Yarışması</li>
-        <li>Hızlı doğru-yanlış turları için Köpek Bilgi Yarışması</li>
+        <li>Kazanılacak ödül unvanlarıyla Irk bilgi yarışması</li>
+        <li>Hızlı doğru-yanlış turları için İlginç köpek bilgileri</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
     </article>
     <article class="marketing-step">
       <h3>Keşfetmeye devam edin</h3>
-      <p>İstediğiniz zaman ırkları arayın, dünya haritasına göz atın ya da Irk Yarışması ve Köpek Bilgi Yarışması oynayın.</p>
+      <p>İstediğiniz zaman ırkları arayın, dünya haritasına göz atın ya da Irk bilgi yarışması ve İlginç köpek bilgileri oynayın.</p>
     </article>
   </div>
 </section>

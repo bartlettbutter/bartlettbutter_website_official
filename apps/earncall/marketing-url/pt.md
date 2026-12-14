@@ -14,7 +14,7 @@ redirect_from:
 
 # Ouça o que move o trimestre.
 
-**Acompanhe como as ações de 20 empresas líderes se movem após os resultados, o que a gestão realmente disse na teleconferência e quando chega o próximo relatório, além do calendário completo de resultados de 172 das maiores empresas listadas nos EUA.**
+**Veja quando 171 das maiores empresas listadas nos EUA divulgam resultados, receba um lembrete antes das que você segue e acompanhe como as ações de 42 empresas líderes se movem após os resultados e o que a gestão realmente disse na teleconferência.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="Ícone do app EarnCall" width="96" height="96">
@@ -32,11 +32,11 @@ Cada temporada de resultados levanta as mesmas três perguntas sobre uma empresa
 
 <div class="marketing-stat-grid" aria-label="EarnCall num relance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">empresas líderes com perfil detalhado, da Apple e NVIDIA à TSMC e SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">empresas líderes com perfil detalhado, da Apple e JPMorgan à Eli Lilly e Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">empresas listadas nos EUA entre as 100 maiores do S&amp;P 500, as DJIA 30 e o Nasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ Cada temporada de resultados levanta as mesmas três perguntas sobre uma empresa
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Baixar na App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Grátis no iPhone e iPad.</p>
+  <p class="marketing-meta-note">Grátis no iPhone e iPad. Requer iOS 26.2 ou posterior.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ Cada temporada de resultados levanta as mesmas três perguntas sobre uma empresa
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Painel e rankings</h3>
-      <p>Veja o pulso do mercado do último trimestre num relance: quantas empresas os analistas classificam como otimistas ou pessimistas, o crescimento médio de receita e a margem bruta média.</p>
+      <h3>Calendário de resultados e lista de acompanhamento</h3>
+      <p>O app abre no calendário de resultados: veja quais empresas divulgam em cada dia, ou escolha uma empresa para ver sua próxima teleconferência e as anteriores. Marque com estrela as empresas que você segue para ver apenas as teleconferências delas.</p>
       <ul class="marketing-list">
-        <li>Sentimento otimista versus pessimista no conjunto acompanhado</li>
-        <li>Rankings de maior receita, crescimento mais rápido e maior margem</li>
-        <li>Uma leitura clara do trimestre antes de aprofundar</li>
+        <li>Por data, em grade mensal ou lista dia a dia</li>
+        <li>Por empresa, com até três anos de teleconferências anteriores</li>
+        <li>Um lembrete na véspera da divulgação de cada empresa seguida</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ Cada temporada de resultados levanta as mesmas três perguntas sobre uma empresa
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Painel</h3>
-      <p>Comece pelo pulso do mercado e pelos rankings do último trimestre e depois aprofunde em qualquer nome.</p>
+      <h3>Calendário</h3>
+      <p>O app abre aqui: o calendário de resultados do mês passado aos próximos três, por data ou por empresa.</p>
       <ul class="marketing-list">
-        <li>Sentimento, crescimento médio e margem média</li>
-        <li>Maior receita, crescimento mais rápido e maior margem</li>
+        <li>Cada teleconferência marcada como Divulgada, Hoje ou Em breve</li>
+        <li>As divulgadas mostram o LPA real versus estimado</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ Cada temporada de resultados levanta as mesmas três perguntas sobre uma empresa
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Calendário</h3>
-      <p>O calendário de resultados do mês passado aos próximos três, em grade mensal ou lista agrupada.</p>
+      <h3>Lista de acompanhamento</h3>
+      <p>Marque com estrela as empresas que você segue para filtrar o calendário pelas teleconferências delas e ser avisado antes que divulguem.</p>
       <ul class="marketing-list">
-        <li>Cada teleconferência marcada como Divulgada, Hoje ou Em breve</li>
-        <li>As divulgadas mostram o LPA real versus estimado</li>
+        <li>Uma só estrela filtra Por data e Por empresa</li>
+        <li>Um lembrete às 18h (horário do leste dos EUA) na véspera de cada teleconferência</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ Cada temporada de resultados levanta as mesmas três perguntas sobre uma empresa
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Abra o briefing</h3>
-      <p>Entre no Painel para ver o pulso do mercado, ou navegue por todo o universo de empresas.</p>
+      <h3>Abra o calendário</h3>
+      <p>Entre no calendário de resultados para ver quem divulga quando, ou navegue pelas empresas em destaque.</p>
     </article>
     <article class="marketing-step">
       <h3>Escolha uma empresa</h3>
@@ -196,13 +196,13 @@ Cada temporada de resultados levanta as mesmas três perguntas sobre uma empresa
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Informativo, não aconselhamento</span>
       <h3 class="marketing-price-summary">Mostra os dados; nunca diz o que comprar.</h3>
-      <p>O EarnCall tem fins apenas informativos e não é aconselhamento de investimento. Os dados podem estar atrasados ou incompletos; faça sempre sua própria pesquisa antes de decidir investir.</p>
+      <p>O EarnCall tem fins apenas informativos e não é aconselhamento de investimento. O EarnCall não é afiliado a nenhum de seus provedores de dados nem endossado por eles. Os dados podem estar atrasados ou incompletos; faça sempre sua própria pesquisa antes de decidir investir.</p>
       <p class="marketing-price-note">Feito para iPhone e iPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Postura de privacidade</span>
       <h3 class="marketing-price-summary">Sem conta. Sem rastreamento. Sem anúncios.</h3>
-      <p>Não exige cadastro, e os pontos da teleconferência são preparados direto no seu dispositivo. O app só busca dados públicos de mercado.</p>
+      <p>Não exige cadastro. Os pontos da teleconferência são preparados direto no seu dispositivo, e sua lista de acompanhamento e seus lembretes também ficam lá. O app só busca dados públicos de mercado.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/pt/">Ler a política de privacidade</a></p>
     </article>
   </div>

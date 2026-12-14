@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">रोज़ सफ़र करने वाले इसे क्यों चुनते हैं</p>
     <h2 id="tv-why-title" class="marketing-section-title">एक नज़र, और आपको ठीक-ठीक पता चल जाता है कि आगे क्या है।</h2>
-    <p class="marketing-section-intro">TrafficVibe एक शोर-भरी सुबह को एक ही शांत जाँच में बदल देता है: आपका सफ़र कैसा चल रहा है, उसे क्या धीमा कर रहा है, और कब निकलना है, वह भी बिना किसी साइन-अप और बिना आपका डेटा डिवाइस से बाहर गए।</p>
+    <p class="marketing-section-intro">TrafficVibe एक शोर-भरी सुबह को एक ही शांत जाँच में बदल देता है: आपका सफ़र कैसा चल रहा है, उसे क्या धीमा कर रहा है, और कब निकलना है, वह भी बिना किसी साइन-अप, खाते, या ट्रैकिंग के।</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>आज सुबह और दोपहर के व्यस्त समय की खिड़कियाँ, साफ़ बताई हुई</li>
         <li>जब रश आवर का सबसे बुरा समय पास हो, तो एक सूचना</li>
-        <li>व्यस्त समय से तय समय पहले वैकल्पिक रिमाइंडर</li>
+        <li>व्यस्त समय से तय समय पहले वैकल्पिक रिमाइंडर, उपलब्ध होने पर लाइव ट्रैफ़िक और सड़क अलर्ट के साथ</li>
       </ul>
     </article>
     <article class="marketing-card">

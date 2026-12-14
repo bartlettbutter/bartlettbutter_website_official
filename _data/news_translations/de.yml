@@ -1,3 +1,19 @@
+"2026-12-06-linkhq-update":
+  summary: "Erstelle Backups deiner Links, importiere sie aus anderen Apps und finde sie über Siri, Kurzbefehle und Spotlight."
+  notes:
+    - "Neu: Backups sowie Import aus anderen Apps"
+    - "Optionale wöchentliche Erinnerung an Links, die du noch nicht geöffnet hast"
+    - "Links mit Siri und Kurzbefehlen speichern und öffnen"
+    - "Deine gespeicherten Links erscheinen jetzt in der Spotlight-Suche"
+    - "Behoben: neu geteilte Links, die nicht sofort erschienen, sowie weitere Fehler"
+"2026-12-06-trafficvibe-update":
+  summary: "Klügere Abfahrtserinnerungen mit Live-Verkehr und Straßenmeldungen sowie Korrekturen bei der Darstellung."
+  notes:
+    - "Abfahrtserinnerungen enthalten jetzt, sofern verfügbar, Live-Verkehr und Straßenmeldungen, damit du vor dem Losfahren weißt, was dich erwartet"
+    - "Genauere Angaben zur Blendung durch die Sonne rund um Sonnenaufgang und Sonnenuntergang"
+    - "Die Stadt an deinem aktuellen Standort bleibt auch unterwegs korrekt"
+    - "Behoben: Layoutprobleme auf großen iPhones im Querformat und das auf dem Willkommensbildschirm angezeigte Jahr"
+    - "Verbesserte Sicherheit und Stabilität"
 "2026-12-03-cryptosift-coming_soon":
   summary: "Ein Krypto-Marktbriefing in verständlicher Sprache, die führenden Coins in 22 Gruppen und die Risiken hinter jedem Coin, mit einem optionalen Premium-Screener. Demnächst für iPhone und iPad."
 "2026-11-22-solcast-update":

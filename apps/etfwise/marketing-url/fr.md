@@ -12,7 +12,7 @@ redirect_from:
 
 # Votre avantage quotidien dans l'investissement en ETF.
 
-Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit des sélections quotidiennes d'ETF réparties en cinq sections, appuyées par des données de marché actualisées, le sentiment des actualités et une analyse instantanée qui ne quitte jamais votre appareil. Filtrez plus de 480 fonds selon vos propres règles de rendement grâce au Screener Premium optionnel.
+Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit des sélections quotidiennes d'ETF réparties en cinq sections, appuyées par des données de marché actualisées, le sentiment des actualités et une analyse instantanée qui ne quitte jamais votre appareil. Recherchez parmi plus de 5 000 ETF cotés aux États-Unis par nom ou par symbole, suivez vos fonds grâce à un résumé quotidien après la clôture et, avec Premium en option, filtrez 480 fonds selon vos propres règles et créez des alertes personnalisées.
 
 <!--gallery-->
 
@@ -26,8 +26,8 @@ Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit d
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">ETF à explorer, dont plus de 200 sélections et une recherche par symbole dans chaque grande catégorie</span>
+    <span class="marketing-stat-value">5 000+</span>
+    <span class="marketing-stat-label">ETF cotés aux États-Unis à rechercher par nom ou par symbole, dont plus de 200 sélections dans chaque grande catégorie</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5 min</span>
@@ -45,7 +45,7 @@ Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit d
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Téléchargement gratuit sur iPhone et iPad, avec un abonnement Premium optionnel pour le Screener. Fonctionne sur iOS 18.0 ou version ultérieure.</p>
+  <p class="marketing-meta-note">Téléchargement gratuit sur iPhone et iPad, avec un abonnement Premium optionnel pour le Screener, les alertes personnalisées et un résumé quotidien plus large. Fonctionne sur iOS 18.0 ou version ultérieure.</p>
 </div>
 
 <!--hero-end-->
@@ -71,7 +71,7 @@ Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit d
       <p>Lisez l'histoire derrière les chiffres avec le sentiment et le consensus superposés à chaque fonds, pas seulement un prix brut.</p>
       <ul class="marketing-list">
         <li>Sentiment des actualités tiré des titres récents</li>
-        <li>Probabilités des marchés de prédiction lorsqu'un marché fait référence au fonds</li>
+        <li>Probabilités d'événements issues des marchés de prédiction, lorsqu'un marché lié existe</li>
         <li>Consensus des analystes acheter, conserver et vendre en un coup d'œil, lorsqu'il est disponible</li>
       </ul>
     </article>
@@ -81,15 +81,16 @@ Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit d
       <ul class="marketing-list">
         <li>Rien n'est envoyé vers un cloud pour l'analyse</li>
         <li>Des arguments riches en contexte ancrés dans les fondamentaux des fonds</li>
-        <li>Seuls les symboles boursiers et des plages de dates sont envoyés pour récupérer les données de marché</li>
+        <li>Les requêtes de données de marché contiennent des symboles de fonds, jamais votre nom ni un compte</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Données fraîches, sans publicité</h3>
-      <p>Des prix régulièrement actualisés, des centaines de fonds et une recherche instantanée, sans publicité et sans compte.</p>
+      <p>Des prix régulièrement actualisés, des milliers de fonds et une recherche instantanée, sans publicité et sans compte.</p>
       <ul class="marketing-list">
         <li>Les prix s'actualisent toutes les cinq minutes tant que l'application est ouverte</li>
-        <li>Plus de 480 ETF à explorer, avec recherche par symbole</li>
+        <li>Plus de 5 000 ETF cotés aux États-Unis, avec recherche par nom ou par symbole</li>
+        <li>Une notification de résumé quotidien après la clôture, gratuite pour 3 fonds au maximum</li>
         <li>Mode clair et sombre sur iPhone et iPad</li>
       </ul>
     </article>
@@ -121,10 +122,11 @@ Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit d
     </article>
     <article class="marketing-card">
       <h3>Screener (Premium)</h3>
-      <p>Filtrez plus de 480 fonds selon vos propres règles, par exemple en baisse cette semaine mais en hausse sur 3 mois.</p>
+      <p>Filtrez 480 fonds selon vos propres règles, par exemple en baisse cette semaine mais en hausse sur 3 mois.</p>
       <ul class="marketing-list">
-        <li>Règles de rendement de 1 semaine à 1 an, et caractéristiques du fonds comme la taille et le ratio de frais</li>
-        <li>Toutes les règles ou n'importe laquelle, ou partez d'un préréglage</li>
+        <li>Règles de rendement de 1 semaine à 1 an, caractéristiques du fonds comme la taille et le ratio de frais, et indicateurs de risque comme la volatilité et la baisse maximale</li>
+        <li>Toutes les règles ou n'importe laquelle, ou partez de l'un des 15 préréglages</li>
+        <li>Premium ajoute aussi jusqu'à 20 alertes personnalisées et un résumé quotidien de 25 fonds</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -162,7 +164,7 @@ Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit d
     </article>
     <article class="marketing-step">
       <h3>Recherchez ou filtrez</h3>
-      <p>Recherchez n'importe lequel des plus de 480 fonds par symbole, ou utilisez le Screener Premium pour filtrer selon vos propres règles de rendement.</p>
+      <p>Recherchez n'importe lequel des plus de 5 000 ETF cotés aux États-Unis par nom ou par symbole, ou utilisez le Screener Premium pour filtrer 480 fonds selon vos propres règles.</p>
     </article>
   </div>
 </section>
@@ -198,14 +200,14 @@ Arrêtez de faire défiler d'interminables symboles boursiers. ETFWise fournit d
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Gratuit pour commencer</span>
-      <h3 class="marketing-price-summary">Tout est gratuit, sauf le Screener.</h3>
-      <p>Sélections quotidiennes, briefing du marché, analyse approfondie des fonds, actualisations des prix, sentiment et recherche instantanée parmi plus de 480 fonds, sans compte et sans publicité. Le Screener fait partie d'ETFWise Premium, optionnel.</p>
+      <h3 class="marketing-price-summary">Sélections, briefing et recherche de fonds gratuits.</h3>
+      <p>Sélections quotidiennes, briefing du marché, analyse approfondie des fonds, actualisations des prix, sentiment, recherche instantanée parmi plus de 5 000 ETF et un résumé quotidien de 3 fonds au maximum, sans compte et sans publicité. ETFWise Premium, optionnel, ajoute le Screener, jusqu'à 20 alertes personnalisées et un résumé quotidien de 25 fonds au maximum.</p>
       <p class="marketing-price-note">Premium est un abonnement à renouvellement automatique avec des formules annuelle, de 6 mois et mensuelle, géré via votre compte Apple. Compatible avec iPhone et iPad sous iOS 18.0 ou version ultérieure.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Posture de confidentialité</span>
       <h3 class="marketing-price-summary">Aucun compte. Aucune analyse. Aucune publicité.</h3>
-      <p>L'analyse fonctionne sur votre appareil et vos données restent avec vous. Seuls les symboles boursiers et des plages de dates sont envoyés aux fournisseurs de données financières pour récupérer les prix de marché.</p>
+      <p>L'analyse fonctionne sur votre appareil et vos réglages restent avec vous. Les requêtes de données de marché publiques ne contiennent que des symboles boursiers de fonds et des étiquettes de thème générales, jamais votre nom ni un compte.</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/fr/">Lire la politique de confidentialité</a></p>
     </article>
   </div>

@@ -25,15 +25,15 @@ Non. Si vous avez acheté l'application avant le changement de tarification, vou
 
 ### Dois-je créer un compte ?
 
-Non. Il n'y a aucune inscription, aucune connexion et aucun compte à gérer. Ouvrez l'application et commencez à planifier immédiatement.
+Non. Il n'y a aucune inscription, aucune connexion et aucun compte à gérer. Ouvrez l'application et commencez à planifier immédiatement. La synchronisation et le partage iCloud utilisent le compte Apple auquel vous êtes déjà connecté.
 
 ### Où sont stockées les données de mes voyages ?
 
-Toutes les données sont stockées localement sur votre appareil. Rien n'est téléchargé vers des serveurs externes. Il n'y a aucune synchronisation ni sauvegarde dans le cloud.
+Sur votre appareil et, tant que la synchronisation iCloud est activée (par défaut), dans votre propre compte iCloud, afin que vos voyages restent synchronisés sur vos appareils connectés au même compte Apple. Rien n'est envoyé vers nos serveurs. Vous pouvez désactiver la synchronisation dans l'onglet Réglages, sous **Synchronisation iCloud**.
 
 ### Que se passe-t-il si je supprime l'application ?
 
-La désinstallation de Journeyfolio supprime définitivement toutes les données de voyage stockées. Comme il n'y a aucune sauvegarde dans le cloud, cette action est irréversible.
+La désinstallation de Journeyfolio supprime les données de voyage stockées sur cet appareil. Les voyages synchronisés avec iCloud restent dans votre compte iCloud et reviennent lorsque vous réinstallez l'application sur un appareil connecté au même compte Apple. Si la synchronisation iCloud était désactivée, les données qui se trouvaient uniquement sur cet appareil ne peuvent pas être récupérées.
 
 ### Journeyfolio fonctionne-t-il sur iPad ?
 
@@ -65,6 +65,10 @@ Oui. Activez « Multi-jours » lors de l'ajout d'une activité pour définir les
 
 Ouvrez n'importe quelle activité, touchez l'option de pièce jointe, puis ajoutez un fichier depuis Fichiers, une image depuis Photos ou une photo prise avec votre appareil photo. Les formats pris en charge incluent PDF, JPEG et PNG. Journeyfolio lit le document sur votre appareil et remplit des détails comme le numéro de vol, le siège et le code de confirmation. Le texte que vous avez déjà saisi n'est jamais écrasé.
 
+### Puis-je partager un voyage avec d'autres personnes ?
+
+Oui. Ouvrez un voyage et touchez **Partager** pour inviter des personnes via leur compte Apple. Toutes les personnes invitées peuvent consulter et modifier le voyage, y compris ses activités et pièces jointes, et les modifications sont synchronisées pour tout le monde. Seules les personnes que vous invitez peuvent le rejoindre. Touchez de nouveau Partager pour voir qui y a accès ou arrêter le partage. Supprimer un voyage que vous avez partagé le supprime pour tout le monde ; supprimer un voyage partagé avec vous le retire de vos appareils et vous le quittez. Le partage nécessite que la synchronisation iCloud soit activée.
+
 ### Comment fonctionne la recherche de lieux ?
 
 Lors de l'ajout d'une activité, saisissez un nom ou un mot-clé dans la recherche intégrée. Touchez un résultat pour remplir automatiquement les détails et voir un aperçu de la carte.
@@ -93,7 +97,7 @@ Chaque voyage à venir indique ce qui manque encore : les nuits sans hôtel rés
 
 ### Ai-je besoin d'une connexion internet ?
 
-Les données de vos voyages sont toujours accessibles hors ligne. Une connexion internet n'est nécessaire que pour les prévisions météo, la vérification/statut des vols, les informations sur les jours fériés et la recherche de lieux.
+Les données de vos voyages sont toujours accessibles hors ligne. Une connexion internet n'est nécessaire que pour les prévisions météo, la vérification/statut des vols, les informations sur les jours fériés, la recherche de lieux ainsi que la synchronisation et le partage iCloud.
 
 ### Comment épingler ou supprimer un voyage ?
 
@@ -111,7 +115,7 @@ Allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Vous 
 
 ### Vais-je perdre mes voyages si j'annule ?
 
-Non. Les données de vos voyages sont stockées localement et totalement indépendantes de votre abonnement. Annuler Premium désactive uniquement le statut des vols en direct et « Vérifier le Vol ». Vos voyages existants sont conservés, mais vous ne pouvez pas en ajouter au-delà de la limite gratuite de 10.
+Non. Les données de vos voyages restent sur votre appareil et dans votre iCloud, totalement indépendantes de votre abonnement. Annuler Premium désactive uniquement le statut des vols en direct et « Vérifier le Vol ». Vos voyages existants sont conservés, mais vous ne pouvez pas en ajouter au-delà de la limite gratuite de 10.
 
 ## Dépannage
 
@@ -147,7 +151,7 @@ Les jours fériés nécessitent un pays reconnu pour votre destination. Essayez 
 
 ### Les données de mon voyage semblent avoir disparu
 
-Les données de voyage sont préservées lors des mises à jour de l'application. Essayez de redémarrer l'application ou votre appareil. Remarque : la désinstallation de l'application supprime définitivement toutes les données, car il n'y a aucune sauvegarde dans le cloud. Si les données manquent après un redémarrage, contactez-nous.
+Les données de voyage sont préservées lors des mises à jour de l'application. Essayez de redémarrer l'application ou votre appareil. Si vous utilisez la synchronisation iCloud, vérifiez que chaque appareil est connecté à iCloud avec le même compte Apple et que la synchronisation iCloud est activée dans l'onglet Réglages ; les modifications peuvent mettre un moment à arriver. Un voyage que quelqu'un a partagé avec vous disparaît si son propriétaire le supprime ou arrête de le partager. Si les données manquent après un redémarrage, contactez-nous.
 
 ### L'application plante ou se comporte de manière inattendue
 

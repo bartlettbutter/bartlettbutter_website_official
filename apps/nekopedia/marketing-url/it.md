@@ -12,7 +12,7 @@ redirect_from:
 
 # Ogni gatto ha una storia. Scoprila all'istante.
 
-Scatta una foto di un gatto qualsiasi e Nekopedia ne indica la razza, poi apre tutta la storia che vi si cela dietro: temperamento, storia, origine e curiosità. Niente da digitare, niente ricerche e nessun costo, e il riconoscimento funziona anche offline.
+Scatta una foto di un gatto qualsiasi e Nekopedia ne indica la razza, poi apre tutta la storia che vi si cela dietro: temperamento, storia, origine e curiosità. Niente da digitare, niente ricerche e gratuito da scaricare, e il riconoscimento funziona anche offline.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Scatta una foto di un gatto qualsiasi e Nekopedia ne indica la razza, poi apre t
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">modalità di gioco, Quiz delle Razze e Curiosità Feline, che ampliano le tue conoscenze feline</span>
+    <span class="marketing-stat-label">modalità di gioco, Quiz fotografico e Trivia sui gatti, che ampliano le tue conoscenze feline</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,8 +78,8 @@ Scatta una foto di un gatto qualsiasi e Nekopedia ne indica la razza, poi apre t
       <h3>Impara e gioca</h3>
       <p>Mettiti alla prova con due modalità pensate per ampliare davvero le tue conoscenze feline.</p>
       <ul class="marketing-list">
-        <li>Quiz delle Razze: indovina la razza a partire da una foto</li>
-        <li>Curiosità Feline: miti e fatti vero o falso</li>
+        <li>Quiz fotografico: indovina la razza a partire da una foto</li>
+        <li>Trivia sui gatti: miti e fatti vero o falso</li>
         <li>Foto e fatti sempre nuovi, caricati online</li>
       </ul>
     </article>
@@ -121,8 +121,8 @@ Scatta una foto di un gatto qualsiasi e Nekopedia ne indica la razza, poi apre t
       <h3>Gioca</h3>
       <p>Metti alla prova le tue conoscenze con due modalità di gioco che mescolano foto, fatti e miti.</p>
       <ul class="marketing-list">
-        <li>Quiz delle Razze con titoli di ricompensa da guadagnare</li>
-        <li>Curiosità Feline per rapidi round vero o falso</li>
+        <li>Quiz fotografico con titoli di ricompensa da guadagnare</li>
+        <li>Trivia sui gatti per rapidi round vero o falso</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Scatta una foto di un gatto qualsiasi e Nekopedia ne indica la razza, poi apre t
     </article>
     <article class="marketing-step">
       <h3>Continua a esplorare</h3>
-      <p>Cerca razze, esplora la mappa mondiale o gioca a Quiz delle Razze e Curiosità Feline quando vuoi.</p>
+      <p>Cerca razze, esplora la mappa mondiale o gioca a Quiz fotografico e Trivia sui gatti quando vuoi.</p>
     </article>
   </div>
 </section>

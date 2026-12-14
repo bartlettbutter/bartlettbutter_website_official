@@ -21,11 +21,11 @@ Nekopedia gebruikt intelligentie op het apparaat om je foto te analyseren en het
 
 ### Heb ik een internetverbinding nodig?
 
-Rasherkenning, favorieten en de ingebouwde profielen van alle 48 rassen werken volledig offline, zonder internet. Rasfoto's en de Rassenquiz halen echter inhoud van internet en vereisen een verbinding. Kattenweetjes en de leuke weetjes bij elk ras gebruiken in het Engels live inhoud (verbinding vereist) en in alle andere talen ingebouwde inhoud die offline werkt.
+Rasherkenning, favorieten en de ingebouwde profielen van alle 48 rassen werken volledig offline, zonder internet. Rasfoto's en de Fotoquiz halen echter inhoud van internet en vereisen een verbinding. Kattenweetjes en de leuke weetjes bij elk ras gebruiken in het Engels live inhoud (verbinding vereist) en in alle andere talen ingebouwde inhoud die offline werkt.
 
 ### Is Nekopedia gratis?
 
-Ja. Nekopedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasdetails, Favorieten, Verkennen, Mijn collectie, de Quiz en Weetjes zijn allemaal gratis. Nekopedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Nekopedia Premium?" hieronder.
+Ja. Nekopedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasdetails, Favorieten, Ontdekken, Mijn collectie, de Fotoquiz en Kattenweetjes zijn allemaal gratis. Nekopedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Nekopedia Premium?" hieronder.
 
 ### Wat is Nekopedia Premium?
 
@@ -61,13 +61,13 @@ Houd een opgeslagen scan in het tabblad Favorieten ingedrukt en kies vervolgens 
 
 Het de-installeren van Nekopedia verwijdert permanent alle opgeslagen favorieten en scangeschiedenis van je apparaat. Omdat er geen cloudback-up of -synchronisatie is, kan dit niet ongedaan worden gemaakt.
 
-### Hoe gebruik ik het tabblad Verkennen?
+### Hoe gebruik ik het tabblad Ontdekken?
 
-Met het tabblad Verkennen kun je alle 48 rassen op naam zoeken of een interactieve wereldkaart verkennen die laat zien waar elk ras vandaan komt. Tik op een landspeld op de kaart om alle rassen uit dat land te zien, en tik vervolgens op een ras om alle details te bekijken.
+Met het tabblad Ontdekken kun je alle 48 rassen op naam zoeken of een interactieve wereldkaart verkennen die laat zien waar elk ras vandaan komt. Tik op een landspeld op de kaart om alle rassen uit dat land te zien, en tik vervolgens op een ras om alle details te bekijken.
 
-### Hoe werken de Quiz- en Weetjes-spellen?
+### Hoe werken de Fotoquiz en Kattenweetjes?
 
-De Rassenquiz vereist een internetverbinding; Kattenweetjes alleen wanneer de app op Engels staat. De Rassenquiz toont je een kattenfoto en vraagt je het juiste ras uit vier keuzes te kiezen, met 10 vragen per ronde. Kattenweetjes presenteert waar-of-onwaar-stellingen over katten, ook 10 vragen per ronde. Beide spellen kennen een beloningstitel toe op basis van je score.
+De Fotoquiz vereist een internetverbinding; Kattenweetjes alleen wanneer de app op Engels staat. De Fotoquiz toont je een kattenfoto en vraagt je het juiste ras uit vier keuzes te kiezen, met 10 vragen per ronde. Kattenweetjes presenteert waar-of-onwaar-stellingen over katten, ook 10 vragen per ronde. Beide spellen kennen een beloningstitel toe op basis van je score.
 
 ### Werkt Nekopedia op de iPad?
 
@@ -85,11 +85,11 @@ Cameratoegang stelt je in staat om foto's van katten rechtstreeks in de app te m
 
 ### Heeft Nekopedia toegang tot de fotobibliotheek nodig?
 
-Nee. Om een bestaande foto te gebruiken, opent Nekopedia de standaard fotokiezer van iOS. Jij kiest de foto en de app ontvangt alleen die foto, nooit de rest van je bibliotheek. Daarom wordt er geen toestemming voor de fotobibliotheek gevraagd.
+Alleen om AI-kunstportretten te bewaren, en alleen als je dat wilt. Om een bestaande foto te gebruiken, opent Nekopedia de standaard fotokiezer van iOS. Jij kiest de foto en de app ontvangt alleen die foto, nooit de rest van je bibliotheek. Daarom wordt er geen toestemming gevraagd om je bibliotheek te lezen. Als je bij een AI-kunstportret op **Bewaar in Foto's** tikt, vraagt iOS of Nekopedia foto's aan je bibliotheek mag toevoegen. Deze toegang voor alleen toevoegen is optioneel en laat de app je bestaande foto's niet zien.
 
 ### Heeft Nekopedia toegang tot mijn locatie of andere gegevens?
 
-Nee. Cameratoegang is de enige toestemming die Nekopedia vraagt. Het heeft geen toegang tot je locatie, contacten, microfoon of enige andere gevoelige informatie.
+Nee. Nekopedia vraagt alleen om cameratoegang en, als je een AI-kunstportret bewaart, om toegang tot Foto's voor alleen toevoegen. Het heeft geen toegang tot je locatie, contacten, microfoon of enige andere gevoelige informatie.
 
 ## Probleemoplossing
 
@@ -99,7 +99,7 @@ Open Instellingen, ga naar Nekopedia en zorg ervoor dat cameratoegang is ingesch
 
 ### Rasinformatie, quiz of weetjes-inhoud laadt niet
 
-Rasfoto's en de Rassenquiz vereisen een internetverbinding, net als Kattenweetjes en de weetjes bij elk ras wanneer de app op Engels staat. De ingebouwde rasprofielen werken offline. Bevestig dat je verbonden bent met wifi of mobiele data en probeer het opnieuw. Als het probleem aanhoudt, is de dienst mogelijk tijdelijk niet beschikbaar. Wacht een paar minuten en probeer het opnieuw.
+Rasfoto's en de Fotoquiz vereisen een internetverbinding, net als Kattenweetjes en de weetjes bij elk ras wanneer de app op Engels staat. De ingebouwde rasprofielen werken offline. Bevestig dat je verbonden bent met wifi of mobiele data en probeer het opnieuw. Als het probleem aanhoudt, is de dienst mogelijk tijdelijk niet beschikbaar. Wacht een paar minuten en probeer het opnieuw.
 
 ### De app zegt "Geen kat"
 

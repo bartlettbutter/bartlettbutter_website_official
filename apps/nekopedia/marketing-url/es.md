@@ -12,7 +12,7 @@ redirect_from:
 
 # Cada gato tiene una historia. Descúbrela al instante.
 
-Haz una foto de cualquier gato y Nekopedia nombra la raza, luego abre toda la historia que hay detrás: temperamento, historia, origen y datos curiosos. Sin teclear, sin buscar y sin coste, y la identificación funciona incluso sin conexión.
+Haz una foto de cualquier gato y Nekopedia nombra la raza, luego abre toda la historia que hay detrás: temperamento, historia, origen y datos curiosos. Sin teclear, sin buscar y gratis de descargar, y la identificación funciona incluso sin conexión.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Haz una foto de cualquier gato y Nekopedia nombra la raza, luego abre toda la hi
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">modos de juego, Concurso de Razas y Curiosidades Felinas, que amplían tus conocimientos felinos</span>
+    <span class="marketing-stat-label">modos de juego, Quiz de fotos y Trivia de gatos, que amplían tus conocimientos felinos</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,8 +78,8 @@ Haz una foto de cualquier gato y Nekopedia nombra la raza, luego abre toda la hi
       <h3>Aprende y juega</h3>
       <p>Ponte a prueba con dos modos diseñados para ampliar tus conocimientos felinos reales.</p>
       <ul class="marketing-list">
-        <li>Concurso de Razas: adivina la raza a partir de una foto</li>
-        <li>Curiosidades Felinas: mitos y datos de verdadero o falso</li>
+        <li>Quiz de fotos: adivina la raza a partir de una foto</li>
+        <li>Trivia de gatos: mitos y datos de verdadero o falso</li>
         <li>Fotos y datos nuevos, cargados en línea</li>
       </ul>
     </article>
@@ -121,8 +121,8 @@ Haz una foto de cualquier gato y Nekopedia nombra la raza, luego abre toda la hi
       <h3>Juega</h3>
       <p>Pon a prueba tus conocimientos con dos modos de juego que mezclan fotos, datos y mitos.</p>
       <ul class="marketing-list">
-        <li>Concurso de Razas con títulos de recompensa por ganar</li>
-        <li>Curiosidades Felinas para rondas rápidas de verdadero o falso</li>
+        <li>Quiz de fotos con títulos de recompensa por ganar</li>
+        <li>Trivia de gatos para rondas rápidas de verdadero o falso</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Haz una foto de cualquier gato y Nekopedia nombra la raza, luego abre toda la hi
     </article>
     <article class="marketing-step">
       <h3>Sigue explorando</h3>
-      <p>Busca razas, navega por el mapa mundial o juega al Concurso de Razas y las Curiosidades Felinas cuando quieras.</p>
+      <p>Busca razas, navega por el mapa mundial o juega al Quiz de fotos y a Trivia de gatos cuando quieras.</p>
     </article>
   </div>
 </section>

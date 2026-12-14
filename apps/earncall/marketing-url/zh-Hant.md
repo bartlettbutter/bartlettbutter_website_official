@@ -14,7 +14,7 @@ redirect_from:
 
 # 聽懂推動季度的聲音。
 
-**追蹤 20 家龍頭公司股價在財報後如何變動、管理層在電話會議上究竟說了什麼，以及下一份報告何時發布，還能查看美國上市規模最大的 172 家公司的完整財報行程。**
+**查看美國上市規模最大的 171 家公司何時公布財報，在你追蹤的公司公布前收到提醒，並追蹤 42 家龍頭公司股價在財報後如何變動，以及管理層在電話會議上究竟說了什麼。**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall 應用程式圖示" width="96" height="96">
@@ -32,11 +32,11 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="一覽 EarnCall">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">家龍頭公司深度建檔，從 Apple 和 NVIDIA 到 TSMC 和 SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">家龍頭公司深度建檔，從 Apple 和 JPMorgan 到 Eli Lilly 和 Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">家美國上市公司，來自標普 500 前 100、道瓊 30 與那斯達克 100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="在 App Store 下載">
     </a>
   </div>
-  <p class="marketing-meta-note">在 iPhone 和 iPad 上免費。</p>
+  <p class="marketing-meta-note">在 iPhone 和 iPad 上免費。需要 iOS 26.2 或更新版本。</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>儀表板與排行榜</h3>
-      <p>一眼看清最新季度的市場脈動：分析師看多或看空的公司數量、平均營收成長和平均毛利率。</p>
+      <h3>財報行事曆與追蹤清單</h3>
+      <p>應用程式一開啟就是財報行程：查看任一天有哪些公司公布財報，或選擇一家公司查看其下一次和過往的電話會議。為你追蹤的公司加上星號，即可只看它們的電話會議。</p>
       <ul class="marketing-list">
-        <li>追蹤集合中的看多與看空情緒</li>
-        <li>營收最高、成長最快和利潤率最高的排行榜</li>
-        <li>深入之前先把季度看明白</li>
+        <li>依日期：月檢視網格或逐日清單</li>
+        <li>依公司：最多三年的過往電話會議</li>
+        <li>在每家追蹤的公司公布財報前一晚提醒你</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>儀表板</h3>
-      <p>從最新季度的市場脈動和排行榜開始，然後深入任一家公司。</p>
+      <h3>行事曆</h3>
+      <p>應用程式一開啟即在此：從上個月到未來三個月的財報行程，可依日期或依公司查看。</p>
       <ul class="marketing-list">
-        <li>情緒、平均成長和平均利潤率</li>
-        <li>營收最高、成長最快和利潤率最高</li>
+        <li>每次電話會議標註為已公布、今天或即將到來</li>
+        <li>已公布的會議顯示實際與預期每股盈餘</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ redirect_from:
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>行事曆</h3>
-      <p>從上個月到未來三個月的財報行程，以月檢視網格或分組清單呈現。</p>
+      <h3>追蹤清單</h3>
+      <p>為你追蹤的公司加上星號，即可讓行事曆只顯示它們的電話會議，並在它們公布財報前收到提醒。</p>
       <ul class="marketing-list">
-        <li>每次電話會議標註為已公布、今天或即將到來</li>
-        <li>已公布的會議顯示實際與預期每股盈餘</li>
+        <li>一個星號同時篩選依日期和依公司兩種檢視</li>
+        <li>在每次電話會議前一天美國東部時間晚上 6 點提醒你</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ redirect_from:
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>開啟簡報</h3>
-      <p>進入儀表板查看市場脈動，或瀏覽完整的公司版圖。</p>
+      <h3>開啟行事曆</h3>
+      <p>進入財報行事曆查看誰在何時公布財報，或瀏覽精選公司。</p>
     </article>
     <article class="marketing-step">
       <h3>選擇一家公司</h3>
@@ -196,13 +196,13 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">僅供參考，而非建議</span>
       <h3 class="marketing-price-summary">它展示資料；從不告訴你買什麼。</h3>
-      <p>EarnCall 僅供參考，並非投資建議。資料可能延遲或不完整；在做出投資決定前請始終自行研究。</p>
+      <p>EarnCall 僅供參考，並非投資建議。EarnCall 與其任何資料提供方均無關聯，也未獲得其認可。資料可能延遲或不完整；在做出投資決定前請始終自行研究。</p>
       <p class="marketing-price-note">為 iPhone 和 iPad 打造。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隱私立場</span>
       <h3 class="marketing-price-summary">無帳戶。無追蹤。無廣告。</h3>
-      <p>無需註冊，電話會議要點直接在你的裝置上生成。應用程式只取得公開市場資料。</p>
+      <p>無需註冊。電話會議要點直接在你的裝置上生成，你的追蹤清單和提醒也都保留在裝置上。應用程式只取得公開市場資料。</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/zh-Hant/">閱讀隱私政策</a></p>
     </article>
   </div>

@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/earncall/nl/
 ---
 
-**Ingangsdatum:** 18 oktober 2026
+**Ingangsdatum:** 13 december 2026
 
 EarnCall wordt uitgegeven door Bartlett Butter LLC ("wij"). EarnCall helpt je bedrijfsresultaten, financiële momentopnamen, kwartaaltrends, hoogtepunten van cijfercalls en een agenda van komende cijfers te volgen. We hebben het privacy-first gebouwd: we verzamelen je gegevens niet omdat we ze niet nodig hebben.
 
@@ -32,14 +32,14 @@ Niets persoonlijks. EarnCall heeft geen accountsysteem, geen aanmelding en geen 
 
 ## Hoe data stroomt
 
-EarnCall haalt **openbare marktdata** op zodat de cijfers in de app echt zijn. Dit zijn uitgaande verzoeken om openbare financiële informatie, geen uploads van iets over jou:
+EarnCall haalt **openbare marktdata** rechtstreeks bij deze aanbieders op zodat de cijfers in de app echt zijn. Dit zijn uitgaande verzoeken om openbare financiële informatie, geen uploads van iets over jou:
 
-- **Yahoo Finance** voor bedrijfsfinanciën, dagkoersen, cijferdata en WPA-werkelijk versus consensus.
-- **SEC EDGAR** voor oudere publicatiedata uit openbare deponeringen.
-- **Finnhub** voor analistensentiment en de cijferagenda.
-- **De eigen transcript-proxy van de app** (een Cloudflare Worker die de dataleverancier-sleutel aan de serverkant bewaart) voor transcripties van cijfercalls van Alpha Vantage.
+- **[Yahoo Finance](https://legal.yahoo.com/us/en/yahoo/privacy/index.html)** voor bedrijfsfinanciën, dagkoersen, cijferdata en WPA-werkelijk versus consensus. De app stuurt tickersymbolen en datumbereiken.
+- **[SEC EDGAR](https://www.sec.gov/privacy.htm)** voor oudere publicatiedata uit openbare deponeringen. De app vraagt de openbare bedrijvenlijst van de SEC op en de deponeringslijst van elk bedrijf via zijn SEC-bedrijfsnummer.
+- **[Finnhub](https://finnhub.io/terms-of-service)** voor analistensentiment en de cijferagenda. De app stuurt datumbereiken voor de agenda en tickersymbolen voor analistenbeoordelingen.
+- **[Alpha Vantage](https://www.alphavantage.co/privacy/)** voor transcripties van cijfercalls. De app stuurt een tickersymbool en een boekhoudkwartaal, zoals AAPL en 2026Q3.
 
-Deze verzoeken sturen tickers en data, geen persoonlijke informatie. Er wordt geen account, geen gebruikers-ID en niets over jou meegestuurd, en geen van deze diensten ontvangt iets dat jou identificeert.
+Deze verzoeken bevatten alleen tickersymbolen, datums en kwartalen: geen account, geen gebruikers-ID en geen persoonlijke informatie. Je volglijst wordt nooit verstuurd. Zoals bij elk internetverzoek kan elke aanbieder het IP-adres van je toestel zien en behandelt dat volgens zijn eigen privacybeleid (hierboven gelinkt; dat van Finnhub maakt deel uit van zijn gebruiksvoorwaarden). Sommige aanbieders kunnen ook standaardcookies plaatsen.
 
 ## Samenvatting op het toestel
 
@@ -47,14 +47,15 @@ De kern van cijfercalls, de hoogtepunten, guidance, groeifactoren en risico's, w
 
 ## Wat lokaal wordt opgeslagen
 
-Om je bij de volgende start meteen iets te tonen, cacht EarnCall de laatst succesvol opgehaalde bedrijfsdata en cijferagenda als bestanden op je toestel. Deze cache staat alleen op je toestel, wordt nooit ergens naartoe gestuurd en wordt verwijderd wanneer je de app deïnstalleert.
+Om je bij de volgende start meteen iets te tonen, cacht EarnCall de laatst succesvol opgehaalde bedrijfsdata en cijferagenda als bestanden op je toestel. Ook je volglijst (de bedrijven die je volgt) en je app-instellingen worden op je toestel bewaard, en herinneringen voor cijfers plant iOS lokaal in. Dit alles staat alleen op je toestel, wordt nooit ergens naartoe gestuurd en wordt verwijderd wanneer je de app deïnstalleert.
 
 ## Machtigingen
 
-EarnCall vraagt **helemaal geen systeemmachtigingen** – geen camera, locatie, contacten, microfoon of foto's. De app doet gewone uitgaande verzoeken om openbare marktdata via het netwerk, en iOS vraagt niet voor gewone uitgaande verbindingen.
+EarnCall vraagt om één optionele machtiging, **Meldingen**, de eerste keer dat je een bedrijf volgt, zodat het je de avond vóór de cijfers van elk bedrijf dat je volgt kan herinneren. Herinneringen zijn lokale meldingen die op je toestel worden ingepland; er wordt niets naar een server gestuurd. Weiger je, dan werkt volgen nog steeds, en je kunt dit altijd wijzigen in de iOS-instellingen. EarnCall vraagt geen toegang tot camera, locatie, contacten, microfoon of foto's. Voor de gewone uitgaande verzoeken om openbare marktdata is geen machtiging nodig, en iOS vraagt er niet om.
 
 | Machtiging | Gevraagd? |
 |------------|-----------|
+| Meldingen | Optioneel, voor herinneringen bij je volglijst |
 | Camera | Nee |
 | Locatie | Nee |
 | Contacten | Nee |
@@ -71,7 +72,7 @@ EarnCall vraagt **helemaal geen systeemmachtigingen** – geen camera, locatie, 
 
 ## Geen beleggingsadvies
 
-EarnCall is uitsluitend informatief en is geen beleggingsadvies. Data kan vertraagd of onvolledig zijn; doe altijd je eigen onderzoek voordat je beleggingsbeslissingen neemt.
+EarnCall is uitsluitend informatief en is geen beleggingsadvies. EarnCall is niet gelieerd aan een van zijn data-aanbieders en wordt door geen van hen onderschreven. Data kan vertraagd of onvolledig zijn; doe altijd je eigen onderzoek voordat je beleggingsbeslissingen neemt.
 
 ## Jouw rechten
 

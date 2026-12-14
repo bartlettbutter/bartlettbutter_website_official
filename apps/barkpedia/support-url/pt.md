@@ -21,7 +21,7 @@ O Barkpedia usa inteligência avançada no dispositivo para analisar sua foto e 
 
 ### Preciso de conexão com a internet?
 
-Não para a maior parte da experiência. A identificação de raças, os favoritos salvos, a busca de raças, o mapa-múndi e as Curiosidades Caninas funcionam todos totalmente offline. As páginas de detalhes das raças (temperamento, história, fotos) e o Quiz de Raças exigem conexão com a internet para carregar o conteúdo.
+Não para a maior parte da experiência. A identificação de raças, os favoritos salvos, a busca de raças e as Curiosidades caninas funcionam totalmente offline. As páginas de detalhes das raças (temperamento, história, fotos) e o Quiz de raças exigem conexão com a internet para carregar o conteúdo, e o mapa-múndi carrega os blocos do mapa a partir do Apple Mapas.
 
 ### O Barkpedia é realmente gratuito?
 
@@ -48,18 +48,18 @@ A Explorar oferece duas formas de descobrir raças:
 - **Busca**: digite qualquer nome de raça para filtragem instantânea entre todas as 147 raças.
 - **Mapa-Múndi**: navegue por um mapa interativo mostrando as origens das raças por país. Toque em um marcador para ver quais raças vêm daquela região. Use o botão de expandir para ver o mapa em tela cheia.
 
-Tanto a busca quanto o mapa funcionam offline.
+A busca funciona offline. As origens das raças no mapa vêm incluídas no aplicativo, enquanto os blocos do mapa são carregados do Apple Mapas pela internet.
 
 ### Como funcionam os jogos de Quiz e Curiosidades?
 
-- **Quiz de Raças**: é exibida uma foto de cão e você escolhe a raça correta entre quatro opções. Cada rodada tem 10 perguntas. Ganhe títulos de recompensa com base na sua pontuação.
-- **Curiosidades Caninas**: afirmações de verdadeiro ou falso misturando fatos reais sobre cães com mitos plausíveis. Também 10 perguntas por rodada com títulos de recompensa.
+- **Quiz de raças**: é exibida uma foto de cão e você escolhe a raça correta entre quatro opções. Cada rodada tem 10 perguntas. Ganhe títulos de recompensa com base na sua pontuação.
+- **Curiosidades caninas**: afirmações de verdadeiro ou falso misturando fatos reais sobre cães com mitos plausíveis. Também 10 perguntas por rodada com títulos de recompensa.
 
-O Quiz de Raças exige conexão com a internet para carregar as fotos. As Curiosidades Caninas funcionam totalmente offline.
+O Quiz de raças exige conexão com a internet para carregar as fotos. As Curiosidades caninas funcionam totalmente offline.
 
 ### O Barkpedia funciona no iPad?
 
-Sim. O Barkpedia adapta automaticamente seu layout, com navegação por abas no iPhone e navegação por barra lateral no iPad. Todas as cinco seções (Escanear, Favoritos, Explorar, Quiz e Curiosidades) são totalmente otimizadas para ambos os dispositivos.
+Sim. O Barkpedia adapta automaticamente seu layout, com navegação por abas no iPhone e navegação por barra lateral no iPad. No iPhone, cinco abas (Escanear, Favoritos, Explorar, Arte IA e Jogar) reúnem tudo, com Raça sob medida, Minha coleção, o Quiz de raças e as Curiosidades caninas dentro de Jogar. No iPad, a barra lateral mostra diretamente todas as oito seções. Cada seção é totalmente otimizada para ambos os dispositivos.
 
 ## Privacidade e Dados
 
@@ -87,11 +87,11 @@ O acesso à câmera permite que você fotografe cães diretamente no aplicativo 
 
 ### O Barkpedia precisa de acesso à biblioteca de fotos?
 
-Não. Para usar uma foto existente, o Barkpedia abre o seletor de fotos padrão do iOS. Você escolhe a foto, e o aplicativo recebe apenas essa foto, nunca o restante da sua biblioteca. Por isso, nenhuma permissão de acesso à biblioteca de fotos é solicitada.
+Somente para salvar retratos de Arte IA, e somente se você quiser. Para usar uma foto existente, o Barkpedia abre o seletor de fotos padrão do iOS. Você escolhe a foto, e o aplicativo recebe apenas essa foto, nunca o restante da sua biblioteca. Por isso, nenhuma permissão para ler a sua biblioteca é solicitada. Quando você toca em **Salvar em Fotos** em um retrato de Arte IA, o iOS pergunta se o Barkpedia pode adicionar fotos à sua biblioteca. Esse acesso somente para adicionar é opcional e não permite que o aplicativo veja suas fotos existentes.
 
 ### O Barkpedia acessa minha localização ou outros dados?
 
-Não. O acesso à câmera é a única permissão que o Barkpedia solicita. Ele não usa serviços de localização, contatos, microfone, notificações ou qualquer outra permissão sensível.
+Não. O Barkpedia solicita apenas acesso à câmera e, se você salvar um retrato de Arte IA, acesso somente para adicionar ao app Fotos. Ele não usa serviços de localização, contatos, microfone, notificações ou qualquer outra permissão sensível.
 
 ## Solução de Problemas
 
@@ -101,7 +101,7 @@ Vá para Ajustes → Barkpedia e confirme que o acesso à Câmera está ativado.
 
 ### Os detalhes de raças ou o conteúdo do quiz não carregam
 
-As páginas de detalhes das raças e o Quiz de Raças exigem uma conexão ativa com a internet. Verifique sua conexão Wi-Fi ou de dados móveis e tente novamente. Se o problema continuar, o serviço de conteúdo pode estar temporariamente indisponível. Aguarde alguns minutos e tente de novo. (As Curiosidades Caninas funcionam offline e não devem ser afetadas.)
+As páginas de detalhes das raças e o Quiz de raças exigem uma conexão ativa com a internet. Verifique sua conexão Wi-Fi ou de dados móveis e tente novamente. Se o problema continuar, o serviço de conteúdo pode estar temporariamente indisponível. Aguarde alguns minutos e tente de novo. (As Curiosidades caninas funcionam offline e não devem ser afetadas.)
 
 ### O aplicativo diz "Não é um cão"
 

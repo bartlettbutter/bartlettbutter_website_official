@@ -85,10 +85,10 @@ Smetti di destreggiarti tra screenshot, e-mail sparse e fogli di calcolo lasciat
     </article>
     <article class="marketing-card">
       <h3>Privato per impostazione predefinita</h3>
-      <p>Nessun account, nessuna analisi, nessuna pubblicità. Tutto risiede sul tuo dispositivo e resta utilizzabile anche quando il segnale è debole o assente.</p>
+      <p>Nessun account, nessuna analisi, nessuna pubblicità. Viaggi e documenti si sincronizzano sui tuoi dispositivi tramite il tuo iCloud e restano utilizzabili anche quando il segnale è debole o assente.</p>
       <ul class="marketing-list">
         <li>Pronto offline quando sei già in movimento</li>
-        <li>Modello di proprietà semplice per i dati personali del viaggio</li>
+        <li>Condividi un viaggio con le persone che inviti e pianificate insieme</li>
       </ul>
     </article>
   </div>

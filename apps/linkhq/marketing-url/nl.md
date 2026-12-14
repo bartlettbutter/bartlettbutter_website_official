@@ -34,7 +34,7 @@ Een video, artikel, recept of bericht gevonden waar je naar terug wilt? Deel het
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 accounts</span>
-    <span class="marketing-stat-label">geen aanmelding, geen tracking en geen advertenties, en je bibliotheek wordt nooit geüpload</span>
+    <span class="marketing-stat-label">geen aanmelding, geen tracking en geen advertenties, en je bibliotheek verlaat je apparaat alleen in een back-up die je zelf exporteert</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ Een video, artikel, recept of bericht gevonden waar je naar terug wilt? Deel het
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">Verlies nooit meer een link</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">Maak een back-up, krijg een seintje en bereik je links overal.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>Back-up en importeren</h3>
+      <p>Exporteer je bibliotheek naar Bestanden of iCloud Drive als LinkHQ-back-up of als browserbladwijzers.</p>
+      <ul class="marketing-list">
+        <li>Importeer uit een LinkHQ-back-up, browserbladwijzers, Pocket, Instapaper of Raindrop.io</li>
+        <li>Links die je al hebt, worden overgeslagen</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>Een wekelijkse herinnering</h3>
+      <p>Zet hem aan en eens per week stelt LinkHQ een link voor die je nog niet hebt geopend.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Opdrachten en Spotlight</h3>
+      <p>Vraag het Siri of gebruik Opdrachten om een link te bewaren, een bewaarde link te openen of een willekeurige ongeopende link te openen, en vind je bewaarde links direct via Spotlight.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Zo werkt het</p>
     <h2 id="lk-flow-title" class="marketing-section-title">Van een gedeelde link naar een heropend bericht in vijf stappen.</h2>
@@ -161,15 +186,15 @@ Een video, artikel, recept of bericht gevonden waar je naar terug wilt? Deel het
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Privé door ontwerp</p>
     <h2 id="lk-audience-title" class="marketing-section-title">Gemaakt voor iPhone en iPad, en daar blijft het.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Je bibliotheek verlaat je apparaat nooit</h3>
-      <p>LinkHQ heeft geen eigen server en je bibliotheek wordt nergens naartoe geüpload. Om de titel en voorvertoning van een link te tonen, en te controleren of hij nog beschikbaar is, vraagt LinkHQ het de eigen site van de link, hetzelfde verzoek dat je browser zou doen. Trefwoorden en sorteren op onderwerp gebeuren direct op je apparaat.</p>
+      <h3>Je bibliotheek blijft op je apparaat</h3>
+      <p>LinkHQ heeft geen eigen server en je bibliotheek wordt nergens naartoe geüpload, tenzij je zelf een back-up exporteert. Om de titel en voorvertoning van een link te tonen, en te controleren of hij nog beschikbaar is, vraagt LinkHQ het de eigen site van de link, hetzelfde verzoek dat je browser zou doen. Trefwoorden en sorteren op onderwerp gebeuren direct op je apparaat.</p>
     </article>
     <article class="marketing-story-card">
       <h3>Thuis op iPhone en iPad</h3>

@@ -17,7 +17,7 @@ Solcast wird Ihnen nicht verkauft, sondern lizenziert, und zwar gemäß Apples [
 
 ## Kostenlose Funktionen und Premium
 
-Solcast ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. 7-Tage- und Stundenvorhersage, Today's Briefing und Outfit-Vorschläge, alle 16 Alltagsindizes, offizielle Wetterwarnungen, Hinweise bei Wetterwechseln und bis zu 4 gespeicherte Städte sind kostenlos. Solcast Premium bietet zusätzlich Pollenvorhersagen für die Pollen, auf die Sie reagieren; Gesundheitsinfos wie die Aktivität von Grippe, COVID-19 und RSV sowie das Risiko für Schimmel, Asthma und Gelenkschmerzen; die Aktivität von Mücken und Zecken sowie Gartentipps; Strand- und Wasserbedingungen für Küstenstädte; und unbegrenzt viele gespeicherte Städte. Endet Ihr Abonnement, stehen die Premium-Funktionen nicht mehr zur Verfügung; Städte über dem kostenlosen Limit bleiben gespeichert, Sie können aber keine weiteren hinzufügen.
+Solcast ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. 7-Tage- und Stundenvorhersage, Today's Briefing und Outfit-Vorschläge, alle 16 Alltagsindizes, offizielle Wetterwarnungen, Hinweise bei Wetterwechseln und bis zu 4 gespeicherte Städte sind kostenlos. Solcast Premium bietet zusätzlich Pollenvorhersagen für die Pollen, auf die Sie reagieren; Gesundheitsinfos wie die Aktivität von Grippe, COVID-19 und RSV sowie das Risiko für Schimmel, Asthma, Gelenkschmerzen und Migräne; die Aktivität von Mücken und Zecken sowie Gartentipps; Strand- und Wasserbedingungen für Küstenstädte; und unbegrenzt viele gespeicherte Städte. Endet Ihr Abonnement, stehen die Premium-Funktionen nicht mehr zur Verfügung; Städte über dem kostenlosen Limit bleiben gespeichert, Sie können aber keine weiteren hinzufügen.
 
 ## Automatisch verlängerte Abonnements
 

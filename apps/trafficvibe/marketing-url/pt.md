@@ -53,7 +53,7 @@ Vou agora ou espero? O TrafficVibe responde isso antes de você pegar as chaves:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Por que quem se desloca escolhe o app</p>
     <h2 id="tv-why-title" class="marketing-section-title">Um olhar e você sabe exatamente o que vem pela frente.</h2>
-    <p class="marketing-section-intro">O TrafficVibe transforma uma manhã agitada em uma única verificação tranquila: como seu trajeto está fluindo, o que o atrasa e quando sair, tudo sem cadastro e sem que seus dados saiam do dispositivo.</p>
+    <p class="marketing-section-intro">O TrafficVibe transforma uma manhã agitada em uma única verificação tranquila: como seu trajeto está fluindo, o que o atrasa e quando sair, tudo sem cadastro, sem conta e sem rastreamento.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ Vou agora ou espero? O TrafficVibe responde isso antes de você pegar as chaves:
       <ul class="marketing-list">
         <li>As faixas de horário de pico de hoje, manhã e tarde, destacadas</li>
         <li>Um aviso quando o pior do horário de pico se aproxima</li>
-        <li>Lembretes opcionais com antecedência antes do pico</li>
+        <li>Lembretes opcionais com antecedência antes do pico, com trânsito em tempo real e alertas de via quando disponíveis</li>
       </ul>
     </article>
     <article class="marketing-card">

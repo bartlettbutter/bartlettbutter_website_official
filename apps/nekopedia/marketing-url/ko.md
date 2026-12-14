@@ -12,7 +12,7 @@ redirect_from:
 
 # 모든 고양이에게는 이야기가 있습니다. 즉시 발견하세요.
 
-어떤 고양이든 사진을 찍으면 Nekopedia가 품종의 이름을 알려주고, 그 뒤에 담긴 기질, 역사, 기원, 그리고 흥미로운 사실까지 이야기 전체를 열어줍니다. 입력도, 검색도, 비용도 필요 없습니다. 품종 식별은 오프라인에서도 작동합니다.
+어떤 고양이든 사진을 찍으면 Nekopedia가 품종의 이름을 알려주고, 그 뒤에 담긴 기질, 역사, 기원, 그리고 흥미로운 사실까지 이야기 전체를 열어줍니다. 입력도, 검색도 필요 없고 무료로 다운로드할 수 있습니다. 품종 식별은 오프라인에서도 작동합니다.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">고양이 지식을 키워주는 두 가지 게임 모드, 품종 퀴즈와 고양이 상식 퀴즈</span>
+    <span class="marketing-stat-label">고양이 지식을 키워주는 두 가지 게임 모드, 사진 퀴즈와 고양이 상식 퀴즈</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,7 +78,7 @@ redirect_from:
       <h3>배우고 즐기기</h3>
       <p>진짜 고양이 지식을 키워주도록 설계된 두 가지 모드로 실력을 시험해 보세요.</p>
       <ul class="marketing-list">
-        <li>품종 퀴즈: 사진에서 품종을 맞혀보세요</li>
+        <li>사진 퀴즈: 사진에서 품종을 맞혀보세요</li>
         <li>고양이 상식 퀴즈: 속설과 사실의 참·거짓</li>
         <li>새로운 사진과 사실을 온라인으로 불러옵니다</li>
       </ul>
@@ -121,7 +121,7 @@ redirect_from:
       <h3>즐기기</h3>
       <p>사진, 사실, 속설을 섞은 두 가지 게임 모드로 지식을 시험해 보세요.</p>
       <ul class="marketing-list">
-        <li>획득할 보상 타이틀이 있는 품종 퀴즈</li>
+        <li>획득할 보상 타이틀이 있는 사진 퀴즈</li>
         <li>빠른 참·거짓 라운드의 고양이 상식 퀴즈</li>
       </ul>
     </article>
@@ -152,7 +152,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>계속 탐색하세요</h3>
-      <p>품종을 검색하고, 세계 지도를 둘러보거나, 언제든 원할 때 품종 퀴즈와 고양이 상식 퀴즈를 즐기세요.</p>
+      <p>품종을 검색하고, 세계 지도를 둘러보거나, 언제든 원할 때 사진 퀴즈와 고양이 상식 퀴즈를 즐기세요.</p>
     </article>
   </div>
 </section>
@@ -188,8 +188,8 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">무료로 시작</span>
       <h3 class="marketing-price-summary">스캔, 프로필, 게임은 무료입니다.</h3>
-      <p>계정 없이 품종을 식별하고, 전체 프로필을 읽고, 즐겨찾기를 저장하고, 지도를 탐색하고, 두 게임을 모두 즐기세요. 라이프스타일 매칭과 AI 아트는 선택형 Nekopedia 프리미엄에 포함됩니다.</p>
-      <p class="marketing-price-note">프리미엄은 연간, 6개월, 월간 플랜을 갖춘 자동 갱신 구독이며 Apple 계정을 통해 관리됩니다. iOS 18.0 이상의 iPhone 및 iPad와 호환됩니다.</p>
+      <p>계정 없이 품종을 식별하고, 전체 프로필을 읽고, 즐겨찾기를 저장하고, 지도를 탐색하고, 두 게임을 모두 즐기세요. 라이프스타일 매칭과 AI 아트는 선택형 Nekopedia Premium에 포함됩니다.</p>
+      <p class="marketing-price-note">Premium은 연간, 6개월, 월간 플랜을 갖춘 자동 갱신 구독이며 Apple 계정을 통해 관리됩니다. iOS 18.0 이상의 iPhone 및 iPad와 호환됩니다.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">개인정보 기조</span>

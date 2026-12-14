@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/earncall/it/
 ---
 
-**Data di entrata in vigore:** 18 ottobre 2026
+**Data di entrata in vigore:** 13 dicembre 2026
 
 EarnCall è pubblicata da Bartlett Butter LLC («noi»). EarnCall ti aiuta a seguire i risultati delle aziende, istantanee finanziarie, trend trimestrali, punti chiave delle call sugli utili e un calendario dei prossimi risultati. L'abbiamo costruita con la privacy al primo posto: non raccogliamo i tuoi dati perché non ci servono.
 
@@ -32,14 +32,14 @@ Nulla di personale. EarnCall non ha un sistema di account, né registrazione, n�
 
 ## Come circolano i dati
 
-EarnCall recupera **dati di mercato pubblici** affinché i numeri nell'app siano reali. Sono richieste in uscita di informazioni finanziarie pubbliche, non caricamenti di nulla che ti riguardi:
+EarnCall recupera **dati di mercato pubblici** direttamente da questi fornitori affinché i numeri nell'app siano reali. Sono richieste in uscita di informazioni finanziarie pubbliche, non caricamenti di nulla che ti riguardi:
 
-- **Yahoo Finance** per i dati finanziari delle aziende, i prezzi giornalieri, le date dei risultati e l'EPS effettivo rispetto al consenso.
-- **SEC EDGAR** per le date di pubblicazione più vecchie dai documenti pubblici.
-- **Finnhub** per il sentiment degli analisti e il calendario degli utili.
-- **Il proxy di trascrizione dell'app** (un Cloudflare Worker che tiene la chiave del fornitore di dati lato server) per le trascrizioni delle call sugli utili da Alpha Vantage.
+- **[Yahoo Finance](https://legal.yahoo.com/us/en/yahoo/privacy/index.html)** per i dati finanziari delle aziende, i prezzi giornalieri, le date dei risultati e l'EPS effettivo rispetto al consenso. L'app invia ticker e intervalli di date.
+- **[SEC EDGAR](https://www.sec.gov/privacy.htm)** per le date di pubblicazione più vecchie dai documenti pubblici. L'app richiede l'elenco pubblico delle società della SEC e l'elenco dei documenti di ciascuna società tramite il suo numero identificativo SEC.
+- **[Finnhub](https://finnhub.io/terms-of-service)** per il sentiment degli analisti e il calendario degli utili. L'app invia intervalli di date per il calendario e ticker per i giudizi degli analisti.
+- **[Alpha Vantage](https://www.alphavantage.co/privacy/)** per le trascrizioni delle call sugli utili. L'app invia un ticker e un trimestre fiscale, ad esempio AAPL e 2026Q3.
 
-Queste richieste inviano ticker e date, non informazioni personali. Non sono inclusi account, identificatori utente né nulla che ti riguardi, e nessuno di questi servizi riceve qualcosa che ti identifichi.
+Queste richieste contengono solo ticker, date e trimestri: nessun account, nessun identificatore utente e nessuna informazione personale. La tua watchlist non viene mai inviata. Come per qualsiasi richiesta su internet, ogni fornitore può vedere l'indirizzo IP del tuo dispositivo e lo tratta secondo la propria informativa sulla privacy (collegata sopra; quella di Finnhub fa parte dei suoi termini di servizio). Alcuni fornitori possono anche impostare cookie standard.
 
 ## Riepilogo sul dispositivo
 
@@ -47,14 +47,15 @@ I punti chiave delle call sugli utili, gli highlight, la guidance, i driver di c
 
 ## Cosa viene memorizzato localmente
 
-Per mostrarti subito qualcosa al prossimo avvio, EarnCall mette in cache gli ultimi dati aziendali e il calendario degli utili recuperati con successo come file sul tuo dispositivo. Questa cache risiede solo sul tuo dispositivo, non viene mai inviata da nessuna parte e viene rimossa quando disinstalli l'app.
+Per mostrarti subito qualcosa al prossimo avvio, EarnCall mette in cache gli ultimi dati aziendali e il calendario degli utili recuperati con successo come file sul tuo dispositivo. Anche la tua watchlist (le aziende che segui) e le impostazioni dell'app sono salvate sul tuo dispositivo, e gli eventuali promemoria sugli utili sono programmati localmente da iOS. Tutto questo risiede solo sul tuo dispositivo, non viene mai inviato da nessuna parte e viene rimosso quando disinstalli l'app.
 
 ## Autorizzazioni
 
-EarnCall non richiede **alcuna autorizzazione di sistema**: né fotocamera, né posizione, né contatti, né microfono, né foto. L'app effettua normali richieste in uscita di dati di mercato pubblici sulla rete, e iOS non chiede autorizzazione per le normali connessioni in uscita.
+EarnCall chiede un'unica autorizzazione facoltativa, **Notifiche**, la prima volta che segui un'azienda, così da poterti ricordare la sera prima che ciascuna azienda che segui pubblichi i risultati. I promemoria sono notifiche locali programmate sul tuo dispositivo; nulla viene inviato a un server. Se rifiuti, seguire le aziende funziona comunque, e puoi cambiare idea in qualsiasi momento nelle Impostazioni di iOS. EarnCall non richiede fotocamera, posizione, contatti, microfono né foto. Le sue normali richieste in uscita di dati di mercato pubblici non richiedono autorizzazioni, e iOS non chiede nulla per esse.
 
 | Autorizzazione | Richiesta? |
 |----------------|-----------|
+| Notifiche | Facoltativa, per i promemoria della watchlist |
 | Fotocamera | No |
 | Posizione | No |
 | Contatti | No |
@@ -71,7 +72,7 @@ EarnCall non richiede **alcuna autorizzazione di sistema**: né fotocamera, né 
 
 ## Non è consulenza di investimento
 
-EarnCall è solo a scopo informativo e non è consulenza di investimento. I dati possono essere in ritardo o incompleti; fai sempre le tue ricerche prima di decidere un investimento.
+EarnCall è solo a scopo informativo e non è consulenza di investimento. EarnCall non è affiliato ad alcuno dei suoi fornitori di dati né approvato da essi. I dati possono essere in ritardo o incompleti; fai sempre le tue ricerche prima di decidere un investimento.
 
 ## I tuoi diritti
 

@@ -103,7 +103,7 @@ Solcast lit la météo pour vous et vous dit ce qu'elle signifie pour votre jour
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Jusqu'à six conseils pour votre journée, le plus important d'abord, dès l'ouverture de l'app.</p>
+      <p>Jusqu'à 10 conseils pour votre journée (16 avec Premium), le plus important d'abord, dès l'ouverture de l'app.</p>
       <ul class="marketing-list">
         <li>Alertes orage, chaleur, froid, qualité de l'air, allergies et grippe</li>
         <li>Jours fériés dans de nombreux pays</li>
@@ -198,8 +198,8 @@ Solcast lit la météo pour vous et vous dit ce qu'elle signifie pour votre jour
       <h3 class="marketing-price-summary">Pollen, infos santé et plein air, et villes illimitées.</h3>
       <ul class="marketing-list">
         <li>Prévisions de pollens de graminées, d'arbres et d'herbacées dans de nombreux pays, avec 5 jours de prévisions pour les pollens auxquels vous réagissez</li>
-        <li>L'activité de la grippe, du COVID-19 et du VRS cette semaine aux États-Unis, en Angleterre et dans une grande partie de l'Europe</li>
-        <li>Prévisions moisissures, asthme et douleurs articulaires, plus l'activité des moustiques et des tiques</li>
+        <li>L'activité de la grippe, du COVID-19 et du VRS cette semaine aux États-Unis, au Japon, à Hong Kong et dans une grande partie de l'Europe</li>
+        <li>Prévisions moisissures, asthme, douleurs articulaires et migraine, plus l'activité des moustiques et des tiques</li>
         <li>Conseils d'arrosage pour votre jardin et conditions de plage pour les villes côtières</li>
         <li>Villes enregistrées illimitées</li>
       </ul>

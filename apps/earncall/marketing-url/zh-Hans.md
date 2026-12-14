@@ -14,7 +14,7 @@ redirect_from:
 
 # 听懂推动季度的声音。
 
-**追踪 20 家龙头公司股价在财报后如何变动、管理层在电话会议上究竟说了什么，以及下一份报告何时发布，还能查看美国上市规模最大的 172 家公司的完整财报日程。**
+**查看美国上市规模最大的 171 家公司何时发布财报，在你关注的公司发布前收到提醒，并追踪 42 家龙头公司股价在财报后如何变动，以及管理层在电话会议上究竟说了什么。**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall 应用图标" width="96" height="96">
@@ -32,11 +32,11 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="一览 EarnCall">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">家龙头公司深度建档，从 Apple 和 NVIDIA 到 TSMC 和 SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">家龙头公司深度建档，从 Apple 和 JPMorgan 到 Eli Lilly 和 Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">家美国上市公司，来自标普 500 前 100、道指 30 与纳斯达克 100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="在 App Store 下载">
     </a>
   </div>
-  <p class="marketing-meta-note">在 iPhone 和 iPad 上免费。</p>
+  <p class="marketing-meta-note">在 iPhone 和 iPad 上免费。需要 iOS 26.2 或更高版本。</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>仪表盘与排行榜</h3>
-      <p>一眼看清最新季度的市场脉搏：分析师看涨或看跌的公司数量、平均营收增长和平均毛利率。</p>
+      <h3>财报日历与关注列表</h3>
+      <p>应用打开即是财报日程：查看任意一天有哪些公司发布财报，或选择一家公司查看其下一次和过往的电话会议。为你关注的公司加上星标，即可只看它们的电话会议。</p>
       <ul class="marketing-list">
-        <li>追踪集合中的看涨与看跌情绪</li>
-        <li>营收最高、增长最快和利润率最高的排行榜</li>
-        <li>深入之前先把季度看明白</li>
+        <li>按日期：月视图网格或逐日列表</li>
+        <li>按公司：最多三年的过往电话会议</li>
+        <li>在每家关注的公司发布财报前一天晚上提醒你</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>仪表盘</h3>
-      <p>从最新季度的市场脉搏和排行榜开始，然后深入任意一家公司。</p>
+      <h3>日历</h3>
+      <p>应用打开即在此：从上个月到未来三个月的财报日程，可按日期或按公司查看。</p>
       <ul class="marketing-list">
-        <li>情绪、平均增长和平均利润率</li>
-        <li>营收最高、增长最快和利润率最高</li>
+        <li>每次电话会议标注为已公布、今天或即将到来</li>
+        <li>已公布的会议显示实际与预期每股收益</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ redirect_from:
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>日历</h3>
-      <p>从上个月到未来三个月的财报日程，以月视图网格或分组列表呈现。</p>
+      <h3>关注列表</h3>
+      <p>为你关注的公司加上星标，即可让日历只显示它们的电话会议，并在它们发布财报前收到提醒。</p>
       <ul class="marketing-list">
-        <li>每次电话会议标注为已公布、今天或即将到来</li>
-        <li>已公布的会议显示实际与预期每股收益</li>
+        <li>一个星标同时筛选按日期和按公司两种视图</li>
+        <li>在每次电话会议前一天美国东部时间晚上 6 点提醒你</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ redirect_from:
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>打开简报</h3>
-      <p>进入仪表盘查看市场脉搏，或浏览完整的公司版图。</p>
+      <h3>打开日历</h3>
+      <p>进入财报日历查看谁在何时发布财报，或浏览精选公司。</p>
     </article>
     <article class="marketing-step">
       <h3>选择一家公司</h3>
@@ -196,13 +196,13 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">仅供参考，而非建议</span>
       <h3 class="marketing-price-summary">它展示数据；从不告诉你买什么。</h3>
-      <p>EarnCall 仅供参考，并非投资建议。数据可能延迟或不完整；在做出投资决定前请始终自行研究。</p>
+      <p>EarnCall 仅供参考，并非投资建议。EarnCall 与其任何数据提供方均无关联，也未获得其认可。数据可能延迟或不完整；在做出投资决定前请始终自行研究。</p>
       <p class="marketing-price-note">为 iPhone 和 iPad 打造。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隐私立场</span>
       <h3 class="marketing-price-summary">无账户。无追踪。无广告。</h3>
-      <p>无需注册，电话会议要点直接在你的设备上生成。应用只获取公开市场数据。</p>
+      <p>无需注册。电话会议要点直接在你的设备上生成，你的关注列表和提醒也都保留在设备上。应用只获取公开市场数据。</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/zh-Hans/">阅读隐私政策</a></p>
     </article>
   </div>

@@ -11,7 +11,7 @@ redirect_from:
 
 # Every dog has a story. Discover it instantly.
 
-Snap a photo of any dog and Barkpedia names the breed, then opens the whole story behind it: temperament, history, origin, and fun facts. No typing, no searching, and no cost. Breed identification works even without a signal.
+Snap a photo of any dog and Barkpedia names the breed, then opens the whole story behind it: temperament, history, origin, and fun facts. No typing, no searching, and free to download. Breed identification works even without a signal.
 
 <!--gallery-->
 

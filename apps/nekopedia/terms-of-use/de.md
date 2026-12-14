@@ -17,7 +17,7 @@ Nekopedia wird Ihnen nicht verkauft, sondern lizenziert, und zwar gemäß Apples
 
 ## Kostenlose Funktionen und Premium
 
-Nekopedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassendetails, Favoriten, Entdecken, Meine Sammlung, das Quiz und Trivia sind kostenlos. Nekopedia Premium bietet zusätzlich Lifestyle-Match, das anhand von 10 kurzen Fragen die fünf Rassen ermittelt, die am besten zu Ihrem Zuhause passen, sowie KI-Kunst-Porträts Ihrer Katze in sechs Stilen. KI-Kunst wird mit Apple Intelligence erstellt und funktioniert nur auf Geräten, die dies unterstützen; auf anderen Geräten umfasst Premium Lifestyle-Match.
+Nekopedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassendetails, Favoriten, Entdecken, Meine Sammlung, das Foto-Quiz und Katzenwissen sind kostenlos. Nekopedia Premium bietet zusätzlich Lifestyle-Match, das anhand von 10 kurzen Fragen die fünf Rassen ermittelt, die am besten zu Ihrem Zuhause passen, sowie KI-Kunst-Porträts Ihrer Katze in sechs Stilen. KI-Kunst wird mit Apple Intelligence erstellt und funktioniert nur auf Geräten, die dies unterstützen; auf anderen Geräten umfasst Premium Lifestyle-Match.
 
 ## Automatisch verlängerte Abonnements
 

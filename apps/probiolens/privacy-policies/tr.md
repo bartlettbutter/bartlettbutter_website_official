@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/probiolens/tr/
 ---
 
-**Yürürlük Tarihi:** 14 Ekim 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
 ProbioLens, Bartlett Butter LLC ("biz") tarafından yayımlanır. ProbioLens, Takviye Bilgileri etiketlerini doğrudan cihazınızda tarayıp yorumlayarak onları anlamanıza yardımcı olur. Onu gizlilik öncelikli olarak geliştirdik: verilerinizi toplamıyoruz çünkü onlara ihtiyacımız yok.
 
@@ -25,7 +25,7 @@ ProbioLens, Bartlett Butter LLC ("biz") tarafından yayımlanır. ProbioLens, Ta
 | Verilerim satılıyor veya paylaşılıyor mu? | Hayır |
 | Uygulama çocuklar için güvenli mi? | Evet |
 
-ProbioLens hiçbir kişisel veriyi toplamaz, iletmez, satmaz veya paylaşmaz. Uygulamanın yaptığı her şey cihazınızda gerçekleşir.
+ProbioLens hiçbir kişisel veriyi toplamaz, iletmez, satmaz veya paylaşmaz. Tarama ve analiz cihazınızda gerçekleşir; Premium satın alımları ise Apple tarafından işlenir.
 
 ## Cihazınızda kalanlar
 
@@ -33,20 +33,25 @@ ProbioLens aşağıdakileri yalnızca cihazınızda saklar ve hiçbirini bize ya
 
 - **Çektiğiniz veya seçtiğiniz etiket fotoğrafları** Apple'ın cihaz üzeri metin tanımasıyla cihazınızda okunur. Bir taramayla kaydettiğiniz fotoğraflar uygulamanın özel deposunda kalır; kaydetmediğiniz taramaların fotoğrafları uygulamayı bir sonraki açışınızda silinir.
 - **Tarama sonuçları ve geçmiş**, yaptığınız düzenlemeler ve girdiğiniz fiyatlar dahil.
-- **Hedefleriniz ve kişisel bilgileriniz** (örneğin alışveriş hedefleri, yaş grubu, hamilelik veya emzirme, bağışıklık durumu ve diyet kaçınmaları), girmeyi seçerseniz. Bunlar isteğe bağlıdır ve yalnızca uygulama içinde notlar göstermek için kullanılır.
+- **Premium My Goals (Hedeflerim) sekmesindeki hedefleriniz ve About you (Hakkınızda) bilgileriniz** (alışveriş hedefleri, yaş grubu, çocuğun yaşı, hamilelik veya emzirme, zayıflamış bağışıklık veya ciddi hastalık, reçeteli ilaçlar, maya alerjisi ve diyet kaçınmaları), girmeyi seçerseniz. Bunlar isteğe bağlıdır, yalnızca uygulama içinde notlar göstermek için kullanılır ve aboneliğiniz sona ererse cihazınızda kayıtlı kalır.
 - **Uygulama ayarları.**
 
-Bu bilgileri alan hiçbir sunucumuz yok ve uygulama tamamen çevrimdışı çalışır.
+Bu bilgileri alan hiçbir sunucumuz yok ve tarama tamamen çevrimdışı çalışır.
 
 ## Analiz nasıl çalışır
 
 Tüm işleme yereldir:
 
 - **Metin tanıma**: cihazda Apple'ın yerleşik Vision çerçevesiyle.
+- **Metin düzeltme**: Apple Intelligence'ın açık olduğu cihazlarda (iOS 26 veya üzeri), Apple'ın cihaz üzeri temel modeli (Foundation Models çerçevesi), tanınan metin yorumlanmadan önce yanlış okunan bileşen sözcüklerini düzeltir. Tamamen cihazınızda çalışır.
 - **Yorumlama**: etiket bilgileri, uygulamaya gömülü bir referans kitaplığıyla eşleştirilir.
 - **Karşılaştırmalar ve maliyet hesapları**: cihazınızda hesaplanır.
 
 İnternet bağlantısı gerekmez ve bu işlemler sırasında hiçbir veri cihazınızdan çıkmaz.
+
+## Premium abonelik
+
+ProbioLens, My Goals (Hedeflerim) sekmesinin kilidini açan, isteğe bağlı ve otomatik yenilenen bir Premium abonelik sunar. Satın alımlar, faturalandırma, yenilemeler, geri yüklemeler ve iptaller tamamen Apple tarafından, Apple'ın StoreKit'i kullanılarak Apple Hesabınız üzerinden yürütülür. Adınızı, ödeme bilgilerinizi veya Apple Hesabı bilgilerinizi almayız; uygulamanın da kendine ait hesapları yoktur. Uygulama abonelik durumunuzu StoreKit ile Apple'dan kontrol eder ve bu durumu kendisi saklamaz. Aboneliğinizi istediğiniz zaman Ayarlar → adınız → Abonelikler bölümünden yönetebilir veya iptal edebilirsiniz; uygulamayı silmek aboneliği iptal etmez. Apple'ın verilerinizi nasıl işlediği [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/)'nda açıklanmıştır. Abonelik ayrıntıları için [Kullanım Koşulları](/probiolens/terms/tr/)'na bakın.
 
 ## Yapmadıklarımız
 
@@ -72,8 +77,8 @@ ProbioLens şunlara erişim **istemez**: konum, kişiler, mikrofon, Bluetooth, s
 
 Tüm veriler yalnızca cihazınızda bulunur. Silmek için:
 
-- **Kayıtlı taramalar**: Ayarlar → Tarama geçmişini temizle.
-- **Hedefleriniz**: Ayarlar → Hedefleriniz.
+- **Kayıtlı taramalar**: Settings → Privacy & Data (Gizlilik ve Veriler) → Clear scan history (Tarama geçmişini temizle).
+- **Hedefleriniz ve bilgileriniz**: Settings → Privacy & Data (Gizlilik ve Veriler) → Clear goals and details (Hedefleri ve bilgileri temizle) (My Goals sekmesinde de bulunur).
 - **Her şey**: ProbioLens'i cihazınızdan kaldırın.
 
 ## Haklarınız
@@ -90,7 +95,7 @@ ProbioLens, Takviye Bilgileri etiketlerini yalnızca eğitim amaçlı yorumlar. 
 
 ## Uluslararası kullanıcılar
 
-ProbioLens kişisel veri toplamadığı ve normal kullanımda ağ isteği yapmadığı için sınır ötesi veri aktarımı gerçekleşmez. Uygulama konumunuzdan bağımsız olarak aynı şekilde çalışır.
+ProbioLens kişisel veri toplamadığı ve sunucu işletmediği için sınır ötesi veri aktarımı yapmayız. Premium satın alımları Apple tarafından, Apple Gizlilik Politikası kapsamında işlenir. Uygulama konumunuzdan bağımsız olarak aynı şekilde çalışır.
 
 ## Bu politikadaki değişiklikler
 

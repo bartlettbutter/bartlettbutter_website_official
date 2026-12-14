@@ -39,7 +39,7 @@ Evet. Sayminder'ın indirilmesi ve kullanılması ücretsizdir, reklam da yoktur
 
 ### Sayminder verilerimi topluyor mu?
 
-Hayır. Kullanıcı hesabı, analiz, izleme ve reklam yoktur. Hatırlatıcılar, zamanlama ve metin okuma özelliğinin tümü yerel olarak çalışır ve yalnızca cihazınızda saklanır. İsteğe bağlı tatil katmanında Apple yaklaşık konumunuzdan ülkenizi belirler, ardından herkese açık bir tatil hizmetine yalnızca ülke kodu gönderilir. Ayrıntılar için tam [Gizlilik Politikası](https://bartlettbutter.com/sayminder/privacy/tr/) belgemize bakın.
+Hayır. Kullanıcı hesabı, analiz, izleme ve reklam yoktur. Hatırlatıcılar, zamanlama ve metin okuma özelliğinin tümü yerel olarak çalışır ve yalnızca cihazınızda saklanır. Diliniz için cihaz üzerinde bir model mevcut olduğunda konuşmanız cihazınızda deşifre edilir; aksi takdirde sesiniz deşifre için Apple'a gönderilir. İsteğe bağlı tatil katmanında Apple yaklaşık konumunuzdan ülkenizi belirler, ardından herkese açık bir tatil hizmetine yalnızca ülke kodu gönderilir. Ayrıntılar için tam [Gizlilik Politikası](https://bartlettbutter.com/sayminder/privacy/tr/) belgemize bakın.
 
 ### Telefonum sessizdeyken veya Odak'tayken hatırlatıcılar çalışır mı?
 
@@ -77,7 +77,7 @@ Uygulamanın arayüzü ve söylenen zamanları anlama özelliği şu anda İngil
 
 ### Sayminder neden mikrofona ve konuşma tanımaya ihtiyaç duyar?
 
-Bunlar temel özelliği güçlendirir: bir hatırlatıcıyı sesle yakalamak ve yazıya dökmek. Dil modeliniz yüklü olduğunda konuşma tanıma, cihaz üzerinde işlemeyi tercih eder.
+Bunlar temel özelliği güçlendirir: bir hatırlatıcıyı sesle yakalamak ve yazıya dökmek. Diliniz için cihaz üzerinde bir model mevcut olduğunda konuşma tanıma cihazınızda çalışır; aksi takdirde sesiniz deşifre için Apple'a gönderilir.
 
 ### Sayminder neden alarm ve bildirim izni ister?
 

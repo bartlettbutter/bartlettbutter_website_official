@@ -21,11 +21,11 @@ Barkpedia utilizza un'intelligenza integrata avanzata per analizzare la tua foto
 
 ### Ho bisogno di una connessione internet?
 
-No per la maggior parte dell'esperienza. L'identificazione delle razze, i preferiti salvati, la ricerca delle razze, la mappa mondiale e le Curiosità Cinofile funzionano tutti completamente offline. Le pagine di dettaglio delle razze (temperamento, storia, foto) e il Quiz delle Razze richiedono una connessione internet per caricare i contenuti.
+No per la maggior parte dell'esperienza. L'identificazione delle razze, i preferiti salvati, la ricerca delle razze e le Curiosità sui cani funzionano tutti completamente offline. Le pagine di dettaglio delle razze (temperamento, storia, foto) e il Quiz sulle razze richiedono una connessione internet per caricare i contenuti, e la mappa mondiale carica le sue tessere da Apple Mappe.
 
 ### Barkpedia è davvero gratuito?
 
-Sì. Barkpedia è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle razze, profili delle razze, Preferiti, Esplora, La mia collezione, il Quiz delle Razze, le Curiosità Cinofile e il tuo miglior risultato di Razza su misura sono tutti gratuiti. Barkpedia Premium è un abbonamento opzionale che aggiunge altre funzioni. Vedi "Cos'è Barkpedia Premium?" qui sotto.
+Sì. Barkpedia è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle razze, profili delle razze, Preferiti, Esplora, La mia collezione, il Quiz sulle razze, le Curiosità sui cani e il tuo miglior risultato di Razza su misura sono tutti gratuiti. Barkpedia Premium è un abbonamento opzionale che aggiunge altre funzioni. Vedi "Cos'è Barkpedia Premium?" qui sotto.
 
 ### Cos'è Barkpedia Premium?
 
@@ -48,18 +48,18 @@ Esplora ti offre due modi per scoprire le razze:
 - **Ricerca**: digita qualsiasi nome di razza per filtrare istantaneamente tra tutte le 147 razze.
 - **Mappa Mondiale**: sfoglia una mappa interattiva che mostra le origini delle razze per paese. Tocca un segnaposto per vedere quali razze provengono da quella regione. Usa il pulsante di espansione per visualizzare la mappa a schermo intero.
 
-Sia la ricerca che la mappa funzionano offline.
+La ricerca funziona offline. Le origini delle razze sulla mappa sono integrate nell'app, mentre le tessere della mappa si caricano da Apple Mappe tramite internet.
 
 ### Come funzionano i giochi Quiz e Curiosità?
 
-- **Quiz delle Razze**: ti viene mostrata una foto di cane e scegli la razza corretta tra quattro opzioni. Ogni round ha 10 domande. Guadagna titoli di ricompensa in base al tuo punteggio.
-- **Curiosità Cinofile**: affermazioni vero o falso che mescolano fatti reali sui cani con miti plausibili. Anche qui 10 domande per round con titoli di ricompensa.
+- **Quiz sulle razze**: ti viene mostrata una foto di cane e scegli la razza corretta tra quattro opzioni. Ogni round ha 10 domande. Guadagna titoli di ricompensa in base al tuo punteggio.
+- **Curiosità sui cani**: affermazioni vero o falso che mescolano fatti reali sui cani con miti plausibili. Anche qui 10 domande per round con titoli di ricompensa.
 
-Il Quiz delle Razze richiede una connessione internet per caricare le foto. Le Curiosità Cinofile funzionano completamente offline.
+Il Quiz sulle razze richiede una connessione internet per caricare le foto. Le Curiosità sui cani funzionano completamente offline.
 
 ### Barkpedia funziona su iPad?
 
-Sì. Barkpedia adatta automaticamente il suo layout, con navigazione a schede su iPhone e navigazione a barra laterale su iPad. Tutte e cinque le sezioni (Scansiona, Preferiti, Esplora, Quiz e Curiosità) sono completamente ottimizzate per entrambi i dispositivi.
+Sì. Barkpedia adatta automaticamente il suo layout, con navigazione a schede su iPhone e navigazione a barra laterale su iPad. Su iPhone, cinque schede (Scansiona, Preferiti, Esplora, Arte IA e Gioca) contengono tutto, con Razza su misura, La mia collezione, il Quiz sulle razze e le Curiosità sui cani dentro Gioca. Su iPad, la barra laterale elenca direttamente tutte e otto le sezioni. Ogni sezione è completamente ottimizzata per entrambi i dispositivi.
 
 ## Privacy e Dati
 
@@ -87,11 +87,11 @@ L'accesso alla fotocamera ti consente di fotografare cani direttamente nell'app 
 
 ### Barkpedia ha bisogno dell'accesso alla libreria fotografica?
 
-No. Per usare una foto esistente, Barkpedia apre il selettore di foto standard di iOS. Sei tu a scegliere la foto e l'app riceve solo quella, mai il resto della tua libreria, quindi non viene richiesta alcuna autorizzazione per la libreria fotografica.
+Solo per salvare i ritratti Arte IA, e solo se lo scegli tu. Per usare una foto esistente, Barkpedia apre il selettore di foto standard di iOS. Sei tu a scegliere la foto e l'app riceve solo quella, mai il resto della tua libreria, quindi non viene richiesta alcuna autorizzazione per leggere la libreria. Quando tocchi **Salva in Foto** su un ritratto Arte IA, iOS ti chiede se Barkpedia può aggiungere foto alla tua libreria. Questo accesso di sola aggiunta è facoltativo e non permette all'app di vedere le tue foto esistenti.
 
 ### Barkpedia accede alla mia posizione o ad altri dati?
 
-No. L'accesso alla fotocamera è l'unica autorizzazione richiesta da Barkpedia. Non utilizza i servizi di localizzazione, i contatti, il microfono, le notifiche o qualsiasi altra autorizzazione sensibile.
+No. Barkpedia richiede solo l'accesso alla fotocamera e, se salvi un ritratto Arte IA, l'accesso di sola aggiunta a Foto. Non utilizza i servizi di localizzazione, i contatti, il microfono, le notifiche o qualsiasi altra autorizzazione sensibile.
 
 ## Risoluzione dei Problemi
 
@@ -101,7 +101,7 @@ Vai su Impostazioni → Barkpedia e conferma che l'accesso alla Fotocamera sia a
 
 ### I dettagli delle razze o i contenuti del quiz non si caricano
 
-Le pagine di dettaglio delle razze e il Quiz delle Razze richiedono una connessione internet attiva. Controlla la tua connessione Wi-Fi o dati cellulari e riprova. Se il problema continua, il servizio di contenuti potrebbe essere temporaneamente non disponibile. Attendi qualche minuto e riprova. (Le Curiosità Cinofile funzionano offline e non dovrebbero essere interessate.)
+Le pagine di dettaglio delle razze e il Quiz sulle razze richiedono una connessione internet attiva. Controlla la tua connessione Wi-Fi o dati cellulari e riprova. Se il problema continua, il servizio di contenuti potrebbe essere temporaneamente non disponibile. Attendi qualche minuto e riprova. (Le Curiosità sui cani funzionano offline e non dovrebbero essere interessate.)
 
 ### L'app dice "Non è un cane"
 

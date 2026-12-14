@@ -17,7 +17,7 @@ Nous voulons que Huepick fonctionne à merveille pour vous. Si quelque chose ne 
 
 ### Comment extraire les couleurs d'une photo ?
 
-Ouvrez l'onglet Analyser, prenez une photo ou choisissez-en une dans votre galerie, et Huepick identifiera automatiquement jusqu'à 12 couleurs dominantes. Aucune configuration requise.
+Dans la Galerie, touchez le bouton + (ou « Créer une première collection » si votre galerie est vide) pour lancer une nouvelle collection. Prenez une photo ou choisissez-en une dans votre galerie, et Huepick identifiera automatiquement 12 couleurs clés. Aucune configuration requise.
 
 ### Dois-je créer un compte ?
 
@@ -25,7 +25,7 @@ Non. Huepick n'a aucun compte, aucune inscription et aucune connexion. Ouvrez si
 
 ### Une connexion internet est-elle requise ?
 
-Non. Tout fonctionne hors ligne, notamment l'extraction des couleurs, l'analyse des couleurs, les outils créatifs et l'enregistrement.
+Non. L'extraction des couleurs, les palettes de scénario, les harmonies, les palettes personnalisées et l'enregistrement fonctionnent tous hors ligne. La seule fonctionnalité qui utilise internet est la recherche automatique du nom du lieu pour les photos contenant des données de localisation, et elle est simplement ignorée lorsque vous êtes hors ligne.
 
 ### Huepick est-il vraiment gratuit ?
 
@@ -33,50 +33,58 @@ Oui. Huepick est gratuit à télécharger et toutes les fonctionnalités actuell
 
 ## Utilisation de l'Application
 
-### Que sont les trois onglets ?
+### Comment l'application est-elle organisée ?
 
-- **Analyser** : prenez ou choisissez une photo, extrayez une palette de 12 couleurs, consultez une analyse détaillée des couleurs et obtenez des suggestions personnalisées d'outils créatifs
-- **Playground** : transformez votre photo avec six outils créatifs (Isoler, Duotone, Tritone, Pixeliser, Flouter, Glitch)
-- **Galerie** : parcourez, modifiez à nouveau, téléchargez ou partagez vos créations enregistrées
+- **Galerie** : votre point de départ, où les palettes enregistrées sont regroupées selon la photo dont elles proviennent
+- **Nouvelle collection** : prenez ou choisissez une photo, extrayez une palette de 12 couleurs et touchez « Générer des palettes »
+- **Palettes de scénario** : des palettes de 6 couleurs pour Décoration intérieure, Intérieur automobile, Maquillage, Mode et Design UI et graphique
+- **Explorateur d'harmonies** : construisez des palettes autour de n'importe quelle couleur avec six harmonies classiques
+- **Éditeur de palette** : créez, réorganisez, nommez, enregistrez et partagez vos propres palettes
 
-### Comment fonctionne l'analyse des couleurs ?
+### Comment les palettes de scénario sont-elles créées ?
 
-Après que Huepick a extrait votre palette de 12 couleurs, l'onglet Analyser la décompose avec des cartes visuelles : une vue d'ensemble (variété des couleurs, score de diversité, étendue des teintes), la répartition des teintes, la température de couleur (chaude/froide/neutre), la luminosité et le contraste, la saturation, ainsi qu'une décomposition couleur par couleur avec les valeurs hexadécimales. En fonction de votre palette, Huepick suggère également quels outils créatifs conviendront le mieux à votre photo.
+Huepick évalue les 12 couleurs de votre photo selon les principes de chaque projet et crée une palette de 6 couleurs pour chacun. Décoration intérieure associe une peinture murale et un revêtement de sol assortis à quatre accents doux et chaleureux. Intérieur automobile associe une couleur de garniture de tableau de bord et de siège à des neutres sombres et des tons terre. Maquillage accorde un teint de peau à des teintes chaudes pour les lèvres, les yeux, le blush, le contouring et l'enlumineur. Mode accorde une couleur de cheveux et un teint de peau à des couleurs affirmées et contrastées. Design UI et graphique crée une couleur principale, une secondaire et une d'accent, puis ajoute trois couleurs de votre photo.
 
 ### Comment copier un code hexadécimal ?
 
-Touchez n'importe quel échantillon de couleur. Une brève confirmation apparaît pour vous informer que le code hexadécimal est dans votre presse-papiers.
+Touchez n'importe quel échantillon de couleur pour copier son code hexadécimal dans votre presse-papiers. Dans une palette de scénario, vous pouvez aussi appuyer longuement sur un échantillon et choisir « Copier le code hex ».
 
-### Quels sont les outils créatifs du Playground ?
+### Que sont les harmonies de couleurs ?
 
-- **Isoler** : gardez les couleurs sélectionnées vives tandis que le reste passe en niveaux de gris (ou vice versa)
-- **Duotone** : remappez votre image sur deux tons pour un look audacieux et éditorial
-- **Tritone** : remappez votre image sur trois tons pour un look plus riche et dégradé
-- **Pixeliser** : transformez en une mosaïque de tuiles géométriques avec une taille de tuile réglable
-- **Flouter** : ajoutez une mise au point douce et onirique avec un choix de styles de flou et une intensité réglable
-- **Glitch** : appliquez une séparation des canaux RVB et une distorsion numérique
+Appuyez longuement sur n'importe quelle couleur d'une palette de scénario et choisissez « Explorer les harmonies ». Choisissez l'une des six harmonies pour voir des palettes de 8 couleurs construites autour de cette couleur :
 
-### Comment enregistrer une création ?
+- **Complémentaire** : votre couleur plus son opposée sur le cercle chromatique
+- **Analogue** : des voisines proches de part et d'autre de votre couleur
+- **Triadique** : trois teintes réparties à intervalles réguliers sur le cercle chromatique
+- **Complémentaire adjacente** : votre couleur plus les deux teintes voisines de son opposée
+- **Tétradique** : quatre teintes réparties à intervalles réguliers sur le cercle chromatique
+- **Monochrome** : une seule teinte déclinée en saturation et en luminosité
 
-Lorsque vous utilisez n'importe quel outil dans le Playground, vous verrez des boutons pour enregistrer dans votre Galerie, télécharger dans votre bibliothèque Photos ou partager directement. Vous pouvez aussi réinitialiser et essayer un look différent.
+### Comment créer une palette personnalisée ?
 
-### Puis-je modifier à nouveau quelque chose que j'ai enregistré ?
+Sur l'écran des palettes de scénario, touchez « Créer une palette personnalisée », ou touchez le bouton de modification sur n'importe quelle carte de scénario. Touchez les couleurs de votre photo pour les ajouter (jusqu'à six), utilisez « Ajouter une couleur personnalisée » pour choisir les vôtres, touchez le X sur une couleur pour la retirer et faites glisser pour réorganiser. Donnez un nom à votre palette et touchez « Enregistrer la palette ». Vous pouvez aussi la partager sous forme d'image de carte de palette.
 
-Oui. Dans la Galerie, appuyez longuement sur n'importe quelle création et choisissez « Modifier dans Playground » pour la rouvrir avec les outils créatifs.
+### Puis-je modifier une palette enregistrée ?
 
-### Comment supprimer une création ?
+Oui. Dans la Galerie, touchez n'importe quelle palette pour la rouvrir dans l'éditeur, apportez vos modifications et touchez « Mettre à jour la palette ». Vous pouvez aussi appuyer longuement sur une palette et choisir « Modifier la palette ».
 
-Appuyez longuement sur la création dans la Galerie et choisissez « Supprimer ». Une confirmation vous sera demandée.
+### Comment épingler une collection ou changer la disposition ?
+
+Balayez une collection vers la droite, ou appuyez longuement dessus, et choisissez « Épingler » pour la garder en haut de votre galerie. Touchez le bouton de disposition dans l'en-tête de la Galerie pour basculer entre les vues Compacte, Standard et Grande.
+
+### Comment supprimer une palette ou une collection ?
+
+Appuyez longuement sur une palette et choisissez « Supprimer la palette ». Pour retirer toutes les palettes créées à partir de la même photo, balayez la collection vers la gauche, ou appuyez longuement dessus et choisissez « Supprimer la collection ». Une confirmation vous sera demandée.
 
 ## Confidentialité et Données
 
 ### Où mes données sont-elles stockées ?
 
-Tout, y compris vos créations enregistrées, est stocké localement sur votre appareil. Nous n'avons aucun serveur, aucun stockage cloud et aucun accès à vos données.
+Tout, y compris vos palettes enregistrées et une copie de chaque photo source, est stocké localement sur votre appareil. Nous n'avons aucun serveur, aucun stockage cloud et aucun accès à vos données.
 
 ### Mes photos sont-elles téléchargées quelque part ?
 
-Jamais. Tout le traitement se déroule entièrement sur votre appareil.
+Jamais. L'extraction des couleurs et la création des palettes se font entièrement sur votre appareil. Si une photo contient des données de localisation, Huepick envoie uniquement ses coordonnées à Apple pour trouver le nom du lieu, qui est ensuite stocké avec la palette sur votre appareil. La photo elle-même n'est jamais envoyée.
 
 ### Quelles données collectez-vous ?
 
@@ -84,7 +92,7 @@ Aucune. Aucune donnée personnelle, aucune analyse d'utilisation, aucun identifi
 
 ### Que se passe-t-il si je supprime l'application ?
 
-La désinstallation de Huepick supprime définitivement toutes les créations enregistrées de votre appareil. Comme il n'y a aucune sauvegarde ni synchronisation dans le cloud, cette action est irréversible.
+Désinstaller Huepick supprime définitivement toutes les palettes enregistrées de votre appareil. Comme Huepick n'a ni compte ni synchronisation cloud, nous ne pouvons pas les récupérer pour vous.
 
 ## Dépannage
 
@@ -96,9 +104,9 @@ Allez dans les Réglages de votre appareil → Huepick et confirmez que l'accès
 
 L'extraction des couleurs fonctionne mieux avec des photos bien éclairées et clairement nettes. Essayez la lumière naturelle, évitez les ombres extrêmes ou les hautes lumières surexposées, et visez une variété de tons dans le cadre.
 
-### Un outil créatif semble lent
+### Je ne trouve pas une palette que j'ai enregistrée
 
-Tout le traitement s'exécute sur le matériel de votre appareil. Les photos plus grandes et à plus haute résolution peuvent prendre un moment ; c'est un comportement attendu, pas un bug.
+Les palettes sont regroupées selon la photo à partir de laquelle elles ont été créées : cherchez donc la collection de cette photo dans la Galerie. Les collections épinglées apparaissent en premier, suivies des autres, de la plus récente à la plus ancienne.
 
 ### L'application plante sans cesse
 

@@ -39,7 +39,7 @@ Tüm satın almalar Apple tarafından işlenir, bu nedenle doğrudan para iadesi
 
 ## Yatırım Tavsiyesi Değildir
 
-ETFWise yalnızca bilgilendirme ve eğitim amaçlıdır; yatırım, finans veya vergi tavsiyesi değildir. Günlük seçimler ve Screener sonuçları, herhangi bir menkul kıymeti alma veya satmaya yönelik kişiselleştirilmiş öneriler değildir. Piyasa verileri ve haberler üçüncü taraf hizmetlerden gelir ve gecikmeli, eksik veya hatalı olabilir; geçmiş performans gelecekteki sonuçları garanti etmez. Yatırım yapmadan önce kendi araştırmanızı yapın veya lisanslı bir finans uzmanına danışın.
+ETFWise yalnızca bilgilendirme ve eğitim amaçlıdır; yatırım, finans veya vergi tavsiyesi değildir. Günlük seçimler ve Screener sonuçları, herhangi bir menkul kıymeti alma veya satmaya yönelik kişiselleştirilmiş öneriler değildir. Piyasa verileri ve haberler ETFWise ile bağlantılı olmayan ve ETFWise'ı onaylamayan üçüncü taraf hizmetlerden gelir ve gecikmeli, eksik veya hatalı olabilir; geçmiş performans gelecekteki sonuçları garanti etmez. Yatırım yapmadan önce kendi araştırmanızı yapın veya lisanslı bir finans uzmanına danışın.
 
 ## Bu Koşullardaki Değişiklikler
 

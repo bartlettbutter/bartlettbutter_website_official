@@ -111,7 +111,7 @@ Kies **Mijn routine controleren** en voeg één product per stap toe in de volgo
 
 ### Hoe sla ik een scan op?
 
-Tik na het analyseren van een product op de opslagknop en voeg een eigen naam, tags en notities toe. FormuLens stelt een naam voor op basis van je foto en bewaart er een kleine miniatuur van. Je product verschijnt op het tabblad **Opgeslagen**, waar je kunt zoeken op naam, tag of ingrediënt en filteren op tag.
+Tik na het analyseren van een product op de opslagknop en voeg een eigen naam, tags en notities toe. FormuLens stelt een naam voor op basis van je foto en bewaart er een kleine miniatuur van. Je product verschijnt op het tabblad **My Shelf**, waar je kunt zoeken op naam, tag of ingrediënt en filteren op tag.
 
 ## Problemen oplossen
 

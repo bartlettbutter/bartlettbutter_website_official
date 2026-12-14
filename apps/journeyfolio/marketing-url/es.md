@@ -85,10 +85,10 @@ Deja de hacer malabares con capturas de pantalla, correos dispersos y hojas de c
     </article>
     <article class="marketing-card">
       <h3>Privado por defecto</h3>
-      <p>Sin cuentas, sin analíticas, sin anuncios. Todo vive en tu dispositivo y sigue siendo utilizable incluso cuando la señal es débil o inexistente.</p>
+      <p>Sin cuentas, sin analíticas, sin anuncios. Los viajes y documentos se sincronizan entre tus dispositivos a través de tu propio iCloud y siguen siendo utilizables incluso cuando la señal es débil o inexistente.</p>
       <ul class="marketing-list">
         <li>Listo para usar sin conexión cuando ya estás en movimiento</li>
-        <li>Modelo de propiedad sencillo para tus datos de viaje personales</li>
+        <li>Comparte un viaje con las personas que invites para planificarlo juntos</li>
       </ul>
     </article>
   </div>

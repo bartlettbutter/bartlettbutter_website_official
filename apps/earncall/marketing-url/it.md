@@ -14,7 +14,7 @@ redirect_from:
 
 # Ascolta cosa muove il trimestre.
 
-**Segui come si muovono i titoli di 20 aziende leader dopo i risultati, cosa ha detto davvero il management nella call e quando arriva il prossimo report, più il calendario completo degli utili di 172 tra le maggiori società quotate negli USA.**
+**Scopri quando pubblicano i risultati 171 tra le maggiori società quotate negli USA, ricevi un promemoria prima di quelle che segui e segui come si muovono i titoli di 42 aziende leader dopo i risultati e cosa ha detto davvero il management nella call.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="Icona dell'app EarnCall" width="96" height="96">
@@ -32,11 +32,11 @@ Ogni stagione delle trimestrali pone le stesse tre domande su un'azienda: come s
 
 <div class="marketing-stat-grid" aria-label="EarnCall in breve">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">aziende leader profilate in dettaglio, da Apple e NVIDIA a TSMC e SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">aziende leader profilate in dettaglio, da Apple e JPMorgan a Eli Lilly ed Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">società quotate negli USA tra le prime 100 dell'S&amp;P 500, le DJIA 30 e il Nasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ Ogni stagione delle trimestrali pone le stesse tre domande su un'azienda: come s
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Scarica su App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Gratis su iPhone e iPad.</p>
+  <p class="marketing-meta-note">Gratis su iPhone e iPad. Richiede iOS 26.2 o versioni successive.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ Ogni stagione delle trimestrali pone le stesse tre domande su un'azienda: come s
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard e classifiche</h3>
-      <p>Vedi il polso del mercato dell'ultimo trimestre a colpo d'occhio: quante aziende gli analisti giudicano rialziste o ribassiste, la crescita media dei ricavi e il margine lordo medio.</p>
+      <h3>Calendario degli utili e watchlist</h3>
+      <p>L'app si apre sul calendario degli utili: vedi quali aziende pubblicano i risultati ogni giorno, oppure scegli un'azienda per vedere la sua prossima call e quelle passate. Metti una stella alle aziende che segui per vedere solo le loro call.</p>
       <ul class="marketing-list">
-        <li>Sentiment rialzista contro ribassista sull'insieme seguito</li>
-        <li>Classifiche per ricavi più alti, crescita più rapida e margine più alto</li>
-        <li>Una lettura chiara del trimestre prima di approfondire</li>
+        <li>Per data, in griglia mensile o lista giorno per giorno</li>
+        <li>Per azienda, con fino a tre anni di call passate</li>
+        <li>Un promemoria la sera prima che ogni azienda seguita pubblichi</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ Ogni stagione delle trimestrali pone le stesse tre domande su un'azienda: come s
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard</h3>
-      <p>Parti dal polso del mercato e dalle classifiche dell'ultimo trimestre, poi approfondisci qualsiasi nome.</p>
+      <h3>Calendario</h3>
+      <p>L'app si apre qui: il calendario degli utili dal mese scorso ai prossimi tre, per data o per azienda.</p>
       <ul class="marketing-list">
-        <li>Sentiment, crescita media e margine medio</li>
-        <li>Ricavi più alti, crescita più rapida e margine più alto</li>
+        <li>Ogni call contrassegnata come Riportata, Oggi o In arrivo</li>
+        <li>Le call riportate mostrano l'EPS effettivo contro stimato</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ Ogni stagione delle trimestrali pone le stesse tre domande su un'azienda: come s
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Calendario</h3>
-      <p>Il calendario degli utili dal mese scorso ai prossimi tre, in griglia mensile o lista raggruppata.</p>
+      <h3>Watchlist</h3>
+      <p>Metti una stella alle aziende che segui per filtrare il calendario sulle loro call e ricevere un avviso prima che pubblichino.</p>
       <ul class="marketing-list">
-        <li>Ogni call contrassegnata come Riportata, Oggi o In arrivo</li>
-        <li>Le call riportate mostrano l'EPS effettivo contro stimato</li>
+        <li>Una sola stella filtra sia Per data sia Per azienda</li>
+        <li>Un promemoria alle 18:00 (ora della costa est USA) la sera prima di ogni call</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ Ogni stagione delle trimestrali pone le stesse tre domande su un'azienda: come s
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Apri il briefing</h3>
-      <p>Entra nella Dashboard per il polso del mercato, o sfoglia l'intero universo di aziende.</p>
+      <h3>Apri il calendario</h3>
+      <p>Entra nel calendario degli utili per vedere chi pubblica e quando, o sfoglia le aziende in evidenza.</p>
     </article>
     <article class="marketing-step">
       <h3>Scegli un'azienda</h3>
@@ -196,13 +196,13 @@ Ogni stagione delle trimestrali pone le stesse tre domande su un'azienda: come s
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Informativo, non consulenza</span>
       <h3 class="marketing-price-summary">Mostra i dati; non ti dice mai cosa comprare.</h3>
-      <p>EarnCall è solo a scopo informativo e non è consulenza di investimento. I dati possono essere in ritardo o incompleti; fai sempre le tue ricerche prima di decidere un investimento.</p>
+      <p>EarnCall è solo a scopo informativo e non è consulenza di investimento. EarnCall non è affiliato ad alcuno dei suoi fornitori di dati né approvato da essi. I dati possono essere in ritardo o incompleti; fai sempre le tue ricerche prima di decidere un investimento.</p>
       <p class="marketing-price-note">Costruito per iPhone e iPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Approccio alla privacy</span>
       <h3 class="marketing-price-summary">Nessun account. Nessun tracciamento. Nessuna pubblicità.</h3>
-      <p>Nessuna registrazione necessaria, e i punti chiave della call sono preparati direttamente sul tuo dispositivo. L'app recupera solo dati di mercato pubblici.</p>
+      <p>Nessuna registrazione necessaria. I punti chiave della call sono preparati direttamente sul tuo dispositivo, e anche la tua watchlist e i tuoi promemoria restano lì. L'app recupera solo dati di mercato pubblici.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/it/">Leggi l'informativa sulla privacy</a></p>
     </article>
   </div>

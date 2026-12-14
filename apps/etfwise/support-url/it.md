@@ -29,7 +29,7 @@ ETFWise ha esclusivamente finalità informative ed educative e non costituisce c
 
 ### Quanto costa ETFWise?
 
-ETFWise è gratuito da scaricare dall'App Store, senza pubblicità e senza account. Selezioni giornaliere, briefing di mercato, ricerca e dettagli dei fondi sono gratuiti. Lo Screener fa parte di ETFWise Premium, un abbonamento opzionale a rinnovo automatico con piani annuale, semestrale e mensile. Vedi "Cos'è ETFWise Premium?" qui sotto.
+ETFWise è gratuito da scaricare dall'App Store, senza pubblicità e senza account. Selezioni giornaliere, briefing di mercato, ricerca, dettagli dei fondi e un riepilogo giornaliero di massimo 3 fondi sono gratuiti. ETFWise Premium, un abbonamento opzionale a rinnovo automatico con piani annuale, semestrale e mensile, aggiunge lo Screener, gli avvisi personalizzati e un riepilogo giornaliero di massimo 25 fondi. Vedi "Cos'è ETFWise Premium?" qui sotto.
 
 ## Domande Frequenti
 
@@ -45,15 +45,19 @@ ETFWise è gratuito da scaricare dall'App Store, senza pubblicità e senza accou
 
 ### Cos'è ETFWise Premium?
 
-ETFWise Premium è un abbonamento opzionale a rinnovo automatico che sblocca lo Screener. Tutto il resto di ETFWise resta gratuito. I piani sono annuale, semestrale e mensile, e i prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti, insieme a eventuali offerte introduttive, se disponibili per te. Il pagamento viene addebitato sul tuo Account Apple alla conferma dell'acquisto.
+ETFWise Premium è un abbonamento opzionale a rinnovo automatico che sblocca lo Screener e gli avvisi personalizzati (fino a 20) e porta il riepilogo giornaliero da 3 a 25 fondi. Tutto il resto di ETFWise resta gratuito. I piani sono annuale, semestrale e mensile, e i prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti. Non è prevista una prova gratuita. Il pagamento viene addebitato sul tuo Account Apple alla conferma dell'acquisto.
 
 ### Cos'è lo Screener?
 
-Lo Screener filtra oltre 480 ETF in base alle regole che imposti. Una regola può essere un rendimento su una finestra da 1 settimana a 1 anno (per esempio "1S scende di almeno il 2%"), oppure una caratteristica del fondo come dimensione, indice di spesa, anno di lancio o società emittente. Combina le regole con Tutte le regole o Almeno una, oppure parti da un preset pronto. Scorri una regola verso sinistra per eliminarla. I risultati mostrano il valore di ciascun fondo per ogni regola. I risultati dello Screener descrivono i fondi in base alle tue regole e non sono raccomandazioni.
+Lo Screener filtra 480 ETF in base alle regole che imposti. Una regola può essere un rendimento su una finestra da 1 settimana a 1 anno (per esempio "1S scende di almeno il 2%"), una caratteristica del fondo come dimensione, indice di spesa, anno di lancio o società emittente, oppure un indicatore di rischio: volatilità a 1 anno o drawdown massimo a 1 anno. Combina le regole con Tutte le regole o Almeno una, oppure parti da uno dei 15 preset pronti. Scorri una regola verso sinistra per eliminarla. I risultati mostrano il valore di ciascun fondo per ogni regola. I risultati dello Screener descrivono i fondi in base alle tue regole e non sono raccomandazioni.
+
+### Come funzionano il riepilogo giornaliero e gli avvisi?
+
+Apri Impostazioni > Riepilogo giornaliero e avvisi, oppure il menu con la campanella nella pagina di qualsiasi fondo. Il riepilogo giornaliero segue gratuitamente fino a 3 fondi (25 con Premium) e, nei giorni feriali, dopo la chiusura del mercato statunitense invia una notifica discreta con l'andamento di ciascun fondo nella seduta. Con Premium puoi anche impostare fino a 20 avvisi personalizzati, ciascuno su un fondo: sale o scende in un giorno di almeno una percentuale stabilita, scende di una percentuale stabilita sotto il massimo delle 52 settimane, oppure un prezzo pari o superiore, o pari o inferiore, a un livello che scegli. ETFWise controlla i prezzi quando iOS esegue l'Aggiornamento app in background, quindi le notifiche possono arrivare in ritardo o essere saltate, non sono in tempo reale e usano prezzi differiti. Consenti le notifiche e lascia attivo l'Aggiornamento app in background per ETFWise. Se Premium termina, non viene eliminato nulla: il riepilogo copre i suoi primi 3 fondi e gli avvisi personalizzati vengono messi in pausa.
 
 ### Come gestisco, annullo o ripristino il mio abbonamento?
 
-Per gestire o annullare, apri Impostazioni in ETFWise e tocca Gestisci sul banner Premium, oppure vai in Impostazioni del dispositivo > Account Apple > Abbonamenti. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca Ripristina acquisti nella schermata dei piani o in Impostazioni, con lo stesso Account Apple. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/etfwise/terms/it/) per tutti i dettagli sull'abbonamento.
+Per gestire o annullare, apri Impostazioni in ETFWise e tocca Gestisci sul banner Premium, oppure vai in Impostazioni del dispositivo > Account Apple > Abbonamenti. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca Ripristina acquisti nella schermata dei piani (aprila con Upgrade sul banner Premium in Impostazioni), con lo stesso Account Apple. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/etfwise/terms/it/) per tutti i dettagli sull'abbonamento.
 
 ### Come vengono generati gli scenari rialzisti e di rischio?
 
@@ -65,15 +69,15 @@ L'app analizza gli articoli di notizie recenti per ciascun ETF e li valuta in ba
 
 ### Posso cercare un ETF specifico?
 
-Sì. Usa la barra di ricerca per trovare qualsiasi ETF tramite simbolo ticker. La ricerca copre oltre 480 ETF, comprese oltre 200 selezioni curate e una libreria estesa di fondi aggiuntivi.
+Sì. Usa la barra di ricerca per trovare un ETF tramite simbolo ticker o nome. La ricerca copre oltre 5.000 ETF quotati negli Stati Uniti, da un elenco che ETFWise scarica da Nasdaq Trader e aggiorna circa una volta al giorno, più i 480 fondi integrati nell'app (finché l'elenco non viene scaricato la prima volta, solo quei 480). Le selezioni, i titoli in rialzo e in ribasso della Panoramica e lo Screener coprono i 480 fondi integrati.
 
 ### I miei dati sono privati?
 
-Sì. Nessun account, nessuna analisi, nessun tracciamento. Solo i simboli ticker e gli intervalli di date vengono inviati ai fornitori di dati finanziari. Consulta la nostra [Informativa sulla Privacy](https://bartlettbutter.com/etfwise/privacy/it/) completa per maggiori dettagli.
+Sì. Nessun account, nessuna analisi, nessun tracciamento. Per recuperare i dati di mercato pubblici, ETFWise invia solo i simboli ticker dei fondi e tag tematici generici a servizi di dati di terze parti. Non vengono inviati nome, account o identificatori del dispositivo. Consulta la nostra [Informativa sulla Privacy](https://bartlettbutter.com/etfwise/privacy/it/) completa per maggiori dettagli.
 
 ### Cosa succede se elimino l'app?
 
-La disinstallazione di ETFWise rimuove definitivamente tutti i dati memorizzati localmente, incluse le raccomandazioni in cache, l'analisi generata, le tue impostazioni e le tue regole dello Screener. Poiché non esiste un backup sul cloud, questa operazione non può essere annullata. Premium è legato al tuo Account Apple, non all'app, quindi puoi ripristinarlo dopo una reinstallazione.
+La disinstallazione di ETFWise rimuove definitivamente tutti i dati memorizzati localmente, incluse le raccomandazioni in cache, l'analisi generata, le tue impostazioni, le tue regole dello Screener e i fondi e gli avvisi del tuo riepilogo giornaliero. Poiché non esiste un backup sul cloud, questa operazione non può essere annullata. Premium è legato al tuo Account Apple, non all'app, quindi puoi ripristinarlo dopo una reinstallazione.
 
 ## Risoluzione dei Problemi
 
@@ -81,9 +85,9 @@ La disinstallazione di ETFWise rimuove definitivamente tutti i dati memorizzati 
 
 Verifica che il tuo dispositivo sia connesso a internet. I prezzi si aggiornano automaticamente ogni 5 minuti; se un aggiornamento fallisce, vengono aggiornati al ciclo successivo o quando riapri l'app.
 
-### Errore "Impossibile caricare i dati dell'ETF"
+### Errori "Impossibile caricare"
 
-Di solito significa che una richiesta di rete è fallita. Controlla la tua connessione internet e tocca "Riprova".
+Se le selezioni di oggi non si caricano, ETFWise mostra "Impossibile caricare i dati dell'ETF. Controlla la connessione e riprova." Se non si carica un singolo fondo, compare "Impossibile caricare [simbolo]. Riprova più tardi." Di solito entrambi significano che una richiesta di rete è fallita. Controlla la tua connessione internet e tocca "Riprova".
 
 ### Gli scenari rialzisti e di rischio non vengono mostrati
 

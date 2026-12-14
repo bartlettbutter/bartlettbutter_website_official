@@ -21,7 +21,7 @@ Barkpedia usa inteligencia avanzada en el dispositivo para analizar tu foto e id
 
 ### ¿Necesito conexión a internet?
 
-No para la mayor parte de la experiencia. La identificación de razas, los favoritos guardados, la búsqueda de razas, el mapa mundial y las Curiosidades Caninas funcionan todos completamente sin conexión. Las páginas de detalle de razas (temperamento, historia, fotos) y el Concurso de Razas sí requieren conexión a internet para cargar contenido.
+No para la mayor parte de la experiencia. La identificación de razas, los favoritos guardados, la búsqueda de razas y Trivia de perros funcionan completamente sin conexión. Las páginas de detalle de razas (temperamento, historia, fotos) y el Quiz de razas sí requieren conexión a internet para cargar contenido, y el mapa mundial carga sus mosaicos de mapa desde Apple Maps.
 
 ### ¿Barkpedia es realmente gratis?
 
@@ -48,18 +48,18 @@ Explorar te ofrece dos formas de descubrir razas:
 - **Búsqueda**: escribe cualquier nombre de raza para filtrar al instante entre las 147 razas.
 - **Mapa Mundial**: navega por un mapa interactivo que muestra los orígenes de las razas por país. Toca un marcador para ver qué razas provienen de esa región. Usa el botón de expandir para ver el mapa en pantalla completa.
 
-Tanto la búsqueda como el mapa funcionan sin conexión.
+La búsqueda funciona sin conexión. Los orígenes de las razas del mapa vienen incluidos en la aplicación, mientras que los mosaicos del mapa se cargan desde Apple Maps a través de internet.
 
-### ¿Cómo funcionan los juegos de Concurso y Curiosidades?
+### ¿Cómo funcionan los juegos de Quiz y Trivia?
 
-- **Concurso de Razas**: se te muestra una foto de un perro y eliges la raza correcta entre cuatro opciones. Cada ronda tiene 10 preguntas. Gana títulos de recompensa según tu puntuación.
-- **Curiosidades Caninas**: afirmaciones de verdadero o falso que mezclan datos reales de perros con mitos plausibles. También 10 preguntas por ronda con títulos de recompensa.
+- **Quiz de razas**: se te muestra una foto de un perro y eliges la raza correcta entre cuatro opciones. Cada ronda tiene 10 preguntas. Gana títulos de recompensa según tu puntuación.
+- **Trivia de perros**: afirmaciones de verdadero o falso que mezclan datos reales de perros con mitos plausibles. También 10 preguntas por ronda con títulos de recompensa.
 
-El Concurso de Razas requiere conexión a internet para cargar fotos. Las Curiosidades Caninas funcionan completamente sin conexión.
+El Quiz de razas requiere conexión a internet para cargar fotos. Trivia de perros funciona completamente sin conexión.
 
 ### ¿Barkpedia funciona en iPad?
 
-Sí. Barkpedia adapta automáticamente su diseño: navegación por pestañas en iPhone y navegación de barra lateral en iPad. Las cinco secciones (Escanear, Favoritos, Explorar, Concurso y Curiosidades) están totalmente optimizadas para ambos dispositivos.
+Sí. Barkpedia adapta automáticamente su diseño: navegación por pestañas en iPhone y navegación de barra lateral en iPad. En iPhone, cinco pestañas (Escanear, Favoritos, Explorar, Arte IA y Jugar) lo reúnen todo, con Raza a tu medida, Mi colección, el Quiz de razas y Trivia de perros dentro de Jugar. En iPad, la barra lateral muestra directamente las ocho secciones. Cada sección está totalmente optimizada para ambos dispositivos.
 
 ## Privacidad y Datos
 
@@ -87,21 +87,21 @@ El acceso a la cámara te permite fotografiar perros directamente en la aplicaci
 
 ### ¿Necesita Barkpedia acceso a la biblioteca de fotos?
 
-No. Para usar una foto existente, Barkpedia abre el selector de fotos estándar de iOS. Tú eliges la foto y la aplicación recibe solo esa foto, nunca el resto de tu biblioteca, por lo que no se solicita permiso de acceso a la biblioteca de fotos.
+Solo para guardar retratos de Arte IA, y solo si tú lo decides. Para usar una foto existente, Barkpedia abre el selector de fotos estándar de iOS. Tú eliges la foto y la aplicación recibe solo esa foto, nunca el resto de tu biblioteca, por lo que no se solicita permiso para leer tu biblioteca. Cuando tocas **Guardar en Fotos** en un retrato de Arte IA, iOS te pregunta si Barkpedia puede añadir fotos a tu biblioteca. Este acceso de solo añadir es opcional y no permite a la aplicación ver tus fotos existentes.
 
 ### ¿Barkpedia accede a mi ubicación u otros datos?
 
-No. El acceso a la cámara es el único permiso que solicita Barkpedia. No usa servicios de ubicación, contactos, micrófono, notificaciones ni ningún otro permiso sensible.
+No. Barkpedia solo solicita acceso a la cámara y, si guardas un retrato de Arte IA, acceso de solo añadir a Fotos. No usa servicios de ubicación, contactos, micrófono, notificaciones ni ningún otro permiso sensible.
 
 ## Solución de Problemas
 
 ### La cámara no funciona
 
-Ve a Configuración → Barkpedia y confirma que el acceso a la Cámara esté habilitado. Si ya está activado, intenta forzar el cierre y volver a abrir la aplicación.
+Ve a Ajustes → Barkpedia y confirma que el acceso a la Cámara esté habilitado. Si ya está activado, intenta forzar el cierre y volver a abrir la aplicación.
 
-### El detalle de razas o el contenido del concurso no se carga
+### El detalle de razas o el contenido del quiz no se carga
 
-Las páginas de detalle de razas y el Concurso de Razas requieren una conexión a internet activa. Comprueba tu conexión Wi-Fi o de datos móviles y vuelve a intentarlo. Si el problema continúa, el servicio de contenido puede estar temporalmente no disponible: espera unos minutos y reinténtalo. (Las Curiosidades Caninas funcionan sin conexión y no deberían verse afectadas.)
+Las páginas de detalle de razas y el Quiz de razas requieren una conexión a internet activa. Comprueba tu conexión Wi-Fi o de datos móviles y vuelve a intentarlo. Si el problema continúa, el servicio de contenido puede estar temporalmente no disponible: espera unos minutos y reinténtalo. (Trivia de perros funciona sin conexión y no debería verse afectado.)
 
 ### La aplicación dice "No es un perro"
 
@@ -124,5 +124,5 @@ Barkpedia requiere iOS 18.0 o posterior y funciona tanto en iPhone como en iPad.
 Normalmente respondemos en un plazo de 48 horas. Para ayudarnos a resolver tu problema rápidamente, incluye:
 
 - Una breve descripción del problema
-- El modelo de tu dispositivo y la versión de iOS (Configuración → General → Información)
+- El modelo de tu dispositivo y la versión de iOS (Ajustes → General → Información)
 - Una captura de pantalla, si corresponde

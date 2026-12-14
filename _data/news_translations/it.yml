@@ -1,3 +1,21 @@
+"2026-12-06-linkhq-update":
+  summary: "Esegui il backup dei tuoi link, importali da altre app e ritrovali con Siri, Comandi rapidi e Spotlight."
+  notes:
+    - "Introdotto il backup, insieme all'importazione da altre app"
+    - "Aggiunto un promemoria settimanale opzionale per i link che non hai ancora aperto"
+    - "Ora puoi salvare e aprire i link con Siri e Comandi rapidi"
+    - "I link salvati ora compaiono nella ricerca Spotlight"
+    - "Risolto il problema dei link appena condivisi che non comparivano subito, insieme ad altri bug"
+
+"2026-12-06-trafficvibe-update":
+  summary: "Promemoria di partenza più intelligenti con traffico in tempo reale e avvisi stradali, oltre a correzioni di visualizzazione."
+  notes:
+    - "Aggiunti traffico in tempo reale e avvisi stradali ai promemoria di partenza, quando disponibili, così sai cosa aspettarti prima di partire"
+    - "Rilevazioni dell'abbagliamento solare migliorate intorno all'alba e al tramonto"
+    - "La città della tua posizione attuale resta precisa mentre ti sposti"
+    - "Risolti i problemi di layout sugli iPhone più grandi in orizzontale e l'anno mostrato nella schermata di benvenuto"
+    - "Sicurezza e stabilità migliorate"
+
 "2026-12-03-cryptosift-coming_soon":
   summary: "Un briefing cripto in linguaggio semplice, le monete principali di 22 gruppi e i rischi dietro ogni moneta, con uno Screener Premium opzionale. In arrivo su iPhone e iPad."
 

@@ -53,7 +53,7 @@ Vado ora o aspetto? TrafficVibe ti risponde prima che tu prenda le chiavi: una l
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Perché la scelgono i pendolari</p>
     <h2 id="tv-why-title" class="marketing-section-title">Uno sguardo e sai esattamente cosa ti aspetta.</h2>
-    <p class="marketing-section-intro">TrafficVibe trasforma una mattina caotica in un unico controllo sereno: come scorre il tuo tragitto, cosa lo rallenta e quando partire, il tutto senza registrazione e senza che i tuoi dati lascino il dispositivo.</p>
+    <p class="marketing-section-intro">TrafficVibe trasforma una mattina caotica in un unico controllo sereno: come scorre il tuo tragitto, cosa lo rallenta e quando partire, il tutto senza registrazione, senza account e senza tracciamento.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ Vado ora o aspetto? TrafficVibe ti risponde prima che tu prenda le chiavi: una l
       <ul class="marketing-list">
         <li>Le fasce di ora di punta di oggi, mattina e pomeriggio, segnalate</li>
         <li>Un avviso quando il picco dell'ora di punta si avvicina</li>
-        <li>Promemoria facoltativi con un anticipo a scelta sull'ora di punta</li>
+        <li>Promemoria facoltativi con un anticipo a scelta sull'ora di punta, con traffico in tempo reale e avvisi stradali quando disponibili</li>
       </ul>
     </article>
     <article class="marketing-card">

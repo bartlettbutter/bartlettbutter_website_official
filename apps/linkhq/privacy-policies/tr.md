@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/linkhq/tr/
 ---
 
-**Yürürlük Tarihi:** 28 Ekim 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
 LinkHQ ("Uygulama"), her şeyi cihazınızda tutan, iPhone ve iPad için ücretsiz bir bağlantı kitaplığıdır. Gizlilik, onu nasıl geliştirdiğimizin merkezindedir. Bu politika, LinkHQ'yu kullandığınızda hangi verilerin söz konusu olduğunu ve daha da önemlisi hangilerinin olmadığını tam olarak açıklar.
 
@@ -25,7 +25,7 @@ LinkHQ ("Uygulama"), her şeyi cihazınızda tutan, iPhone ve iPad için ücrets
 | Verilerim satılıyor veya paylaşılıyor mu? | Hayır |
 | Çocuklardan veri topluyor musunuz? | Hayır |
 
-Kaydettiğiniz bağlantılar; başlıkları, notları, etiketleri, anahtar kelimeleri ve kategorileriyle birlikte cihazınızda kalır. Verilerinizi alan hiçbir sunucu işletmiyoruz. LinkHQ ağı yalnızca, aşağıda açıklandığı gibi, kaydettiğiniz bağlantıları sorgulamak için kullanır.
+Kaydettiğiniz bağlantılar; başlıkları, notları, etiketleri, anahtar kelimeleri ve kategorileriyle birlikte, kendiniz bir yedek dışa aktarmadığınız sürece cihazınızda kalır. Verilerinizi alan hiçbir sunucu işletmiyoruz. LinkHQ ağı yalnızca, aşağıda açıklandığı gibi, kaydettiğiniz bağlantıları sorgulamak için kullanır.
 
 ## Hangi Veriler Toplanır
 
@@ -35,7 +35,7 @@ Kaydettiğiniz bağlantılar; başlıkları, notları, etiketleri, anahtar kelim
 
 ### Kaydettiğiniz Bağlantılar
 
-Kaydettiğiniz bağlantılar; başlıkları, notları, etiketleri, anahtar kelimeleri, kategorileri, kaynağı, favorileri ve açılma ile erişilebilirlik durumlarıyla birlikte yalnızca cihazınızda, uygulamanın ve paylaşım sayfası uzantısının ortak kullandığı bir kapsayıcıda saklanır. Asla yüklenmezler.
+Kaydettiğiniz bağlantılar; başlıkları, notları, etiketleri, anahtar kelimeleri, kategorileri, kaynağı, favorileri ve açılma ile erişilebilirlik durumlarıyla birlikte yalnızca cihazınızda, uygulamanın ve paylaşım sayfası uzantısının ortak kullandığı bir kapsayıcıda saklanır. Kendiniz bir yedek dışa aktarmadığınız sürece asla yüklenmezler (aşağıya bakın).
 
 ### Paylaşım Sayfasından Kaydetme
 
@@ -57,6 +57,18 @@ LinkHQ her bağlantıyı yemek veya seyahat gibi bir konuya yerleştirir. Apple 
 
 Görünüm seçiminiz (System, Light veya Dark) cihazınızda saklanır. Çok sık sormamak için LinkHQ ayrıca, sizden en son ne zaman uygulamayı puanlamanızı istediğine ve App Store değerlendirme sayfasını Settings'ten açıp açmadığınıza dair küçük bir yerel kayıt tutar. Puanlar ve değerlendirmeler bizim tarafımızdan değil, Apple'ın App Store'u tarafından işlenir. Bu kayıt cihazınızdan asla çıkmaz.
 
+### Yedekleme ve İçe Aktarma
+
+Settings › Backup bölümünde kitaplığınızı, bağlantılarınızın başlıklarını, notlarını, etiketlerini, anahtar kelimelerini, favorilerini, açılma durumunu ve seçtiğiniz kategorileri içeren bir LinkHQ yedeği olarak ya da tarayıcı yer imleri olarak dışa aktarabilirsiniz. Dosya yalnızca Dosyalar'da seçtiğiniz yere, örneğin cihazınıza veya iCloud Drive'a kaydedilir; iCloud Drive'a veya başka bir depolama sağlayıcısına kaydettiğiniz bir dosya, o sağlayıcı tarafından kendi gizlilik politikası kapsamında saklanır. İçe aktarma, seçtiğiniz bir dosyayı (bir LinkHQ yedeği, tarayıcı yer imleri ya da Pocket, Instapaper veya Raindrop.io dışa aktarımı) cihazınızda okur. Dışa ve içe aktarma yalnızca siz başlattığınızda gerçekleşir ve bize hiçbir şey gönderilmez.
+
+### Haftalık Hatırlatıcı
+
+Settings › Reminders bölümünde Weekly Reminder'ı açarsanız LinkHQ bildirim izni ister ve cihazınızda, her biri henüz açmadığınız bir bağlantıyı öneren yerel bildirimler planlar. Bunlar bir sunucu üzerinden değil, iOS tarafından cihazınızda planlanır. Hatırlatıcı siz açana kadar kapalıdır.
+
+### Siri, Kestirmeler ve Spotlight
+
+Siri veya Kestirmeler uygulamasıyla bir bağlantı kaydedebilir, kayıtlı bir bağlantıyı açabilir veya rastgele açılmamış bir bağlantıyı açabilirsiniz. Bu eylemler cihazınızda çalışır; Siri'ye söyledikleriniz [Apple'ın Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamında Apple tarafından işlenir. Spotlight aramasının bağlantılarınızı bulabilmesi için LinkHQ, kaydedilen her bağlantının başlığını, web adresini, sitesini, kaynağını, notunu, etiketlerini ve anahtar kelimelerini cihazınızdaki Spotlight dizinine ekler. Bu dizin cihazınızda kalır ve kitaplığınız değiştikçe güncellenir; böylece silinen bağlantılar dizinden de çıkar.
+
 ## LinkHQ Ağı Nasıl Kullanır
 
 Düz bir URL yerine bir bağlantının gerçek başlığını ve önizleme görselini göstermek ve bir bağlantının içeriği kaldırıldığında sizi bilgilendirmek için LinkHQ kaydettiğiniz bağlantıları sorgular. Her sorgu koleksiyonunuzu değil, tek bir bağlantıyı ilgilendirir.
@@ -65,16 +77,17 @@ Düz bir URL yerine bir bağlantının gerçek başlığını ve önizleme görs
 - **Önizleme görselleri**, bağlantının sitesinin gösterdiği yerden yüklenir; bu, o sitenin bir görsel sunucusu olabilir.
 - **Erişilebilirlik kontrolleri.** Kitaplığınızı açtığınızda LinkHQ, aynı şekilde her bağlantının sitesine veya o platformun herkese açık hizmetine sorarak kaydettiğiniz bağlantıların hâlâ erişilebilir olup olmadığını kontrol eder. Her bağlantı en fazla 12 saatte bir kontrol edilir. Check Again ile tek bir bağlantıyı da kontrol edebilirsiniz.
 - Bu istekler, tarayıcınızın o bağlantı için yapacağı isteklerin aynısı olarak doğrudan cihazınızdan yapılır. Bizim işlettiğimiz hiçbir sunucuya gönderilmez ve hesap ya da kişisel tanımlayıcı taşımaz, çünkü böyle bir şey yoktur.
-- **Kitaplığınız asla yüklenmez.** Notlarınız, etiketleriniz, anahtar kelimeleriniz, kategorileriniz ve favorileriniz hiçbir yere gönderilmez.
+- **Kitaplığınız asla yüklenmez.** Notlarınız, etiketleriniz, anahtar kelimeleriniz, kategorileriniz ve favorileriniz, kendiniz dışa aktardığınız bir yedek dosyası dışında hiçbir yere gönderilmez.
 
 Bir siteye ulaşamayan bir sorgu, örneğin çevrimdışıyken, daha sonraki bir açılışta yeniden denenir.
 
 ## İzinler
 
-LinkHQ hassas cihaz izinleri istemez.
+LinkHQ yalnızca tek bir izin, bildirim izni ister; bunu da yalnızca haftalık hatırlatıcıyı açtığınızda yapar.
 
 | İzin | Durum |
 |------------|--------|
+| **Bildirimler** | Yalnızca Weekly Reminder'ı açarsanız istenir |
 | **Mikrofon** | İstenmez |
 | **Kamera** | İstenmez |
 | **Kişiler** | İstenmez |
@@ -82,19 +95,19 @@ LinkHQ hassas cihaz izinleri istemez.
 | **Sağlık verileri** | İstenmez |
 | **Konum** | İstenmez |
 
-Paylaşım sayfasından bağlantı kaydetmek ve onları kaynağında yeniden açmak bu izinlerin hiçbirini gerektirmez.
+Paylaşım sayfasından bağlantı kaydetmek, onları kaynağında yeniden açmak, yedekleme ve içe aktarma, Siri ve Kestirmeler ile Spotlight araması hiçbir izin gerektirmez.
 
 ## Üçüncü Taraf Hizmetleri
 
-LinkHQ üçüncü taraf analiz, reklam veya izleme hizmetleri içermez. Bağlantı sorguları doğrudan her bağlantının sitesiyle ya da o platformun herkese açık hizmetiyle iletişim kurar. Anahtar kelimeler ve konuya göre sıralama, cihazınızda işletim sisteminin bir parçası olarak çalışan Apple çerçevelerini kullanır. Open Original dahil LinkHQ üzerinden ulaştığınız web sitelerinin kendi gizlilik politikaları vardır.
+LinkHQ üçüncü taraf analiz, reklam veya izleme hizmetleri içermez. Bağlantı sorguları doğrudan her bağlantının sitesiyle ya da o platformun herkese açık hizmetiyle iletişim kurar. Anahtar kelimeler, konuya göre sıralama, Spotlight, Kestirmeler ve bildirimler, cihazınızda işletim sisteminin bir parçası olarak çalışan Apple çerçevelerini kullanır. iCloud Drive'a veya başka bir depolama sağlayıcısına kaydettiğiniz bir yedek, o sağlayıcının gizlilik politikasına tabidir. Open Original dahil LinkHQ üzerinden ulaştığınız web sitelerinin kendi gizlilik politikaları vardır.
 
 ## Veri Paylaşımı
 
-Verilerinizi kimseye satmaz, kiralamaz, lisanslamaz veya paylaşmayız. LinkHQ kitaplığınızı, notlarınızı, etiketlerinizi, anahtar kelimelerinizi veya kategorilerinizi asla iletmez.
+Verilerinizi kimseye satmaz, kiralamaz, lisanslamaz veya paylaşmayız. LinkHQ kitaplığınızı, notlarınızı, etiketlerinizi, anahtar kelimelerinizi veya kategorilerinizi asla iletmez. Dışa aktardığınız bir yedek yalnızca kaydetmeyi seçtiğiniz yere gider.
 
 ## Verilerin Saklanması ve Silinmesi
 
-Sunucularımızda veri saklamadığımız için bizim tarafımızda saklanacak veya silinecek bir şey yoktur. Cihazınızdaki her şey, kaydettiğiniz bağlantılar ve tüm ayrıntıları, uygulamayı sildiğiniz anda kaldırılır. Kitaplığınızı Settings › Delete All Links ile yerinde de temizleyebilirsiniz.
+Sunucularımızda veri saklamadığımız için bizim tarafımızda saklanacak veya silinecek bir şey yoktur. Cihazınızdaki her şey, kaydettiğiniz bağlantılar ve tüm ayrıntıları, uygulamayı sildiğiniz anda kaldırılır. Kitaplığınızı Settings › Delete All Links ile yerinde de temizleyebilirsiniz. Dışa aktardığınız yedek dosyaları uygulamayla birlikte kaldırılmaz; bunları Dosyalar'da saklayabilir veya silebilirsiniz.
 
 ## Haklarınız
 

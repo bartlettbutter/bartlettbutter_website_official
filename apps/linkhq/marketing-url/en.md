@@ -33,7 +33,7 @@ Found a video, article, recipe, or post you want to come back to? Share it to Li
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 accounts</span>
-    <span class="marketing-stat-label">no sign-in, no tracking, and no ads, and your library is never uploaded</span>
+    <span class="marketing-stat-label">no sign-in, no tracking, and no ads, and your library leaves your device only in a backup you export</span>
   </article>
 </div>
 
@@ -131,7 +131,32 @@ Found a video, article, recipe, or post you want to come back to? Share it to Li
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">Never lose a link</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">Back it up, get a nudge, and reach it from anywhere.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>Backup and import</h3>
+      <p>Export your library to Files or iCloud Drive as a LinkHQ backup or as browser bookmarks.</p>
+      <ul class="marketing-list">
+        <li>Import from a LinkHQ backup, browser bookmarks, Pocket, Instapaper, or Raindrop.io</li>
+        <li>Links you already have are skipped</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>A weekly reminder</h3>
+      <p>Turn it on and, once a week, LinkHQ suggests one link you haven't opened yet.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Shortcuts, and Spotlight</h3>
+      <p>Ask Siri or use Shortcuts to save a link, open a saved one, or open a random unopened link, and find your saved links right from Spotlight search.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">How it works</p>
     <h2 id="lk-flow-title" class="marketing-section-title">From a shared link to a reopened post in five steps.</h2>
@@ -160,15 +185,15 @@ Found a video, article, recipe, or post you want to come back to? Share it to Li
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Private by design</p>
     <h2 id="lk-audience-title" class="marketing-section-title">Made for iPhone and iPad, and it stays on them.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Your library never leaves your device</h3>
-      <p>LinkHQ has no server of its own, and your library is never uploaded anywhere. To show a link's title and preview, and to check that it's still available, LinkHQ asks the link's own site, the same request your browser would make. Keywords and topic sorting happen right on your device.</p>
+      <h3>Your library stays on your device</h3>
+      <p>LinkHQ has no server of its own, and your library is never uploaded anywhere unless you export a backup yourself. To show a link's title and preview, and to check that it's still available, LinkHQ asks the link's own site, the same request your browser would make. Keywords and topic sorting happen right on your device.</p>
     </article>
     <article class="marketing-story-card">
       <h3>At home on iPhone and iPad</h3>

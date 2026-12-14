@@ -2,7 +2,7 @@
 layout: app-huepick
 title: Huepick
 app_icon: /assets/app-icons/icon_Huepick.png
-app_description: "Extract palettes from photos and transform images with creative tools. Free, private, and no account needed."
+app_description: "Turn any photo into a 12-color palette and ready-made palettes for real projects. Free, private, and no account needed."
 app_store_url: "https://apps.apple.com/us/app/huepick/id6770318535"
 permalink: /huepick/
 redirect_from:
@@ -11,13 +11,13 @@ redirect_from:
 
 # See colors differently. Turn any photo into a palette.
 
-Snap a photo of anything that inspires you and Huepick reveals the hidden palette inside: up to twelve colors, ready to copy, understand, and reshape with creative tools. No typing, no searching, no account, and no cost.
+Snap a photo of anything that inspires you and Huepick reveals the twelve key colors inside, then turns them into 6-color palettes for home decor, car interiors, makeup, fashion, and design. No typing, no searching, no account, and no cost.
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Huepick highlights">
   <span class="marketing-chip">12-color palettes</span>
-  <span class="marketing-chip">6 creative tools</span>
+  <span class="marketing-chip">5 real-world scenarios</span>
   <span class="marketing-chip">Free to download</span>
   <span class="marketing-chip">No account required</span>
 </div>
@@ -25,15 +25,15 @@ Snap a photo of anything that inspires you and Huepick reveals the hidden palett
 <div class="marketing-stat-grid" aria-label="Huepick at a glance">
   <article class="marketing-stat">
     <span class="marketing-stat-value">12</span>
-    <span class="marketing-stat-label">dominant colors extracted from any photo, each a tap away from its hex code</span>
+    <span class="marketing-stat-label">key colors extracted from any photo, each a tap away from its hex code</span>
+  </article>
+  <article class="marketing-stat">
+    <span class="marketing-stat-value">5</span>
+    <span class="marketing-stat-label">scenario palettes: Home Decor, Car Interior, Makeup, Fashion, and UI & Graphic Design</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">6</span>
-    <span class="marketing-stat-label">creative tools: Isolate, Duotone, Tritone, Pixelize, Blur, and Glitch</span>
-  </article>
-  <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">private and offline, with photos and creations staying on your device</span>
+    <span class="marketing-stat-label">classic color harmonies, from Complementary to Monochromatic</span>
   </article>
 </div>
 
@@ -51,42 +51,43 @@ Snap a photo of anything that inspires you and Huepick reveals the hidden palett
 <section class="marketing-band" aria-labelledby="hp-why-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Why color lovers choose it</p>
-    <h2 id="hp-why-title" class="marketing-section-title">A calm, complete way to capture and create with color.</h2>
-    <p class="marketing-section-intro">Huepick turns a moment of inspiration into a palette you can actually use, then keeps going with clear analysis and creative tools, all without a sign-up or a signal.</p>
+    <h2 id="hp-why-title" class="marketing-section-title">A calm, practical way to capture color and put it to work.</h2>
+    <p class="marketing-section-intro">Huepick turns a moment of inspiration into palettes you can actually use for real projects, all without a sign-up.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
       <h3>Extract a palette in seconds</h3>
-      <p>Point your camera at anything, or pick a photo from your library, and Huepick pulls up to twelve dominant colors in a moment.</p>
+      <p>Point your camera at anything, or pick a photo from your library, and Huepick pulls out its twelve key colors in a moment.</p>
       <ul class="marketing-list">
+        <li>Largest color areas plus the lightest highlights and deepest shadows</li>
         <li>Tap any swatch to copy its hex code instantly</li>
-        <li>No more eyeballing colors or guessing what is in frame</li>
-        <li>Works completely offline, wherever inspiration strikes</li>
+        <li>Extraction runs right on your device, even offline</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Understand the colors you captured</h3>
-      <p>Each palette opens a clear visual breakdown that explains what makes an image work, not just which colors are in it.</p>
+      <h3>Palettes for real-world projects</h3>
+      <p>Huepick scores your photo's colors against the principles of each project and builds a 6-color palette for each one.</p>
       <ul class="marketing-list">
-        <li>Color variety, saturation, lightness, and contrast at a glance</li>
-        <li>Diversity score, hue spread, and a per-color breakdown</li>
-        <li>Smart tool recommendations matched to your specific photo</li>
+        <li>Home Decor and Car Interior, paired with a matching wall and floor, or trim and seat color</li>
+        <li>Makeup and Fashion, matched to a skin tone and hair color</li>
+        <li>UI & Graphic Design, with a clear primary, secondary, and accent hierarchy</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Transform photos into art</h3>
-      <p>Six creative tools let you reshape any image using the colors from your own palette.</p>
+      <h3>Make it yours</h3>
+      <p>You're never locked into a suggestion. Build a custom palette and share it as a clean palette card.</p>
       <ul class="marketing-list">
-        <li>Isolate, Duotone, Tritone, Pixelize, Blur, and Glitch</li>
-        <li>Fine-tune each effect with controls like intensity, style, and direction</li>
-        <li>Save, download to Photos, or share your creations</li>
+        <li>Pick from your photo's colors or add your own with the color picker</li>
+        <li>Remove what you don't need and drag swatches into the order you like</li>
+        <li>Name your palette, then share it as an image</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Private by default</h3>
-      <p>No accounts, no analytics, no ads. Your photos never leave your device and everything works without a connection.</p>
+      <p>No accounts, no analytics, no ads. Your photos and palettes stay on your device.</p>
       <ul class="marketing-list">
-        <li>Your saved creations stay stored locally</li>
+        <li>Your gallery is stored locally on your device</li>
+        <li>If a photo has location data, only its coordinates go to Apple to look up a place name</li>
         <li>Nothing to sign up for, and free to use</li>
       </ul>
     </article>
@@ -97,31 +98,31 @@ Snap a photo of anything that inspires you and Huepick reveals the hidden palett
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Product architecture</p>
     <h2 id="hp-modes-title" class="marketing-section-title">Three spaces to work in, one consistent color flow throughout.</h2>
-    <p class="marketing-section-intro">While keeping the same clear, tactile style, each part of Huepick answers a different intent: pull the colors out, play with them, or come back to what you made.</p>
+    <p class="marketing-section-intro">While keeping the same clear, tactile style, each part of Huepick answers a different intent: start from a photo, explore around a single color, or come back to what you saved.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Analyze</h3>
-      <p>Extract a twelve-color palette and explore it with detailed visual breakdowns and tool suggestions.</p>
+      <h3>New Collection</h3>
+      <p>Snap or choose a photo, see its twelve colors, then generate palettes for five real-world scenarios.</p>
       <ul class="marketing-list">
-        <li>Overview with diversity score and hue spread</li>
-        <li>Temperature, lightness, contrast, and saturation read-outs</li>
+        <li>Retake or swap the photo anytime</li>
+        <li>Generate Palettes builds all five scenarios at once</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Playground</h3>
-      <p>Reshape your image with six creative tools, guided by suggestions tuned to your photo.</p>
+      <h3>Color Harmonies</h3>
+      <p>Long-press any color in a scenario palette to build a full palette around it.</p>
       <ul class="marketing-list">
-        <li>Isolate, Duotone, Tritone, Pixelize, Blur, and Glitch</li>
-        <li>Adjust each effect with controls like intensity, style, and direction</li>
+        <li>Complementary, Analogous, Triadic, Split Complementary, Tetradic, and Monochromatic</li>
+        <li>Each harmony gives you an 8-color set</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Gallery</h3>
-      <p>Every creation you save lives here, ready to revisit whenever inspiration returns.</p>
+      <p>Every palette you save lives here, grouped by the photo that inspired it.</p>
       <ul class="marketing-list">
-        <li>Re-edit any saved creation</li>
-        <li>Download to Photos or share in a tap</li>
+        <li>Pin favorite collections to the top</li>
+        <li>Switch between Compact, Standard, and Large layouts</li>
       </ul>
     </article>
   </div>
@@ -130,28 +131,28 @@ Snap a photo of anything that inspires you and Huepick reveals the hidden palett
 <section class="marketing-band" aria-labelledby="hp-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">How it works</p>
-    <h2 id="hp-flow-title" class="marketing-section-title">From a photo to a finished creation in five easy steps.</h2>
+    <h2 id="hp-flow-title" class="marketing-section-title">From a photo to a saved palette in five easy steps.</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
       <h3>Snap or choose a photo</h3>
-      <p>Use your camera on anything that inspires you, or pick an existing photo from your library. No account, no setup.</p>
+      <p>Start a New Collection, then use your camera on anything that inspires you or pick a photo from your library. No account, no setup.</p>
     </article>
     <article class="marketing-step">
       <h3>See your palette</h3>
-      <p>Up to twelve dominant colors are extracted instantly. Tap any swatch to copy its hex code.</p>
+      <p>Twelve key colors are extracted in moments. Tap any swatch to copy its hex code.</p>
     </article>
     <article class="marketing-step">
-      <h3>Explore the analysis</h3>
-      <p>Review hue, temperature, lightness, contrast, and saturation, then see which tools Huepick recommends.</p>
+      <h3>Generate palettes</h3>
+      <p>Get a 6-color palette for each scenario: Home Decor, Car Interior, Makeup, Fashion, and UI & Graphic Design.</p>
     </article>
     <article class="marketing-step">
-      <h3>Play with the tools</h3>
-      <p>Transform your photo with six creative tools, guided by smart suggestions for your image.</p>
+      <h3>Explore and customize</h3>
+      <p>Long-press a color to explore harmonies, or create a custom palette and arrange it your way.</p>
     </article>
     <article class="marketing-step">
       <h3>Save and share</h3>
-      <p>Keep creations in your gallery, download them to Photos, or share them directly, all offline.</p>
+      <p>Name and save your palette to the gallery, or share it as a palette card image.</p>
     </article>
   </div>
 </section>
@@ -164,15 +165,15 @@ Snap a photo of anything that inspires you and Huepick reveals the hidden palett
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
       <h3>Build a library of the looks you love</h3>
-      <p>Save any creation and revisit or re-edit it anytime. Copy the exact hex codes from any palette with a tap and reuse them across your work.</p>
+      <p>Every palette you save stays grouped with its source photo, ready to reopen and edit anytime. Copy the exact hex codes with a tap and reuse them across your work.</p>
     </article>
     <article class="marketing-story-card">
       <h3>Made for creative people</h3>
       <ul class="marketing-list">
-        <li>Designers picking and refining brand palettes</li>
-        <li>Photographers and artists exploring mood boards</li>
-        <li>DIY decorators and makeup artists matching tones</li>
-        <li>Developers building accessible, on-brand interfaces</li>
+        <li>Homeowners and decorators choosing paint, flooring, and accents</li>
+        <li>Fashion lovers and makeup artists matching tones</li>
+        <li>Designers and developers building on-brand interfaces</li>
+        <li>Car enthusiasts planning an interior color scheme</li>
       </ul>
     </article>
   </div>
@@ -186,14 +187,14 @@ Snap a photo of anything that inspires you and Huepick reveals the hidden palett
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Included today</span>
-      <h3 class="marketing-price-summary">All current features are available at no cost.</h3>
-      <p>Extract palettes, explore the full analysis, use all six creative tools, and keep your gallery without an account.</p>
+      <h3 class="marketing-price-summary">All features are available at no cost.</h3>
+      <p>Extract palettes, generate all five scenario palettes, explore harmonies, build custom palettes, and keep your gallery without an account.</p>
       <p class="marketing-price-note">Compatible with iPhone and iPad on iOS 18.6 or later.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacy posture</span>
-      <h3 class="marketing-price-summary">No servers. No cloud. No tracking.</h3>
-      <p>Your photos never leave your device. Extraction, analysis, and every creative tool run locally.</p>
+      <h3 class="marketing-price-summary">No accounts. No cloud. No tracking.</h3>
+      <p>Your photos never leave your device. Color extraction and palette building run locally; only a photo's location coordinates, if it has them, are sent to Apple to look up a place name.</p>
       <p class="marketing-price-note"><a href="/huepick/privacy/">Read privacy policy</a></p>
     </article>
   </div>
@@ -201,7 +202,7 @@ Snap a photo of anything that inspires you and Huepick reveals the hidden palett
 
 <section class="marketing-cta-panel" aria-labelledby="hp-next-title">
   <h2 id="hp-next-title">Ready to see the colors around you?</h2>
-  <p>Download Huepick, start extracting palettes immediately, and keep your creative tools close at hand whenever inspiration strikes.</p>
+  <p>Download Huepick, start extracting palettes immediately, and keep palettes for your next project close at hand whenever inspiration strikes.</p>
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/huepick/support/">Visit support</a>
     <a class="marketing-inline-link" href="/huepick/privacy/">Read privacy policy</a>

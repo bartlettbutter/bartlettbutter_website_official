@@ -39,7 +39,7 @@ Sì. Sayminder è gratuito da scaricare e usare, senza pubblicità. In futuro po
 
 ### Sayminder raccoglie i miei dati?
 
-No. Non ci sono account utente, né analisi, né tracciamento, né pubblicità. Promemoria, pianificazione e sintesi vocale funzionano tutti in locale e vengono archiviati solo sul tuo dispositivo. Con il livello facoltativo delle festività, Apple ricava il paese dalla tua posizione approssimativa, poi viene inviato solo il codice paese a un servizio pubblico di festività. Per i dettagli, consulta la nostra [Informativa sulla privacy](https://bartlettbutter.com/sayminder/privacy/it/) completa.
+No. Non ci sono account utente, né analisi, né tracciamento, né pubblicità. Promemoria, pianificazione e sintesi vocale funzionano tutti in locale e vengono archiviati solo sul tuo dispositivo. Il tuo parlato viene trascritto sul dispositivo quando per la tua lingua è disponibile un modello sul dispositivo; altrimenti il tuo audio viene inviato ad Apple per la trascrizione. Con il livello facoltativo delle festività, Apple ricava il paese dalla tua posizione approssimativa, poi viene inviato solo il codice paese a un servizio pubblico di festività. Per i dettagli, consulta la nostra [Informativa sulla privacy](https://bartlettbutter.com/sayminder/privacy/it/) completa.
 
 ### I promemoria funzionano quando il telefono è in silenzioso o in Full Immersion?
 
@@ -77,7 +77,7 @@ L'interfaccia dell'app e la comprensione degli orari pronunciati sono attualment
 
 ### Perché Sayminder ha bisogno del microfono e del riconoscimento vocale?
 
-Alimentano la funzione principale: acquisire un promemoria a voce e trascriverlo. Il riconoscimento vocale predilige l'elaborazione sul dispositivo quando il tuo modello linguistico è installato.
+Alimentano la funzione principale: acquisire un promemoria a voce e trascriverlo. Il riconoscimento vocale avviene sul tuo dispositivo quando per la tua lingua è disponibile un modello sul dispositivo; altrimenti il tuo audio viene inviato ad Apple per la trascrizione.
 
 ### Perché Sayminder chiede l'autorizzazione per sveglie e notifiche?
 

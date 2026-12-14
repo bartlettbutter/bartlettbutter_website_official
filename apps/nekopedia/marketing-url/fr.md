@@ -12,7 +12,7 @@ redirect_from:
 
 # Chaque chat a une histoire. Découvrez-la instantanément.
 
-Prenez une photo de n'importe quel chat et Nekopedia nomme la race, puis dévoile toute l'histoire qui se cache derrière : tempérament, histoire, origine et anecdotes. Sans rien taper, sans rien chercher et sans coût, et l'identification fonctionne même hors ligne.
+Prenez une photo de n'importe quel chat et Nekopedia nomme la race, puis dévoile toute l'histoire qui se cache derrière : tempérament, histoire, origine et anecdotes. Sans rien taper, sans rien chercher et gratuit à télécharger, et l'identification fonctionne même hors ligne.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Prenez une photo de n'importe quel chat et Nekopedia nomme la race, puis dévoil
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">modes de jeu, Quiz des Races et Anecdotes Félines, qui développent vos connaissances félines</span>
+    <span class="marketing-stat-label">modes de jeu, Quiz photo et Anecdotes sur les chats, qui développent vos connaissances félines</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,8 +78,8 @@ Prenez une photo de n'importe quel chat et Nekopedia nomme la race, puis dévoil
       <h3>Apprenez et jouez</h3>
       <p>Mettez-vous à l'épreuve avec deux modes conçus pour développer de vraies connaissances félines.</p>
       <ul class="marketing-list">
-        <li>Quiz des Races : devinez la race à partir d'une photo</li>
-        <li>Anecdotes Félines : mythes et faits vrai ou faux</li>
+        <li>Quiz photo : devinez la race à partir d'une photo</li>
+        <li>Anecdotes sur les chats : mythes et faits vrai ou faux</li>
         <li>Photos et faits inédits, chargés en ligne</li>
       </ul>
     </article>
@@ -121,8 +121,8 @@ Prenez une photo de n'importe quel chat et Nekopedia nomme la race, puis dévoil
       <h3>Jouer</h3>
       <p>Testez vos connaissances avec deux modes de jeu qui mêlent photos, faits et mythes.</p>
       <ul class="marketing-list">
-        <li>Quiz des Races avec des titres de récompense à gagner</li>
-        <li>Anecdotes Félines pour des manches rapides de vrai ou faux</li>
+        <li>Quiz photo avec des titres de récompense à gagner</li>
+        <li>Anecdotes sur les chats pour des manches rapides de vrai ou faux</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Prenez une photo de n'importe quel chat et Nekopedia nomme la race, puis dévoil
     </article>
     <article class="marketing-step">
       <h3>Continuez à explorer</h3>
-      <p>Recherchez des races, parcourez la carte du monde ou jouez au Quiz des Races et aux Anecdotes Félines quand vous voulez.</p>
+      <p>Recherchez des races, parcourez la carte du monde ou jouez au Quiz photo et aux Anecdotes sur les chats quand vous voulez.</p>
     </article>
   </div>
 </section>

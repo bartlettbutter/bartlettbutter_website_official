@@ -44,8 +44,8 @@ Sí. Solcast se descarga gratis, sin anuncios y sin cuenta. El plan gratuito inc
 ### ¿Qué incluye Solcast Premium?
 
 - **Pronóstico de polen**: niveles de gramíneas, árboles y malezas en muchos países, las plantas principales y un pronóstico de 5 días para el polen al que reaccionas
-- **Enfermedades respiratorias**: la actividad de gripe, COVID-19 y VRS de esta semana en la región de tu ciudad (EE. UU., Inglaterra y gran parte de Europa)
-- **Moho, asma y dolor articular**: niveles de riesgo estimados a partir del pronóstico para los próximos días
+- **Enfermedades respiratorias**: la actividad de gripe, COVID-19 y VRS de esta semana en la región de tu ciudad (EE. UU., Japón, Hong Kong y gran parte de Europa)
+- **Moho, asma, dolor articular y migraña**: niveles de riesgo estimados a partir del pronóstico para los próximos días (la migraña, si indicas sensibilidad a las migrañas en About You)
 - **Mosquitos y garrapatas**: actividad de picaduras día a día, con repelente en tu conjunto cuando es alta
 - **My Garden**: consejos de riego y de heladas para tu césped, huerto y plantas en maceta
 - **Playa y agua**: temperatura del agua, olas, mareas y qué ponerte en el agua, para ciudades costeras
@@ -79,7 +79,7 @@ Cuando un servicio meteorológico nacional emite un aviso para tu ciudad, como t
 
 ### ¿Qué es Today's Briefing?
 
-Una tarjeta en la parte superior del panel con hasta 6 consejos para tu día, lo más importante primero, según tus ajustes y el pronóstico. Te avisa de cambios a lo largo del día (por ejemplo, «Mañana seca, pero llega la lluvia por la tarde») y te recuerda los festivos de la ciudad que estás viendo.
+Una tarjeta en la parte superior del panel con hasta 10 consejos para tu día (16 con Premium), lo más importante primero, según tus ajustes y el pronóstico. Te avisa de cambios a lo largo del día (por ejemplo, «Mañana seca, pero llega la lluvia por la tarde») y te recuerda los festivos de la ciudad que estás viendo. También te pregunta de vez en cuando qué tal te fue la ropa (**Too Cold**, **Just Right** o **Too Warm**), y las siguientes sugerencias de ropa se ajustan a tu respuesta.
 
 ### ¿Solcast recopila mis datos?
 

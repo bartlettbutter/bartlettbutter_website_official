@@ -44,8 +44,8 @@ Sì. Solcast si scarica gratis, senza pubblicità e senza account. Il piano grat
 ### Cosa include Solcast Premium?
 
 - **Previsioni dei pollini**: livelli di graminacee, alberi ed erbe infestanti in molti paesi, le piante principali e 5 giorni di previsioni per i pollini a cui reagisci
-- **Malattie respiratorie**: l'attività di influenza, COVID-19 e RSV di questa settimana nella regione della tua città (USA, Inghilterra e gran parte d'Europa)
-- **Muffe, asma e dolori articolari**: livelli di rischio stimati dalle previsioni per i prossimi giorni
+- **Malattie respiratorie**: l'attività di influenza, COVID-19 e RSV di questa settimana nella regione della tua città (USA, Giappone, Hong Kong e gran parte d'Europa)
+- **Muffe, asma, dolori articolari ed emicrania**: livelli di rischio stimati dalle previsioni per i prossimi giorni (l'emicrania se hai indicato la sensibilità all'emicrania in About You)
 - **Zanzare e zecche**: attività delle punture giorno per giorno, con il repellente aggiunto all'outfit quando è alta
 - **My Garden**: consigli per annaffiare e avvisi di gelo per prato, orto e piante in vaso
 - **Spiaggia e acqua**: temperatura dell'acqua, onde, maree e cosa indossare in acqua, per le città costiere
@@ -79,7 +79,7 @@ Quando un servizio meteorologico nazionale emette un'allerta per la tua città, 
 
 ### Cos'è Today's Briefing?
 
-Una scheda in cima alla dashboard con fino a 6 consigli per la giornata, i più importanti per primi, in base alle tue impostazioni e alle previsioni. Ti avvisa dei cambiamenti nel corso della giornata (ad esempio «Mattina asciutta, ma nel pomeriggio arriva la pioggia») e ti ricorda le festività della città che stai guardando.
+Una scheda in cima alla dashboard con fino a 10 consigli per la giornata (16 con Premium), i più importanti per primi, in base alle tue impostazioni e alle previsioni. Ti avvisa dei cambiamenti nel corso della giornata (ad esempio «Mattina asciutta, ma nel pomeriggio arriva la pioggia») e ti ricorda le festività della città che stai guardando. Ogni tanto ti chiede anche come ti sei trovato con l'outfit (**Too Cold**, **Just Right** o **Too Warm**), e i suggerimenti di outfit successivi si adattano alla tua risposta.
 
 ### Solcast raccoglie i miei dati?
 

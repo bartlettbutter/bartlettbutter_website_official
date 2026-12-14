@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/sayminder/pt/
 ---
 
-**Data de entrada em vigor:** 8 de novembro de 2026
+**Data de entrada em vigor:** 13 de dezembro de 2026
 
 O Sayminder ("o App") é um aplicativo de lembretes gratuito e voltado à voz para iPhone e iPad. A privacidade é central na forma como o criamos. Esta política explica exatamente quais dados estão envolvidos quando você usa o Sayminder e, mais importante, quais não estão.
 
@@ -25,7 +25,7 @@ O Sayminder ("o App") é um aplicativo de lembretes gratuito e voltado à voz pa
 | Meus dados são vendidos ou compartilhados? | Não |
 | O app é seguro para crianças? | Sim |
 
-Seus lembretes, o texto que você fala, sua programação e a conversão de texto em fala permanecem todos no seu dispositivo. Não operamos nenhum servidor que receba seus dados.
+Seus lembretes, as transcrições deles, sua programação e a conversão de texto em fala permanecem todos no seu dispositivo. Sua fala é transcrita no seu dispositivo quando há um modelo de fala no dispositivo disponível para o seu idioma; caso contrário, seu áudio é enviado à Apple para transcrição, como descrito abaixo. Não operamos nenhum servidor que receba seus dados.
 
 ## Quais dados são coletados
 
@@ -35,7 +35,7 @@ Seus lembretes, o texto que você fala, sua programação e a conversão de text
 
 ### Microfone e reconhecimento de fala
 
-Quando você concede permissão de microfone e reconhecimento de fala, sua fala é transcrita para que possa se tornar um lembrete. O reconhecimento dá preferência ao reconhecimento de fala no dispositivo da Apple quando o seu modelo de idioma está disponível; se esse modelo não estiver disponível, o caminho de reconhecimento de fala padrão do sistema é usado para transcrever o seu áudio. O Sayminder não envia seu áudio nem suas transcrições para nenhum servidor que controlamos.
+Quando você concede permissão de microfone e reconhecimento de fala, sua fala é transcrita para que possa se tornar um lembrete. Quando o modelo de fala no dispositivo da Apple está disponível para o seu idioma, o Sayminder exige o reconhecimento no dispositivo, para que seu áudio permaneça no seu dispositivo. Quando não está disponível, seu áudio é enviado à Apple, que o transcreve em seus servidores e devolve o texto, de acordo com a [Política de Privacidade da Apple](https://www.apple.com/legal/privacy/). O Sayminder não envia seu áudio nem suas transcrições para nenhum servidor que controlamos.
 
 ### Lembretes e notas
 
@@ -69,11 +69,11 @@ Nenhuma outra permissão é solicitada: nem câmera, contatos, fotos ou dados de
 
 ## Serviços de terceiros
 
-O Sayminder não integra nenhum serviço de análise, publicidade ou rastreamento de terceiros. O reconhecimento de fala usa os frameworks de reconhecimento de fala no dispositivo e do sistema da Apple; a programação e a conversão de texto em fala usam os frameworks de sistema da Apple. Estes são executados como parte do sistema operacional no seu dispositivo. A camada opcional de feriados usa o MapKit da Apple para identificar seu país e o serviço público Nager.Date para consultar os feriados; o Nager.Date recebe apenas um código de país.
+O Sayminder não integra nenhum serviço de análise, publicidade ou rastreamento de terceiros. O reconhecimento de fala usa o framework de reconhecimento de fala da Apple, que é executado no seu dispositivo quando há um modelo no dispositivo disponível para o seu idioma e, caso contrário, envia seu áudio à Apple para transcrição. A programação e a conversão de texto em fala usam os frameworks de sistema da Apple, que são executados como parte do sistema operacional no seu dispositivo. A camada opcional de feriados usa o MapKit da Apple para identificar seu país e o serviço público Nager.Date para consultar os feriados; o Nager.Date recebe apenas um código de país.
 
 ## Compartilhamento de dados
 
-Não vendemos, alugamos, licenciamos nem compartilhamos seus dados com ninguém. O Sayminder não gera tráfego de rede que transmita seus lembretes, voz, transcrições ou dados do calendário. O único serviço de terceiros que ele contata é o Nager.Date, para a consulta opcional de feriados descrita acima, que recebe apenas um código de país.
+Não vendemos, alugamos, licenciamos nem compartilhamos seus dados com ninguém. O Sayminder não gera tráfego de rede que transmita seus lembretes, transcrições ou dados do calendário. Sua voz é enviada apenas à Apple, e somente quando não há um modelo de fala no dispositivo disponível para o seu idioma, como descrito acima. O único serviço de terceiros que ele contata é o Nager.Date, para a consulta opcional de feriados descrita acima, que recebe apenas um código de país.
 
 ## Retenção e exclusão de dados
 

@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Por qué la eligen quienes se desplazan</p>
     <h2 id="tv-why-title" class="marketing-section-title">Un vistazo y sabes exactamente qué te espera.</h2>
-    <p class="marketing-section-intro">TrafficVibe convierte una mañana caótica en una sola comprobación serena: cómo va tu trayecto, qué lo frena y cuándo salir, todo sin registro y sin que tus datos salgan del dispositivo.</p>
+    <p class="marketing-section-intro">TrafficVibe convierte una mañana caótica en una sola comprobación serena: cómo va tu trayecto, qué lo frena y cuándo salir, todo sin registro, sin cuenta y sin rastreo.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>Las franjas de hora punta de hoy, mañana y tarde, señaladas</li>
         <li>Un aviso cuando se acerca lo peor de la hora punta</li>
-        <li>Recordatorios opcionales con antelación a la hora punta</li>
+        <li>Recordatorios opcionales con antelación a la hora punta, con tráfico en tiempo real y avisos de carretera cuando están disponibles</li>
       </ul>
     </article>
     <article class="marketing-card">

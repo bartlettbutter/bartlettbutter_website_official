@@ -83,11 +83,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>依目標選購</h3>
-      <p>告訴 ProbioLens 你為何選購，例如服用抗生素、出行或排便規律，購買前即可看到研究針對該目標考察過哪些菌株。</p>
+      <p>透過 ProbioLens 進階版，你可以在「My Goals」（我的目標）標籤頁中選擇你為何選購，例如服用抗生素、出行或排便規律，購買前即可看到研究針對每個目標考察過哪些菌株。</p>
       <ul class="marketing-list">
-        <li>針對你目標的研究菌株與用量</li>
+        <li>針對每個目標的研究菌株與用量</li>
         <li>貨架上值得尋找的菌株代碼</li>
-        <li>每次掃描都顯示哪些成分相符</li>
+        <li>依據你選擇加入的資訊提供安全性與適用性提示</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ redirect_from:
       <p>根據你要做的決定，從掃描單一、比較或合集開始。</p>
     </article>
     <article class="marketing-step">
-      <h3>設定目標（可選）</h3>
-      <p>告訴 ProbioLens 你為何選購，讓每次掃描都能標出相符的成分。</p>
+      <h3>查看目標指南（可選）</h3>
+      <p>如有進階版，可開啟「My Goals」（我的目標）標籤頁，查看針對你的選購目標應在標籤上留意什麼。</p>
     </article>
     <article class="marketing-step">
       <h3>擷取標籤</h3>

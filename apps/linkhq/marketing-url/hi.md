@@ -34,7 +34,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 खाते</span>
-    <span class="marketing-stat-label">न साइन-इन, न ट्रैकिंग, न विज्ञापन, और आपकी लाइब्रेरी कभी अपलोड नहीं होती</span>
+    <span class="marketing-stat-label">न साइन-इन, न ट्रैकिंग, न विज्ञापन, और आपकी लाइब्रेरी आपका डिवाइस सिर्फ़ उसी बैकअप में छोड़ती है जिसे आप एक्सपोर्ट करते हैं</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">कोई लिंक न खोएँ</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">बैकअप लें, याद दिलाया जाए, और कहीं से भी पहुँचें।</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>बैकअप और इम्पोर्ट</h3>
+      <p>अपनी लाइब्रेरी को LinkHQ बैकअप या ब्राउज़र बुकमार्क के रूप में Files या iCloud Drive में एक्सपोर्ट करें।</p>
+      <ul class="marketing-list">
+        <li>LinkHQ बैकअप, ब्राउज़र बुकमार्क, Pocket, Instapaper या Raindrop.io से इम्पोर्ट करें</li>
+        <li>जो लिंक आपके पास पहले से हैं, वे छोड़ दिए जाते हैं</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>एक साप्ताहिक रिमाइंडर</h3>
+      <p>इसे चालू करें, और हफ़्ते में एक बार LinkHQ ऐसा लिंक सुझाएगा जिसे आपने अभी तक नहीं खोला है।</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Shortcuts और Spotlight</h3>
+      <p>Siri से कहें या Shortcuts का उपयोग करें ताकि कोई लिंक सहेजें, कोई सहेजा गया लिंक खोलें, या कोई बिना खोला गया लिंक बेतरतीब ढंग से खोलें, और अपने सहेजे गए लिंक सीधे Spotlight खोज से ढूँढें।</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">यह कैसे काम करता है</p>
     <h2 id="lk-flow-title" class="marketing-section-title">शेयर किए गए लिंक से दोबारा खुली पोस्ट तक, पाँच चरणों में।</h2>
@@ -161,15 +186,15 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">डिज़ाइन से ही निजी</p>
     <h2 id="lk-audience-title" class="marketing-section-title">iPhone और iPad के लिए बना, और वहीं रहता है।</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>आपकी लाइब्रेरी कभी आपका डिवाइस नहीं छोड़ती</h3>
-      <p>LinkHQ का अपना कोई सर्वर नहीं है, और आपकी लाइब्रेरी कहीं अपलोड नहीं होती। किसी लिंक का शीर्षक और प्रीव्यू दिखाने, और यह जाँचने के लिए कि वह अब भी उपलब्ध है, LinkHQ लिंक की अपनी साइट से पूछता है, वही अनुरोध जो आपका ब्राउज़र करता। कीवर्ड और विषय के अनुसार छँटाई सीधे आपके डिवाइस पर होती है।</p>
+      <h3>आपकी लाइब्रेरी आपके डिवाइस पर रहती है</h3>
+      <p>LinkHQ का अपना कोई सर्वर नहीं है, और आपकी लाइब्रेरी कहीं अपलोड नहीं होती, जब तक कि आप खुद बैकअप एक्सपोर्ट न करें। किसी लिंक का शीर्षक और प्रीव्यू दिखाने, और यह जाँचने के लिए कि वह अब भी उपलब्ध है, LinkHQ लिंक की अपनी साइट से पूछता है, वही अनुरोध जो आपका ब्राउज़र करता। कीवर्ड और विषय के अनुसार छँटाई सीधे आपके डिवाइस पर होती है।</p>
     </article>
     <article class="marketing-story-card">
       <h3>iPhone और iPad पर सहज</h3>

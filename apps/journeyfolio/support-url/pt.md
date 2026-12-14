@@ -25,15 +25,15 @@ Não. Se você comprou o aplicativo antes da mudança de preço, mantém acesso 
 
 ### Preciso criar uma conta?
 
-Não. Não há cadastro, login nem conta para gerenciar. Abra o aplicativo e comece a planejar imediatamente.
+Não. Não há cadastro, login nem conta para gerenciar. Abra o aplicativo e comece a planejar imediatamente. A sincronização e o compartilhamento com iCloud usam a Conta Apple com a qual você já tem sessão iniciada.
 
 ### Onde os dados das minhas viagens são armazenados?
 
-Todos os dados são armazenados localmente no seu dispositivo. Nada é enviado a servidores externos. Não há sincronização nem backup na nuvem.
+No seu dispositivo e, enquanto a Sincronização com iCloud estiver ativada (o padrão), na sua própria conta do iCloud, para que suas viagens fiquem sincronizadas nos seus dispositivos com a mesma Conta Apple. Nada é enviado aos nossos servidores. Você pode desativar a sincronização na aba Ajustes, em **Sincronização com iCloud**.
 
 ### O que acontece se eu excluir o aplicativo?
 
-Desinstalar o Journeyfolio remove permanentemente todos os dados de viagem armazenados. Como não há backup na nuvem, isso não pode ser desfeito.
+Desinstalar o Journeyfolio remove os dados de viagem armazenados naquele dispositivo. As viagens sincronizadas com o iCloud continuam na sua conta do iCloud e voltam quando você reinstala o aplicativo em um dispositivo com a mesma Conta Apple. Se a Sincronização com iCloud estava desativada, os dados que estavam apenas naquele dispositivo não podem ser recuperados.
 
 ### O Journeyfolio funciona no iPad?
 
@@ -65,6 +65,10 @@ Sim. Ative "Vários dias" ao adicionar uma atividade para definir as datas de in
 
 Abra qualquer atividade, toque na opção de anexo e adicione um arquivo do app Arquivos, uma imagem do app Fotos ou uma foto da sua câmera. Os formatos suportados incluem PDF, JPEG e PNG. O Journeyfolio lê o documento no seu dispositivo e preenche detalhes como número do voo, assento e código de confirmação. O texto que você já digitou nunca é substituído.
 
+### Posso compartilhar uma viagem com outras pessoas?
+
+Sim. Abra uma viagem e toque em **Compartilhar** para convidar pessoas pelas Contas Apple delas. Todos que você convida podem ver e editar a viagem, incluindo as atividades e os anexos, e as alterações são sincronizadas para todos. Apenas as pessoas que você convida podem participar. Toque em Compartilhar novamente para ver quem tem acesso ou parar de compartilhar. Excluir uma viagem que você compartilhou a remove para todos; excluir uma viagem compartilhada com você a remove dos seus dispositivos e você sai dela. Para compartilhar, a Sincronização com iCloud precisa estar ativada.
+
 ### Como funciona a busca de localização?
 
 Ao adicionar uma atividade, digite um nome ou palavra-chave na busca integrada. Toque em um resultado para preencher automaticamente os detalhes e ver uma prévia do mapa.
@@ -93,7 +97,7 @@ Cada próxima viagem mostra o que ainda falta: noites sem hotel reservado e trec
 
 ### Preciso de conexão com a internet?
 
-Os dados das suas viagens estão sempre acessíveis offline. Uma conexão com a internet só é necessária para previsões do tempo, verificação/status de voos, informações de feriados e busca de localização.
+Os dados das suas viagens estão sempre acessíveis offline. Uma conexão com a internet só é necessária para previsões do tempo, verificação/status de voos, informações de feriados, busca de localização e sincronização e compartilhamento com iCloud.
 
 ### Como fixo ou excluo uma viagem?
 
@@ -111,7 +115,7 @@ Vá para **Ajustes → seu nome → Assinaturas** no seu dispositivo. Você pode
 
 ### Vou perder minhas viagens se cancelar?
 
-Não. Os dados das suas viagens são armazenados localmente e são completamente independentes da sua assinatura. Cancelar o Premium apenas desativa o status de voos ao vivo e o "Verificar Voo". Suas viagens existentes permanecem, mas você não pode adicionar novas além do limite gratuito de 10.
+Não. Os dados das suas viagens ficam no seu dispositivo e no seu iCloud, completamente independentes da sua assinatura. Cancelar o Premium apenas desativa o status de voos ao vivo e o "Verificar Voo". Suas viagens existentes permanecem, mas você não pode adicionar novas além do limite gratuito de 10.
 
 ## Solução de Problemas
 
@@ -147,7 +151,7 @@ Os feriados exigem um país reconhecido para o seu destino. Tente um nome de cid
 
 ### Os dados da minha viagem parecem estar faltando
 
-Os dados de viagem são preservados durante as atualizações do aplicativo. Tente reiniciar o aplicativo ou o dispositivo. Observação: desinstalar o aplicativo remove permanentemente todos os dados, já que não há backup na nuvem. Se os dados estiverem faltando após uma reinicialização, entre em contato conosco.
+Os dados de viagem são preservados durante as atualizações do aplicativo. Tente reiniciar o aplicativo ou o dispositivo. Se você usa a Sincronização com iCloud, verifique se cada dispositivo tem sessão iniciada no iCloud com a mesma Conta Apple e se a Sincronização com iCloud está ativada na aba Ajustes; as alterações podem levar um momento para chegar. Uma viagem que alguém compartilhou com você é removida se o proprietário a excluir ou parar de compartilhá-la. Se os dados estiverem faltando após uma reinicialização, entre em contato conosco.
 
 ### O aplicativo trava ou se comporta de forma inesperada
 

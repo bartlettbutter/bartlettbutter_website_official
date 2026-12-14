@@ -12,7 +12,7 @@ redirect_from:
 
 # Elke kat heeft een verhaal. Ontdek het direct.
 
-Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent vervolgens het hele verhaal erachter: temperament, geschiedenis, oorsprong en leuke weetjes. Geen getyp, geen zoeken en geen kosten, en rasherkenning werkt zelfs offline.
+Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent vervolgens het hele verhaal erachter: temperament, geschiedenis, oorsprong en leuke weetjes. Geen getyp, geen zoeken en gratis te downloaden, en rasherkenning werkt zelfs offline.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">spelmodi, Rassenquiz en Kattenweetjes, die je kattenkennis vergroten</span>
+    <span class="marketing-stat-label">spelmodi, Fotoquiz en Kattenweetjes, die je kattenkennis vergroten</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,7 +78,7 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
       <h3>Leren en spelen</h3>
       <p>Daag jezelf uit met twee modi die zijn ontworpen om echte kattenkennis te vergroten.</p>
       <ul class="marketing-list">
-        <li>Rassenquiz: raad het ras aan de hand van een foto</li>
+        <li>Fotoquiz: raad het ras aan de hand van een foto</li>
         <li>Kattenweetjes: waar-of-onwaar mythes en feiten</li>
         <li>Verse foto's en feiten, online geladen</li>
       </ul>
@@ -110,7 +110,7 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Verkennen</h3>
+      <h3>Ontdekken</h3>
       <p>Zoek 48 rassen op naam of blader over een interactieve wereldkaart geordend op land van oorsprong.</p>
       <ul class="marketing-list">
         <li>Tik op een speld om de rassen uit die regio te zien</li>
@@ -121,7 +121,7 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
       <h3>Spelen</h3>
       <p>Test je kennis met twee spelmodi die foto's, feiten en mythes combineren.</p>
       <ul class="marketing-list">
-        <li>Rassenquiz met beloningstitels om te verdienen</li>
+        <li>Fotoquiz met beloningstitels om te verdienen</li>
         <li>Kattenweetjes voor snelle waar-of-onwaar rondes</li>
       </ul>
     </article>
@@ -152,7 +152,7 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
     </article>
     <article class="marketing-step">
       <h3>Blijf verkennen</h3>
-      <p>Zoek rassen, blader over de wereldkaart of speel Rassenquiz en Kattenweetjes wanneer je maar wilt.</p>
+      <p>Zoek rassen, blader over de wereldkaart of speel Fotoquiz en Kattenweetjes wanneer je maar wilt.</p>
     </article>
   </div>
 </section>

@@ -102,7 +102,7 @@ Solcast reads the weather for you and tells you what it means for your day: what
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Up to six tips for your day, most important first, the moment you open the app.</p>
+      <p>Up to 10 tips for your day (16 with Premium), most important first, the moment you open the app.</p>
       <ul class="marketing-list">
         <li>Storm, heat, cold, air quality, allergy, and flu risk alerts</li>
         <li>Public holidays in many countries</li>
@@ -197,8 +197,8 @@ Solcast reads the weather for you and tells you what it means for your day: what
       <h3 class="marketing-price-summary">Pollen, health and outdoor insights, and unlimited cities.</h3>
       <ul class="marketing-list">
         <li>Grass, tree, and weed pollen forecasts in many countries, with a 5-day outlook for the pollen you react to</li>
-        <li>This week's flu, COVID-19, and RSV activity in the US, England, and much of Europe</li>
-        <li>Mold, asthma, and joint-pain outlooks, plus mosquito and tick activity</li>
+        <li>This week's flu, COVID-19, and RSV activity in the US, Japan, Hong Kong, and much of Europe</li>
+        <li>Mold, asthma, joint-pain, and migraine outlooks, plus mosquito and tick activity</li>
         <li>Watering advice for your garden, and beach conditions for coastal cities</li>
         <li>Unlimited saved cities</li>
       </ul>

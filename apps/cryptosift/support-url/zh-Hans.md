@@ -122,7 +122,7 @@ CryptoSift应用目前仅提供英文版。本网站提供多种语言版本，�
 
 ### 筛选器显示方案界面而不是结果
 
-筛选器属于CryptoSift高级版。如果您已订阅，请使用订阅时的Apple账户，在方案界面点击 **Restore Purchases**（恢复购买）。如果看到“Plans couldn't be loaded”（无法加载方案），请检查网络连接并点击 **Try Again**（重试）。
+筛选器属于CryptoSift高级版。如果您已订阅，请使用订阅时的Apple账户，在方案界面点击 **Restore Purchases**（恢复购买）。如果看到“Couldn't load plans”（无法加载方案），请检查网络连接并点击 **Try Again**（重试）。
 
 ### 筛选器没有显示任何匹配项
 

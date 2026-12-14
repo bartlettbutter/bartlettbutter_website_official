@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/tr/
 ---
 
-**Yürürlük Tarihi:** 15 Kasım 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
 Solcast ("Uygulama"), iPhone ve iPad için hava durumu ve günlük öneriler sunan, ücretsiz indirilen ve isteğe bağlı Premium aboneliği olan bir uygulamadır. Bu politika, Solcast'i kullandığınızda hangi verilerin söz konusu olduğunu, nereye gittiğini ve neleri asla toplamadığımızı açıklar.
 
@@ -79,8 +79,13 @@ Başka hiçbir izin istenmez: kamera, fotoğraflar, kişiler, mikrofon, izleme v
 | [Google](https://policies.google.com/privacy) | Polen tahminleri | Baktığınız konum ve uygulamanın dili |
 | ABD Hastalık Kontrol ve Önleme Merkezleri (CDC) | ABD'de solunum yolu hastalıkları etkinliği | Yalnızca ABD eyaletinizin adı |
 | Birleşik Krallık Sağlık Güvenliği Ajansı (UKHSA) | İngiltere'de solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey |
-| Avrupa Hastalık Önleme ve Kontrol Merkezi (ECDC), GitHub'da yayımlanır | AB/AEA'da solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey |
-| Ulusal deniz ve meteoroloji hizmetleri: ABD Ulusal Okyanus ve Atmosfer İdaresi (NOAA), Norveç Haritacılık Kurumu (Kartverket), İrlanda Marine Institute, Land Information New Zealand (LINZ), Danimarka Meteoroloji Enstitüsü (DMI) ve Pacific Islands Ocean Observing System (PacIOOS) | Kıyı şehirleri için gelgitler, su sıcaklığı ve dalgalar | En yakın istasyon veya şehrin çevresindeki küçük bir alan. Bazıları konumunuzla ilgili hiçbir şey almaz |
+| Public Health Scotland | İskoçya'da solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey |
+| İsviçre Federal Halk Sağlığı Dairesi (FOPH) | İsviçre'de solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey |
+| Hong Kong Sağlık Koruma Merkezi (CHP) | Hong Kong'da solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey |
+| Japonya Sağlık Güvenliği Enstitüsü (JIHS) | Japonya'da solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey (bulunduğunuz bölge cihazınızda seçilir) |
+| Robert Koch Enstitüsü (RKI), GitHub'da yayımlanır | Almanya'da solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey |
+| Avrupa Hastalık Önleme ve Kontrol Merkezi (ECDC), GitHub'da yayımlanır | Diğer AB/AEA ülkelerinde solunum yolu hastalıkları etkinliği | Konumunuzla ilgili hiçbir şey |
+| Ulusal deniz ve meteoroloji hizmetleri: ABD Ulusal Okyanus ve Atmosfer İdaresi (NOAA), Norveç Haritacılık Kurumu (Kartverket), İrlanda Marine Institute, Land Information New Zealand (LINZ), Almanya Federal Denizcilik ve Hidrografi Ajansı (BSH), Hollanda'nın Rijkswaterstaat kurumu, Japonya Meteoroloji Ajansı (JMA), Danimarka Meteoroloji Enstitüsü (DMI) ve Pacific Islands Ocean Observing System (PacIOOS) | Kıyı şehirleri için gelgitler, su sıcaklığı ve dalgalar | En yakın istasyon veya şehrin çevresindeki küçük bir alan. Bazıları konumunuzla ilgili hiçbir şey almaz |
 
 **Bu hizmetlere asla ad, hesap, cihaz tanımlayıcısı, reklam kimliği veya tercih gönderilmez.** Her internet bağlantısında olduğu gibi, uygulama bir hizmetle iletişim kurduğunda o hizmet cihazınızın IP adresini görebilir. Bunu nasıl işledikleri kendi gizlilik politikalarında açıklanır.
 

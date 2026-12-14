@@ -39,7 +39,7 @@ Todas las compras las procesa Apple, por lo que no podemos emitir reembolsos dir
 
 ## No Constituye Asesoramiento de Inversión
 
-ETFWise tiene fines exclusivamente informativos y educativos, y no constituye asesoramiento de inversión, financiero ni fiscal. Sus selecciones diarias y los resultados del Screener no son recomendaciones personalizadas para comprar o vender ningún valor. Los datos de mercado y las noticias provienen de servicios de terceros y pueden estar retrasados, incompletos o ser inexactos, y el rendimiento pasado no garantiza resultados futuros. Investiga por tu cuenta o consulta a un profesional financiero autorizado antes de invertir.
+ETFWise tiene fines exclusivamente informativos y educativos, y no constituye asesoramiento de inversión, financiero ni fiscal. Sus selecciones diarias y los resultados del Screener no son recomendaciones personalizadas para comprar o vender ningún valor. Los datos de mercado y las noticias provienen de servicios de terceros que no están afiliados a ETFWise ni lo respaldan, y pueden estar retrasados, incompletos o ser inexactos, y el rendimiento pasado no garantiza resultados futuros. Investiga por tu cuenta o consulta a un profesional financiero autorizado antes de invertir.
 
 ## Cambios en estos Términos
 

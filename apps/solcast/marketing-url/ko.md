@@ -103,7 +103,7 @@ Solcast는 날씨를 대신 읽고 하루에 어떤 의미인지 알려 줍니�
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>앱을 여는 순간, 하루를 위한 팁을 중요한 순서로 최대 6개 보여 드립니다.</p>
+      <p>앱을 여는 순간, 하루를 위한 팁을 중요한 순서로 최대 10개(Premium은 16개) 보여 드립니다.</p>
       <ul class="marketing-list">
         <li>뇌우, 폭염, 한파, 대기질, 알레르기, 독감 위험 알림</li>
         <li>여러 나라의 공휴일</li>
@@ -198,8 +198,8 @@ Solcast는 날씨를 대신 읽고 하루에 어떤 의미인지 알려 줍니�
       <h3 class="marketing-price-summary">꽃가루, 건강·야외 정보, 무제한 도시.</h3>
       <ul class="marketing-list">
         <li>여러 나라의 잔디, 나무, 잡초 꽃가루 예보와 내가 반응하는 꽃가루의 5일 전망</li>
-        <li>미국, 잉글랜드, 유럽 대부분 지역의 이번 주 독감, 코로나19, RSV 유행 현황</li>
-        <li>곰팡이, 천식, 관절 통증 전망과 모기·진드기 활동</li>
+        <li>미국, 일본, 홍콩, 유럽 대부분 지역의 이번 주 독감, 코로나19, RSV 유행 현황</li>
+        <li>곰팡이, 천식, 관절 통증, 편두통 전망과 모기·진드기 활동</li>
         <li>정원 물주기 조언과 해안 도시의 해변 상태</li>
         <li>도시 무제한 저장</li>
       </ul>

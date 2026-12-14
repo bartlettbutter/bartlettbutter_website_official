@@ -44,8 +44,8 @@ Evet. Solcast reklamsız ve hesapsız olarak ücretsiz indirilir. Ücretsiz plan
 ### Solcast Premium neleri içerir?
 
 - **Polen tahmini**: birçok ülkede çimen, ağaç ve yabani ot düzeyleri, başlıca bitkiler ve tepki verdiğiniz polenler için 5 günlük görünüm
-- **Solunum yolu hastalıkları**: şehrinizin bölgesinde bu haftaki grip, COVID-19 ve RSV etkinliği (ABD, İngiltere ve Avrupa'nın büyük bölümü)
-- **Küf, astım ve eklem ağrısı**: önümüzdeki günler için tahminden hesaplanan risk düzeyleri
+- **Solunum yolu hastalıkları**: şehrinizin bölgesinde bu haftaki grip, COVID-19 ve RSV etkinliği (ABD, Japonya, Hong Kong ve Avrupa'nın büyük bölümü)
+- **Küf, astım, eklem ağrısı ve migren**: önümüzdeki günler için tahminden hesaplanan risk düzeyleri (migren, About You'da migrene duyarlılığı ayarladıysanız)
 - **Sivrisinek ve kene**: gün gün ısırma etkinliği; yüksek olduğunda kıyafetinize böcek kovucu eklenir
 - **My Garden**: çim, sebze ve saksı bitkileri için sulama önerileri ve don uyarıları
 - **Plaj ve deniz**: kıyı şehirleri için su sıcaklığı, dalgalar, gelgitler ve suda ne giyileceği
@@ -79,7 +79,7 @@ Ulusal bir meteoroloji kurumu şehriniz için fırtına, sel veya sıcak hava gi
 
 ### Today's Briefing nedir?
 
-Panonuzun en üstünde, ayarlarınıza ve tahmine göre en önemlisi önde olmak üzere gününüz için 6 ipucuna kadar sunan bir kart. Gün içindeki değişiklikler konusunda uyarır (örneğin "Sabah kuru, ama öğleden sonra yağmur geliyor") ve baktığınız şehirdeki resmi tatilleri hatırlatır.
+Panonuzun en üstünde, ayarlarınıza ve tahmine göre en önemlisi önde olmak üzere gününüz için 10 ipucuna kadar (Premium ile 16) sunan bir kart. Gün içindeki değişiklikler konusunda uyarır (örneğin "Sabah kuru, ama öğleden sonra yağmur geliyor") ve baktığınız şehirdeki resmi tatilleri hatırlatır. Ayrıca ara sıra kıyafetinizin nasıl hissettirdiğini sorar (**Too Cold**, **Just Right** veya **Too Warm**) ve sonraki kıyafet önerileri yanıtınıza göre ayarlanır.
 
 ### Solcast verilerimi topluyor mu?
 

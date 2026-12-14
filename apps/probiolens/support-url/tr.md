@@ -18,7 +18,7 @@ ProbioLens'in sizin için harika çalışmasını istiyoruz. Hızlı yanıtlar i
 ### Bir etiketi nasıl tararım?
 
 1. ProbioLens'i açın ve nasıl tarayacağınızı seçin: **Tek ürün tara**, **Ürünleri karşılaştır** veya **Bir koleksiyon tara**.
-2. İsteğe bağlı olarak alışveriş hedeflerinizi belirleyin; böylece her tarama eşleşen bileşenleri vurgulayabilir.
+2. İsteğe bağlı olarak, Premium ile önce **My Goals** (Hedeflerim) sekmesini açıp alışveriş hedefleriniz için etikette neye bakmanız gerektiğini görün.
 3. Takviye Bilgileri panelini fotoğraflayın ya da kitaplığınızdan bir fotoğraf yükleyin.
 4. Yalnızca bilgi paneli okunacak şekilde görüntüyü döndürün ya da kırpın.
 5. Hızlı alışveriş özetine bakın, ardından daha fazlası için derin eğitici analizi açın.
@@ -90,9 +90,9 @@ Probiyotik araştırması çoğu zaman suşa özgüdür. ProbioLens, yalnızca e
 
 Referans miktarları mevcut olduğunda, etiket miktarı yaygın olarak çalışılan aralığın altında, içinde ya da üzerinde olarak gösterilir; porsiyon başına ve gün başına miktarlar hakkında net bir notla.
 
-### Hedefinize Göre Alışveriş nasıl çalışır?
+### My Goals sekmesi nasıl çalışır?
 
-Antibiyotik kullanımı, seyahat, düzenlilik, şişkinlik veya laktoz sindirimi gibi bir hedef belirleyin. Satın almadan önce ProbioLens, araştırmanın o hedef için neyi incelediğini ve aranacak suş kodlarını listeler; ardından taradığınız her etiket hangi bileşenlerinin eşleştiğini gösterir. Neyin çalışıldığını gösterir, size neyin işe yarayacağını değil ve her şey cihazınızda kalır.
+**My Goals** (Hedeflerim) sekmesi ProbioLens Premium'un bir parçasıdır. Antibiyotik kullanımı, seyahat, bağırsak düzenliliği, şişkinlik veya laktoz sindirimi gibi 12 alışveriş hedefinden istediklerinizi seçin ve isterseniz **About you** (Hakkınızda) bölümüne bilgi ekleyin. Ardından **What to Look For** (Nelere Bakmalı) bölümünü açın: araştırmanın her hedef için neyi, hangi miktarlarda incelediğini ve etikette aranacak suş kodlarını anlatan bir rehber, ayrıca bilgilerinize göre size özel notlar. Hedefleriniz ve bilgileriniz yalnızca My Goals sekmesinde görünür; tarama sonuçlarında veya karşılaştırmalarda görünmez. Neyin çalışıldığını gösterir, size neyin işe yarayacağını değil ve her şey cihazınızda kalır.
 
 ### Bir taramayı nasıl kaydederim?
 
@@ -128,7 +128,7 @@ Hiçbirini. ProbioLens'te hesap, analiz, izleme ve reklam yoktur. Ayrıntılar i
 
 ### Verilerimi nasıl silerim?
 
-Kayıtlı taramaları Ayarlar → Tarama geçmişini temizle'den, hedeflerinizi Ayarlar → Hedefleriniz'den silin. Her şeyi kaldırmak için ProbioLens'i cihazınızdan kaldırın.
+Kayıtlı taramaları Settings → Privacy & Data (Gizlilik ve Veriler) → Clear scan history (Tarama geçmişini temizle) bölümünden, hedeflerinizi ve bilgilerinizi Settings → Privacy & Data → Clear goals and details (Hedefleri ve bilgileri temizle) bölümünden silin (bu seçenek My Goals sekmesinde de bulunur). Her şeyi kaldırmak için ProbioLens'i cihazınızdan kaldırın.
 
 ## İzinler
 

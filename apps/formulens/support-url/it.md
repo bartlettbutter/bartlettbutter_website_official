@@ -111,7 +111,7 @@ Scegli **Controlla la mia routine** e aggiungi un prodotto per passaggio nell'or
 
 ### Come salvo una scansione?
 
-Tocca il pulsante di salvataggio dopo aver analizzato un prodotto, poi aggiungi un nome personalizzato, tag e note. FormuLens suggerisce un nome dalla tua foto e ne conserva una piccola miniatura. Il prodotto compare nella scheda **Salvati**, dove puoi cercare per nome, tag o ingrediente e filtrare per tag.
+Tocca il pulsante di salvataggio dopo aver analizzato un prodotto, poi aggiungi un nome personalizzato, tag e note. FormuLens suggerisce un nome dalla tua foto e ne conserva una piccola miniatura. Il prodotto compare nella scheda **My Shelf** (Il mio scaffale), dove puoi cercare per nome, tag o ingrediente e filtrare per tag.
 
 ## Risoluzione dei problemi
 

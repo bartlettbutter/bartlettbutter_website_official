@@ -68,9 +68,9 @@ O lembrete mais rápido é aquele que você fala. Toque no microfone, diga o qu�
     </article>
     <article class="marketing-card">
       <h3>Ele realmente chega até você</h3>
-      <p>Os lembretes disparam como alarmes prioritários que atravessam o modo silencioso e o Foco, com uma contagem regressiva na Tela Bloqueada e na Ilha Dinâmica.</p>
+      <p>Os lembretes únicos, diários e semanais disparam como alarmes prioritários que atravessam o modo silencioso e o Foco, com uma contagem regressiva na Tela Bloqueada e na Ilha Dinâmica.</p>
       <ul class="marketing-list">
-        <li>Recorre a uma notificação urgente quando necessário</li>
+        <li>Os lembretes mensais chegam como notificações urgentes, assim como os demais quando os alarmes não são permitidos</li>
         <li>Adie pelo alerta pelo intervalo que você escolher (5 a 60 min)</li>
         <li>Um lembrete nunca é descartado em silêncio</li>
       </ul>
@@ -86,7 +86,7 @@ O lembrete mais rápido é aquele que você fala. Toque no microfone, diga o qu�
     </article>
     <article class="marketing-card">
       <h3>Privado por padrão</h3>
-      <p>O reconhecimento de fala roda no dispositivo quando seu idioma tem suporte, e os lembretes ficam armazenados só no seu dispositivo.</p>
+      <p>O reconhecimento de fala roda no dispositivo quando o modelo do seu idioma está disponível (senão, a Apple faz a transcrição), e os lembretes ficam armazenados só no seu dispositivo.</p>
       <ul class="marketing-list">
         <li>Sem contas, sem análises, sem anúncios</li>
         <li>Os feriados opcionais compartilham só um código de país com o serviço de feriados</li>
@@ -175,7 +175,7 @@ O lembrete mais rápido é aquele que você fala. Toque no microfone, diga o qu�
       <h3>Feito para rotinas diárias reais</h3>
       <ul class="marketing-list">
         <li>Lembretes de medicamentos e consultas que atravessam o silencioso</li>
-        <li>Rotinas recorrentes que se repetem diária, semanal ou mensalmente</li>
+        <li>Rotinas que se repetem diária ou semanalmente como alarmes, ou mensalmente como notificações</li>
         <li>Uma visão opcional somente leitura dos seus eventos de calendário existentes</li>
         <li>Qualquer um que ache digitar lembretes mais lento do que dizê-los</li>
       </ul>

@@ -39,7 +39,7 @@ Sí. Sayminder se descarga y se usa de forma gratuita, sin anuncios. Es posible 
 
 ### ¿Sayminder recopila mis datos?
 
-No. No hay cuentas de usuario, ni analíticas, ni seguimiento, ni publicidad. Los recordatorios, la programación y la síntesis de voz se ejecutan localmente y se almacenan solo en tu dispositivo. Con la capa opcional de festivos, Apple determina el país a partir de tu ubicación aproximada y luego se envía solo el código de país a un servicio público de festivos. Consulta nuestra [Política de Privacidad](https://bartlettbutter.com/sayminder/privacy/es/) completa para más detalles.
+No. No hay cuentas de usuario, ni analíticas, ni seguimiento, ni publicidad. Los recordatorios, la programación y la síntesis de voz se ejecutan localmente y se almacenan solo en tu dispositivo. Tu voz se transcribe en tu dispositivo cuando hay un modelo en el dispositivo disponible para tu idioma; de lo contrario, tu audio se envía a Apple para transcribirlo. Con la capa opcional de festivos, Apple determina el país a partir de tu ubicación aproximada y luego se envía solo el código de país a un servicio público de festivos. Consulta nuestra [Política de Privacidad](https://bartlettbutter.com/sayminder/privacy/es/) completa para más detalles.
 
 ### ¿Funcionan los recordatorios cuando el teléfono está en silencio o en modo Concentración?
 
@@ -77,7 +77,7 @@ La interfaz de la app y la comprensión de horas habladas están actualmente en 
 
 ### ¿Por qué necesita Sayminder el micrófono y el reconocimiento de voz?
 
-Son la base de la función principal: capturar un recordatorio por voz y transcribirlo. El reconocimiento de voz prefiere el procesamiento en el dispositivo cuando tienes instalado tu modelo de idioma.
+Son la base de la función principal: capturar un recordatorio por voz y transcribirlo. El reconocimiento de voz se ejecuta en tu dispositivo cuando hay un modelo en el dispositivo disponible para tu idioma; de lo contrario, tu audio se envía a Apple para transcribirlo.
 
 ### ¿Por qué pide Sayminder permiso de alarma y de notificaciones?
 

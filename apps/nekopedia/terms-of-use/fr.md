@@ -17,7 +17,7 @@ L'application Nekopedia vous est concédée sous licence, et non vendue, conform
 
 ## Fonctionnalités Gratuites et Premium
 
-Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les fiches de race, Favoris, Explorer, Ma collection, le Quiz des Races et les Anecdotes Félines sont gratuits. Nekopedia Premium ajoute Compatibilité mode de vie, qui, à partir de 10 questions rapides, vous indique les cinq races les mieux adaptées à votre foyer, ainsi que des portraits Art IA de votre chat dans six styles. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend Compatibilité mode de vie.
+Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les fiches de race, Favoris, Explorer, Ma collection, le Quiz photo et les Anecdotes sur les chats sont gratuits. Nekopedia Premium ajoute Compatibilité mode de vie, qui, à partir de 10 questions rapides, vous indique les cinq races les mieux adaptées à votre foyer, ainsi que des portraits Art IA de votre chat dans six styles. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend Compatibilité mode de vie.
 
 ## Abonnements à Renouvellement Automatique
 
@@ -31,7 +31,7 @@ Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scan
 
 ## Gérer et Annuler votre Abonnement
 
-Vous pouvez changer de forfait ou annuler à tout moment dans **Réglages → votre nom → Abonnements** sur votre appareil, ou en ouvrant les **Réglages** de Nekopedia et en touchant **Gérer l'abonnement** sur la bannière Premium. L'annulation arrête le prochain renouvellement ; Premium reste actif jusqu'à la fin de la période de facturation en cours. Supprimer l'application n'annule pas votre abonnement.
+Vous pouvez changer de forfait ou annuler à tout moment dans **Réglages → votre nom → Abonnements** sur votre appareil, ou en ouvrant les **Réglages** de Nekopedia et en touchant **Gérer l’abonnement** sur la bannière Premium. L'annulation arrête le prochain renouvellement ; Premium reste actif jusqu'à la fin de la période de facturation en cours. Supprimer l'application n'annule pas votre abonnement.
 
 ## Remboursements
 

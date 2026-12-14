@@ -14,7 +14,7 @@ redirect_from:
 
 # استمع إلى ما يحرّك نتائج الربع.
 
-**تابع كيف تتحرك أسهم 20 شركة رائدة بعد الأرباح، وما قالته الإدارة فعلًا في المكالمة، وموعد صدور التقرير القادم، إضافة إلى جدول الأرباح الكامل لـ 172 من أكبر الشركات المدرجة في الولايات المتحدة.**
+**اعرف موعد إعلان 171 من أكبر الشركات المدرجة في الولايات المتحدة عن أرباحها، واحصل على تذكير قبل أن تعلن الشركات التي تتابعها، وتابع كيف تتحرك أسهم 42 شركة رائدة بعد الأرباح وما قالته الإدارة فعلًا في المكالمة.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="أيقونة تطبيق EarnCall" width="96" height="96">
@@ -32,11 +32,11 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="نظرة سريعة على EarnCall">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">شركة رائدة بملفات معمّقة، من Apple وNVIDIA إلى TSMC وSAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">شركة رائدة بملفات معمّقة، من Apple وJPMorgan إلى Eli Lilly وExxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">شركة مدرجة في الولايات المتحدة ضمن أكبر 100 بمؤشر S&amp;P 500 و30 بمؤشر DJIA وNasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="حمّله من App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">مجاني على iPhone وiPad.</p>
+  <p class="marketing-meta-note">مجاني على iPhone وiPad. يتطلب iOS 26.2 أو أحدث.</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>لوحة التحكم ولوحات الصدارة</h3>
-      <p>اطّلع على نبض السوق لأحدث ربع في لمحة: كم شركة يصنّفها المحللون صعودية أو هبوطية، ومتوسط نمو الإيرادات، ومتوسط هامش الربح الإجمالي.</p>
+      <h3>تقويم الأرباح وقائمة المتابعة</h3>
+      <p>يفتح التطبيق على جدول الأرباح: اعرف الشركات التي تعلن أرباحها في أي يوم، أو اختر شركة لترى مكالمتها القادمة ومكالماتها السابقة. ضع نجمة على الشركات التي تتابعها لترى مكالماتها فقط.</p>
       <ul class="marketing-list">
-        <li>المعنويات الصعودية مقابل الهبوطية عبر المجموعة المتابعة</li>
-        <li>لوحات صدارة لأعلى إيرادات وأسرع نمو وأعلى هامش</li>
-        <li>قراءة واضحة للربع قبل التعمق</li>
+        <li>حسب التاريخ في شبكة شهرية أو قائمة يومًا بيوم</li>
+        <li>حسب الشركة، مع ما يصل إلى ثلاث سنوات من المكالمات السابقة</li>
+        <li>تذكير في المساء السابق لإعلان كل شركة تتابعها</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>لوحة التحكم</h3>
-      <p>ابدأ بنبض السوق ولوحات الصدارة لأحدث ربع، ثم تعمّق في أي شركة.</p>
+      <h3>التقويم</h3>
+      <p>يفتح التطبيق هنا: جدول الأرباح من الشهر الماضي حتى الأشهر الثلاثة القادمة، حسب التاريخ أو حسب الشركة.</p>
       <ul class="marketing-list">
-        <li>المعنويات ومتوسط النمو ومتوسط الهامش</li>
-        <li>أعلى إيرادات وأسرع نمو وأعلى هامش</li>
+        <li>كل مكالمة مُعلّمة كمُبلّغ عنها أو اليوم أو قادمة</li>
+        <li>المكالمات المُبلّغ عنها تُظهر ربحية السهم الفعلية مقابل المقدّرة</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ redirect_from:
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>التقويم</h3>
-      <p>جدول الأرباح من الشهر الماضي حتى الأشهر الثلاثة القادمة، في شبكة شهرية أو قائمة مجمّعة.</p>
+      <h3>قائمة المتابعة</h3>
+      <p>ضع نجمة على الشركات التي تتابعها لتصفية التقويم على مكالماتها وتلقّي تنبيه قبل إعلانها.</p>
       <ul class="marketing-list">
-        <li>كل مكالمة مُعلّمة كمُبلّغ عنها أو اليوم أو قادمة</li>
-        <li>المكالمات المُبلّغ عنها تُظهر ربحية السهم الفعلية مقابل المقدّرة</li>
+        <li>نجمة واحدة تصفّي حسب التاريخ وحسب الشركة معًا</li>
+        <li>تذكير في الساعة 6 مساءً بالتوقيت الشرقي في المساء السابق لكل مكالمة</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ redirect_from:
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>افتح الموجز</h3>
-      <p>انطلق إلى لوحة التحكم لرؤية نبض السوق، أو تصفّح كامل مجموعة الشركات.</p>
+      <h3>افتح التقويم</h3>
+      <p>انطلق إلى تقويم الأرباح لتعرف من يعلن ومتى، أو تصفّح الشركات المميّزة.</p>
     </article>
     <article class="marketing-step">
       <h3>اختر شركة</h3>
@@ -196,13 +196,13 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">معلوماتي، لا نصيحة</span>
       <h3 class="marketing-price-summary">يعرض البيانات؛ ولا يخبرك قط بما تشتري.</h3>
-      <p>EarnCall لأغراض معلوماتية فقط وليس نصيحة استثمارية. قد تكون البيانات متأخرة أو غير مكتملة؛ فابحث دائمًا بنفسك قبل اتخاذ قرارات استثمارية.</p>
+      <p>EarnCall لأغراض معلوماتية فقط وليس نصيحة استثمارية. ولا يرتبط EarnCall بأي من مزوّدي البيانات لديه ولا يحظى بتأييدهم. قد تكون البيانات متأخرة أو غير مكتملة؛ فابحث دائمًا بنفسك قبل اتخاذ قرارات استثمارية.</p>
       <p class="marketing-price-note">مصمّم لـ iPhone وiPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">موقف الخصوصية</span>
       <h3 class="marketing-price-summary">لا حساب. لا تتبّع. لا إعلانات.</h3>
-      <p>لا حاجة إلى تسجيل، وتُعدّ خلاصات مكالمة الأرباح على جهازك مباشرة. ولا يجلب التطبيق سوى بيانات السوق العامة.</p>
+      <p>لا حاجة إلى تسجيل. تُعدّ خلاصات مكالمة الأرباح على جهازك مباشرة، وتبقى قائمة متابعتك وتذكيراتك عليه أيضًا. ولا يجلب التطبيق سوى بيانات السوق العامة.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/ar/">اقرأ سياسة الخصوصية</a></p>
     </article>
   </div>

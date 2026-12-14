@@ -21,11 +21,11 @@ Nekopedia utilise l'intelligence embarquée pour analyser votre photo et identif
 
 ### Ai-je besoin d'une connexion internet ?
 
-L'identification des races, les favoris et les profils intégrés des 48 races fonctionnent entièrement hors ligne, sans internet. Cependant, les photos des races et le Quiz des Races récupèrent du contenu sur internet et nécessitent une connexion. Les Anecdotes Félines et les anecdotes des fiches de race utilisent du contenu en direct en anglais (connexion requise) et du contenu intégré, disponible hors ligne, dans toutes les autres langues.
+L'identification des races, les favoris et les profils intégrés des 48 races fonctionnent entièrement hors ligne, sans internet. Cependant, les photos des races et le Quiz photo récupèrent du contenu sur internet et nécessitent une connexion. Les Anecdotes sur les chats et les anecdotes des fiches de race utilisent du contenu en direct en anglais (connexion requise) et du contenu intégré, disponible hors ligne, dans toutes les autres langues.
 
 ### Nekopedia est-il gratuit ?
 
-Oui. Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les fiches de race, Favoris, Explorer, Ma collection, le Quiz des Races et les Anecdotes Félines sont tous gratuits. Nekopedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Nekopedia Premium ? » ci-dessous.
+Oui. Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les fiches de race, Favoris, Explorer, Ma collection, le Quiz photo et les Anecdotes sur les chats sont tous gratuits. Nekopedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Nekopedia Premium ? » ci-dessous.
 
 ### Qu'est-ce que Nekopedia Premium ?
 
@@ -33,7 +33,7 @@ Nekopedia Premium est un abonnement optionnel à renouvellement automatique, pro
 
 ### Comment gérer, annuler ou restaurer mon abonnement ?
 
-Pour gérer ou annuler, ouvrez les **Réglages** de Nekopedia et touchez **Gérer l'abonnement** sur la bannière Premium, ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restaurer les achats** sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/nekopedia/terms/fr/) pour tous les détails sur l'abonnement.
+Pour gérer ou annuler, ouvrez les **Réglages** de Nekopedia et touchez **Gérer l’abonnement** sur la bannière Premium, ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restaurer les achats** sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/nekopedia/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Combien de races Nekopedia peut-il identifier ?
 
@@ -67,7 +67,7 @@ L'onglet Explorer vous permet de rechercher les 48 races par nom ou de parcourir
 
 ### Comment fonctionnent les jeux Quiz et Anecdotes ?
 
-Le Quiz des Races nécessite une connexion internet ; les Anecdotes Félines n'en ont besoin que lorsque l'app est en anglais. Le Quiz des Races vous montre une photo de chat et vous demande de choisir la bonne race parmi quatre choix, avec 10 questions par manche. Les Anecdotes Félines présentent des affirmations vrai ou faux sur les chats, également 10 questions par manche. Les deux jeux attribuent un titre de récompense en fonction de votre score.
+Le Quiz photo nécessite une connexion internet ; les Anecdotes sur les chats n'en ont besoin que lorsque l'app est en anglais. Le Quiz photo vous montre une photo de chat et vous demande de choisir la bonne race parmi quatre choix, avec 10 questions par manche. Les Anecdotes sur les chats présentent des affirmations vrai ou faux sur les chats, également 10 questions par manche. Les deux jeux attribuent un titre de récompense en fonction de votre score.
 
 ### Nekopedia fonctionne-t-il sur iPad ?
 
@@ -85,11 +85,11 @@ L'accès à l'appareil photo vous permet de prendre des photos de chats directem
 
 ### Nekopedia a-t-il besoin de l'accès à la photothèque ?
 
-Non. Pour utiliser une photo existante, Nekopedia ouvre le sélecteur de photos standard d'iOS. Vous choisissez la photo, et l'application ne reçoit que cette photo, jamais le reste de votre photothèque. Aucune autorisation d'accès à la photothèque n'est donc demandée.
+Uniquement pour enregistrer les portraits Art IA, et seulement si vous le souhaitez. Pour utiliser une photo existante, Nekopedia ouvre le sélecteur de photos standard d'iOS. Vous choisissez la photo, et l'application ne reçoit que cette photo, jamais le reste de votre photothèque. Aucune autorisation de lecture de votre photothèque n'est donc demandée. Lorsque vous touchez **Enregistrer dans Photos** sur un portrait Art IA, iOS vous demande si Nekopedia peut ajouter des photos à votre photothèque. Cet accès en ajout seul est facultatif et ne permet pas à l'application de voir vos photos existantes.
 
 ### Nekopedia accède-t-il à ma localisation ou à d'autres données ?
 
-Non. L'accès à l'appareil photo est la seule autorisation demandée par Nekopedia. Il n'accède pas à votre localisation, à vos contacts, à votre microphone ni à aucune autre information sensible.
+Non. Nekopedia demande uniquement l'accès à l'appareil photo et, si vous enregistrez un portrait Art IA, l'accès en ajout seul à Photos. Il n'accède pas à votre localisation, à vos contacts, à votre microphone ni à aucune autre information sensible.
 
 ## Dépannage
 
@@ -99,9 +99,9 @@ Ouvrez Réglages, naviguez jusqu'à Nekopedia et assurez-vous que l'accès à l'
 
 ### Les infos sur les races, le quiz ou les anecdotes ne se chargent pas
 
-Les photos des races et le Quiz des Races nécessitent une connexion internet, tout comme les Anecdotes Félines et les anecdotes des fiches de race lorsque l'app est en anglais. Les profils de race intégrés fonctionnent hors ligne. Vérifiez que vous êtes connecté au Wi-Fi ou aux données cellulaires, puis réessayez. Si le problème persiste, le service peut être temporairement indisponible. Attendez quelques minutes et réessayez.
+Les photos des races et le Quiz photo nécessitent une connexion internet, tout comme les Anecdotes sur les chats et les anecdotes des fiches de race lorsque l'app est en anglais. Les profils de race intégrés fonctionnent hors ligne. Vérifiez que vous êtes connecté au Wi-Fi ou aux données cellulaires, puis réessayez. Si le problème persiste, le service peut être temporairement indisponible. Attendez quelques minutes et réessayez.
 
-### L'application affiche « Pas un chat »
+### L'application affiche « Ce n'est pas un chat »
 
 Nekopedia vérifie d'abord si la photo contient un chat avant de tenter d'identifier la race. Si l'image est trop floue, mal éclairée ou si le chat est trop petit dans le cadre, il se peut qu'il ne détecte pas de chat. Essayez une photo plus nette avec le chat comme sujet principal.
 

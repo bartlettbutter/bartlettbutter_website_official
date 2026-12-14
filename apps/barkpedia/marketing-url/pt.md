@@ -12,7 +12,7 @@ redirect_from:
 
 # Todo cão tem uma história. Descubra-a instantaneamente.
 
-Tire uma foto de qualquer cão e o Barkpedia dá nome à raça e, em seguida, abre toda a história por trás dela: temperamento, história, origem e curiosidades. Sem digitar, sem buscar e sem custo, e a identificação da raça funciona até sem sinal.
+Tire uma foto de qualquer cão e o Barkpedia dá nome à raça e, em seguida, abre toda a história por trás dela: temperamento, história, origem e curiosidades. Sem digitar, sem buscar e gratuito para baixar, e a identificação da raça funciona até sem sinal.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Tire uma foto de qualquer cão e o Barkpedia dá nome à raça e, em seguida, ab
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">modos de jogo, Quiz de Raças e Curiosidades Caninas, que ampliam seu conhecimento canino</span>
+    <span class="marketing-stat-label">modos de jogo, Quiz de raças e Curiosidades caninas, que ampliam seu conhecimento canino</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,9 +78,9 @@ Tire uma foto de qualquer cão e o Barkpedia dá nome à raça e, em seguida, ab
       <h3>Aprenda e jogue</h3>
       <p>Transforme tudo o que você escaneou em um jogo com dois modos criados para ampliar o conhecimento canino de verdade.</p>
       <ul class="marketing-list">
-        <li>Quiz de Raças: adivinhe a raça a partir de uma foto</li>
-        <li>Curiosidades Caninas: mitos e fatos de verdadeiro ou falso</li>
-        <li>Curiosidades Caninas funciona offline, a qualquer hora</li>
+        <li>Quiz de raças: adivinhe a raça a partir de uma foto</li>
+        <li>Curiosidades caninas: mitos e fatos de verdadeiro ou falso</li>
+        <li>Curiosidades caninas funciona offline, a qualquer hora</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -121,8 +121,8 @@ Tire uma foto de qualquer cão e o Barkpedia dá nome à raça e, em seguida, ab
       <h3>Jogar</h3>
       <p>Teste seu conhecimento com dois modos de jogo que misturam fotos, fatos e mitos.</p>
       <ul class="marketing-list">
-        <li>Quiz de Raças com títulos de recompensa para ganhar</li>
-        <li>Curiosidades Caninas para rodadas rápidas de verdadeiro ou falso</li>
+        <li>Quiz de raças com títulos de recompensa para ganhar</li>
+        <li>Curiosidades caninas para rodadas rápidas de verdadeiro ou falso</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Tire uma foto de qualquer cão e o Barkpedia dá nome à raça e, em seguida, ab
     </article>
     <article class="marketing-step">
       <h3>Continue explorando</h3>
-      <p>Busque raças, navegue pelo mapa-múndi ou jogue o Quiz de Raças e as Curiosidades Caninas quando quiser.</p>
+      <p>Busque raças, navegue pelo mapa-múndi ou jogue o Quiz de raças e as Curiosidades caninas quando quiser.</p>
     </article>
   </div>
 </section>

@@ -21,11 +21,11 @@ Barkpedia, fotoğrafınızı analiz edip köpek ırkını tanımlamak için geli
 
 ### İnternet bağlantısına ihtiyacım var mı?
 
-Temel deneyim için gerekmez. Irk tanımlama, kaydedilen favoriler, ırk arama, dünya haritası ve Köpek Bilgi Yarışması tamamen çevrimdışı çalışır. Irk ayrıntı sayfaları (mizaç, tarihçe, fotoğraflar) ve Irk Yarışması içeriği yüklemek için internet bağlantısı gerektirir.
+Temel deneyim için gerekmez. Irk tanımlama, kaydedilen favoriler, ırk arama ve İlginç köpek bilgileri tamamen çevrimdışı çalışır. Irk ayrıntı sayfaları (mizaç, tarihçe, fotoğraflar) ve Irk bilgi yarışması içeriği yüklemek için internet bağlantısı gerektirir; dünya haritası da harita döşemelerini Apple Haritalar'dan yükler.
 
 ### Barkpedia gerçekten ücretsiz mi?
 
-Evet. Barkpedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk profilleri, Favoriler, Keşfet, Koleksiyonum, Irk Yarışması, Köpek Bilgi Yarışması ve en iyi "Yaşam tarzı eşleşmesi" sonucunuz ücretsizdir. Barkpedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Barkpedia Premium nedir?" bölümüne bakın.
+Evet. Barkpedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk profilleri, Favoriler, Keşfet, Koleksiyonum, Irk bilgi yarışması, İlginç köpek bilgileri ve en iyi "Yaşam tarzı eşleşmesi" sonucunuz ücretsizdir. Barkpedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Barkpedia Premium nedir?" bölümüne bakın.
 
 ### Barkpedia Premium nedir?
 
@@ -48,18 +48,18 @@ Keşfet, ırkları keşfetmenin iki yolunu sunar:
 - **Arama**: 147 ırkın tamamında anında filtreleme için herhangi bir ırk adı yazın.
 - **Dünya Haritası**: Irk kökenlerini ülkeye göre gösteren etkileşimli bir haritaya göz atın. O bölgeden hangi ırkların geldiğini görmek için bir işaretçiye dokunun. Haritayı tam ekran görüntülemek için genişletme düğmesini kullanın.
 
-Hem arama hem de harita çevrimdışı çalışır.
+Arama çevrimdışı çalışır. Haritadaki ırk kökenleri uygulamada yerleşiktir, ancak harita döşemeleri internet üzerinden Apple Haritalar'dan yüklenir.
 
 ### Sınav ve Bilgi Yarışması oyunları nasıl çalışır?
 
-- **Irk Yarışması**: Size bir köpek fotoğrafı gösterilir ve dört seçenekten doğru ırkı seçersiniz. Her turda 10 soru vardır. Puanınıza göre ödül unvanları kazanın.
-- **Köpek Bilgi Yarışması**: Gerçek köpek gerçeklerini akla yatkın efsanelerle karıştıran doğru-yanlış ifadeleri. Bu da tur başına 10 soru, ödül unvanlarıyla.
+- **Irk bilgi yarışması**: Size bir köpek fotoğrafı gösterilir ve dört seçenekten doğru ırkı seçersiniz. Her turda 10 soru vardır. Puanınıza göre ödül unvanları kazanın.
+- **İlginç köpek bilgileri**: Gerçek köpek gerçeklerini akla yatkın efsanelerle karıştıran doğru-yanlış ifadeleri. Bu da tur başına 10 soru, ödül unvanlarıyla.
 
-Irk Yarışması, fotoğrafları yüklemek için internet bağlantısı gerektirir. Köpek Bilgi Yarışması tamamen çevrimdışı çalışır.
+Irk bilgi yarışması, fotoğrafları yüklemek için internet bağlantısı gerektirir. İlginç köpek bilgileri tamamen çevrimdışı çalışır.
 
 ### Barkpedia iPad'de çalışır mı?
 
-Evet. Barkpedia düzenini otomatik olarak uyarlar; iPhone'da sekme gezinmesi, iPad'de kenar çubuğu gezinmesi kullanılır. Beş bölümün tümü (Tara, Favoriler, Keşfet, Sınav ve Bilgi Yarışması) her iki cihaz için tamamen optimize edilmiştir.
+Evet. Barkpedia düzenini otomatik olarak uyarlar; iPhone'da sekme gezinmesi, iPad'de kenar çubuğu gezinmesi kullanılır. iPhone'da her şey beş sekmede (Tara, Favoriler, Keşfet, YZ Sanatı ve Oyna) bulunur; Yaşam tarzı eşleşmesi, Koleksiyonum, Irk bilgi yarışması ve İlginç köpek bilgileri Oyna sekmesinin içindedir. iPad'de kenar çubuğu sekiz bölümün tümünü doğrudan listeler. Her bölüm her iki cihaz için tamamen optimize edilmiştir.
 
 ## Gizlilik ve Veriler
 
@@ -87,11 +87,11 @@ Kamera erişimi, ırk tanımlama için köpekleri doğrudan uygulama içinde fot
 
 ### Barkpedia fotoğraf kitaplığı erişimine ihtiyaç duyuyor mu?
 
-Hayır. Mevcut bir fotoğrafı kullanmak için Barkpedia standart iOS fotoğraf seçicisini açar. Fotoğrafı siz seçersiniz ve uygulama yalnızca o fotoğrafı alır, kitaplığınızın geri kalanını asla görmez. Bu nedenle fotoğraf kitaplığı izni istenmez.
+Yalnızca YZ Sanatı portrelerini kaydetmek için ve yalnızca siz isterseniz. Mevcut bir fotoğrafı kullanmak için Barkpedia standart iOS fotoğraf seçicisini açar. Fotoğrafı siz seçersiniz ve uygulama yalnızca o fotoğrafı alır, kitaplığınızın geri kalanını asla görmez. Bu nedenle kitaplığınızı okuma izni istenmez. Bir YZ Sanatı portresinde **Fotoğraflar'a kaydet**'e dokunduğunuzda iOS, Barkpedia'nın kitaplığınıza fotoğraf ekleyip ekleyemeyeceğini sorar. Bu yalnızca ekleme erişimi isteğe bağlıdır ve uygulamanın mevcut fotoğraflarınızı görmesini sağlamaz.
 
 ### Barkpedia konumuma veya diğer verilere erişiyor mu?
 
-Hayır. Barkpedia'nın istediği tek izin kamera erişimidir. Konum hizmetlerini, kişileri, mikrofonu, bildirimleri veya diğer hassas izinleri kullanmaz.
+Hayır. Barkpedia yalnızca kamera erişimi ve bir YZ Sanatı portresini kaydederseniz Fotoğraflar'a yalnızca ekleme erişimi ister. Konum hizmetlerini, kişileri, mikrofonu, bildirimleri veya diğer hassas izinleri kullanmaz.
 
 ## Sorun Giderme
 
@@ -101,9 +101,9 @@ Ayarlar → Barkpedia'ya gidin ve Kamera erişiminin etkin olduğunu doğrulayı
 
 ### Irk ayrıntı veya sınav içeriği yüklenmiyor
 
-Irk ayrıntı sayfaları ve Irk Yarışması etkin bir internet bağlantısı gerektirir. Wi-Fi veya hücresel bağlantınızı kontrol edip yeniden deneyin. Sorun devam ederse içerik hizmeti geçici olarak kullanılamıyor olabilir. Birkaç dakika bekleyip yeniden deneyin. (Köpek Bilgi Yarışması çevrimdışı çalışır ve bundan etkilenmemelidir.)
+Irk ayrıntı sayfaları ve Irk bilgi yarışması etkin bir internet bağlantısı gerektirir. Wi-Fi veya hücresel bağlantınızı kontrol edip yeniden deneyin. Sorun devam ederse içerik hizmeti geçici olarak kullanılamıyor olabilir. Birkaç dakika bekleyip yeniden deneyin. (İlginç köpek bilgileri çevrimdışı çalışır ve bundan etkilenmemelidir.)
 
-### Uygulama "Köpek Değil" diyor
+### Uygulama "Köpek değil" diyor
 
 Barkpedia, ırkı tanımlamadan önce fotoğrafta bir köpek olduğunu doğrular. Görüntü çok bulanıksa, kötü aydınlatılmışsa veya köpek karede çok küçükse onu algılamayabilir. Köpeği ana özne yapan daha net bir fotoğraf deneyin.
 

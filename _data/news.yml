@@ -19,6 +19,30 @@
 # "<date>-<app>-<kind>" (e.g. "2026-11-22-solcast-update"); an entry with no
 # translation shows in English. Add new entries at the top.
 
+- date: 2026-12-06
+  app: linkhq
+  kind: update
+  version: "1.0.2"
+  summary: "Back up your links, import them from other apps, and find them from Siri, Shortcuts, and Spotlight."
+  notes:
+    - "Introduced backup, plus import from other apps"
+    - "Added an optional weekly reminder for links you haven't opened"
+    - "Enabled saving and opening links with Siri and Shortcuts"
+    - "Brought your saved links into Spotlight search"
+    - "Fixed newly shared links not appearing right away, along with other bugs"
+
+- date: 2026-12-06
+  app: trafficvibe
+  kind: update
+  version: "1.0.2"
+  summary: "Smarter departure reminders with live traffic and road alerts, plus display fixes."
+  notes:
+    - "Added live traffic and road alerts to departure reminders when available, so you know what to expect before you leave"
+    - "Improved sun glare readings around sunrise and sunset"
+    - "Kept your current-location city accurate as you travel"
+    - "Fixed layout issues on large iPhones in landscape and the year shown on the welcome screen"
+    - "Improved security and stability"
+
 - date: 2026-12-03
   app: cryptosift
   kind: coming_soon

@@ -103,7 +103,7 @@ Solcast liest das Wetter für dich und sagt dir, was es für deinen Tag bedeutet
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Bis zu sechs Tipps für deinen Tag, das Wichtigste zuerst, sobald du die App öffnest.</p>
+      <p>Bis zu 10 Tipps für deinen Tag (16 mit Premium), das Wichtigste zuerst, sobald du die App öffnest.</p>
       <ul class="marketing-list">
         <li>Hinweise zu Gewitter, Hitze, Kälte, Luftqualität, Allergien und Grippe</li>
         <li>Feiertage in vielen Ländern</li>
@@ -198,8 +198,8 @@ Solcast liest das Wetter für dich und sagt dir, was es für deinen Tag bedeutet
       <h3 class="marketing-price-summary">Pollen, Gesundheits- und Outdoor-Infos und unbegrenzt viele Städte.</h3>
       <ul class="marketing-list">
         <li>Gräser-, Baum- und Kräuterpollen in vielen Ländern, mit 5-Tage-Ausblick für die Pollen, auf die du reagierst</li>
-        <li>Aktuelle Grippe-, COVID-19- und RSV-Aktivität in den USA, England und großen Teilen Europas</li>
-        <li>Ausblick für Schimmel, Asthma und Gelenkschmerzen sowie Aktivität von Mücken und Zecken</li>
+        <li>Aktuelle Grippe-, COVID-19- und RSV-Aktivität in den USA, Japan, Hongkong und großen Teilen Europas</li>
+        <li>Ausblick für Schimmel, Asthma, Gelenkschmerzen und Migräne sowie Aktivität von Mücken und Zecken</li>
         <li>Gießtipps für deinen Garten und Strandbedingungen für Küstenstädte</li>
         <li>Unbegrenzt viele gespeicherte Städte</li>
       </ul>

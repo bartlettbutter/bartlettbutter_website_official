@@ -103,7 +103,7 @@ Solcast leest het weer voor je en vertelt wat het betekent voor je dag: wat je a
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Tot zes tips voor je dag, het belangrijkste eerst, zodra je de app opent.</p>
+      <p>Tot 10 tips voor je dag (16 met Premium), het belangrijkste eerst, zodra je de app opent.</p>
       <ul class="marketing-list">
         <li>Waarschuwingen voor onweer, hitte, kou, luchtkwaliteit, allergie en griep</li>
         <li>Feestdagen in veel landen</li>
@@ -198,8 +198,8 @@ Solcast leest het weer voor je en vertelt wat het betekent voor je dag: wat je a
       <h3 class="marketing-price-summary">Pollen, gezondheids- en buiteninfo, en onbeperkt steden.</h3>
       <ul class="marketing-list">
         <li>Pollenverwachting voor grassen, bomen en kruiden in veel landen, met een 5-daagse verwachting voor de pollen waarop je reageert</li>
-        <li>De griep-, COVID-19- en RSV-activiteit van deze week in de VS, Engeland en een groot deel van Europa</li>
-        <li>Verwachting voor schimmel, astma en gewrichtspijn, plus activiteit van muggen en teken</li>
+        <li>De griep-, COVID-19- en RSV-activiteit van deze week in de VS, Japan, Hongkong en een groot deel van Europa</li>
+        <li>Verwachting voor schimmel, astma, gewrichtspijn en migraine, plus activiteit van muggen en teken</li>
         <li>Wateradvies voor je tuin en strandomstandigheden voor kuststeden</li>
         <li>Onbeperkt bewaarde steden</li>
       </ul>

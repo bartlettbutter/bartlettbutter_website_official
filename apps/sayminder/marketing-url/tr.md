@@ -68,9 +68,9 @@ En hızlı hatırlatıcı, söylediğinizdir. Mikrofona dokunun, neyi ve ne zama
     </article>
     <article class="marketing-card">
       <h3>Size gerçekten ulaşır</h3>
-      <p>Hatırlatıcılar, sessiz modu ve Odak'ı delip geçen aşan alarmlar olarak çalar; Kilit Ekranı ve Dinamik Ada'da geri sayımla birlikte.</p>
+      <p>Tek seferlik, günlük ve haftalık hatırlatıcılar, sessiz modu ve Odak'ı delip geçen aşan alarmlar olarak çalar; Kilit Ekranı ve Dinamik Ada'da geri sayımla birlikte.</p>
       <ul class="marketing-list">
-        <li>Gerektiğinde zamana duyarlı bildirime geri döner</li>
+        <li>Aylık hatırlatıcılar zamana duyarlı bildirim olarak gelir; alarmlara izin verilmediğinde diğerleri de öyle</li>
         <li>Uyarıdan seçtiğiniz aralıkla erteleyin (5–60 dk)</li>
         <li>Bir hatırlatıcı asla sessizce göz ardı edilmez</li>
       </ul>
@@ -86,7 +86,7 @@ En hızlı hatırlatıcı, söylediğinizdir. Mikrofona dokunun, neyi ve ne zama
     </article>
     <article class="marketing-card">
       <h3>Varsayılan olarak gizli</h3>
-      <p>Diliniz destekliyorsa konuşma tanıma cihaz üzerinde çalışır ve hatırlatıcılar yalnızca cihazınızda saklanır.</p>
+      <p>Diliniz için model mevcutsa konuşma tanıma cihaz üzerinde çalışır (değilse Apple deşifre eder) ve hatırlatıcılar yalnızca cihazınızda saklanır.</p>
       <ul class="marketing-list">
         <li>Hesap yok, analiz yok, reklam yok</li>
         <li>İsteğe bağlı tatiller, tatil hizmetiyle yalnızca bir ülke kodu paylaşır</li>
@@ -175,7 +175,7 @@ En hızlı hatırlatıcı, söylediğinizdir. Mikrofona dokunun, neyi ve ne zama
       <h3>Gerçek günlük rutinler için yapıldı</h3>
       <ul class="marketing-list">
         <li>Sessizi aşan ilaç ve randevu hatırlatıcıları</li>
-        <li>Günlük, haftalık veya aylık tekrar eden rutinler</li>
+        <li>Günlük veya haftalık alarm olarak, aylık ise bildirim olarak tekrar eden rutinler</li>
         <li>Mevcut takvim etkinliklerinizin isteğe bağlı salt okunur görünümü</li>
         <li>Hatırlatıcı yazmayı söylemekten daha yavaş bulan herkes</li>
       </ul>

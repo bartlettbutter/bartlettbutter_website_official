@@ -17,7 +17,7 @@ L'app Solcast ti viene concessa in licenza, non venduta, ai sensi del [Contratto
 
 ## Funzioni Gratuite e Premium
 
-Solcast è gratuito da scaricare, senza pubblicità e senza account. Previsioni a 7 giorni e orarie, Today's Briefing e suggerimenti di outfit, tutti i 16 indici quotidiani, allerte meteo ufficiali, avvisi sui cambiamenti del tempo e fino a 4 città salvate sono gratuiti. Solcast Premium aggiunge le previsioni per i pollini a cui reagisci; informazioni sulla salute come l'attività di influenza, COVID-19 e RSV e il rischio di muffe, asma e dolori articolari; l'attività di zanzare e zecche e consigli per il giardino; le condizioni di spiaggia e acqua per le città costiere; e città salvate illimitate. Se l'abbonamento termina, le funzioni Premium si interrompono; le città oltre il limite gratuito restano salvate, ma non puoi aggiungerne altre.
+Solcast è gratuito da scaricare, senza pubblicità e senza account. Previsioni a 7 giorni e orarie, Today's Briefing e suggerimenti di outfit, tutti i 16 indici quotidiani, allerte meteo ufficiali, avvisi sui cambiamenti del tempo e fino a 4 città salvate sono gratuiti. Solcast Premium aggiunge le previsioni per i pollini a cui reagisci; informazioni sulla salute come l'attività di influenza, COVID-19 e RSV e il rischio di muffe, asma, dolori articolari ed emicrania; l'attività di zanzare e zecche e consigli per il giardino; le condizioni di spiaggia e acqua per le città costiere; e città salvate illimitate. Se l'abbonamento termina, le funzioni Premium si interrompono; le città oltre il limite gratuito restano salvate, ma non puoi aggiungerne altre.
 
 ## Abbonamenti a Rinnovo Automatico
 

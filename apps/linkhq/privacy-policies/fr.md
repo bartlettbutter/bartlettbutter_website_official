@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/linkhq/fr/
 ---
 
-**Date d'entrée en vigueur :** 28 octobre 2026
+**Date d'entrée en vigueur :** 13 décembre 2026
 
 LinkHQ (« l'App ») est une bibliothèque de liens gratuite pour iPhone et iPad qui garde tout sur votre appareil. La confidentialité est au cœur de sa conception. Cette politique explique précisément quelles données interviennent lorsque vous utilisez LinkHQ et, surtout, lesquelles n'interviennent pas.
 
@@ -25,7 +25,7 @@ LinkHQ (« l'App ») est une bibliothèque de liens gratuite pour iPhone et iPad
 | Mes données sont-elles vendues ou partagées ? | Non |
 | Collectez-vous des données d'enfants ? | Non |
 
-Les liens que vous enregistrez, avec leurs titres, notes, tags, mots-clés et catégories, restent tous sur votre appareil. Nous n'exploitons aucun serveur qui reçoive vos données. LinkHQ n'utilise le réseau que pour consulter les liens que vous enregistrez, comme décrit ci-dessous.
+Les liens que vous enregistrez, avec leurs titres, notes, tags, mots-clés et catégories, restent tous sur votre appareil, sauf si vous exportez vous-même une sauvegarde. Nous n'exploitons aucun serveur qui reçoive vos données. LinkHQ n'utilise le réseau que pour consulter les liens que vous enregistrez, comme décrit ci-dessous.
 
 ## Quelles données sont collectées
 
@@ -35,7 +35,7 @@ Les liens que vous enregistrez, avec leurs titres, notes, tags, mots-clés et ca
 
 ### Vos liens enregistrés
 
-Les liens que vous enregistrez, avec leurs titres, notes, tags, mots-clés, catégories, source, favoris et statut d'ouverture et de disponibilité, sont stockés uniquement sur votre appareil, dans un conteneur partagé par l'app et son extension de feuille de partage. Ils ne sont jamais envoyés.
+Les liens que vous enregistrez, avec leurs titres, notes, tags, mots-clés, catégories, source, favoris et statut d'ouverture et de disponibilité, sont stockés uniquement sur votre appareil, dans un conteneur partagé par l'app et son extension de feuille de partage. Ils ne sont jamais envoyés, sauf si vous exportez vous-même une sauvegarde (voir ci-dessous).
 
 ### Enregistrer depuis la feuille de partage
 
@@ -57,6 +57,18 @@ Les images d'aperçu sont mises en cache sur votre appareil pour ne pas avoir à
 
 Votre choix d'apparence (System, Light ou Dark) est enregistré sur votre appareil. Pour ne pas vous solliciter trop souvent, LinkHQ conserve aussi localement une petite trace de la dernière fois qu'elle vous a demandé de noter l'app et du fait que vous avez ouvert ou non la page d'avis de l'App Store depuis Settings. Les notes et avis sont gérés par l'App Store d'Apple, pas par nous. Cette trace ne quitte jamais votre appareil.
 
+### Sauvegarde et importation
+
+Dans Settings › Backup, vous pouvez exporter votre bibliothèque sous forme de sauvegarde LinkHQ, qui comprend les titres, notes, tags, mots-clés, favoris, statut d'ouverture et catégories choisies de vos liens, ou sous forme de signets de navigateur. Le fichier est enregistré uniquement là où vous le choisissez dans Fichiers, par exemple sur votre appareil ou dans iCloud Drive ; un fichier que vous enregistrez dans iCloud Drive ou chez un autre fournisseur de stockage est conservé par ce fournisseur selon sa propre politique de confidentialité. L'importation lit sur votre appareil un fichier que vous choisissez (une sauvegarde LinkHQ, des signets de navigateur ou un export de Pocket, Instapaper ou Raindrop.io). L'exportation et l'importation n'ont lieu que lorsque vous les lancez, et rien ne nous est envoyé.
+
+### Rappel hebdomadaire
+
+Si vous activez Weekly Reminder dans Settings › Reminders, LinkHQ demande l'autorisation d'envoyer des notifications et programme sur votre appareil des notifications locales, chacune suggérant un lien que vous n'avez pas encore ouvert. Elles sont programmées par iOS sur votre appareil, et non via un serveur. Le rappel reste désactivé tant que vous ne l'activez pas.
+
+### Siri, Raccourcis et Spotlight
+
+Vous pouvez enregistrer un lien, ouvrir un lien enregistré ou ouvrir un lien non ouvert au hasard avec Siri ou l'app Raccourcis. Ces actions s'exécutent sur votre appareil ; ce que vous dites à Siri est traité par Apple conformément à la [Politique de confidentialité d'Apple](https://www.apple.com/legal/privacy/). Pour que la recherche Spotlight trouve vos liens, LinkHQ ajoute le titre, l'adresse web, le site, la source, la note, les tags et les mots-clés de chaque lien enregistré à l'index Spotlight de votre appareil. Cet index reste sur votre appareil et est mis à jour à mesure que votre bibliothèque change, de sorte que les liens supprimés en disparaissent aussi.
+
 ## Comment LinkHQ utilise le réseau
 
 Pour afficher le vrai titre et l'image d'aperçu d'un lien plutôt qu'une simple URL, et pour vous signaler quand le contenu d'un lien a été supprimé, LinkHQ consulte les liens que vous enregistrez. Chaque consultation concerne un seul lien, jamais votre collection.
@@ -65,16 +77,17 @@ Pour afficher le vrai titre et l'image d'aperçu d'un lien plutôt qu'une simple
 - **Les images d'aperçu** sont chargées depuis l'adresse indiquée par le site du lien, qui peut être un serveur d'images de ce site.
 - **Vérifications de disponibilité.** Lorsque vous ouvrez votre bibliothèque, LinkHQ vérifie que vos liens enregistrés sont toujours disponibles en interrogeant de la même manière le site de chaque lien ou le service public de cette plateforme. Chaque lien est vérifié au plus une fois toutes les 12 heures. Vous pouvez aussi vérifier un seul lien avec Check Again.
 - Ces requêtes partent directement de votre appareil, les mêmes que ferait votre navigateur pour ce lien. Elles ne sont envoyées à aucun serveur exploité par nous et ne contiennent aucun compte ni identifiant personnel, puisqu'il n'y en a pas.
-- **Votre bibliothèque n'est jamais envoyée.** Vos notes, tags, mots-clés, catégories et favoris ne sont jamais transmis nulle part.
+- **Votre bibliothèque n'est jamais envoyée.** Vos notes, tags, mots-clés, catégories et favoris ne sont jamais transmis nulle part, sauf dans un fichier de sauvegarde que vous exportez vous-même.
 
 Une consultation qui ne peut pas joindre un site, par exemple hors ligne, est simplement retentée lors d'un lancement ultérieur.
 
 ## Autorisations
 
-LinkHQ ne demande aucune autorisation sensible de l'appareil.
+LinkHQ ne demande qu'une seule autorisation, les notifications, et seulement lorsque vous activez le rappel hebdomadaire.
 
 | Autorisation | Statut |
 |------------|--------|
+| **Notifications** | Demandée uniquement si vous activez Weekly Reminder |
 | **Micro** | Non demandée |
 | **Appareil photo** | Non demandée |
 | **Contacts** | Non demandée |
@@ -82,19 +95,19 @@ LinkHQ ne demande aucune autorisation sensible de l'appareil.
 | **Données de santé** | Non demandée |
 | **Localisation** | Non demandée |
 
-Enregistrer des liens depuis la feuille de partage et les rouvrir à leur source ne nécessite aucune de ces autorisations.
+Enregistrer des liens depuis la feuille de partage, les rouvrir à leur source, la sauvegarde et l'importation, Siri et Raccourcis ainsi que la recherche Spotlight ne nécessitent aucune autorisation.
 
 ## Services tiers
 
-LinkHQ n'intègre aucun service tiers d'analytique, de publicité ou de suivi. Les consultations de liens contactent directement le site de chaque lien ou le service public de cette plateforme. Les mots-clés et le classement par thème utilisent des frameworks d'Apple qui fonctionnent dans le système d'exploitation de votre appareil. Les sites web que vous atteignez depuis LinkHQ, y compris avec Open Original, ont leurs propres politiques de confidentialité.
+LinkHQ n'intègre aucun service tiers d'analytique, de publicité ou de suivi. Les consultations de liens contactent directement le site de chaque lien ou le service public de cette plateforme. Les mots-clés, le classement par thème, Spotlight, Raccourcis et les notifications utilisent des frameworks d'Apple qui fonctionnent dans le système d'exploitation de votre appareil. Une sauvegarde que vous enregistrez dans iCloud Drive ou chez un autre fournisseur de stockage est soumise à la politique de confidentialité de ce fournisseur. Les sites web que vous atteignez depuis LinkHQ, y compris avec Open Original, ont leurs propres politiques de confidentialité.
 
 ## Partage des données
 
-Nous ne vendons, ne louons, ne concédons sous licence ni ne partageons vos données avec qui que ce soit. LinkHQ ne transmet jamais votre bibliothèque, vos notes, tags, mots-clés ou catégories.
+Nous ne vendons, ne louons, ne concédons sous licence ni ne partageons vos données avec qui que ce soit. LinkHQ ne transmet jamais votre bibliothèque, vos notes, tags, mots-clés ou catégories. Une sauvegarde que vous exportez va uniquement là où vous choisissez de l'enregistrer.
 
 ## Conservation et suppression des données
 
-Nous ne stockons aucune donnée sur nos serveurs ; il n'y a donc rien à conserver ou à supprimer de notre côté. Tout ce qui se trouve sur votre appareil, vos liens enregistrés et tous leurs détails, est supprimé dès que vous supprimez l'app. Vous pouvez aussi vider votre bibliothèque sur place avec Settings › Delete All Links.
+Nous ne stockons aucune donnée sur nos serveurs ; il n'y a donc rien à conserver ou à supprimer de notre côté. Tout ce qui se trouve sur votre appareil, vos liens enregistrés et tous leurs détails, est supprimé dès que vous supprimez l'app. Vous pouvez aussi vider votre bibliothèque sur place avec Settings › Delete All Links. Les fichiers de sauvegarde que vous avez exportés ne sont pas supprimés avec l'app ; vous pouvez les conserver ou les supprimer dans Fichiers.
 
 ## Vos droits
 

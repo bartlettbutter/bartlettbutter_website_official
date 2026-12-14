@@ -25,15 +25,15 @@ Nein. Wenn du die App vor der Preisänderung gekauft hast, behältst du dauerhaf
 
 ### Muss ich ein Konto erstellen?
 
-Nein. Es gibt keine Anmeldung, keinen Login und kein Konto zu verwalten. Öffne die App und beginne sofort mit der Planung.
+Nein. Es gibt keine Anmeldung, keinen Login und kein Konto zu verwalten. Öffne die App und beginne sofort mit der Planung. iCloud-Synchronisierung und Teilen nutzen den Apple Account, mit dem du bereits angemeldet bist.
 
 ### Wo werden meine Reisedaten gespeichert?
 
-Alle Daten werden lokal auf deinem Gerät gespeichert. Nichts wird auf externe Server hochgeladen. Es gibt keine Cloud-Synchronisierung oder -Sicherung.
+Auf deinem Gerät und, solange die iCloud-Synchronisierung aktiviert ist (Standard), in deinem eigenen iCloud-Account, sodass deine Reisen auf deinen Geräten mit demselben Apple Account synchron bleiben. Nichts wird auf unsere Server hochgeladen. Du kannst die Synchronisierung im Tab „Einstellungen" unter **iCloud-Synchronisierung** ausschalten.
 
 ### Was passiert, wenn ich die App lösche?
 
-Die Deinstallation von Journeyfolio entfernt dauerhaft alle gespeicherten Reisedaten. Da es keine Cloud-Sicherung gibt, kann dies nicht rückgängig gemacht werden.
+Die Deinstallation von Journeyfolio entfernt die auf diesem Gerät gespeicherten Reisedaten. Mit iCloud synchronisierte Reisen bleiben in deinem iCloud-Account und kehren zurück, wenn du die App auf einem Gerät neu installierst, das mit demselben Apple Account angemeldet ist. War die iCloud-Synchronisierung ausgeschaltet, lassen sich Daten, die nur auf diesem Gerät lagen, nicht wiederherstellen.
 
 ### Funktioniert Journeyfolio auf dem iPad?
 
@@ -65,6 +65,10 @@ Ja. Aktiviere „Mehrtägig" beim Hinzufügen einer Aktivität, um Start- und En
 
 Öffne eine beliebige Aktivität, tippe auf die Anhang-Option und füge dann eine Datei aus der Dateien-App, ein Bild aus Fotos oder ein Foto mit deiner Kamera hinzu. Unterstützte Formate sind PDF, JPEG und PNG. Journeyfolio liest das Dokument auf deinem Gerät aus und füllt Details wie Flugnummer, Sitzplatz und Bestätigungscode aus. Bereits eingegebener Text wird nie überschrieben.
 
+### Kann ich eine Reise mit anderen teilen?
+
+Ja. Öffne eine Reise und tippe auf **Teilen**, um Personen über ihren Apple Account einzuladen. Alle Eingeladenen können die Reise ansehen und bearbeiten, einschließlich ihrer Aktivitäten und Anhänge, und Änderungen werden für alle synchronisiert. Nur Personen, die du einlädst, können beitreten. Tippe erneut auf „Teilen", um zu sehen, wer Zugriff hat, oder das Teilen zu beenden. Löschst du eine Reise, die du geteilt hast, wird sie für alle entfernt; löschst du eine Reise, die mit dir geteilt wurde, wird sie von deinen Geräten entfernt und du verlässt sie. Zum Teilen muss die iCloud-Synchronisierung aktiviert sein.
+
 ### Wie funktioniert die Standortsuche?
 
 Gib beim Hinzufügen einer Aktivität einen Namen oder ein Stichwort in die integrierte Suche ein. Tippe auf ein Ergebnis, um die Details automatisch auszufüllen und eine Kartenvorschau zu sehen.
@@ -93,7 +97,7 @@ Jede bevorstehende Reise listet auf, was noch fehlt: Nächte ohne gebuchtes Hote
 
 ### Brauche ich eine Internetverbindung?
 
-Deine Reisedaten sind immer offline zugänglich. Eine Internetverbindung wird nur für Wettervorhersagen, Flugverifizierung/-status, Feiertagsinformationen und die Standortsuche benötigt.
+Deine Reisedaten sind immer offline zugänglich. Eine Internetverbindung wird nur für Wettervorhersagen, Flugverifizierung/-status, Feiertagsinformationen, die Standortsuche sowie iCloud-Synchronisierung und Teilen benötigt.
 
 ### Wie fixiere oder lösche ich eine Reise?
 
@@ -111,7 +115,7 @@ Gehe auf deinem Gerät zu **Einstellungen → dein Name → Abonnements**. Du ka
 
 ### Verliere ich meine Reisen, wenn ich kündige?
 
-Nein. Deine Reisedaten werden lokal gespeichert und sind völlig unabhängig von deinem Abonnement. Die Kündigung von Premium deaktiviert nur den Live-Flugstatus und „Flug verifizieren". Deine vorhandenen Reisen bleiben erhalten, aber über das kostenlose Limit von 10 Reisen hinaus kannst du keine neuen hinzufügen.
+Nein. Deine Reisedaten bleiben auf deinem Gerät und in deiner iCloud, völlig unabhängig von deinem Abonnement. Die Kündigung von Premium deaktiviert nur den Live-Flugstatus und „Flug verifizieren". Deine vorhandenen Reisen bleiben erhalten, aber über das kostenlose Limit von 10 Reisen hinaus kannst du keine neuen hinzufügen.
 
 ## Fehlerbehebung
 
@@ -147,7 +151,7 @@ Feiertage erfordern ein erkanntes Land für dein Reiseziel. Versuche einen spezi
 
 ### Meine Reisedaten scheinen zu fehlen
 
-Reisedaten bleiben bei App-Updates erhalten. Versuche, die App oder dein Gerät neu zu starten. Hinweis: Die Deinstallation der App entfernt dauerhaft alle Daten, da es keine Cloud-Sicherung gibt. Wenn nach einem Neustart Daten fehlen, kontaktiere uns bitte.
+Reisedaten bleiben bei App-Updates erhalten. Versuche, die App oder dein Gerät neu zu starten. Wenn du die iCloud-Synchronisierung nutzt, stelle sicher, dass jedes Gerät mit demselben Apple Account bei iCloud angemeldet ist und die iCloud-Synchronisierung im Tab „Einstellungen" aktiviert ist; Änderungen können einen Moment brauchen. Eine Reise, die jemand mit dir geteilt hat, wird entfernt, wenn ihr Eigentümer sie löscht oder das Teilen beendet. Wenn nach einem Neustart Daten fehlen, kontaktiere uns bitte.
 
 ### Die App stürzt ab oder verhält sich unerwartet
 

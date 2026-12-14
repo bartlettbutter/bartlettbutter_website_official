@@ -12,7 +12,7 @@ redirect_from:
 
 # 每只猫都有故事。即刻发现它。
 
-拍摄任何一只猫的照片，Nekopedia便会叫出它的品种，随后为您展开它背后的整个故事：性格、历史、起源和趣闻。无需打字，无需搜索，无需付费，品种识别离线也能用。
+拍摄任何一只猫的照片，Nekopedia便会叫出它的品种，随后为您展开它背后的整个故事：性格、历史、起源和趣闻。无需打字，无需搜索，免费下载，品种识别离线也能用。
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">种游戏模式，品种测验和猫咪问答，助您增长猫咪知识</span>
+    <span class="marketing-stat-label">种游戏模式，看图测验和猫咪趣闻，助您增长猫咪知识</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,8 +78,8 @@ redirect_from:
       <h3>学习与玩乐</h3>
       <p>用两种模式挑战自我，增长真正的猫咪知识。</p>
       <ul class="marketing-list">
-        <li>品种测验：从照片中猜出品种</li>
-        <li>猫咪问答：真假判断的谬误与事实</li>
+        <li>看图测验：从照片中猜出品种</li>
+        <li>猫咪趣闻：真假判断的谬误与事实</li>
         <li>联网加载全新照片与趣闻</li>
       </ul>
     </article>
@@ -121,8 +121,8 @@ redirect_from:
       <h3>玩乐</h3>
       <p>用两种游戏模式检验您的知识，它们融合了照片、事实和谬误。</p>
       <ul class="marketing-list">
-        <li>品种测验，可赢取奖励称号</li>
-        <li>猫咪问答，快速的真假判断回合</li>
+        <li>看图测验，可赢取奖励称号</li>
+        <li>猫咪趣闻，快速的真假判断回合</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>继续探索</h3>
-      <p>随时搜索品种、浏览世界地图，或玩品种测验和猫咪问答。</p>
+      <p>随时搜索品种、浏览世界地图，或玩看图测验和猫咪趣闻。</p>
     </article>
   </div>
 </section>

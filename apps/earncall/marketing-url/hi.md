@@ -14,7 +14,7 @@ redirect_from:
 
 # सुनें कि तिमाही को क्या चलाता है।
 
-**देखें कि 20 अग्रणी कंपनियों के शेयर नतीजों के बाद कैसे चलते हैं, कॉल पर प्रबंधन ने असल में क्या कहा और अगली रिपोर्ट कब आएगी, साथ ही अमेरिका में सूचीबद्ध 172 सबसे बड़ी कंपनियों का पूरा अर्निंग्स शेड्यूल।**
+**देखें कि अमेरिका में सूचीबद्ध 171 सबसे बड़ी कंपनियाँ कब नतीजे घोषित करती हैं, अपनी फ़ॉलो की गई कंपनियों के नतीजों से पहले रिमाइंडर पाएँ, और ट्रैक करें कि 42 अग्रणी कंपनियों के शेयर नतीजों के बाद कैसे चलते हैं और कॉल पर प्रबंधन ने असल में क्या कहा।**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall ऐप आइकन" width="96" height="96">
@@ -32,11 +32,11 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="एक नज़र में EarnCall">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">अग्रणी कंपनियों का गहराई से प्रोफ़ाइल, Apple और NVIDIA से लेकर TSMC और SAP तक</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">अग्रणी कंपनियों का गहराई से प्रोफ़ाइल, Apple और JPMorgan से लेकर Eli Lilly और Exxon Mobil तक</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">अमेरिका में सूचीबद्ध कंपनियाँ, S&amp;P 500 की शीर्ष 100, DJIA 30 और Nasdaq-100 से</span>
   </article>
   <article class="marketing-stat">
@@ -51,7 +51,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="App Store पर डाउनलोड करें">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhone और iPad पर मुफ़्त।</p>
+  <p class="marketing-meta-note">iPhone और iPad पर मुफ़्त। iOS 26.2 या बाद का संस्करण ज़रूरी है।</p>
 </div>
 
 </div>
@@ -64,12 +64,12 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>डैशबोर्ड और लीडरबोर्ड</h3>
-      <p>एक नज़र में नवीनतम तिमाही के लिए बाज़ार की धड़कन देखें: कितनी कंपनियों को विश्लेषक तेज़ी या मंदी वाला मानते हैं, औसत राजस्व वृद्धि और औसत सकल मार्जिन।</p>
+      <h3>अर्निंग्स कैलेंडर और वॉचलिस्ट</h3>
+      <p>ऐप अर्निंग्स शेड्यूल पर खुलता है: देखें कि किसी भी दिन कौन-सी कंपनियाँ नतीजे घोषित करती हैं, या कोई कंपनी चुनकर उसकी अगली और पिछली कॉल देखें। केवल उनकी कॉल देखने के लिए अपनी फ़ॉलो की गई कंपनियों पर स्टार लगाएँ।</p>
       <ul class="marketing-list">
-        <li>ट्रैक किए गए समूह में तेज़ी बनाम मंदी की धारणा</li>
-        <li>शीर्ष राजस्व, सबसे तेज़ वृद्धि और सबसे ऊँचे मार्जिन के लीडरबोर्ड</li>
-        <li>गहराई में जाने से पहले तिमाही की स्पष्ट झलक</li>
+        <li>तारीख़ के अनुसार, मासिक ग्रिड या दिन-ब-दिन सूची में</li>
+        <li>कंपनी के अनुसार, तीन साल तक की पिछली कॉल के साथ</li>
+        <li>हर फ़ॉलो की गई कंपनी के नतीजों से पहले की शाम एक रिमाइंडर</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -110,11 +110,11 @@ redirect_from:
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>डैशबोर्ड</h3>
-      <p>नवीनतम तिमाही के बाज़ार की धड़कन और लीडरबोर्ड से शुरू करें, फिर किसी भी नाम में गहराई तक जाएँ।</p>
+      <h3>कैलेंडर</h3>
+      <p>ऐप यहीं खुलता है: पिछले महीने से अगले तीन महीनों तक का अर्निंग्स शेड्यूल, तारीख़ या कंपनी के अनुसार।</p>
       <ul class="marketing-list">
-        <li>धारणा, औसत वृद्धि और औसत मार्जिन</li>
-        <li>शीर्ष राजस्व, सबसे तेज़ वृद्धि और सबसे ऊँचा मार्जिन</li>
+        <li>हर कॉल पर रिपोर्टेड, आज या आगामी का निशान</li>
+        <li>रिपोर्टेड कॉल वास्तविक बनाम अनुमानित EPS दिखाती हैं</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -126,11 +126,11 @@ redirect_from:
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>कैलेंडर</h3>
-      <p>पिछले महीने से अगले तीन महीनों तक का अर्निंग्स शेड्यूल, मासिक ग्रिड या समूहित सूची में।</p>
+      <h3>वॉचलिस्ट</h3>
+      <p>अपनी फ़ॉलो की गई कंपनियों पर स्टार लगाकर कैलेंडर को उनकी कॉल तक सीमित करें और उनके नतीजों से पहले सूचना पाएँ।</p>
       <ul class="marketing-list">
-        <li>हर कॉल पर रिपोर्टेड, आज या आगामी का निशान</li>
-        <li>रिपोर्टेड कॉल वास्तविक बनाम अनुमानित EPS दिखाती हैं</li>
+        <li>एक स्टार तारीख़ के अनुसार और कंपनी के अनुसार, दोनों को फ़िल्टर करता है</li>
+        <li>हर कॉल से पहले की शाम 6 बजे ET पर एक रिमाइंडर</li>
       </ul>
     </article>
   </div>
@@ -143,8 +143,8 @@ redirect_from:
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>ब्रीफ़िंग खोलें</h3>
-      <p>बाज़ार की धड़कन के लिए डैशबोर्ड में जाएँ, या पूरे कंपनी ब्रह्मांड को देखें।</p>
+      <h3>कैलेंडर खोलें</h3>
+      <p>कौन कब नतीजे घोषित करता है, यह देखने के लिए अर्निंग्स कैलेंडर में जाएँ, या फ़ीचर्ड कंपनियाँ ब्राउज़ करें।</p>
     </article>
     <article class="marketing-step">
       <h3>कंपनी चुनें</h3>
@@ -196,13 +196,13 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">सूचनात्मक, सलाह नहीं</span>
       <h3 class="marketing-price-summary">यह डेटा दिखाता है; कभी नहीं बताता कि क्या खरीदें।</h3>
-      <p>EarnCall केवल सूचना के उद्देश्य से है और निवेश सलाह नहीं है। डेटा में देरी या अधूरापन हो सकता है; निवेश निर्णय से पहले हमेशा खुद शोध करें।</p>
+      <p>EarnCall केवल सूचना के उद्देश्य से है और निवेश सलाह नहीं है। EarnCall अपने किसी भी डेटा प्रदाता से संबद्ध नहीं है और न ही उनके द्वारा समर्थित है। डेटा में देरी या अधूरापन हो सकता है; निवेश निर्णय से पहले हमेशा खुद शोध करें।</p>
       <p class="marketing-price-note">iPhone और iPad के लिए बना।</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">गोपनीयता रुख</span>
       <h3 class="marketing-price-summary">कोई खाता नहीं। कोई ट्रैकिंग नहीं। कोई विज्ञापन नहीं।</h3>
-      <p>कोई साइन-अप ज़रूरी नहीं, और कॉल की मुख्य बातें सीधे आपके डिवाइस पर तैयार होती हैं। ऐप केवल सार्वजनिक बाज़ार डेटा लाता है।</p>
+      <p>कोई साइन-अप ज़रूरी नहीं। कॉल की मुख्य बातें सीधे आपके डिवाइस पर तैयार होती हैं, और आपकी वॉचलिस्ट और रिमाइंडर भी वहीं रहते हैं। ऐप केवल सार्वजनिक बाज़ार डेटा लाता है।</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/hi/">गोपनीयता नीति पढ़ें</a></p>
     </article>
   </div>

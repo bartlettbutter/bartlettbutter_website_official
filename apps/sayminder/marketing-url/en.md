@@ -67,9 +67,9 @@ The fastest reminder is the one you speak. Tap the mic, say what and when, and S
     </article>
     <article class="marketing-card">
       <h3>It actually reaches you</h3>
-      <p>Reminders fire as breakthrough alarms that cut through silent mode and Focus, with a Lock Screen and Dynamic Island countdown.</p>
+      <p>One-off, daily, and weekly reminders fire as breakthrough alarms that cut through silent mode and Focus, with a Lock Screen and Dynamic Island countdown.</p>
       <ul class="marketing-list">
-        <li>Falls back to a time-sensitive notification when needed</li>
+        <li>Monthly reminders arrive as time-sensitive notifications, as do others when alarms aren't allowed</li>
         <li>Snooze from the alert by an interval you choose (5–60 min)</li>
         <li>A reminder is never silently dropped</li>
       </ul>
@@ -85,7 +85,7 @@ The fastest reminder is the one you speak. Tap the mic, say what and when, and S
     </article>
     <article class="marketing-card">
       <h3>Private by default</h3>
-      <p>Speech recognition runs on device when your language supports it, and reminders are stored only on your device.</p>
+      <p>Speech recognition runs on device when your language's model is available (otherwise Apple transcribes it), and reminders are stored only on your device.</p>
       <ul class="marketing-list">
         <li>No accounts, no analytics, no ads</li>
         <li>Optional holidays share only a country code with the holiday service</li>
@@ -174,7 +174,7 @@ The fastest reminder is the one you speak. Tap the mic, say what and when, and S
       <h3>Made for real daily routines</h3>
       <ul class="marketing-list">
         <li>Medication and appointment reminders that break through silent</li>
-        <li>Recurring routines that repeat daily, weekly, or monthly</li>
+        <li>Routines that repeat daily or weekly as alarms, or monthly as notifications</li>
         <li>An optional read-only view of your existing calendar events</li>
         <li>Anyone who finds typing reminders slower than saying them</li>
       </ul>

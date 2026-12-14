@@ -16,19 +16,19 @@ We want EarnCall to work great for you. Browse the topics below for quick answer
 
 ### How do I start using EarnCall?
 
-On first launch a welcome screen offers two ways in: **Enter Briefing Room**, which opens the Dashboard, and **Browse Company Universe**, which opens the Companies list. Your choice is remembered, so later launches open straight into the app. No account and no sign-up are needed.
+When the app starts, a welcome screen offers two ways in: **Open Earnings Calendar**, which opens the Calendar, and **Browse Featured Companies**, which opens the Companies list. Returning to the app from the background skips the welcome screen. No account and no sign-up are needed.
 
 ### What are the five tabs?
 
-- **Dashboard**: the market pulse for the latest quarter plus leaderboards.
+- **Calendar**: where the app opens, with the earnings schedule by date or by company.
 - **Companies**: a searchable, filterable list of the profiled companies.
 - **Impact**: a cross-company ranking of post-earnings price moves.
-- **Calendar**: the earnings schedule in a month grid or grouped list.
 - **Compare**: pick up to five companies and compare them side by side.
+- **Settings**: language, appearance, About EarnCall, and the disclaimer.
 
 ### Which companies does EarnCall cover?
 
-EarnCall profiles 20 leading companies in depth, from Apple, Microsoft, and NVIDIA to TSMC, SAP, and Uber, and follows the earnings schedule for 172 of the largest US-listed companies across the S&P 500 top 100, the DJIA 30, and the Nasdaq-100.
+EarnCall profiles 42 leading companies in depth, from Apple, JPMorgan, and Walmart to Eli Lilly, Exxon Mobil, and Boeing, and follows the earnings schedule for 171 of the largest US-listed companies across the S&P 500 top 100, the DJIA 30, and the Nasdaq-100.
 
 ### Is EarnCall free?
 
@@ -36,9 +36,9 @@ Yes. EarnCall is free to download and all current features are available at no c
 
 ## Using the App
 
-### What does the Dashboard show?
+### How do the watchlist and reminders work?
 
-The Dashboard summarizes the latest quarter: how many companies are tracked, how many analysts rate bullish or bearish, average revenue growth, and average gross margin. Leaderboards rank the top revenue, fastest growing, and highest gross margin companies.
+Tap the star on a company's page to follow it. On the Calendar, tap the star button to show only the calls of the companies you follow, in both By Date and By Company. The first time you follow a company, iOS asks whether EarnCall may send notifications; if you allow it, you get a reminder at 6 PM US Eastern the evening before each followed company reports. Your watchlist and reminders stay on your device.
 
 ### How do I find a company?
 
@@ -54,11 +54,11 @@ For each of the last calls, EarnCall compares the average closing price over the
 
 ### What does the Impact tab rank?
 
-Impact ranks every profiled company by its latest post-earnings reaction, with a summary of gainers versus decliners and a Beats vs. Misses card. Sort by latest move, move versus the S&P 500, average move, volatility, or ticker.
+Impact ranks every profiled company by its latest post-earnings reaction, with a summary of gainers versus decliners and a Beats vs. Misses card. Sort by latest move, move versus the S&P 500, average move, average swing, or A to Z.
 
 ### How do I read the Calendar?
 
-The Calendar shows the earnings schedule from the past month through the next three months, in a month grid or a grouped list. Each call is marked Reported, Today, or Upcoming, and reported calls show actual versus estimated EPS.
+By Date shows the earnings schedule from the past month through the next three months, in a month grid or a grouped list. By Company lets you search any tracked company for its next call and up to three years of past calls. Each call is marked Reported, Today, or Upcoming, and reported calls show actual versus estimated EPS.
 
 ### How does Compare work?
 
@@ -98,17 +98,17 @@ No. There is no account or sign-up, and EarnCall does not collect personal data,
 
 ### What leaves my device?
 
-Only requests for public market data: tickers and dates sent to Yahoo Finance, SEC EDGAR, Finnhub, and the app's own transcript proxy to fetch public financials, prices, the earnings calendar, and call transcripts. No personal information and no user identifier is sent. See our full [Privacy Policy](https://bartlettbutter.com/earncall/privacy/) for details.
+Only requests for public market data: ticker symbols, dates, and quarters sent to third-party data providers to fetch public financials, prices, the earnings calendar, analyst ratings, and call transcripts. No personal information and no user identifier is sent, and your watchlist never leaves your device. See our full [Privacy Policy](https://bartlettbutter.com/earncall/privacy/) for details.
 
 ### Is my data stored anywhere online?
 
-No. The last successfully fetched company data and schedule are cached only on your device so the app has something to show on the next launch. Uninstalling the app removes it.
+No. Your watchlist and settings are saved only on your device, and the last successfully fetched company data and schedule are cached there so the app has something to show on the next launch. Uninstalling the app removes all of it.
 
 ## Permissions
 
 ### What permissions does EarnCall request?
 
-None. EarnCall does not request access to your camera, location, contacts, microphone, or photos. It makes ordinary outbound requests for public market data over the network, which iOS does not prompt for.
+Only one, and it's optional: **Notifications**, requested the first time you follow a company, so EarnCall can remind you the evening before each company you follow reports. If you decline, following still works, and you can turn notifications on later in iOS Settings. EarnCall does not request access to your camera, location, contacts, microphone, or photos. Its ordinary outbound requests for public market data don't need a permission, and iOS does not prompt for them.
 
 ## Compatibility
 

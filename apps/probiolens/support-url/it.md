@@ -18,7 +18,7 @@ Vogliamo che ProbioLens funzioni alla grande per te. Dai un'occhiata agli argome
 ### Come scansiono un'etichetta?
 
 1. Apri ProbioLens e scegli come scansionare: **Scansiona un prodotto**, **Confronta prodotti** o **Scansiona una raccolta**.
-2. Facoltativamente, imposta i tuoi obiettivi di acquisto così ogni scansione può evidenziare gli ingredienti corrispondenti.
+2. Facoltativamente, con Premium, apri prima la scheda **My Goals** (I miei obiettivi) per vedere cosa cercare in etichetta per i tuoi obiettivi di acquisto.
 3. Fotografa il pannello nutrizionale o caricane uno dalla tua libreria.
 4. Ruota o ritaglia l'immagine in modo che venga letto solo il pannello nutrizionale.
 5. Guarda il riepilogo rapido per l'acquisto, poi apri l'analisi educativa approfondita per saperne di più.
@@ -90,9 +90,9 @@ La ricerca sui probiotici è spesso specifica per ceppo. ProbioLens associa un c
 
 Dove sono disponibili quantità di riferimento, la quantità dell'etichetta è mostrata come sotto, entro o sopra l'intervallo comunemente studiato, con una nota chiara sulle quantità per porzione rispetto a quelle per giorno.
 
-### Come funziona Acquista per il tuo obiettivo?
+### Come funziona la scheda My Goals?
 
-Imposta un obiettivo, come assunzione di antibiotici, viaggi, regolarità, gonfiore o digestione del lattosio. Prima dell'acquisto, ProbioLens elenca ciò che la ricerca ha studiato per quell'obiettivo e i codici di ceppo da cercare; poi ogni etichetta che scansioni mostra quali dei suoi ingredienti corrispondono. Mostra ciò che è stato studiato, non ciò che funzionerà per te, e tutto resta sul tuo dispositivo.
+La scheda **My Goals** (I miei obiettivi) fa parte di ProbioLens Premium. Scegli uno o più dei 12 obiettivi di acquisto, come assunzione di antibiotici, viaggi, regolarità intestinale, gonfiore o digestione del lattosio, e, se vuoi, aggiungi dei dettagli in **About you** (Su di te). Poi apri **What to Look For** (Cosa cercare): una guida a ciò che la ricerca ha studiato per ciascun obiettivo, in quali quantità e quali codici di ceppo cercare in etichetta, oltre a note per te basate sui tuoi dettagli. I tuoi obiettivi e dettagli compaiono solo nella scheda My Goals, non nei risultati delle scansioni né nei confronti. Mostra ciò che è stato studiato, non ciò che funzionerà per te, e tutto resta sul tuo dispositivo.
 
 ### Come salvo una scansione?
 
@@ -128,7 +128,7 @@ Nessuno. ProbioLens non ha account, analisi, tracciamento o pubblicità. Consult
 
 ### Come elimino i miei dati?
 
-Cancella le scansioni salvate in Impostazioni → Cancella cronologia scansioni e cancella i tuoi obiettivi in Impostazioni → I tuoi obiettivi. Per rimuovere tutto, disinstalla ProbioLens dal dispositivo.
+Cancella le scansioni salvate in Impostazioni → Privacy & Data (Privacy e dati) → Clear scan history (Cancella cronologia scansioni) e cancella i tuoi obiettivi e dettagli in Impostazioni → Privacy & Data (Privacy e dati) → Clear goals and details (Cancella obiettivi e dettagli), disponibile anche nella scheda My Goals. Per rimuovere tutto, disinstalla ProbioLens dal dispositivo.
 
 ## Autorizzazioni
 

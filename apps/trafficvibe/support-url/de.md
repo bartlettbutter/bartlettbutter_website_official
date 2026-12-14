@@ -55,7 +55,7 @@ Sie sind danach gruppiert, was ein Pendler tatsächlich fragt:
 
 ### Woher stammen die Daten?
 
-TrafficVibe greift auf vertrauenswürdige, etablierte Karten-, Wetter- und öffentliche Datenquellen für Routen und Ankunftszeiten, Bedingungen, nahe Straßenmerkmale, Feiertage und Spritpreise (in deiner lokalen Währung angezeigt) zurück. Dein Briefing und seine Bewertungen werden auf deinem Gerät zusammengestellt; nichts über deinen Weg wird hochgeladen. Was genau dein Gerät verlässt und warum, findest du in unserer [Datenschutzrichtlinie](https://bartlettbutter.com/trafficvibe/privacy/de/).
+TrafficVibe greift auf vertrauenswürdige, etablierte Karten-, Wetter- und öffentliche Datenquellen für Routen und Ankunftszeiten, Bedingungen, nahe Straßenmerkmale, Feiertage und Spritpreise (in deiner lokalen Währung angezeigt) zurück. Dein Briefing und seine Bewertungen werden auf deinem Gerät zusammengestellt, und nur die nötigen Standorte und Städtesuchen werden an diese Quellen gesendet, nie an uns. Was genau dein Gerät verlässt und warum, findest du in unserer [Datenschutzrichtlinie](https://bartlettbutter.com/trafficvibe/privacy/de/).
 
 ## Benachrichtigungen
 
@@ -69,7 +69,7 @@ Leg deine eigenen Ruhezeiten fest und aktiviere die Vorliebe nur für Werktage. 
 
 ### Warum werden meine Warnungen nicht ausgelöst?
 
-Aufbruch-Erinnerungen werden im Voraus geplant, sodass sie auch bei geschlossener App ankommen, und jedes Mal, wenn du TrafficVibe öffnest, plant es die nächsten. Bei Verzögerungs- und Vorfallwarnungen ist das anders: TrafficVibe aktualisiert sich nicht im Hintergrund und prüft sie daher, wenn du die App öffnest oder zum Aktualisieren nach unten ziehst. Stell sicher, dass Benachrichtigungen in den Einstellungen aktiviert sind und du dich nicht innerhalb deiner Ruhezeiten oder einer Nur-Werktags-Ausnahme befindest.
+Aufbruch-Erinnerungen werden im Voraus geplant, sodass sie auch bei geschlossener App ankommen, und jedes Mal, wenn du TrafficVibe öffnest, plant es die nächsten. Kurz vor einer Erinnerung prüft TrafficVibe im Hintergrund den Live-Verkehr und Straßenwarnungen und fügt sie der Erinnerung hinzu. Dafür muss die Hintergrundaktualisierung in den iOS-Einstellungen aktiviert sein, und iOS entscheidet, wann sie läuft; ohne sie bekommst du die Erinnerung trotzdem, mit der üblichen Stoßzeit. Andere Verzögerungs- und Vorfallwarnungen werden geprüft, wenn du die App öffnest oder zum Aktualisieren nach unten ziehst. Stell sicher, dass Benachrichtigungen in den Einstellungen aktiviert sind und du dich nicht innerhalb deiner Ruhezeiten oder einer Nur-Werktags-Ausnahme befindest.
 
 ## Pendelstädte
 

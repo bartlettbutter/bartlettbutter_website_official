@@ -1,3 +1,19 @@
+"2026-12-06-linkhq-update":
+  summary: "Maak een back-up van je links, importeer ze uit andere apps en vind ze via Siri, Opdrachten en Spotlight."
+  notes:
+    - "Back-ups toegevoegd, plus importeren uit andere apps"
+    - "Optionele wekelijkse herinnering toegevoegd voor links die je nog niet hebt geopend"
+    - "Links bewaren en openen met Siri en Opdrachten"
+    - "Je bewaarde links verschijnen nu in de zoekresultaten van Spotlight"
+    - "Opgelost: nieuw gedeelde links die niet meteen verschenen, plus andere bugs"
+"2026-12-06-trafficvibe-update":
+  summary: "Slimmere vertrekherinneringen met live verkeer en wegmeldingen, plus oplossingen voor weergaveproblemen."
+  notes:
+    - "Live verkeer en wegmeldingen toegevoegd aan vertrekherinneringen, indien beschikbaar, zodat je weet wat je kunt verwachten voordat je vertrekt"
+    - "Nauwkeurigere inschatting van tegenlicht van de zon rond zonsopgang en zonsondergang"
+    - "De stad van je huidige locatie blijft kloppen terwijl je onderweg bent"
+    - "Opgelost: lay-outproblemen op grote iPhones in liggende stand en het jaartal op het welkomstscherm"
+    - "Verbeterde beveiliging en stabiliteit"
 "2026-12-03-cryptosift-coming_soon":
   summary: "Een begrijpelijke marktbriefing over crypto, de toonaangevende coins in 22 groepen en de risico's achter elke coin, met een optionele Premium Screener. Binnenkort voor iPhone en iPad."
 "2026-11-22-solcast-update":

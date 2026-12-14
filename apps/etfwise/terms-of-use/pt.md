@@ -39,7 +39,7 @@ Todas as compras são processadas pela Apple, por isso não podemos emitir reemb
 
 ## Não Constitui Aconselhamento de Investimento
 
-O ETFWise tem finalidade exclusivamente informativa e educacional e não constitui aconselhamento de investimento, financeiro ou tributário. Suas seleções diárias e os resultados do Screener não são recomendações personalizadas para comprar ou vender qualquer valor mobiliário. Os dados de mercado e as notícias vêm de serviços de terceiros e podem estar atrasados, incompletos ou imprecisos, e o desempenho passado não garante resultados futuros. Faça sua própria pesquisa ou consulte um profissional financeiro habilitado antes de investir.
+O ETFWise tem finalidade exclusivamente informativa e educacional e não constitui aconselhamento de investimento, financeiro ou tributário. Suas seleções diárias e os resultados do Screener não são recomendações personalizadas para comprar ou vender qualquer valor mobiliário. Os dados de mercado e as notícias vêm de serviços de terceiros que não são afiliados ao ETFWise nem o endossam, e podem estar atrasados, incompletos ou imprecisos, e o desempenho passado não garante resultados futuros. Faça sua própria pesquisa ou consulte um profissional financeiro habilitado antes de investir.
 
 ## Alterações nestes Termos
 

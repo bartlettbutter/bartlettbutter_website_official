@@ -8,7 +8,7 @@ redirect_from:
   - /privacy-policies/solcast/
 ---
 
-**Effective Date:** November 15, 2026
+**Effective Date:** December 13, 2026
 
 Solcast ("the App") is a weather and lifestyle guidance app for iPhone and iPad, free to download with an optional Premium subscription. This policy explains what data is involved when you use Solcast, where it goes, and what we never collect.
 
@@ -78,8 +78,13 @@ No other permissions are requested: not camera, photos, contacts, microphone, tr
 | [Google](https://policies.google.com/privacy) | Pollen forecasts | The location you're viewing and the app's language |
 | US Centers for Disease Control and Prevention (CDC) | Respiratory illness activity in the US | Your US state name only |
 | UK Health Security Agency (UKHSA) | Respiratory illness activity in England | Nothing about your location |
-| European Centre for Disease Prevention and Control (ECDC), published on GitHub | Respiratory illness activity in the EU/EEA | Nothing about your location |
-| National ocean and weather services: US National Oceanic and Atmospheric Administration (NOAA), Norwegian Mapping Authority (Kartverket), Ireland's Marine Institute, Land Information New Zealand (LINZ), Danish Meteorological Institute (DMI), and the Pacific Islands Ocean Observing System (PacIOOS) | Tides, water temperature, and waves for coastal cities | The nearest station, or a small area around the city. Some receive nothing about your location |
+| Public Health Scotland | Respiratory illness activity in Scotland | Nothing about your location |
+| Swiss Federal Office of Public Health (FOPH) | Respiratory illness activity in Switzerland | Nothing about your location |
+| Hong Kong Centre for Health Protection (CHP) | Respiratory illness activity in Hong Kong | Nothing about your location |
+| Japan Institute for Health Security (JIHS) | Respiratory illness activity in Japan | Nothing about your location (your prefecture is picked on your device) |
+| Robert Koch Institute (RKI), published on GitHub | Respiratory illness activity in Germany | Nothing about your location |
+| European Centre for Disease Prevention and Control (ECDC), published on GitHub | Respiratory illness activity in other EU/EEA countries | Nothing about your location |
+| National ocean and weather services: US National Oceanic and Atmospheric Administration (NOAA), Norwegian Mapping Authority (Kartverket), Ireland's Marine Institute, Land Information New Zealand (LINZ), Germany's Federal Maritime and Hydrographic Agency (BSH), the Netherlands' Rijkswaterstaat, the Japan Meteorological Agency (JMA), the Danish Meteorological Institute (DMI), and the Pacific Islands Ocean Observing System (PacIOOS) | Tides, water temperature, and waves for coastal cities | The nearest station, or a small area around the city. Some receive nothing about your location |
 
 **No name, account, device identifier, advertising ID, or preference is ever sent to these services.** As with any internet connection, each service can see your device's IP address when the app contacts it. How they handle that is covered by their own privacy policies.
 

@@ -55,7 +55,7 @@ Bir yolcunun gerçekte sorduğu şeye göre gruplandırılmışlardır:
 
 ### Veriler nereden geliyor?
 
-TrafficVibe; rotalama ve varış süreleri, koşullar, yakındaki yol özellikleri, tatiller ve yakıt fiyatları (yerel para biriminizle gösterilir) için güvenilir, köklü harita, hava durumu ve kamu verisi kaynaklarından yararlanır. Özetiniz ve derecelendirmeleri cihazınızda bir araya getirilir; yolculuğunuza dair hiçbir şey yüklenmez. Cihazınızdan tam olarak neyin ve neden çıktığını görmek için [Gizlilik Politikamıza](https://bartlettbutter.com/trafficvibe/privacy/tr/) bakın.
+TrafficVibe; rotalama ve varış süreleri, koşullar, yakındaki yol özellikleri, tatiller ve yakıt fiyatları (yerel para biriminizle gösterilir) için güvenilir, köklü harita, hava durumu ve kamu verisi kaynaklarından yararlanır. Özetiniz ve derecelendirmeleri cihazınızda bir araya getirilir; bu kaynaklara yalnızca gereken konumlar ve şehir aramaları gönderilir, bize asla gönderilmez. Cihazınızdan tam olarak neyin ve neden çıktığını görmek için [Gizlilik Politikamıza](https://bartlettbutter.com/trafficvibe/privacy/tr/) bakın.
 
 ## Bildirimler
 
@@ -69,7 +69,7 @@ Kendi sessiz saatlerinizi ayarlayın ve yalnızca hafta içi tercihini açın. T
 
 ### Uyarılarım neden gelmiyor?
 
-Çıkış hatırlatıcıları önceden planlanır, bu yüzden uygulama kapalıyken bile gelir ve TrafficVibe'ı her açtığınızda sonrakiler planlanır. Gecikme uyarıları ve olay bildirimleri farklıdır: TrafficVibe arka planda yenilenmez, bu yüzden bunları uygulamayı açtığınızda veya yenilemek için çektiğinizde kontrol eder. Bildirimlerin Ayarlar'da etkin olduğundan ve sessiz saatlerinizin ya da yalnızca hafta içi bir hariç tutmanın içinde olmadığınızdan emin olun.
+Çıkış hatırlatıcıları önceden planlanır, bu yüzden uygulama kapalıyken bile gelir ve TrafficVibe'ı her açtığınızda sonrakiler planlanır. Bir hatırlatıcıdan kısa süre önce TrafficVibe arka planda canlı trafiği ve yol uyarılarını kontrol eder ve bunları hatırlatıcıya ekler. Bunun için iOS Ayarlar'da Arka Planda Uygulama Yenileme'nin açık olması gerekir ve ne zaman çalışacağına iOS karar verir; kapalıysa hatırlatıcıyı yine de olağan yoğun saat bilgisiyle alırsınız. Diğer gecikme uyarıları ve olay bildirimleri, uygulamayı açtığınızda veya yenilemek için çektiğinizde kontrol edilir. Bildirimlerin Ayarlar'da etkin olduğundan ve sessiz saatlerinizin ya da yalnızca hafta içi bir hariç tutmanın içinde olmadığınızdan emin olun.
 
 ## Yolculuk Şehirleri
 

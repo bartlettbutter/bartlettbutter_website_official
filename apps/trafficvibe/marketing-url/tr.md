@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Yolcular neden tercih ediyor</p>
     <h2 id="tv-why-title" class="marketing-section-title">Tek bir bakış ve önünüzde tam olarak ne olduğunu bilirsiniz.</h2>
-    <p class="marketing-section-intro">TrafficVibe gürültülü bir sabahı tek bir sakin kontrole dönüştürür: yolculuğunuzun nasıl aktığı, onu neyin yavaşlattığı ve ne zaman çıkmanız gerektiği; hepsi de kayıt ya da verilerinizin cihazdan çıkması olmadan.</p>
+    <p class="marketing-section-intro">TrafficVibe gürültülü bir sabahı tek bir sakin kontrole dönüştürür: yolculuğunuzun nasıl aktığı, onu neyin yavaşlattığı ve ne zaman çıkmanız gerektiği; hepsi de kayıt, hesap ya da izleme olmadan.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>Bugünün sabah ve öğleden sonra yoğun saat aralıkları, belirtilmiş halde</li>
         <li>Yoğun saatin en kötü anı yaklaşırken bir uyarı</li>
-        <li>Yoğun saatten belirlediğiniz süre önce isteğe bağlı hatırlatıcılar</li>
+        <li>Yoğun saatten belirlediğiniz süre önce isteğe bağlı hatırlatıcılar; mevcut olduğunda canlı trafik ve yol uyarılarıyla</li>
       </ul>
     </article>
     <article class="marketing-card">

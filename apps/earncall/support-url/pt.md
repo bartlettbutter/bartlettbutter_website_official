@@ -17,19 +17,19 @@ Queremos que o EarnCall funcione muito bem para você. Navegue pelos tópicos ab
 
 ### Como começo a usar o EarnCall?
 
-No primeiro início, uma tela de boas-vindas oferece duas entradas: **Entrar na sala de briefing**, que abre o Painel, e **Explorar o universo de empresas**, que abre a lista de empresas. Sua escolha é lembrada, então os próximos inícios abrem direto o app. Não é preciso conta nem cadastro.
+Ao iniciar o app, uma tela de boas-vindas oferece duas entradas: **Abrir o calendário de resultados**, que abre o Calendário, e **Explorar empresas em destaque**, que abre a lista de empresas. Voltar ao app a partir do segundo plano pula a tela de boas-vindas. Não é preciso conta nem cadastro.
 
 ### Quais são as cinco abas?
 
-- **Painel**: o pulso do mercado do último trimestre mais os rankings.
+- **Calendário**: onde o app abre, com o calendário de resultados por data ou por empresa.
 - **Empresas**: uma lista das empresas com perfil, com busca e filtros.
 - **Impacto**: um ranking entre empresas dos movimentos de preço após resultados.
-- **Calendário**: o calendário de resultados em grade mensal ou lista agrupada.
 - **Comparar**: escolha até cinco empresas e compare-as lado a lado.
+- **Ajustes**: idioma, aparência, Sobre o EarnCall e o aviso legal.
 
 ### Quais empresas o EarnCall cobre?
 
-O EarnCall traça o perfil detalhado de 20 empresas líderes, da Apple, Microsoft e NVIDIA à TSMC, SAP e Uber, e acompanha o calendário de resultados de 172 das maiores empresas listadas nos EUA entre as 100 maiores do S&P 500, as DJIA 30 e o Nasdaq-100.
+O EarnCall traça o perfil detalhado de 42 empresas líderes, da Apple, JPMorgan e Walmart à Eli Lilly, Exxon Mobil e Boeing, e acompanha o calendário de resultados de 171 das maiores empresas listadas nos EUA entre as 100 maiores do S&P 500, as DJIA 30 e o Nasdaq-100.
 
 ### O EarnCall é grátis?
 
@@ -37,9 +37,9 @@ Sim. O EarnCall é grátis para baixar e todos os recursos atuais estão dispon�
 
 ## Usar o app
 
-### O que o Painel mostra?
+### Como funcionam a lista de acompanhamento e os lembretes?
 
-O Painel resume o último trimestre: quantas empresas são acompanhadas, quantas os analistas classificam como otimistas ou pessimistas, o crescimento médio de receita e a margem bruta média. Os rankings ordenam por maior receita, crescimento mais rápido e maior margem bruta.
+Toque na estrela na página de uma empresa para segui-la. No Calendário, toque no botão de estrela para mostrar apenas as teleconferências das empresas que você segue, tanto em Por data quanto em Por empresa. Na primeira vez que você segue uma empresa, o iOS pergunta se o EarnCall pode enviar notificações; se você permitir, recebe um lembrete às 18h, horário do leste dos EUA, na véspera da divulgação de resultados de cada empresa que você segue. Sua lista de acompanhamento e seus lembretes ficam no seu dispositivo.
 
 ### Como encontro uma empresa?
 
@@ -55,11 +55,11 @@ Para cada uma das últimas teleconferências, o EarnCall compara o preço médio
 
 ### O que a aba Impacto classifica?
 
-A Impacto ordena cada empresa com perfil pela sua reação mais recente após resultados, com um resumo de altas versus baixas e um cartão de Superações vs. Falhas. Ordene por último movimento, movimento versus o S&P 500, movimento médio, volatilidade ou ticker.
+A Impacto ordena cada empresa com perfil pela sua reação mais recente após resultados, com um resumo de altas versus baixas e um cartão de Superações vs. Falhas. Ordene por último movimento, movimento versus o S&P 500, movimento médio, oscilação média ou de A a Z.
 
 ### Como leio o Calendário?
 
-O Calendário mostra o calendário de resultados do mês passado aos próximos três, em grade mensal ou lista agrupada. Cada teleconferência é marcada como Divulgada, Hoje ou Em breve, e as divulgadas mostram o LPA real versus estimado.
+Por data mostra o calendário de resultados do mês passado aos próximos três, em grade mensal ou lista agrupada. Por empresa permite buscar qualquer empresa acompanhada para ver sua próxima teleconferência e até três anos de teleconferências anteriores. Cada teleconferência é marcada como Divulgada, Hoje ou Em breve, e as divulgadas mostram o LPA real versus estimado.
 
 ### Como funciona o Comparar?
 
@@ -99,17 +99,17 @@ Não. Não há conta nem cadastro, e o EarnCall não coleta dados pessoais, não
 
 ### O que sai do meu dispositivo?
 
-Apenas solicitações de dados públicos de mercado: tickers e datas enviados ao Yahoo Finance, SEC EDGAR, Finnhub e ao próprio proxy de transcrições do app para obter dados financeiros públicos, preços, o calendário de resultados e as transcrições das teleconferências. Nenhuma informação pessoal e nenhum identificador de usuário é enviado. Consulte nossa [Política de privacidade](https://bartlettbutter.com/earncall/privacy/pt/) completa.
+Apenas solicitações de dados públicos de mercado: tickers, datas e trimestres enviados a provedores de dados de terceiros para obter dados financeiros públicos, preços, o calendário de resultados, avaliações de analistas e as transcrições das teleconferências. Nenhuma informação pessoal e nenhum identificador de usuário é enviado, e sua lista de acompanhamento nunca sai do seu dispositivo. Consulte nossa [Política de privacidade](https://bartlettbutter.com/earncall/privacy/pt/) completa.
 
 ### Meus dados são armazenados em algum lugar on-line?
 
-Não. Os últimos dados de empresas e o calendário obtidos com sucesso são armazenados em cache apenas no seu dispositivo, para que o app tenha algo a mostrar no próximo início. Desinstalar o app os remove.
+Não. Sua lista de acompanhamento e seus ajustes ficam salvos apenas no seu dispositivo, e os últimos dados de empresas e o calendário obtidos com sucesso são armazenados em cache ali, para que o app tenha algo a mostrar no próximo início. Desinstalar o app remove tudo isso.
 
 ## Permissões
 
 ### Quais permissões o EarnCall solicita?
 
-Nenhuma. O EarnCall não solicita acesso à sua câmera, localização, contatos, microfone ou fotos. Ele faz solicitações de saída comuns de dados públicos de mercado pela rede, para as quais o iOS não pede permissão.
+Apenas uma, e ela é opcional: **Notificações**, solicitada na primeira vez que você segue uma empresa, para que o EarnCall possa lembrar você na véspera da divulgação de resultados de cada empresa que você segue. Se você recusar, seguir empresas continua funcionando, e você pode ativar as notificações depois nos Ajustes do iOS. O EarnCall não solicita acesso à sua câmera, localização, contatos, microfone ou fotos. Suas solicitações de saída comuns de dados públicos de mercado não precisam de permissão, e o iOS não pede permissão para elas.
 
 ## Compatibilidade
 

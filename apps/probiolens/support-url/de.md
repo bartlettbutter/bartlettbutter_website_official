@@ -18,7 +18,7 @@ Wir möchten, dass ProbioLens für dich hervorragend funktioniert. Sieh dir die 
 ### Wie scanne ich ein Etikett?
 
 1. Öffne ProbioLens und wähle, wie du scannen willst: **Ein Produkt scannen**, **Produkte vergleichen** oder **Eine Sammlung scannen**.
-2. Lege optional deine Einkaufsziele fest, damit jeder Scan die passenden Inhaltsstoffe markieren kann.
+2. Öffne optional mit Premium zuerst den Tab **My Goals**, um zu sehen, worauf du auf einem Etikett für deine Einkaufsziele achten solltest.
 3. Fotografiere das Supplement-Facts-Feld oder lade ein Foto aus deiner Mediathek hoch.
 4. Drehe oder schneide das Bild zu, sodass nur das Facts-Feld gelesen wird.
 5. Sieh dir die schnelle Einkaufsübersicht an und öffne dann die tiefe Lernanalyse für mehr.
@@ -90,9 +90,9 @@ Die Forschung zu Probiotika ist oft stammspezifisch. ProbioLens ordnet einen unt
 
 Wo Referenzmengen verfügbar sind, wird die Etikettenmenge als unter, innerhalb oder über dem üblich untersuchten Bereich angezeigt, mit einem klaren Hinweis auf Mengen pro Portion gegenüber pro Tag.
 
-### Wie funktioniert Für dein Ziel einkaufen?
+### Wie funktioniert der Tab My Goals?
 
-Setze ein Ziel, etwa Antibiotika-Einnahme, Reisen, Regelmäßigkeit, Blähungen oder Laktoseverdauung. Vor dem Kauf listet ProbioLens, was die Forschung für dieses Ziel untersucht hat, und die Stammcodes, auf die du achten solltest; danach zeigt jedes gescannte Etikett, welche seiner Inhaltsstoffe passen. Es zeigt, was untersucht wurde, nicht was bei dir wirkt, und alles bleibt auf deinem Gerät.
+Der Tab **My Goals** gehört zu ProbioLens Premium. Wähle beliebige der 12 Einkaufsziele, etwa Antibiotika-Einnahme, Reisen, regelmäßiger Stuhlgang, Blähungen oder Laktoseverdauung, und füge optional unter **About you** (Über dich) Angaben hinzu. Öffne dann **What to Look For** (Worauf du achten solltest): einen Leitfaden dazu, was die Forschung für jedes Ziel untersucht hat, in welchen Mengen und auf welche Stammcodes du auf einem Etikett achten solltest, dazu Hinweise für dich auf Grundlage deiner Angaben. Deine Ziele und Angaben erscheinen nur im Tab My Goals, nicht in Scanergebnissen oder Vergleichen. Es zeigt, was untersucht wurde, nicht was bei dir wirkt, und alles bleibt auf deinem Gerät.
 
 ### Wie speichere ich einen Scan?
 
@@ -128,7 +128,7 @@ Keine. ProbioLens hat keine Konten, keine Analytik, kein Tracking und keine Werb
 
 ### Wie lösche ich meine Daten?
 
-Lösche gespeicherte Scans unter Einstellungen → Scanverlauf löschen und deine Ziele unter Einstellungen → Deine Ziele. Um alles zu entfernen, deinstalliere ProbioLens von deinem Gerät.
+Lösche gespeicherte Scans unter Einstellungen → Privacy & Data (Datenschutz & Daten) → Clear scan history (Scanverlauf löschen) und deine Ziele und Angaben unter Einstellungen → Privacy & Data (Datenschutz & Daten) → Clear goals and details (Ziele und Angaben löschen), was auch im Tab My Goals möglich ist. Um alles zu entfernen, deinstalliere ProbioLens von deinem Gerät.
 
 ## Berechtigungen
 

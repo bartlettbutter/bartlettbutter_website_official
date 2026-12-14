@@ -84,10 +84,10 @@ Stop juggling screenshots, scattered emails, and half-finished spreadsheets. Jou
     </article>
     <article class="marketing-card">
       <h3>Private by default</h3>
-      <p>No accounts, no analytics, no ads. Everything lives on your device and remains usable even when the signal is weak or nonexistent.</p>
+      <p>No accounts, no analytics, no ads. Trips and documents sync across your devices through your own iCloud and remain usable even when the signal is weak or nonexistent.</p>
       <ul class="marketing-list">
         <li>Offline-ready when you are already on the move</li>
-        <li>Simple ownership model for personal trip data</li>
+        <li>Share a trip with the people you invite and plan together</li>
       </ul>
     </article>
   </div>

@@ -83,11 +83,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>目的に合わせて選ぶ</h3>
-      <p>抗生物質の服用、旅行、お通じの規則性など、何のために選ぶかを ProbioLens に伝えると、購入前にその目的で研究された菌株が分かります。</p>
+      <p>ProbioLensプレミアムでは、My Goalsタブで抗生物質の服用、旅行、お通じの規則性など、何のために選ぶかを選ぶと、購入前に目的ごとに研究された菌株が分かります。</p>
       <ul class="marketing-list">
-        <li>目的に対して研究された菌株と量</li>
+        <li>目的ごとに研究された菌株と量</li>
         <li>棚で探すべき菌株コード</li>
-        <li>スキャンごとに合致する成分を表示</li>
+        <li>任意で追加した情報に基づく安全性と適合性のメモ</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ redirect_from:
       <p>下す判断に応じて、1つをスキャン・比較・コレクションから始めます。</p>
     </article>
     <article class="marketing-step">
-      <h3>目的を設定（任意）</h3>
-      <p>何のために選ぶかを ProbioLens に伝えると、各スキャンで合致する成分を強調できます。</p>
+      <h3>目的別ガイドを確認（任意）</h3>
+      <p>プレミアムなら、My Goalsタブを開いて、買い物の目的に合わせてラベルで確認すべき点を確かめられます。</p>
     </article>
     <article class="marketing-step">
       <h3>ラベルを取り込む</h3>

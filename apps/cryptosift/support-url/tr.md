@@ -122,7 +122,7 @@ Bir coin'in grafiği ve risk rakamları, fiyat geçmişine ihtiyaç duyar. Geçm
 
 ### Screener sonuç yerine bir plan ekranı gösteriyor
 
-Screener, CryptoSift Premium'un bir parçasıdır. Zaten abone olduysanız, plan ekranında abone olduğunuz Apple Hesabıyla **Restore Purchases**'a dokunun. "Plans couldn't be loaded" (Planlar yüklenemedi) mesajını görürseniz bağlantınızı kontrol edin ve **Try Again**'e (Tekrar Dene) dokunun.
+Screener, CryptoSift Premium'un bir parçasıdır. Zaten abone olduysanız, plan ekranında abone olduğunuz Apple Hesabıyla **Restore Purchases**'a dokunun. "Couldn't load plans" (Planlar yüklenemedi) mesajını görürseniz bağlantınızı kontrol edin ve **Try Again**'e (Tekrar Dene) dokunun.
 
 ### Screener hiç eşleşme göstermiyor
 

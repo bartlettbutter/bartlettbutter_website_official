@@ -2,7 +2,7 @@
 layout: app-huepick
 title: Huepick
 app_icon: /assets/app-icons/icon_Huepick.png
-app_description: "Estrai palette dalle foto e trasforma le immagini con strumenti creativi. Gratis, privato, senza account."
+app_description: "Trasforma qualsiasi foto in una palette di 12 colori e in palette pronte per i tuoi progetti. Gratis, privato, senza account."
 app_store_url: "https://apps.apple.com/us/app/huepick/id6770318535"
 lang: it
 permalink: /huepick/it/
@@ -12,13 +12,13 @@ redirect_from:
 
 # Guarda i colori in modo diverso. Trasforma qualsiasi foto in una palette.
 
-Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta al suo interno: fino a dodici colori, pronti da copiare, comprendere e rimodellare con strumenti creativi. Niente da digitare, niente ricerche, nessun account e nessun costo.
+Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela i dodici colori chiave che contiene, poi li trasforma in palette di 6 colori per arredamento della casa, interni auto, trucco, moda e design. Niente da digitare, niente da cercare, nessun account e nessun costo.
 
 <!--gallery-->
 
 <div class="marketing-chip-row" aria-label="Huepick highlights">
   <span class="marketing-chip">Palette di 12 colori</span>
-  <span class="marketing-chip">6 strumenti creativi</span>
+  <span class="marketing-chip">5 scenari reali</span>
   <span class="marketing-chip">Gratis da scaricare</span>
   <span class="marketing-chip">Nessun account richiesto</span>
 </div>
@@ -26,15 +26,15 @@ Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta
 <div class="marketing-stat-grid" aria-label="Huepick at a glance">
   <article class="marketing-stat">
     <span class="marketing-stat-value">12</span>
-    <span class="marketing-stat-label">colori dominanti estratti da qualsiasi foto, ciascuno a un tocco dal suo codice esadecimale</span>
+    <span class="marketing-stat-label">colori chiave estratti da qualsiasi foto, ciascuno a un tocco dal suo codice esadecimale</span>
+  </article>
+  <article class="marketing-stat">
+    <span class="marketing-stat-value">5</span>
+    <span class="marketing-stat-label">palette per scenario: Arredamento casa, Interni auto, Trucco, Moda e Design UI e grafico</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">6</span>
-    <span class="marketing-stat-label">strumenti creativi: Isola, Duotone, Tritone, Pixelizza, Sfoca e Glitch</span>
-  </article>
-  <article class="marketing-stat">
-    <span class="marketing-stat-value">100%</span>
-    <span class="marketing-stat-label">privato e offline, con foto e creazioni che restano sul tuo dispositivo</span>
+    <span class="marketing-stat-label">armonie di colore classiche, da Complementare a Monocromatica</span>
   </article>
 </div>
 
@@ -52,42 +52,43 @@ Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta
 <section class="marketing-band" aria-labelledby="hp-why-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Perché gli amanti del colore la scelgono</p>
-    <h2 id="hp-why-title" class="marketing-section-title">Un modo sereno e completo per catturare e creare con il colore.</h2>
-    <p class="marketing-section-intro">Huepick trasforma un momento di ispirazione in una palette che puoi davvero usare, poi prosegue con un'analisi chiara e strumenti creativi, il tutto senza registrazione e senza segnale.</p>
+    <h2 id="hp-why-title" class="marketing-section-title">Un modo calmo e pratico per catturare il colore e metterlo al lavoro.</h2>
+    <p class="marketing-section-intro">Huepick trasforma un momento di ispirazione in palette che puoi davvero usare per progetti reali, il tutto senza registrazione.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
       <h3>Estrai una palette in pochi secondi</h3>
-      <p>Punta la fotocamera su qualsiasi cosa, o scegli una foto dalla tua libreria, e Huepick estrae fino a dodici colori dominanti in un attimo.</p>
+      <p>Punta la fotocamera su qualsiasi cosa, o scegli una foto dalla tua libreria, e Huepick ne estrae i dodici colori chiave in un attimo.</p>
       <ul class="marketing-list">
+        <li>Le aree di colore più ampie, più le luci più chiare e le ombre più profonde</li>
         <li>Tocca qualsiasi campione per copiarne all'istante il codice esadecimale</li>
-        <li>Basta stimare i colori a occhio o indovinare cosa c'è nell'inquadratura</li>
-        <li>Funziona completamente offline, ovunque scocchi l'ispirazione</li>
+        <li>L'estrazione avviene direttamente sul tuo dispositivo, anche offline</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Comprendi i colori che hai catturato</h3>
-      <p>Ogni palette apre una chiara scomposizione visiva che spiega cosa rende efficace un'immagine, non solo quali colori contiene.</p>
+      <h3>Palette per progetti reali</h3>
+      <p>Huepick valuta i colori della tua foto secondo i principi di ogni progetto e crea una palette di 6 colori per ciascuno.</p>
       <ul class="marketing-list">
-        <li>Varietà dei colori, saturazione, luminosità e contrasto a colpo d'occhio</li>
-        <li>Punteggio di diversità, ampiezza delle tinte e una scomposizione colore per colore</li>
-        <li>Suggerimenti intelligenti sugli strumenti abbinati alla tua foto specifica</li>
+        <li>Arredamento casa e Interni auto, abbinati a un colore di pareti e pavimento, o di finiture e sedili, coordinato</li>
+        <li>Trucco e Moda, abbinati a un tono di pelle e a un colore di capelli</li>
+        <li>Design UI e grafico, con una chiara gerarchia di colori primario, secondario e d'accento</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Trasforma le foto in arte</h3>
-      <p>Sei strumenti creativi ti permettono di rimodellare qualsiasi immagine usando i colori della tua palette.</p>
+      <h3>Rendila tua</h3>
+      <p>Non sei mai vincolato a un suggerimento. Crea una palette personalizzata e condividila come una scheda palette pulita.</p>
       <ul class="marketing-list">
-        <li>Isola, Duotone, Tritone, Pixelizza, Sfoca e Glitch</li>
-        <li>Regola con precisione ogni effetto con controlli come intensità, stile e direzione</li>
-        <li>Salva, scarica nelle Foto o condividi le tue creazioni</li>
+        <li>Scegli tra i colori della tua foto o aggiungi i tuoi con il selettore colori</li>
+        <li>Rimuovi ciò che non ti serve e trascina i campioni nell'ordine che preferisci</li>
+        <li>Dai un nome alla tua palette, poi condividila come immagine</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Privato per impostazione predefinita</h3>
-      <p>Nessun account, nessuna analisi, nessuna pubblicità. Le tue foto non lasciano mai il tuo dispositivo e tutto funziona senza connessione.</p>
+      <p>Nessun account, nessuna analisi, nessuna pubblicità. Le tue foto e le tue palette restano sul tuo dispositivo.</p>
       <ul class="marketing-list">
-        <li>Le tue creazioni salvate restano memorizzate localmente</li>
+        <li>La tua galleria è archiviata localmente sul tuo dispositivo</li>
+        <li>Se una foto contiene dati di posizione, solo le sue coordinate vengono inviate ad Apple per trovare il nome del luogo</li>
         <li>Niente per cui registrarsi, e gratis da usare</li>
       </ul>
     </article>
@@ -98,31 +99,31 @@ Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Architettura del prodotto</p>
     <h2 id="hp-modes-title" class="marketing-section-title">Tre spazi in cui lavorare, un flusso di colore coerente in tutto.</h2>
-    <p class="marketing-section-intro">Ogni parte di Huepick risponde a un'intenzione diversa: estrarre i colori, giocarci o tornare a ciò che hai creato, mantenendo sempre lo stesso stile chiaro e tattile.</p>
+    <p class="marketing-section-intro">Pur mantenendo lo stesso stile chiaro e tattile, ogni parte di Huepick risponde a un'intenzione diversa: partire da una foto, esplorare attorno a un singolo colore o tornare a ciò che hai salvato.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Analizza</h3>
-      <p>Estrai una palette di dodici colori ed esplorala con scomposizioni visive dettagliate e suggerimenti sugli strumenti.</p>
+      <h3>Nuova raccolta</h3>
+      <p>Scatta o scegli una foto, guarda i suoi dodici colori, poi genera palette per cinque scenari reali.</p>
       <ul class="marketing-list">
-        <li>Panoramica con punteggio di diversità e ampiezza delle tinte</li>
-        <li>Letture di temperatura, luminosità, contrasto e saturazione</li>
+        <li>Riscatta o cambia la foto in qualsiasi momento</li>
+        <li>Genera palette crea tutti e cinque gli scenari in una volta</li>
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Playground</h3>
-      <p>Rimodella la tua immagine con sei strumenti creativi, guidati da suggerimenti calibrati sulla tua foto.</p>
+      <h3>Armonie di colore</h3>
+      <p>Tieni premuto qualsiasi colore in una palette di scenario per costruire una palette completa attorno a esso.</p>
       <ul class="marketing-list">
-        <li>Isola, Duotone, Tritone, Pixelizza, Sfoca e Glitch</li>
-        <li>Regola ogni effetto con controlli come intensità, stile e direzione</li>
+        <li>Complementare, Analoga, Triadica, Complementare divisa, Tetradica e Monocromatica</li>
+        <li>Ogni armonia ti offre un set di 8 colori</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>Galleria</h3>
-      <p>Ogni creazione che salvi vive qui, pronta da rivedere ogni volta che torna l'ispirazione.</p>
+      <p>Ogni palette che salvi vive qui, raggruppata in base alla foto che l'ha ispirata.</p>
       <ul class="marketing-list">
-        <li>Rimodifica qualsiasi creazione salvata</li>
-        <li>Scarica nelle Foto o condividi con un tocco</li>
+        <li>Fissa in alto le tue raccolte preferite</li>
+        <li>Passa tra i layout Compatto, Standard e Grande</li>
       </ul>
     </article>
   </div>
@@ -131,28 +132,28 @@ Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta
 <section class="marketing-band" aria-labelledby="hp-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Come funziona</p>
-    <h2 id="hp-flow-title" class="marketing-section-title">Da una foto a una creazione finita in cinque semplici passaggi.</h2>
+    <h2 id="hp-flow-title" class="marketing-section-title">Da una foto a una palette salvata in cinque semplici passaggi.</h2>
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
       <h3>Scatta o scegli una foto</h3>
-      <p>Usa la fotocamera su qualsiasi cosa ti ispiri, o scegli una foto esistente dalla tua libreria. Nessun account, nessuna configurazione.</p>
+      <p>Avvia una nuova raccolta, poi usa la fotocamera su qualsiasi cosa ti ispiri o scegli una foto dalla tua libreria. Nessun account, nessuna configurazione.</p>
     </article>
     <article class="marketing-step">
       <h3>Vedi la tua palette</h3>
-      <p>Fino a dodici colori dominanti vengono estratti all'istante. Tocca qualsiasi campione per copiarne il codice esadecimale.</p>
+      <p>Dodici colori chiave vengono estratti in pochi istanti. Tocca qualsiasi campione per copiarne il codice esadecimale.</p>
     </article>
     <article class="marketing-step">
-      <h3>Esplora l'analisi</h3>
-      <p>Esamina tinta, temperatura, luminosità, contrasto e saturazione, poi scopri quali strumenti Huepick consiglia.</p>
+      <h3>Genera palette</h3>
+      <p>Ottieni una palette di 6 colori per ogni scenario: Arredamento casa, Interni auto, Trucco, Moda e Design UI e grafico.</p>
     </article>
     <article class="marketing-step">
-      <h3>Gioca con gli strumenti</h3>
-      <p>Trasforma la tua foto con sei strumenti creativi, guidato da suggerimenti intelligenti per la tua immagine.</p>
+      <h3>Esplora e personalizza</h3>
+      <p>Tieni premuto un colore per esplorare le armonie, oppure crea una palette personalizzata e organizzala a modo tuo.</p>
     </article>
     <article class="marketing-step">
       <h3>Salva e condividi</h3>
-      <p>Conserva le creazioni nella tua galleria, scaricale nelle Foto o condividile direttamente, il tutto offline.</p>
+      <p>Dai un nome alla palette e salvala nella galleria, oppure condividila come immagine della scheda palette.</p>
     </article>
   </div>
 </section>
@@ -165,15 +166,15 @@ Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
       <h3>Costruisci una libreria dei look che ami</h3>
-      <p>Salva qualsiasi creazione e rivedila o rimodificala quando vuoi. Copia con un tocco i codici esadecimali esatti di qualsiasi palette e riutilizzali nel tuo lavoro.</p>
+      <p>Ogni palette che salvi resta raggruppata con la sua foto di origine, pronta da riaprire e modificare in qualsiasi momento. Copia i codici esadecimali esatti con un tocco e riutilizzali in tutto il tuo lavoro.</p>
     </article>
     <article class="marketing-story-card">
       <h3>Fatta per le persone creative</h3>
       <ul class="marketing-list">
-        <li>Designer che scelgono e affinano palette di marca</li>
-        <li>Fotografi e artisti che esplorano moodboard</li>
-        <li>Decoratori fai-da-te e truccatori che abbinano tonalità</li>
-        <li>Sviluppatori che creano interfacce accessibili e coerenti con il brand</li>
+        <li>Proprietari di casa e decoratori che scelgono pittura, pavimenti e accenti</li>
+        <li>Appassionati di moda e truccatori che abbinano i toni</li>
+        <li>Designer e sviluppatori che creano interfacce coerenti con il brand</li>
+        <li>Appassionati di auto che progettano la combinazione di colori di un abitacolo</li>
       </ul>
     </article>
   </div>
@@ -187,14 +188,14 @@ Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Incluso oggi</span>
-      <h3 class="marketing-price-summary">Tutte le funzioni attuali sono disponibili senza costi.</h3>
-      <p>Estrai palette, esplora l'analisi completa, usa tutti e sei gli strumenti creativi e conserva la tua galleria senza account.</p>
+      <h3 class="marketing-price-summary">Tutte le funzionalità sono disponibili senza costi.</h3>
+      <p>Estrai palette, genera tutte e cinque le palette di scenario, esplora le armonie, crea palette personalizzate e conserva la tua galleria senza account.</p>
       <p class="marketing-price-note">Compatibile con iPhone e iPad su iOS 18.6 o successivo.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Approccio alla privacy</span>
-      <h3 class="marketing-price-summary">Nessun server. Nessun cloud. Nessun tracciamento.</h3>
-      <p>Le tue foto non lasciano mai il tuo dispositivo. Estrazione, analisi e ogni strumento creativo funzionano localmente.</p>
+      <h3 class="marketing-price-summary">Nessun account. Nessun cloud. Nessun tracciamento.</h3>
+      <p>Le tue foto non lasciano mai il tuo dispositivo. L'estrazione dei colori e la creazione delle palette avvengono localmente; solo le coordinate di posizione di una foto, se presenti, vengono inviate ad Apple per trovare il nome del luogo.</p>
       <p class="marketing-price-note"><a href="/huepick/privacy/it/">Leggi l'informativa sulla privacy</a></p>
     </article>
   </div>
@@ -202,7 +203,7 @@ Scatta una foto di qualsiasi cosa ti ispiri e Huepick rivela la palette nascosta
 
 <section class="marketing-cta-panel" aria-labelledby="hp-next-title">
   <h2 id="hp-next-title">Pronto a vedere i colori intorno a te?</h2>
-  <p>Scarica Huepick, inizia subito a estrarre palette e tieni i tuoi strumenti creativi a portata di mano ogni volta che scocca l'ispirazione.</p>
+  <p>Scarica Huepick, inizia subito a estrarre palette e tieni a portata di mano le palette per il tuo prossimo progetto ovunque arrivi l'ispirazione.</p>
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/huepick/support/it/">Visita il supporto</a>
     <a class="marketing-inline-link" href="/huepick/privacy/it/">Leggi l'informativa sulla privacy</a>

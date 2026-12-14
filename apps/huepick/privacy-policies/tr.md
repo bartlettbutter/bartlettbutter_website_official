@@ -9,9 +9,9 @@ redirect_from:
   - /privacy-policies/huepick/tr/
 ---
 
-**Yürürlük Tarihi:** 8 Kasım 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
-Huepick, fotoğraflardan renk çıkarmak, paletler oluşturmak ve yaratıcı araçlarla görüntüleri dönüştürmek için ücretsiz bir iOS uygulamasıdır. Bu politika, bilgilerinizi nasıl ele aldığımızı sade bir dille açıklar.
+Huepick, fotoğraflardan renk çıkarıp bunları gerçek projeler için paletlere dönüştüren ücretsiz bir iOS uygulamasıdır. Bu politika, bilgilerinizi nasıl ele aldığımızı sade bir dille açıklar.
 
 ## Kısa Versiyon
 
@@ -19,50 +19,55 @@ Huepick, fotoğraflardan renk çıkarmak, paletler oluşturmak ve yaratıcı ara
 |------|-------|
 | Kişisel veri topluyor musunuz? | Hayır |
 | Fotoğraflarım cihazımdan çıkıyor mu? | Hayır |
+| İnternet üzerinden bir şey gönderiliyor mu? | Yalnızca bir fotoğrafın konum koordinatları, Apple'a, fotoğrafta varsa |
 | Hesap veya oturum açma var mı? | Hayır |
 | İzleme veya analiz var mı? | Hayır |
 | Reklam var mı? | Hayır |
 | Verilerim satılıyor veya paylaşılıyor mu? | Hayır |
 | Çocuklar uygulamayı güvenle kullanabilir mi? | Evet |
 
-Huepick tamamen çevrimdışı çalışır ve hiçbir ağ isteği yapmaz. Bir oluşturulanı paylaşmayı seçmediğiniz sürece hiçbir şey cihazınızdan çıkmaz.
+Renk çıkarma ve palet oluşturma tamamen cihazınızda gerçekleşir. Huepick'in internet üzerinden gönderdiği tek şey, yer adını bulmak için Apple'a gönderilen bir fotoğrafın konum koordinatlarıdır (aşağıdaki "Fotoğraf Konum Verileri" bölümüne bakın). Bir palet kartını paylaşmayı seçmediğiniz sürece başka hiçbir şey cihazınızdan çıkmaz.
 
 ## Hangi Verileri Topluyoruz
 
-**Hiçbiri.** Hiçbir türde kişisel bilgiyi toplamıyor, saklamıyor veya iletmiyoruz. Kullanıcı hesabı yok ve analiz yok.
+**Hiçbir şey.** Hiçbir türde kişisel bilgi toplamıyor veya almıyoruz. Kullanıcı hesabı, analiz ya da verilerinizin ulaşabileceği bir sunucumuz yoktur.
 
 ## Fotoğraflarınız
 
-Bir fotoğraf çektiğinizde veya seçtiğinizde, renk çıkarma, palet oluşturma ve yaratıcı efektler dahil tüm işlemler cihazınızda yerel olarak gerçekleşir. Fotoğraflarınız asla hiçbir yere gönderilmez.
+Bir fotoğraf çektiğinizde veya seçtiğinizde renk çıkarma ve palet oluşturma cihazınızda yerel olarak gerçekleşir. Bir paleti kaydettiğinizde Huepick, galerinizde gösterebilmek için kaynak fotoğrafın orijinal meta verileri dahil bir kopyasını cihazınızdaki uygulamaya özel depolama alanında tutar. Fotoğraflarınız asla yüklenmez.
 
 ## Fotoğraf Konum Verileri
 
-Fotoğraflarınız, meta verilerinde gömülü GPS koordinatları içerebilir. Huepick bu konum verilerini kullanmaz ve hiçbir yere göndermez.
+Birçok fotoğrafın meta verilerinde çekildiği tarih ve GPS koordinatları bulunur. Yeni bir paleti kaydettiğinizde Huepick fotoğrafın tarihini ve, varsa, koordinatlarını okur. Bu koordinatları, şehir ve bölge gibi kısa bir yer adı bulmak için iOS'a yerleşik Apple coğrafi kodlama hizmetine gönderir. Yalnızca koordinatlar gönderilir, fotoğrafın kendisi asla gönderilmez. Yer adı palet ile birlikte cihazınızda saklanır ve bize asla gönderilmez. Fotoğrafta konum verisi yoksa veya çevrimdışıysanız arama yapılmaz. Apple bu isteği [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamında işler. Aramadan kaçınmak için konum verisi olmayan bir fotoğraf seçin; örneğin önce Fotoğraflar uygulamasında fotoğrafın konumunu kaldırın.
 
-## Kaydedilen Oluşturulanlar
+## Kaydedilen Paletler
 
-Playground'dan kaydettiğiniz oluşturulanlar cihazınızda yerel olarak saklanır. Yalnızca paylaşmayı seçerseniz cihazınızdan çıkarlar.
+Kaydettiğiniz paletler, adları, renkleri, kaynak fotoğrafı ve fotoğrafın tarihi ile yer adı dahil olmak üzere cihazınızda yerel olarak saklanır. Paylaştığınız bir palet kartı yalnızca paletin adını, renklerini, renk adlarını ve hex kodlarını içerir ve yalnızca paylaşmayı seçerseniz cihazınızdan çıkar.
 
 ## Üçüncü Taraf Hizmetleri
 
-Yok. Huepick hiçbir üçüncü taraf hizmeti, SDK veya analiz aracı kullanmaz.
+Huepick üçüncü taraf SDK'ları, analiz veya reklam kullanmaz. Yalnızca iOS'a yerleşik şu Apple hizmetlerinden yararlanır:
+
+| Hizmet | Kullanım amacı | Gönderilen veri |
+|--------|----------------|-----------------|
+| [Apple coğrafi kodlama](https://www.apple.com/legal/privacy/) | Bir fotoğrafın koordinatlarını yer adına dönüştürmek | Fotoğrafın GPS koordinatları |
+| [Apple App Store](https://www.apple.com/legal/privacy/) | Ara sıra Apple'ın standart değerlendirme isteğini göstermek | Huepick'ten hiçbir şey; gönderdiğiniz değerlendirme Apple'a gider |
 
 ## Veri Paylaşımı
 
-Verilerinizi kimseye satmıyor, paylaşmıyor veya kiralamıyoruz. Paylaşılacak veri yoktur.
+Verilerinizi kimseye satmıyor, paylaşmıyor veya kiralamıyoruz. Verilerinizi hiçbir zaman almadığımız için paylaşabileceğimiz bir şey yoktur.
 
 ## İzinler
 
 | İzin | Neden Gerekli | Gerekli mi? |
 |------|---------------|-------------|
 | Kamera | Renk çıkarma için fotoğraf çekmek | İsteğe bağlı: Bunun yerine fotoğraf kitaplığınızı kullanabilirsiniz |
-| Fotoğraf Kitaplığı | İşlenmiş görüntüleri fotoğraf kitaplığınıza kaydetmek | İsteğe bağlı |
 
-Mevcut bir fotoğrafı seçmek için Huepick, yalnızca seçtiğiniz fotoğrafları paylaşan standart iOS fotoğraf seçicisini kullanır. Huepick konumunuza erişim istemez.
+Mevcut bir fotoğrafı seçmek için Huepick, yalnızca seçtiğiniz fotoğrafları paylaşan standart iOS fotoğraf seçicisini kullanır; bu nedenle Huepick'in fotoğraf kitaplığınızın tamamına erişmesi hiçbir zaman gerekmez. Huepick cihazınızın konumuna erişim istemez; yalnızca seçtiğiniz bir fotoğrafta zaten kayıtlı olan konum verilerini okur.
 
 ## Verilerinizi Silme
 
-Sunucularımızda hiçbir şey saklamadığımız için bizim tarafımızda silinecek bir şey yoktur. Cihazınızda saklanan tüm oluşturulanlar uygulama içinde tek tek silinebilir veya Huepick'i kaldırarak tamamen kaldırılabilir.
+Sunucularımızda hiçbir şey saklamadığımız için bizim tarafımızda silinecek bir şey yoktur. Cihazınızda saklanan paletler, fotoğrafları ve yer adlarıyla birlikte uygulama içinde tek tek ya da koleksiyon olarak silinebilir veya Huepick kaldırılarak tamamen kaldırılabilir.
 
 ## Haklarınız
 
@@ -74,7 +79,7 @@ Huepick, 13 yaşın altındaki çocuklar (veya yargı bölgenizde geçerli olan 
 
 ## Uluslararası Kullanıcılar
 
-Huepick hiçbir kişisel veri toplamadığından ve hiçbir ağ isteği yapmadığından, kişisel bilgilerin sınır ötesi aktarımı gerçekleşmez.
+Huepick kişisel veri toplamadığından kişisel bilgileri sınır ötesine aktarmıyoruz. Yer adı araması, kendi gizlilik politikası kapsamında bunu başka ülkelerde işleyebilecek olan Apple tarafından yapılır.
 
 ## Bu Politikadaki Değişiklikler
 

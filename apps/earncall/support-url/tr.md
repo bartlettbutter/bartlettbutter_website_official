@@ -17,19 +17,19 @@ EarnCall'un sizin için harika çalışmasını istiyoruz. Hızlı yanıtlar iç
 
 ### EarnCall'u kullanmaya nasıl başlarım?
 
-İlk açılışta bir karşılama ekranı iki giriş sunar: Pano'yu açan **Brifing Odasına Gir** ve şirket listesini açan **Şirket Evrenine Göz At**. Seçiminiz hatırlanır, böylece sonraki açılışlar doğrudan uygulamayı açar. Hesap ve kayıt gerekmez.
+Uygulama başladığında bir karşılama ekranı iki giriş sunar: Takvim'i açan **Bilanço Takvimini Aç** ve şirket listesini açan **Öne Çıkan Şirketlere Göz At**. Arka plandan uygulamaya dönmek karşılama ekranını atlar. Hesap ve kayıt gerekmez.
 
 ### Beş sekme nedir?
 
-- **Pano**: son çeyreğin piyasa nabzı ve lider tabloları.
+- **Takvim**: uygulamanın açıldığı yer; bilanço takvimi tarihe veya şirkete göre.
 - **Şirketler**: profillenen şirketlerin aranabilir, filtrelenebilir listesi.
 - **Impact**: bilanço sonrası fiyat hareketlerinin şirketler arası sıralaması.
-- **Takvim**: aylık ızgara veya gruplanmış listede bilanço takvimi.
 - **Karşılaştır**: beşe kadar şirket seçip yan yana karşılaştırın.
+- **Ayarlar**: dil, görünüm, EarnCall Hakkında ve sorumluluk reddi.
 
 ### EarnCall hangi şirketleri kapsar?
 
-EarnCall, Apple, Microsoft ve NVIDIA'dan TSMC, SAP ve Uber'e kadar 20 lider şirketi derinlemesine profiller ve S&P 500 ilk 100, DJIA 30 ve Nasdaq-100 arasından ABD'de işlem gören en büyük 172 şirketin bilanço takvimini izler.
+EarnCall, Apple, JPMorgan ve Walmart'tan Eli Lilly, Exxon Mobil ve Boeing'e kadar 42 lider şirketi derinlemesine profiller ve S&P 500 ilk 100, DJIA 30 ve Nasdaq-100 arasından ABD'de işlem gören en büyük 171 şirketin bilanço takvimini izler.
 
 ### EarnCall ücretsiz mi?
 
@@ -37,9 +37,9 @@ Evet. EarnCall indirmesi ücretsizdir ve tüm mevcut özellikler ücretsiz kulla
 
 ## Uygulamayı kullanmak
 
-### Pano ne gösterir?
+### İzleme listesi ve hatırlatıcılar nasıl çalışır?
 
-Pano son çeyreği özetler: kaç şirketin izlendiği, analistlerin kaçını yükseliş ya da düşüş olarak değerlendirdiği, ortalama gelir büyümesi ve ortalama brüt marj. Lider tabloları en yüksek gelir, en hızlı büyüme ve en yüksek brüt marja göre sıralar.
+Bir şirketi takip etmek için sayfasındaki yıldıza dokunun. Takvim'de, hem Tarihe Göre hem de Şirkete Göre görünümünde yalnızca takip ettiğiniz şirketlerin telekonferanslarını göstermek için yıldız düğmesine dokunun. Bir şirketi ilk kez takip ettiğinizde iOS, EarnCall'un bildirim göndermesine izin verip vermeyeceğinizi sorar; izin verirseniz, takip ettiğiniz her şirket bilanço açıklamadan önceki akşam ABD Doğu saatiyle 18.00'de bir hatırlatma alırsınız. İzleme listeniz ve hatırlatıcılarınız cihazınızda kalır.
 
 ### Bir şirketi nasıl bulurum?
 
@@ -55,11 +55,11 @@ Son telekonferansların her biri için EarnCall, bir açıklamadan önceki üç 
 
 ### Impact sekmesi neyi sıralar?
 
-Impact, her profillenen şirketi en son bilanço sonrası tepkisine göre sıralar; yükselenler ile düşenlerin özeti ve bir Beats vs. Misses kartıyla. En son harekete, S&P 500'e göre harekete, ortalama harekete, oynaklığa veya sembole göre sıralayın.
+Impact, her profillenen şirketi en son bilanço sonrası tepkisine göre sıralar; yükselenler ile düşenlerin özeti ve bir Beats vs. Misses kartıyla. En son harekete, S&P 500'e göre harekete, ortalama harekete, ortalama salınıma veya A'dan Z'ye göre sıralayın.
 
 ### Takvimi nasıl okurum?
 
-Takvim, geçen aydan önümüzdeki üç aya kadar bilanço takvimini aylık ızgara veya gruplanmış liste olarak gösterir. Her telekonferans Açıklandı, Bugün veya Yaklaşan olarak işaretlenir ve açıklananlar gerçekleşen ile tahmini HBK'yi gösterir.
+Tarihe Göre, geçen aydan önümüzdeki üç aya kadar bilanço takvimini aylık ızgara veya gruplanmış liste olarak gösterir. Şirkete Göre ise izlenen herhangi bir şirketi aratıp bir sonraki telekonferansını ve üç yıla kadar geçmiş telekonferanslarını görmenizi sağlar. Her telekonferans Açıklandı, Bugün veya Yaklaşan olarak işaretlenir ve açıklananlar gerçekleşen ile tahmini HBK'yi gösterir.
 
 ### Karşılaştır nasıl çalışır?
 
@@ -99,17 +99,17 @@ Hayır. Hesap ya da kayıt yoktur ve EarnCall kişisel veri toplamaz, analiz kul
 
 ### Cihazımdan ne çıkar?
 
-Yalnızca kamuya açık piyasa verisi istekleri: kamuya açık finansal verileri, fiyatları, bilanço takvimini ve telekonferans dökümlerini almak için Yahoo Finance, SEC EDGAR, Finnhub ve uygulamanın kendi döküm proxy'sine gönderilen semboller ve tarihler. Hiçbir kişisel bilgi ve hiçbir kullanıcı tanımlayıcısı gönderilmez. Ayrıntılar için tam [Gizlilik Politikamıza](https://bartlettbutter.com/earncall/privacy/tr/) bakın.
+Yalnızca kamuya açık piyasa verisi istekleri: kamuya açık finansal verileri, fiyatları, bilanço takvimini, analist derecelendirmelerini ve telekonferans dökümlerini almak için üçüncü taraf veri sağlayıcılarına gönderilen hisse sembolleri, tarihler ve çeyrekler. Hiçbir kişisel bilgi ve hiçbir kullanıcı tanımlayıcısı gönderilmez; izleme listeniz cihazınızdan asla çıkmaz. Ayrıntılar için tam [Gizlilik Politikamıza](https://bartlettbutter.com/earncall/privacy/tr/) bakın.
 
 ### Verilerim çevrimiçi bir yerde saklanıyor mu?
 
-Hayır. Başarıyla çekilen son şirket verileri ve takvim yalnızca cihazınızda önbelleğe alınır, böylece uygulamanın bir sonraki açılışta gösterecek bir şeyi olur. Uygulamayı kaldırmak bunları siler.
+Hayır. İzleme listeniz ve ayarlarınız yalnızca cihazınızda saklanır; başarıyla çekilen son şirket verileri ve takvim de orada önbelleğe alınır, böylece uygulamanın bir sonraki açılışta gösterecek bir şeyi olur. Uygulamayı kaldırmak bunların tümünü siler.
 
 ## İzinler
 
 ### EarnCall hangi izinleri ister?
 
-Hiçbiri. EarnCall kameranıza, konumunuza, kişilerinize, mikrofonunuza veya fotoğraflarınıza erişim istemez. Ağ üzerinden kamuya açık piyasa verisi için sıradan giden istekler yapar; iOS bunun için izin sormaz.
+Yalnızca bir tane ve isteğe bağlı: **Bildirimler**. Bir şirketi ilk kez takip ettiğinizde istenir; böylece EarnCall, takip ettiğiniz her şirket bilanço açıklamadan önceki akşam size hatırlatma yapabilir. Reddederseniz takip yine çalışır ve bildirimleri daha sonra iOS Ayarları'ndan açabilirsiniz. EarnCall kameranıza, konumunuza, kişilerinize, mikrofonunuza veya fotoğraflarınıza erişim istemez. Kamuya açık piyasa verisi için yaptığı sıradan giden istekler izin gerektirmez ve iOS bunlar için izin sormaz.
 
 ## Uyumluluk
 

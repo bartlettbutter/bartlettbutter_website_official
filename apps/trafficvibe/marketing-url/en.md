@@ -52,7 +52,7 @@ Should I go now, or wait? TrafficVibe answers that before you pick up your keys:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Why commuters choose it</p>
     <h2 id="tv-why-title" class="marketing-section-title">One glance, and you know exactly what's ahead.</h2>
-    <p class="marketing-section-intro">TrafficVibe turns a noisy morning into a single calm check: how your commute is running, what's slowing it down, and when to leave, all without a sign-up or your data leaving the device.</p>
+    <p class="marketing-section-intro">TrafficVibe turns a noisy morning into a single calm check: how your commute is running, what's slowing it down, and when to leave, all without a sign-up, an account, or tracking.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -70,7 +70,7 @@ Should I go now, or wait? TrafficVibe answers that before you pick up your keys:
       <ul class="marketing-list">
         <li>Today's morning and afternoon rush windows, called out</li>
         <li>A heads-up when the worst of rush hour is close</li>
-        <li>Optional reminders a set time before the rush</li>
+        <li>Optional reminders a set time before the rush, with live traffic and road alerts when available</li>
       </ul>
     </article>
     <article class="marketing-card">

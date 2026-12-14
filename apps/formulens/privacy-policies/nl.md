@@ -10,7 +10,7 @@ redirect_from:
   - /privacy-policies/formulalens/nl/
 ---
 
-**Ingangsdatum:** 28 oktober 2026
+**Ingangsdatum:** 13 december 2026
 
 FormuLens helpt je cosmetische ingrediëntenlijsten te begrijpen door ze direct op je apparaat te scannen en te classificeren. We hebben het gebouwd met privacy voorop: we verzamelen je gegevens niet omdat we ze niet nodig hebben.
 
@@ -43,6 +43,7 @@ Je kunt cameratoegang toestaan, of foto's kiezen met de standaard fotokiezer van
 Alle verwerking is lokaal:
 
 - **Tekstextractie**: op het apparaat uitgevoerd door de ingebouwde frameworks van het besturingssysteem.
+- **Tekstopschoning**: op apparaten met Apple Intelligence ingeschakeld schoont Apple's basismodel op het apparaat (het Foundation Models-framework) de herkende ingrediënttekst op: het corrigeert verkeerd gelezen namen en laat tekst weg die geen ingrediënt is. Dit gebeurt volledig op je apparaat.
 - **Ingrediëntidentificatie**: vergeleken met een database die in de app is gebundeld.
 - **Vergelijkingen en routineanalyse**: in het geheugen op je apparaat berekend.
 
@@ -57,15 +58,21 @@ Als je ervoor kiest een analyse op te slaan, worden de resultaten alleen op je a
 - De productcategorie en het analysetype dat je hebt geselecteerd
 - Een kleine miniatuur van de productfoto
 
+Als je het Premium-tabblad My Goal gebruikt, worden ook je huid-, haar- en hoofdhuidproblemen en je volglijst met ingrediënten alleen op je apparaat opgeslagen, en die blijven daar als je abonnement afloopt.
+
 Deze gegevens bevinden zich uitsluitend op je apparaat en worden nooit ergens naartoe verzonden. Ze worden permanent verwijderd wanneer je de app verwijdert, of je kunt op elk moment afzonderlijke items in de app verwijderen. Als je een product verwijdert, wordt ook de miniatuur gewist. De app onthoudt op je apparaat ook je taal- en weergave-instellingen (licht of donker).
 
 ## Optionele externe links
 
 Ingrediëntdetailschermen bevatten optionele links naar referentiesites van derden (INCIDecoder, COSMILE Europe, EWG Skin Deep). Deze links openen alleen wanneer je erop tikt, en ze openen in je browser. FormuLens stuurt deze sites geen persoonlijke informatie; het openen van een link is onderworpen aan het eigen privacybeleid van die site. Op dezelfde manier opent de optie om een recensie te schrijven in Instellingen de App Store alleen wanneer je erop tikt.
 
+## Premium-abonnement
+
+FormuLens biedt een optioneel, automatisch verlengd Premium-abonnement dat het tabblad My Goal ontgrendelt. Aankopen, facturering, verlengingen, herstel en opzeggingen worden volledig door Apple afgehandeld via je Apple-account, met Apple's StoreKit. We ontvangen je naam, betaalgegevens en Apple-accountgegevens niet, en de app heeft geen eigen accounts. De app controleert je abonnementsstatus bij Apple via StoreKit en bewaart die niet zelf. Je kunt je abonnement op elk moment beheren of opzeggen via Instellingen → je naam → Abonnementen; het verwijderen van de app zegt het niet op. Hoe Apple met je gegevens omgaat, staat in het [privacybeleid van Apple](https://www.apple.com/legal/privacy/). Zie de [Gebruiksvoorwaarden](/formulens/terms/nl/) voor alle details over het abonnement.
+
 ## Netwerkverzoeken
 
-Afgezien van optionele links die je ervoor kiest te openen, doet FormuLens **geen netwerkverzoeken** tijdens normaal gebruik. Er is geen telemetrie, geen API's die op de achtergrond worden benaderd en geen gegevensoverdracht op de achtergrond.
+Afgezien van optionele links die je ervoor kiest te openen en de App Store-verzoeken waar Premium op steunt (plannen laden, kopen, herstellen en je abonnementsstatus bij Apple controleren), doet FormuLens **geen netwerkverzoeken** tijdens normaal gebruik. Er is geen telemetrie, geen API's die op de achtergrond worden benaderd en geen gegevensoverdracht op de achtergrond.
 
 ## Diensten van derden
 
@@ -90,6 +97,7 @@ FormuLens vraagt **geen** toegang tot: fotobibliotheek, locatie, contacten, micr
 We beheren geen servers en houden geen gebruikersdatabases bij. Alle gegevens bestaan alleen op je apparaat. Om ze te verwijderen:
 
 - **Afzonderlijke items**: veeg om te verwijderen in de app.
+- **Problemen en volglijst in My Goal**: deselecteer op het tabblad My Goal een probleem of veeg een item van de volglijst weg.
 - **Alle gegevens**: verwijder FormuLens van je apparaat.
 
 ## Je rechten
@@ -102,7 +110,7 @@ FormuLens verzamelt geen gegevens van enige gebruiker, ongeacht leeftijd. De app
 
 ## Internationale gebruikers
 
-Omdat FormuLens geen persoonsgegevens verzamelt en tijdens normaal gebruik geen netwerkverzoeken doet, vindt er geen grensoverschrijdende gegevensoverdracht plaats. De app werkt op dezelfde manier, ongeacht je locatie.
+Omdat FormuLens geen persoonsgegevens verzamelt en we geen servers hebben, dragen we geen gegevens over de grens over. Premium-aankopen worden door Apple verwerkt onder het privacybeleid van Apple. De app werkt op dezelfde manier, ongeacht je locatie.
 
 ## Wijzigingen in dit beleid
 

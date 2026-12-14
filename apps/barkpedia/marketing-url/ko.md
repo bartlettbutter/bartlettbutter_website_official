@@ -12,7 +12,7 @@ redirect_from:
 
 # 모든 개에게는 이야기가 있습니다. 즉시 발견하세요.
 
-어떤 개든 사진을 찍으면 Barkpedia가 품종의 이름을 알려주고, 기질, 역사, 기원, 그리고 흥미로운 사실까지 그 뒤에 담긴 이야기 전체를 열어줍니다. 입력도, 검색도, 비용도 필요 없고, 품종 식별은 신호가 없어도 작동합니다.
+어떤 개든 사진을 찍으면 Barkpedia가 품종의 이름을 알려주고, 기질, 역사, 기원, 그리고 흥미로운 사실까지 그 뒤에 담긴 이야기 전체를 열어줍니다. 입력도, 검색도 필요 없고 무료로 다운로드할 수 있으며, 품종 식별은 신호가 없어도 작동합니다.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">개 지식을 키워주는 두 가지 게임 모드, 품종 퀴즈와 개 상식 퀴즈</span>
+    <span class="marketing-stat-label">개 지식을 키워주는 두 가지 게임 모드, 품종 퀴즈와 강아지 상식</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -79,8 +79,8 @@ redirect_from:
       <p>스캔한 모든 것을 진짜 개 지식을 키워주도록 설계된 두 가지 모드의 게임으로 바꿔보세요.</p>
       <ul class="marketing-list">
         <li>품종 퀴즈: 사진에서 품종을 맞혀보세요</li>
-        <li>개 상식 퀴즈: 속설과 사실의 참·거짓</li>
-        <li>개 상식 퀴즈는 언제든 오프라인으로 즐길 수 있습니다</li>
+        <li>강아지 상식: 속설과 사실의 참·거짓</li>
+        <li>강아지 상식는 언제든 오프라인으로 즐길 수 있습니다</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -122,7 +122,7 @@ redirect_from:
       <p>사진, 사실, 속설을 섞은 두 가지 게임 모드로 지식을 시험해 보세요.</p>
       <ul class="marketing-list">
         <li>획득할 보상 타이틀이 있는 품종 퀴즈</li>
-        <li>빠른 참·거짓 라운드의 개 상식 퀴즈</li>
+        <li>빠른 참·거짓 라운드의 강아지 상식</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>계속 탐색하세요</h3>
-      <p>품종을 검색하고, 세계 지도를 둘러보거나, 언제든 원할 때 품종 퀴즈와 개 상식 퀴즈를 즐기세요.</p>
+      <p>품종을 검색하고, 세계 지도를 둘러보거나, 언제든 원할 때 품종 퀴즈와 강아지 상식를 즐기세요.</p>
     </article>
   </div>
 </section>

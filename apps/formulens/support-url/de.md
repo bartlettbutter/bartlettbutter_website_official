@@ -111,7 +111,7 @@ Wähle **Meine Routine prüfen** und füge ein Produkt pro Schritt in der Reihen
 
 ### Wie speichere ich einen Scan?
 
-Tippe nach der Analyse eines Produkts auf die Speichern-Taste und füge einen eigenen Namen, Tags und Notizen hinzu. FormuLens schlägt anhand deines Fotos einen Namen vor und speichert ein kleines Vorschaubild davon. Dein Produkt erscheint im Tab **Gespeichert**, wo du nach Name, Tag oder Inhaltsstoff suchen und nach Tags filtern kannst.
+Tippe nach der Analyse eines Produkts auf die Speichern-Taste und füge einen eigenen Namen, Tags und Notizen hinzu. FormuLens schlägt anhand deines Fotos einen Namen vor und speichert ein kleines Vorschaubild davon. Dein Produkt erscheint im Tab **My Shelf**, wo du nach Name, Tag oder Inhaltsstoff suchen und nach Tags filtern kannst.
 
 ## Fehlerbehebung
 

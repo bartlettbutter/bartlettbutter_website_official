@@ -68,9 +68,9 @@ El recordatorio más rápido es el que dices. Toca el micrófono, di qué y cuá
     </article>
     <article class="marketing-card">
       <h3>De verdad te llega</h3>
-      <p>Los recordatorios suenan como alarmas prioritarias que atraviesan el modo silencio y Concentración, con una cuenta regresiva en la pantalla bloqueada y la Isla Dinámica.</p>
+      <p>Los recordatorios únicos, diarios y semanales suenan como alarmas prioritarias que atraviesan el modo silencio y Concentración, con una cuenta regresiva en la pantalla bloqueada y la Isla Dinámica.</p>
       <ul class="marketing-list">
-        <li>Recurre a una notificación urgente cuando hace falta</li>
+        <li>Los recordatorios mensuales llegan como notificaciones urgentes, igual que los demás cuando no se permiten las alarmas</li>
         <li>Pospón desde el aviso por el intervalo que elijas (5–60 min)</li>
         <li>Un recordatorio nunca se descarta en silencio</li>
       </ul>
@@ -86,7 +86,7 @@ El recordatorio más rápido es el que dices. Toca el micrófono, di qué y cuá
     </article>
     <article class="marketing-card">
       <h3>Privado por defecto</h3>
-      <p>El reconocimiento de voz se ejecuta en el dispositivo cuando tu idioma lo permite, y los recordatorios se guardan solo en tu dispositivo.</p>
+      <p>El reconocimiento de voz se ejecuta en el dispositivo cuando el modelo de tu idioma está disponible (si no, Apple lo transcribe), y los recordatorios se guardan solo en tu dispositivo.</p>
       <ul class="marketing-list">
         <li>Sin cuentas, sin analíticas, sin anuncios</li>
         <li>Los festivos opcionales solo comparten un código de país con el servicio de festivos</li>
@@ -175,7 +175,7 @@ El recordatorio más rápido es el que dices. Toca el micrófono, di qué y cuá
       <h3>Hecho para rutinas diarias reales</h3>
       <ul class="marketing-list">
         <li>Recordatorios de medicación y citas que atraviesan el silencio</li>
-        <li>Rutinas que se repiten a diario, semanal o mensualmente</li>
+        <li>Rutinas que se repiten a diario o semanalmente como alarmas, o mensualmente como notificaciones</li>
         <li>Una vista opcional de solo lectura de tus eventos de calendario existentes</li>
         <li>Cualquiera para quien escribir recordatorios es más lento que decirlos</li>
       </ul>

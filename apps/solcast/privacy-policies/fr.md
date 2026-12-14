@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/fr/
 ---
 
-**Date d'entrée en vigueur :** 15 novembre 2026
+**Date d'entrée en vigueur :** 13 décembre 2026
 
 Solcast (« l'Application ») est une app de météo et de conseils du quotidien pour iPhone et iPad, gratuite à télécharger avec un abonnement Premium facultatif. Cette politique explique quelles données interviennent quand vous utilisez Solcast, où elles vont et ce que nous ne collectons jamais.
 
@@ -79,8 +79,13 @@ Aucune autre autorisation n'est demandée : ni appareil photo, photos, contacts,
 | [Google](https://policies.google.com/privacy) | Prévisions de pollen | La position consultée et la langue de l'app |
 | Centers for Disease Control and Prevention des États-Unis (CDC) | Activité des maladies respiratoires aux États-Unis | Uniquement le nom de votre État américain |
 | UK Health Security Agency (UKHSA) | Activité des maladies respiratoires en Angleterre | Rien sur votre position |
-| Centre européen de prévention et de contrôle des maladies (ECDC), publié sur GitHub | Activité des maladies respiratoires dans l'UE/EEE | Rien sur votre position |
-| Services nationaux océanographiques et météorologiques : National Oceanic and Atmospheric Administration des États-Unis (NOAA), Autorité cartographique norvégienne (Kartverket), Marine Institute d'Irlande, Land Information New Zealand (LINZ), Institut météorologique danois (DMI) et Pacific Islands Ocean Observing System (PacIOOS) | Marées, température de l'eau et vagues pour les villes côtières | La station la plus proche ou une petite zone autour de la ville. Certains ne reçoivent rien sur votre position |
+| Public Health Scotland | Activité des maladies respiratoires en Écosse | Rien sur votre position |
+| Office fédéral de la santé publique suisse (OFSP) | Activité des maladies respiratoires en Suisse | Rien sur votre position |
+| Centre for Health Protection de Hong Kong (CHP) | Activité des maladies respiratoires à Hong Kong | Rien sur votre position |
+| Japan Institute for Health Security (JIHS) | Activité des maladies respiratoires au Japon | Rien sur votre position (votre préfecture est choisie sur votre appareil) |
+| Institut Robert Koch (RKI), publié sur GitHub | Activité des maladies respiratoires en Allemagne | Rien sur votre position |
+| Centre européen de prévention et de contrôle des maladies (ECDC), publié sur GitHub | Activité des maladies respiratoires dans les autres pays de l'UE/EEE | Rien sur votre position |
+| Services nationaux océanographiques et météorologiques : National Oceanic and Atmospheric Administration des États-Unis (NOAA), Autorité cartographique norvégienne (Kartverket), Marine Institute d'Irlande, Land Information New Zealand (LINZ), Office fédéral maritime et hydrographique d'Allemagne (BSH), Rijkswaterstaat des Pays-Bas, Agence météorologique du Japon (JMA), Institut météorologique danois (DMI) et Pacific Islands Ocean Observing System (PacIOOS) | Marées, température de l'eau et vagues pour les villes côtières | La station la plus proche ou une petite zone autour de la ville. Certains ne reçoivent rien sur votre position |
 
 **Aucun nom, compte, identifiant d'appareil, identifiant publicitaire ni préférence n'est jamais envoyé à ces services.** Comme pour toute connexion internet, chaque service peut voir l'adresse IP de votre appareil lorsque l'app le contacte. Leur traitement de cette adresse relève de leur propre politique de confidentialité.
 

@@ -16,7 +16,7 @@ We want Huepick to work beautifully for you. If something isn't quite right or y
 
 ### How do I extract colors from a photo?
 
-Open the Analyze tab, take a photo or choose one from your library, and Huepick will automatically identify up to 12 dominant colors. No setup required.
+In the Gallery, tap the + button (or "Create First Collection" if your gallery is empty) to start a New Collection. Take a photo or choose one from your library, and Huepick will automatically identify 12 key colors. No setup required.
 
 ### Do I need to create an account?
 
@@ -24,7 +24,7 @@ No. Huepick has no accounts, no sign-up, and no login. Just open the app and sta
 
 ### Is an internet connection required?
 
-No. Everything works offline, including color extraction, color analysis, creative tools, and saving.
+No. Color extraction, scenario palettes, harmonies, custom palettes, and saving all work offline. The only feature that uses the internet is the automatic place-name lookup for photos that contain location data, and it is simply skipped when you're offline.
 
 ### Is Huepick really free?
 
@@ -32,50 +32,58 @@ Yes. Huepick is free to download and every current feature is available from the
 
 ## Using the App
 
-### What are the three tabs?
+### How is the app organized?
 
-- **Analyze**: take or pick a photo, extract a 12-color palette, view detailed color analysis, and get personalized creative tool suggestions
-- **Playground**: transform your photo with six creative tools (Isolate, Duotone, Tritone, Pixelize, Blur, Glitch)
-- **Gallery**: browse, re-edit, download, or share your saved creations
+- **Gallery**: your home base, where saved palettes are grouped by the photo they came from
+- **New Collection**: take or pick a photo, extract a 12-color palette, and tap "Generate Palettes"
+- **Scenario palettes**: 6-color palettes for Home Decor, Car Interior, Makeup, Fashion, and UI & Graphic Design
+- **Harmony explorer**: build palettes around any single color with six classic harmonies
+- **Palette editor**: build, reorder, name, save, and share your own palettes
 
-### How does the color analysis work?
+### How are the scenario palettes made?
 
-After Huepick extracts your 12-color palette, the Analyze tab breaks it down with visual cards: an overview (color variety, diversity score, hue spread), hue distribution, color temperature (warm/cool/neutral), lightness and contrast, saturation, and a per-color breakdown with hex values. Based on your palette, Huepick also suggests which creative tools will suit your photo best.
+Huepick scores your photo's 12 colors against the principles of each project and builds a 6-color palette for each one. Home Decor pairs a matching wall paint and flooring tone with four muted, warm accents. Car Interior pairs a dashboard trim and seat color with dark neutrals and earth tones. Makeup matches a skin tone with warm hues for lips, eyes, blush, contour, and highlight. Fashion matches a hair color and skin tone with confident, contrasting colors. UI & Graphic Design builds a primary, secondary, and accent color, then adds three colors from your photo.
 
 ### How do I copy a hex code?
 
-Tap any color swatch. A brief confirmation appears to let you know the hex code is on your clipboard.
+Tap any color swatch to copy its hex code to your clipboard. In a scenario palette, you can also long-press a swatch and choose "Copy Hex."
 
-### What are the creative tools in Playground?
+### What are the color harmonies?
 
-- **Isolate**: keep selected colors vibrant while the rest becomes grayscale (or vice versa)
-- **Duotone**: remap your image to two tones for a bold, editorial look
-- **Tritone**: remap your image across three tones for a richer, graduated look
-- **Pixelize**: transform into a mosaic of geometric tiles with adjustable tile size
-- **Blur**: add soft, dreamy focus with a choice of blur styles and adjustable intensity
-- **Glitch**: apply RGB channel separation and digital distortion
+Long-press any color in a scenario palette and choose "Explore Harmonies." Pick one of six harmonies to see 8-color palettes built around that color:
 
-### How do I save a creation?
+- **Complementary**: your color plus its opposite on the color wheel
+- **Analogous**: close neighbors on either side of your color
+- **Triadic**: three hues evenly spaced around the color wheel
+- **Split Complementary**: your color plus the two hues beside its opposite
+- **Tetradic**: four hues spaced evenly around the color wheel
+- **Monochromatic**: a single hue in varying saturation and lightness
 
-When using any tool in the Playground, you'll see buttons to save to your Gallery, download to your Photos library, or share directly. You can also reset and try a different look.
+### How do I create a custom palette?
 
-### Can I re-edit something I saved?
+On the scenario palettes screen, tap "Create Custom Palette," or tap the edit button on any scenario card. Tap your photo's colors to add them (up to six), use "Add Custom Color" to pick your own, tap the X on a color to remove it, and drag to reorder. Give your palette a name and tap "Save Palette." You can also share it as a palette card image.
 
-Yes. In the Gallery, long-press any creation and choose "Edit in Playground" to reopen it with the creative tools.
+### Can I edit a palette I saved?
 
-### How do I delete a creation?
+Yes. In the Gallery, tap any palette to reopen it in the editor, make your changes, and tap "Update Palette." You can also long-press a palette and choose "Edit Palette."
 
-Long-press the creation in the Gallery and choose "Delete." You'll be asked to confirm.
+### How do I pin a collection or change the layout?
+
+Swipe right on a collection, or long-press it, and choose "Pin" to keep it at the top of your gallery. Tap the layout button in the Gallery header to switch between Compact, Standard, and Large views.
+
+### How do I delete a palette or a collection?
+
+Long-press a palette and choose "Delete Palette." To remove every palette made from the same photo, swipe left on the collection, or long-press it and choose "Delete Collection." You'll be asked to confirm.
 
 ## Privacy and Data
 
 ### Where is my data stored?
 
-Everything, including your saved creations, is stored locally on your device. We have no servers, no cloud storage, and no access to your data.
+Everything, including your saved palettes and a copy of each source photo, is stored locally on your device. We have no servers, no cloud storage, and no access to your data.
 
 ### Are my photos uploaded anywhere?
 
-Never. All processing happens entirely on your device.
+Never. Color extraction and palette building happen entirely on your device. If a photo contains location data, Huepick sends only its coordinates to Apple to look up a place name, which is then stored with the palette on your device. The photo itself is never sent.
 
 ### What data do you collect?
 
@@ -83,7 +91,7 @@ None. No personal data, no usage analytics, no device identifiers. See our full 
 
 ### What happens if I delete the app?
 
-Uninstalling Huepick permanently removes all saved creations from your device. Since there is no cloud backup or sync, this cannot be undone.
+Uninstalling Huepick permanently removes all saved palettes from your device. Since Huepick has no accounts or cloud sync, we cannot recover them for you.
 
 ## Troubleshooting
 
@@ -95,9 +103,9 @@ Go to your device's Settings → Huepick and confirm Camera access is enabled. I
 
 Color extraction works best with well-lit, clearly focused photos. Try natural lighting, avoid extreme shadows or blown-out highlights, and aim for a variety of tones in the frame.
 
-### A creative tool seems slow
+### I can't find a palette I saved
 
-All processing runs on your device's hardware. Larger, higher-resolution photos may take a moment. This is expected behavior, not a bug.
+Palettes are grouped by the photo they were made from, so look for that photo's collection in the Gallery. Pinned collections appear first, followed by the rest from newest to oldest.
 
 ### The app keeps crashing
 

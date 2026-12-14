@@ -42,7 +42,7 @@ Yes. LinkHQ is free to download and use, with no ads and no account. We may intr
 
 ### Does LinkHQ collect my data?
 
-No. There are no accounts, no analytics, no tracking, and no advertising. Your library is stored only on your device and is never uploaded. See our full [Privacy Policy](https://bartlettbutter.com/linkhq/privacy/) for details.
+No. There are no accounts, no analytics, no tracking, and no advertising. Your library is stored only on your device and is never uploaded, unless you export a backup yourself. See our full [Privacy Policy](https://bartlettbutter.com/linkhq/privacy/) for details.
 
 ### How does LinkHQ sort my links into categories?
 
@@ -92,25 +92,37 @@ Go to Settings and tap Rate LinkHQ. It opens LinkHQ's App Store page, where you 
 
 Go to Settings and tap Delete All Links. After you confirm, every saved link is removed from your device. This can't be undone.
 
+### How do I back up my links or move them to a new device?
+
+Go to Settings and, under Backup, tap Export Links. Choose LinkHQ Backup, which keeps everything, including notes, tags, favorites, and what you've opened, or Browser Bookmarks (HTML) for browsers and other apps, then pick where to save the file in Files, such as iCloud Drive. On your new device, tap Import Links and choose the backup.
+
+### Can I import links from another app?
+
+Yes. Tap Import Links in Settings, under Backup, and choose a LinkHQ backup, a browser bookmarks file, or a CSV export from Pocket, Instapaper, or Raindrop.io. Links you've already saved are skipped. A .zip export needs to be unzipped in Files first.
+
+### Can LinkHQ remind me about links I haven't opened?
+
+Yes. In Settings, under Reminders, turn on Weekly Reminder and choose the day and time. Once a week, LinkHQ suggests one of the links you haven't opened yet, and tapping the notification opens it in LinkHQ. LinkHQ asks for notification permission the first time you turn it on, and reminders are scheduled on your device.
+
+### Can I use Siri, Shortcuts, or Spotlight with LinkHQ?
+
+Yes. Ask Siri, for example "Save a link to LinkHQ" or "Surprise me with LinkHQ", or use the Shortcuts app to save a link, open a saved link, or open a random unopened link. Your saved links also appear in Spotlight: search from the Home Screen for a title, note, tag, or keyword and tap the result to open the link in LinkHQ. The Spotlight index stays on your device.
+
 ## Permissions
 
 ### Does LinkHQ need any special permissions?
 
-No. LinkHQ does not request the microphone, camera, contacts, photos, health data, or location. Saving links from the share sheet and reopening them at their source don't need those permissions.
+Only notifications, and only if you turn on the weekly reminder. LinkHQ does not request the microphone, camera, contacts, photos, health data, or location. Saving links from the share sheet, reopening them at their source, backup and import, Siri and Shortcuts, and Spotlight search don't need any permission.
 
 ### Why does LinkHQ use the network?
 
-Only to look up the links you save. To show a link's title and preview, and to check that it's still available, LinkHQ asks the link's own site, the same request your browser would make, and loads the preview image from wherever that site points. Keywords and topic sorting happen on your device. Your library itself is never uploaded.
+Only to look up the links you save. To show a link's title and preview, and to check that it's still available, LinkHQ asks the link's own site, the same request your browser would make, and loads the preview image from wherever that site points. Keywords and topic sorting happen on your device. Your library itself is never uploaded, unless you export a backup yourself.
 
 ## Troubleshooting
 
 ### A link didn't get a real title
 
 Some sites require sign-in to view their content, so LinkHQ can only use the text that was shared with the link, and a link pasted in by hand keeps its web address as the title until you edit it. Some sites also limit how often they can be looked up. LinkHQ tries again the next time you open the app, so a missing title often fills in on its own. You can always edit the title yourself.
-
-### A saved link doesn't appear right away
-
-A link saved from the share sheet while LinkHQ is open in the background may not appear until you close and reopen the app.
 
 ### Open Original opened the browser instead of the app
 

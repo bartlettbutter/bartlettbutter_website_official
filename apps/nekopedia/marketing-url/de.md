@@ -12,7 +12,7 @@ redirect_from:
 
 # Jede Katze hat eine Geschichte. Entdecke sie sofort.
 
-Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öffnet dann die ganze Geschichte dahinter: Temperament, Geschichte, Herkunft und spannende Fakten. Kein Tippen, keine Suche und keine Kosten, und die Rassenerkennung funktioniert sogar offline.
+Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öffnet dann die ganze Geschichte dahinter: Temperament, Geschichte, Herkunft und spannende Fakten. Kein Tippen, keine Suche, kostenlos herunterladbar, und die Rassenerkennung funktioniert sogar offline.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öf
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">Spielmodi, Rassen-Quiz und Katzen-Trivia, die dein Katzenwissen erweitern</span>
+    <span class="marketing-stat-label">Spielmodi, Foto-Quiz und Katzenwissen, die dein Katzenwissen erweitern</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,8 +78,8 @@ Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öf
       <h3>Lerne und spiele</h3>
       <p>Stell dich der Herausforderung mit zwei Modi, die echtes Katzenwissen aufbauen.</p>
       <ul class="marketing-list">
-        <li>Rassen-Quiz: Errate die Rasse anhand eines Fotos</li>
-        <li>Katzen-Trivia: Richtig-oder-Falsch-Mythen und -Fakten</li>
+        <li>Foto-Quiz: Errate die Rasse anhand eines Fotos</li>
+        <li>Katzenwissen: Richtig-oder-Falsch-Mythen und -Fakten</li>
         <li>Frische Fotos und Fakten, online geladen</li>
       </ul>
     </article>
@@ -121,8 +121,8 @@ Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öf
       <h3>Spielen</h3>
       <p>Teste dein Wissen mit zwei Spielmodi, die Fotos, Fakten und Mythen mischen.</p>
       <ul class="marketing-list">
-        <li>Rassen-Quiz mit Belohnungstiteln zum Verdienen</li>
-        <li>Katzen-Trivia für schnelle Richtig-oder-Falsch-Runden</li>
+        <li>Foto-Quiz mit Belohnungstiteln zum Verdienen</li>
+        <li>Katzenwissen für schnelle Richtig-oder-Falsch-Runden</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öf
     </article>
     <article class="marketing-step">
       <h3>Erkunde weiter</h3>
-      <p>Durchsuche Rassen, streife über die Weltkarte oder spiele Rassen-Quiz und Katzen-Trivia, wann immer du magst.</p>
+      <p>Durchsuche Rassen, streife über die Weltkarte oder spiele Foto-Quiz und Katzenwissen, wann immer du magst.</p>
     </article>
   </div>
 </section>

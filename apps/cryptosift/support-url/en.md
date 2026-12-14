@@ -121,7 +121,7 @@ A coin's chart and risk figures need its price history. When the history can't l
 
 ### The Screener shows a plan screen instead of results
 
-The Screener is part of CryptoSift Premium. If you already subscribed, tap **Restore Purchases** on the plan screen using the Apple Account you subscribed with. If you see "Plans couldn't be loaded," check your connection and tap **Try Again**.
+The Screener is part of CryptoSift Premium. If you already subscribed, tap **Restore Purchases** on the plan screen using the Apple Account you subscribed with. If you see "Couldn't load plans," check your connection and tap **Try Again**.
 
 ### The Screener shows no matches
 

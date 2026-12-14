@@ -1,3 +1,21 @@
+"2026-12-06-linkhq-update":
+  summary: "Bağlantılarınızı yedekleyin, diğer uygulamalardan içe aktarın ve Siri, Kestirmeler ve Spotlight'tan bulun."
+  notes:
+    - "Yedekleme ve diğer uygulamalardan içe aktarma eklendi"
+    - "Açmadığınız bağlantılar için isteğe bağlı haftalık hatırlatıcı eklendi"
+    - "Bağlantıları artık Siri ve Kestirmeler ile kaydedip açabilirsiniz"
+    - "Kaydedilen bağlantılarınız artık Spotlight aramasında görünüyor"
+    - "Yeni paylaşılan bağlantıların hemen görünmemesi sorunu ve diğer hatalar düzeltildi"
+
+"2026-12-06-trafficvibe-update":
+  summary: "Canlı trafik ve yol uyarılarıyla daha akıllı yola çıkış hatırlatıcıları, ayrıca görüntüleme düzeltmeleri."
+  notes:
+    - "Yola çıkış hatırlatıcılarına, mevcut olduğunda canlı trafik ve yol uyarıları eklendi; böylece yola çıkmadan önce sizi neyin beklediğini bilirsiniz"
+    - "Gün doğumu ve gün batımı civarındaki güneş kamaşması değerlendirmeleri iyileştirildi"
+    - "Seyahat ederken mevcut konumunuzdaki şehir artık doğru kalıyor"
+    - "Büyük iPhone'larda yatay moddaki düzen sorunları ve karşılama ekranında gösterilen yıl düzeltildi"
+    - "Güvenlik ve kararlılık iyileştirildi"
+
 "2026-12-03-cryptosift-coming_soon":
   summary: "Sade dille bir kripto piyasası brifingi, 22 gruptaki önde gelen coin'ler ve her coin'in ardındaki riskler; isteğe bağlı Premium Screener ile. iPhone ve iPad için yakında."
 

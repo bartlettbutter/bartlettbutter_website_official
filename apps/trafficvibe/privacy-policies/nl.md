@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/trafficvibe/nl/
 ---
 
-**Ingangsdatum:** 17 september 2026
+**Ingangsdatum:** 13 december 2026
 
 TrafficVibe ("de App") is een gratis iOS-applicatie die je een ochtendbriefing voor je woon-werkverkeer in gewone taal geeft, opgebouwd uit live verkeers-, weer- en kaartgegevens. Je privacy is fundamenteel voor hoe we deze app hebben gebouwd. Hier lees je precies hoe er met je gegevens wordt omgegaan.
 
@@ -22,10 +22,10 @@ TrafficVibe ("de App") is een gratis iOS-applicatie die je een ochtendbriefing v
 | Is er tracking of analyse? | Nee |
 | Zijn er advertenties? | Nee |
 | Worden mijn gegevens verkocht of gedeeld? | Nee |
-| Gebruikt de app mijn locatie? | Alleen als je het inschakelt, en alleen op je apparaat |
+| Gebruikt de app mijn locatie? | Alleen als je het inschakelt, en ze wordt alleen naar de hieronder genoemde gegevensaanbieders gestuurd, nooit naar ons |
 | Kunnen kinderen de app veilig gebruiken? | Ja |
 
-De enige gegevens die extern worden verzonden, zijn wat nodig is om omstandigheden op te halen, zoals een plaatsnaam of coördinaten, naar de aanbieders van kaarten, weer en openbare gegevens die je briefing mogelijk maken.
+De enige gegevens die extern worden verzonden, zijn wat nodig is om omstandigheden op te halen, zoals een plaatsnaam, een zoekopdracht naar een stad of coördinaten, naar de aanbieders van kaarten, weer en openbare gegevens die je briefing mogelijk maken.
 
 ## Welke gegevens we verzamelen
 
@@ -33,7 +33,7 @@ Geen op onze servers. TrafficVibe heeft geen gebruikersaccounts, geen gebruiksan
 
 ## Locatie
 
-TrafficVibe kan je locatie gebruiken om een stad "Huidige locatie" in te stellen, zodat je briefing weerspiegelt waar je je echt bevindt. Dit is optioneel en wordt alleen met jouw toestemming gevraagd (de locatietoestemming "Bij gebruik"). Je locatie wordt op je apparaat gebruikt om omstandigheden op te zoeken en wordt in verzoeken aan die aanbieders alleen meegestuurd als coördinaten die nodig zijn om een resultaat te retourneren. Ze wordt nooit op onze servers opgeslagen, want die hebben we niet.
+TrafficVibe kan je locatie gebruiken om een stad "Huidige locatie" in te stellen, zodat je briefing weerspiegelt waar je je echt bevindt. Dit is optioneel en wordt alleen met jouw toestemming gevraagd (de locatietoestemming "Bij gebruik"). Je locatie wordt in verzoeken aan de hieronder genoemde aanbieders alleen meegestuurd als de coördinaten die nodig zijn om een resultaat te retourneren. Ze wordt nooit op onze servers opgeslagen, want die hebben we niet.
 
 ## Wat op je apparaat blijft
 
@@ -43,28 +43,32 @@ Alle app-gegevens worden lokaal op je apparaat opgeslagen:
 - Voorkeuren zoals eenheden, tijdnotatie en meldingsinstellingen
 - Een opgeslagen kopie van recente omstandigheden zodat de app snel opent
 
-Deze gegevens leven alleen op je apparaat en worden nooit geüpload naar externe servers.
+Deze gegevens worden alleen op je apparaat opgeslagen. De locaties van je steden verlaten het alleen als onderdeel van de hieronder beschreven verzoeken.
 
 ## Diensten van derden
 
-Om je briefing samen te stellen, vraagt TrafficVibe gegevens op bij gevestigde aanbieders van kaarten, weer en openbare gegevens. Elk verzoek bevat alleen wat nodig is om een resultaat te retourneren voor de plaats die je bekijkt, een locatie of een regio, en nooit je identiteit.
+Om je briefing samen te stellen, vraagt TrafficVibe gegevens op bij gevestigde aanbieders van kaarten, weer en openbare gegevens. Elk verzoek bevat alleen wat nodig is om een resultaat te retourneren voor de plaats die je bekijkt (een locatie, een regio of de stad die je zoekt) en nooit je identiteit.
 
-| Wat we opvragen | Waarom | Wat er wordt verzonden |
+| Aanbieder | Wat het levert | Wat er wordt verzonden |
 |---|---|---|
-| Routering, aankomsttijden en plaatsen in de buurt | Om je rit in te schatten en kaartkenmerken te tonen | De relevante coördinaten |
-| Weersomstandigheden | Om regen, sneeuw, ijzel, mist en tegenlicht op je route te signaleren | De relevante coördinaten |
-| Lokale kaartkenmerken en feestdagen | Om tol, overgangen, camera's en rustigere dagen naar voren te halen | Een gebied of land/datum |
-| Brandstofprijzen | Om te tonen of het een goedkope of dure week is om te tanken | Een regio of land |
+| [Apple Maps](https://www.apple.com/legal/privacy/) | Routes en reistijden, de verkeerskaart, steden zoeken, plaatsnamen en tijdzones, en laadpunten voor elektrische auto's, parkeerplaatsen en ov in de buurt | Coördinaten in en rond je stad, en de tekst die je typt als je een stad zoekt |
+| [Apple Weather](https://www.apple.com/legal/privacy/) | Regen, sneeuw, gladheid, mist en verblinding door de zon | De coördinaten van je stad |
+| [TomTom](https://www.tomtom.com/privacy/) | Live verkeersincidenten en snelheden op de weg | De coördinaten van je stad en een gebied eromheen |
+| [Open-Meteo](https://open-meteo.com/en/terms) | Reserveweer als Apple Weather niet beschikbaar is, en het inwoneraantal en land van de stad | De coördinaten van je stad (alleen voor reserveweer) of de naam van de stad |
+| OpenStreetMap-gegevens van openbare Overpass-servers: overpass-api.de en de mirrors van derden overpass.kumi.systems en maps.mail.ru | Snelheidslimieten, snelwegen, tol, overwegen, flitspalen, deelfietsen en straatverlichting | De coördinaten van je stad en een zoekstraal |
+| [US Energy Information Administration (EIA)](https://www.eia.gov/about/privacy_security_policy.php) | Benzineprijzen in de VS | Een Amerikaanse gebiedscode (metropoolregio, staat of regio), geen coördinaten |
+| [OpenVan.camp](https://openvan.camp/en/privacy) | Brandstofprijzen buiten de VS | Niets over je locatie (de prijzen van alle landen worden gedownload) |
+| [Nager.Date](https://date.nager.at/) | Feestdagen | Alleen een landcode en een jaar |
 
-Er worden nooit accounts, apparaat-identifiers, contacten of trackinggegevens in deze verzoeken opgenomen, en geen enkele aanbieder ontvangt een profiel van jou.
+Er worden nooit accounts, apparaat-identifiers, contacten of trackinggegevens in deze verzoeken opgenomen, en geen enkele aanbieder ontvangt een profiel van jou. Zoals bij elke internetverbinding kan elke aanbieder het IP-adres van je apparaat zien wanneer de app contact opneemt. Hoe ze daarmee omgaan, staat in hun eigen privacybeleid.
 
 ## Verwerking op het apparaat
 
-Je briefing en al zijn beoordelingen worden op je apparaat samengesteld uit de omstandigheden die TrafficVibe ophaalt. Je woon-werkrit, de steden en routes die voor jou belangrijk zijn, wordt op je apparaat gebruikt om die omstandigheden op te vragen en wordt nooit geüpload, geprofileerd of gedeeld.
+Je briefing en al zijn beoordelingen worden op je apparaat samengesteld uit de omstandigheden die TrafficVibe ophaalt. Je woon-werkrit, de steden en routes die voor jou belangrijk zijn, wordt op je apparaat gebruikt om die omstandigheden op te vragen. Alleen de hierboven beschreven locaties verlaten je apparaat, en wij profileren of delen ze nooit.
 
 ## Meldingen
 
-Vertrekherinneringen, vertragingswaarschuwingen en incidentmeldingen worden op je apparaat gepland en beoordeeld. Het inschakelen van meldingen stuurt geen persoonsgegevens naar ons of naar een derde partij.
+Vertrekherinneringen, vertragingswaarschuwingen en incidentmeldingen worden op je apparaat gepland en beoordeeld. Als Ververs op achtergrond aanstaat, kan TrafficVibe kort voor een vertrekherinnering op de achtergrond het live verkeer en wegmeldingen controleren, waarbij de coördinaten van de stad van die herinnering naar Apple Maps en TomTom worden gestuurd, en voegt de app wat ze vindt toe aan de herinnering. Als je de app verlaat, kan die ook de paar seconden die iOS toestaat gebruiken om het vernieuwen van opgeslagen kaartgegevens van je steden bij de bovengenoemde aanbieders af te ronden. Het inschakelen van meldingen stuurt geen persoonsgegevens naar ons, en geen enkele aanbieder ontvangt meer dan hierboven beschreven.
 
 ## Gegevensdeling
 
@@ -88,7 +92,7 @@ TrafficVibe verzamelt niet bewust persoonlijke informatie van wie dan ook, inclu
 
 ## Internationale gebruikers
 
-TrafficVibe werkt wereldwijd. Omdat de app geen persoonsgegevens op onze servers verzamelt, vindt er geen grensoverschrijdende overdracht van persoonlijke informatie plaats. Verzoeken aan gegevensaanbieders bevatten alleen de locatie of regio die nodig is om omstandigheden te retourneren, ongeacht waar je bent.
+TrafficVibe werkt wereldwijd. Omdat de app geen persoonsgegevens op onze servers verzamelt, vindt er geen grensoverschrijdende overdracht van persoonlijke informatie plaats. Verzoeken aan gegevensaanbieders bevatten alleen de locatie, regio of zoekopdracht naar een stad die nodig is om omstandigheden te retourneren, ongeacht waar je bent.
 
 ## Wijzigingen in dit beleid
 

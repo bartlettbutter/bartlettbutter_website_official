@@ -17,7 +17,7 @@ Huepick'in sizin için harika çalışmasını istiyoruz. Bir şey tam olarak yo
 
 ### Bir fotoğraftan nasıl renk çıkarırım?
 
-Analiz sekmesini açın, bir fotoğraf çekin veya kitaplığınızdan birini seçin; Huepick otomatik olarak en fazla 12 baskın rengi tanımlar. Kurulum gerekmez.
+Galeride + düğmesine (galeriniz boşsa "İlk Koleksiyonu Oluştur"a) dokunarak yeni bir koleksiyon başlatın. Bir fotoğraf çekin ya da kitaplığınızdan bir tane seçin; Huepick 12 temel rengi otomatik olarak belirlesin. Kurulum gerekmez.
 
 ### Bir hesap oluşturmam gerekiyor mu?
 
@@ -25,7 +25,7 @@ Hayır. Huepick'te hesap, kayıt veya oturum açma yoktur. Sadece uygulamayı a�
 
 ### İnternet bağlantısı gerekli mi?
 
-Hayır. Her şey çevrimdışı çalışır; buna renk çıkarma, renk analizi, yaratıcı araçlar ve kaydetme dahildir.
+Hayır. Renk çıkarma, senaryo paletleri, uyumlar, özel paletler ve kaydetme çevrimdışı çalışır. İnterneti kullanan tek özellik, konum verisi içeren fotoğraflar için otomatik yer adı aramasıdır; çevrimdışıyken bu adım basitçe atlanır.
 
 ### Huepick gerçekten ücretsiz mi?
 
@@ -33,50 +33,58 @@ Evet. Huepick'i indirmek ücretsizdir ve mevcut her özellik, indirdiğiniz anda
 
 ## Uygulamayı Kullanma
 
-### Üç sekme nedir?
+### Uygulama nasıl düzenlenmiş?
 
-- **Analiz**: Bir fotoğraf çekin veya seçin, 12 renkli bir palet çıkarın, ayrıntılı renk analizini görüntüleyin ve kişiselleştirilmiş yaratıcı araç önerileri alın
-- **Playground**: Fotoğrafınızı altı yaratıcı araçla dönüştürün (İzole, Duotone, Tritone, Pikselleştir, Bulanıklaştır, Glitch)
-- **Galeri**: Kaydedilen oluşturmalarınıza göz atın, yeniden düzenleyin, indirin veya paylaşın
+- **Galeri**: kaydedilen paletlerin geldikleri fotoğrafa göre gruplandığı ana sayfanız
+- **Yeni Koleksiyon**: bir fotoğraf çekin veya seçin, 12 renkli bir palet çıkarın ve "Paletleri Oluştur"a dokunun
+- **Senaryo paletleri**: Ev Dekorasyonu, Araç İç Mekânı, Makyaj, Moda ve UI ve Grafik Tasarım için 6 renkli paletler
+- **Uyum gezgini**: altı klasik uyumla herhangi bir rengin etrafında paletler oluşturun
+- **Palet düzenleyici**: kendi paletlerinizi oluşturun, sıralayın, adlandırın, kaydedin ve paylaşın
 
-### Renk analizi nasıl çalışır?
+### Senaryo paletleri nasıl oluşturulur?
 
-Huepick 12 renkli paletinizi çıkardıktan sonra, Analiz sekmesi bunu görsel kartlarla ayrıntılandırır: genel bakış (renk çeşitliliği, çeşitlilik puanı, ton dağılımı aralığı), ton dağılımı, renk sıcaklığı (sıcak/soğuk/nötr), parlaklık ve kontrast, doygunluk ve hex değerleriyle renk bazında ayrıntılı döküm. Paletinize göre Huepick, fotoğrafınıza en uygun yaratıcı araçların hangileri olduğunu da önerir.
+Huepick fotoğrafınızın 12 rengini her projenin ilkelerine göre puanlar ve her biri için 6 renkli bir palet oluşturur. Ev Dekorasyonu, uyumlu bir duvar boyası ve zemin tonunu dört yumuşak, sıcak vurgu rengiyle eşleştirir. Araç İç Mekânı, bir gösterge paneli trim ve koltuk rengini koyu nötrler ve toprak tonlarıyla eşleştirir. Makyaj, bir ten rengini dudaklar, gözler, allık, kontür ve aydınlatıcı için sıcak tonlarla eşleştirir. Moda, bir saç rengi ve ten rengini kendinden emin, kontrastlı renklerle eşleştirir. UI ve Grafik Tasarım birincil, ikincil ve vurgu rengi oluşturur, ardından fotoğrafınızdan üç renk ekler.
 
 ### Bir hex kodunu nasıl kopyalarım?
 
-Herhangi bir renk örneğine dokunun. Hex kodunun panonuzda olduğunu bildiren kısa bir onay görünür.
+Hex kodunu panonuza kopyalamak için herhangi bir renk örneğine dokunun. Bir senaryo paletinde ayrıca bir renk örneğine uzun basıp "Hex Kopyala"yı seçebilirsiniz.
 
-### Playground'daki yaratıcı araçlar nelerdir?
+### Renk uyumları nelerdir?
 
-- **İzole**: Seçili renkleri canlı tutarken geri kalanı gri tonlamaya çevirin (veya tam tersi)
-- **Duotone**: Cesur, editöryel bir görünüm için görüntünüzü iki tona yeniden eşleyin
-- **Tritone**: Daha zengin, dereceli bir görünüm için görüntünüzü üç tona yeniden eşleyin
-- **Pikselleştir**: Ayarlanabilir karo boyutuyla geometrik karolardan oluşan bir mozaiğe dönüştürün
-- **Bulanıklaştır**: Bulanıklık stili seçeneği ve ayarlanabilir yoğunlukla yumuşak, düşsel bir odak ekleyin
-- **Glitch**: RGB kanal ayrımı ve dijital bozulma uygulayın
+Bir senaryo paletindeki herhangi bir renge uzun basın ve "Uyumları Keşfet"i seçin. O rengin etrafında oluşturulmuş 8 renkli paletleri görmek için altı uyumdan birini seçin:
 
-### Bir oluşturmayı nasıl kaydederim?
+- **Tamamlayıcı**: renginiz ve renk çemberindeki karşıtı
+- **Analog**: renginizin her iki yanındaki yakın komşular
+- **Triadik**: renk çemberine eşit aralıklarla dağılmış üç ton
+- **Bölünmüş Tamamlayıcı**: renginiz ve karşıtının iki yanındaki tonlar
+- **Tetradik**: renk çemberine eşit aralıklarla dağılmış dört ton
+- **Monokromatik**: farklı doygunluk ve açıklıkta tek bir ton
 
-Playground'da herhangi bir aracı kullanırken Galerinize kaydetmek, Fotoğraflar kitaplığınıza indirmek veya doğrudan paylaşmak için düğmeler görürsünüz. Ayrıca sıfırlayıp farklı bir görünüm deneyebilirsiniz.
+### Nasıl özel palet oluştururum?
 
-### Kaydettiğim bir şeyi yeniden düzenleyebilir miyim?
+Senaryo paletleri ekranında "Özel Palet Oluştur"a ya da herhangi bir senaryo kartındaki düzenleme düğmesine dokunun. Fotoğrafınızın renklerini eklemek için üzerlerine dokunun (en fazla altı), kendi renginizi seçmek için "Özel Renk Ekle"yi kullanın, bir rengi kaldırmak için üzerindeki X'e dokunun ve sıralamak için sürükleyin. Paletinize bir ad verin ve "Paleti Kaydet"e dokunun. Paleti bir palet kartı görseli olarak da paylaşabilirsiniz.
 
-Evet. Galeride herhangi bir oluşturmaya uzun basın ve yaratıcı araçlarla yeniden açmak için "Playground'da Düzenle"yi seçin.
+### Kaydettiğim bir paleti düzenleyebilir miyim?
 
-### Bir oluşturmayı nasıl silerim?
+Evet. Galeride herhangi bir palete dokunarak düzenleyicide yeniden açın, değişikliklerinizi yapın ve "Paleti Güncelle"ye dokunun. Ayrıca bir palete uzun basıp "Paleti Düzenle"yi seçebilirsiniz.
 
-Galeride oluşturmaya uzun basın ve "Sil"i seçin. Onaylamanız istenir.
+### Bir koleksiyonu nasıl sabitlerim veya düzeni nasıl değiştiririm?
+
+Bir koleksiyonu sağa kaydırın ya da uzun basın ve galerinizin en üstünde tutmak için "Sabitle"yi seçin. Kompakt, Standart ve Büyük görünümler arasında geçiş yapmak için Galeri başlığındaki düzen düğmesine dokunun.
+
+### Bir paleti veya koleksiyonu nasıl silerim?
+
+Bir palete uzun basın ve "Paleti Sil"i seçin. Aynı fotoğraftan oluşturulan tüm paletleri kaldırmak için koleksiyonu sola kaydırın ya da uzun basıp "Koleksiyonu Sil"i seçin. Onaylamanız istenecektir.
 
 ## Gizlilik ve Veriler
 
 ### Verilerim nerede saklanır?
 
-Kaydedilen oluşturmalarınız dahil her şey cihazınızda yerel olarak saklanır. Sunucumuz, bulut depolamamız veya verilerinize erişimimiz yoktur.
+Kaydedilen paletleriniz ve her kaynak fotoğrafın bir kopyası dahil her şey cihazınızda yerel olarak saklanır. Sunucumuz, bulut depolamamız ve verilerinize erişimimiz yoktur.
 
 ### Fotoğraflarım bir yere yükleniyor mu?
 
-Asla. Tüm işlemler tamamen cihazınızda gerçekleşir.
+Asla. Renk çıkarma ve palet oluşturma tamamen cihazınızda gerçekleşir. Bir fotoğraf konum verisi içeriyorsa Huepick yer adını bulmak için yalnızca koordinatlarını Apple'a gönderir; bu ad daha sonra palet ile birlikte cihazınızda saklanır. Fotoğrafın kendisi asla gönderilmez.
 
 ### Hangi verileri topluyorsunuz?
 
@@ -84,7 +92,7 @@ Hiçbiri. Kişisel veri yok, kullanım analizi yok, cihaz tanımlayıcısı yok.
 
 ### Uygulamayı silersem ne olur?
 
-Huepick'i kaldırmak, kaydedilen tüm oluşturmaları cihazınızdan kalıcı olarak kaldırır. Bulut yedeklemesi veya senkronizasyonu olmadığından bu işlem geri alınamaz.
+Huepick'i kaldırmak, kaydedilen tüm paletleri cihazınızdan kalıcı olarak siler. Huepick'te hesap veya bulut senkronizasyonu olmadığından bunları sizin için kurtaramayız.
 
 ## Sorun Giderme
 
@@ -96,9 +104,9 @@ Cihazınızın Ayarlar → Huepick bölümüne gidin ve Kamera erişiminin etkin
 
 Renk çıkarma, iyi aydınlatılmış, net odaklanmış fotoğraflarla en iyi şekilde çalışır. Doğal ışığı deneyin, aşırı gölgelerden veya patlamış parlak noktalardan kaçının ve karede çeşitli tonları hedefleyin.
 
-### Bir yaratıcı araç yavaş görünüyor
+### Kaydettiğim bir paleti bulamıyorum
 
-Tüm işlemler cihazınızın donanımında çalışır. Daha büyük, yüksek çözünürlüklü fotoğraflar bir an sürebilir; bu, beklenen bir davranıştır, hata değildir.
+Paletler oluşturuldukları fotoğrafa göre gruplanır; bu yüzden Galeride o fotoğrafın koleksiyonuna bakın. Sabitlenen koleksiyonlar önce, ardından diğerleri en yeniden en eskiye doğru görünür.
 
 ### Uygulama sürekli çöküyor
 

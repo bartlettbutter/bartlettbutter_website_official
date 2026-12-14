@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/trafficvibe/es/
 ---
 
-**Fecha de entrada en vigor:** 17 de septiembre de 2026
+**Fecha de entrada en vigor:** 13 de diciembre de 2026
 
 TrafficVibe ("la App") es una aplicación gratuita de iOS que te ofrece un resumen matutino de tu trayecto en lenguaje claro, elaborado a partir de datos en vivo de tráfico, tiempo y mapas. Tu privacidad es fundamental en la forma en que construimos esta app. Aquí tienes exactamente cómo se maneja tu información.
 
@@ -22,10 +22,10 @@ TrafficVibe ("la App") es una aplicación gratuita de iOS que te ofrece un resum
 | ¿Hay rastreo o analíticas? | No |
 | ¿Hay anuncios? | No |
 | ¿Se venden o comparten mis datos? | No |
-| ¿La app usa mi ubicación? | Solo si la activas, y solo en tu dispositivo |
+| ¿La app usa mi ubicación? | Solo si la activas, y solo se envía a los proveedores de datos indicados abajo, nunca a nosotros |
 | ¿Pueden los niños usar la app de forma segura? | Sí |
 
-Los únicos datos que se envían externamente son los necesarios para obtener las condiciones, como el nombre de un lugar o unas coordenadas, a los proveedores de mapas, tiempo y datos públicos que hacen posible tu resumen.
+Los únicos datos que se envían externamente son los necesarios para obtener las condiciones, como el nombre de un lugar, una búsqueda de ciudad o unas coordenadas, a los proveedores de mapas, tiempo y datos públicos que hacen posible tu resumen.
 
 ## Qué datos recopilamos
 
@@ -33,7 +33,7 @@ Ninguno en nuestros servidores. TrafficVibe no tiene cuentas de usuario, ni anal
 
 ## Ubicación
 
-TrafficVibe puede usar tu ubicación para configurar una ciudad de "Ubicación actual" y que tu resumen refleje dónde estás realmente. Esto es opcional y solo se solicita con tu permiso (el permiso de ubicación "Mientras se usa"). Tu ubicación se usa en tu dispositivo para consultar las condiciones y se incluye en las solicitudes a esos proveedores solo como las coordenadas necesarias para devolver un resultado. Nunca se almacena en nuestros servidores, porque no tenemos ninguno.
+TrafficVibe puede usar tu ubicación para configurar una ciudad de "Ubicación actual" y que tu resumen refleje dónde estás realmente. Esto es opcional y solo se solicita con tu permiso (el permiso de ubicación "Mientras se usa"). Tu ubicación se incluye en las solicitudes a los proveedores indicados abajo solo como las coordenadas necesarias para devolver un resultado. Nunca se almacena en nuestros servidores, porque no tenemos ninguno.
 
 ## Qué permanece en tu dispositivo
 
@@ -43,28 +43,32 @@ Todos los datos de la app se almacenan localmente en tu dispositivo:
 - Preferencias como unidades, formato de hora y ajustes de alertas
 - Una copia guardada de las condiciones recientes para que la app se abra rápido
 
-Estos datos residen únicamente en tu dispositivo y nunca se suben a servidores externos.
+Estos datos se almacenan solo en tu dispositivo. Las ubicaciones de tus ciudades salen de él únicamente como parte de las solicitudes descritas abajo.
 
 ## Servicios de terceros
 
-Para elaborar tu resumen, TrafficVibe solicita datos a proveedores consolidados de mapas, tiempo y datos públicos. Cada solicitud lleva solo lo necesario para devolver un resultado del lugar que estás viendo (una ubicación o una región) y nunca tu identidad.
+Para elaborar tu resumen, TrafficVibe solicita datos a proveedores consolidados de mapas, tiempo y datos públicos. Cada solicitud lleva solo lo necesario para devolver un resultado del lugar que estás viendo (una ubicación, una región o la ciudad que estás buscando) y nunca tu identidad.
 
-| Qué solicitamos | Por qué | Qué se envía |
+| Proveedor | Qué proporciona | Qué se envía |
 |---|---|---|
-| Rutas, tiempos estimados y lugares cercanos | Para estimar tu trayecto y mostrar funciones del mapa | Las coordenadas pertinentes |
-| Condiciones meteorológicas | Para señalar lluvia, nieve, hielo, niebla y deslumbramiento en tu ruta | Las coordenadas pertinentes |
-| Características de mapas locales y festivos | Para mostrar peajes, pasos, radares y días más tranquilos | Un área o país/fecha |
-| Precios del combustible | Para mostrar si es una semana barata o cara para repostar | Una región o país |
+| [Apple Maps](https://www.apple.com/legal/privacy/) | Rutas y tiempos de viaje, el mapa de tráfico, búsqueda de ciudades, nombres de lugares y zonas horarias, y puntos de carga para vehículos eléctricos, aparcamientos y transporte público cercanos | Coordenadas de tu ciudad y sus alrededores, y el texto que escribes al buscar una ciudad |
+| [Apple Weather](https://www.apple.com/legal/privacy/) | Lluvia, nieve, hielo, niebla y deslumbramiento solar | Las coordenadas de tu ciudad |
+| [TomTom](https://www.tomtom.com/privacy/) | Incidentes de tráfico y velocidades en carretera en tiempo real | Las coordenadas de tu ciudad y una zona a su alrededor |
+| [Open-Meteo](https://open-meteo.com/en/terms) | El tiempo de respaldo cuando Apple Weather no está disponible, y la población y el país de la ciudad | Las coordenadas de tu ciudad (solo para el tiempo de respaldo) o el nombre de la ciudad |
+| Datos de OpenStreetMap de servidores públicos de Overpass: overpass-api.de y los espejos de terceros overpass.kumi.systems y maps.mail.ru | Límites de velocidad, autopistas, peajes, pasos a nivel, radares, bicicletas compartidas y alumbrado público | Las coordenadas de tu ciudad y un radio de búsqueda |
+| [Administración de Información Energética de EE. UU. (EIA)](https://www.eia.gov/about/privacy_security_policy.php) | Precios de la gasolina en EE. UU. | Un código de zona de EE. UU. (área metropolitana, estado o región), sin coordenadas |
+| [OpenVan.camp](https://openvan.camp/en/privacy) | Precios del combustible fuera de EE. UU. | Nada sobre tu ubicación (se descargan los precios de todos los países) |
+| [Nager.Date](https://date.nager.at/) | Festivos | Solo un código de país y un año |
 
-En estas solicitudes nunca se incluyen cuentas, identificadores de dispositivo, contactos ni información de rastreo, y ningún proveedor recibe un perfil tuyo.
+En estas solicitudes nunca se incluyen cuentas, identificadores de dispositivo, contactos ni información de rastreo, y ningún proveedor recibe un perfil tuyo. Como en cualquier conexión a internet, cada proveedor puede ver la dirección IP de tu dispositivo cuando la app se conecta con él. Cómo la tratan lo explican sus propias políticas de privacidad.
 
 ## Procesamiento en el dispositivo
 
-Tu resumen y todas sus valoraciones se elaboran en tu dispositivo a partir de las condiciones que TrafficVibe obtiene. Tu trayecto (las ciudades y rutas que te importan) se usa en tu dispositivo para solicitar esas condiciones y nunca se sube, se perfila ni se comparte.
+Tu resumen y todas sus valoraciones se elaboran en tu dispositivo a partir de las condiciones que TrafficVibe obtiene. Tu trayecto (las ciudades y rutas que te importan) se usa en tu dispositivo para solicitar esas condiciones. Solo las ubicaciones descritas arriba salen de tu dispositivo, y nunca las usamos para crear perfiles ni las compartimos.
 
 ## Notificaciones
 
-Los recordatorios de salida, los avisos de retraso y las alertas de incidentes se programan y evalúan en tu dispositivo. Activar las notificaciones no envía ningún dato personal a nosotros ni a ningún tercero.
+Los recordatorios de salida, los avisos de retraso y las alertas de incidentes se programan y evalúan en tu dispositivo. Si la actualización en segundo plano está activada, TrafficVibe puede consultar en segundo plano el tráfico en tiempo real y los avisos de carretera poco antes de un recordatorio de salida, enviando las coordenadas de la ciudad de ese recordatorio a Apple Maps y TomTom, y añade al recordatorio lo que encuentra. Al salir de la app, también puede usar los pocos segundos que permite iOS para terminar de actualizar los datos de mapa guardados de tus ciudades desde los proveedores anteriores. Activar las notificaciones no nos envía ningún dato personal, y ningún proveedor recibe nada más allá de lo descrito arriba.
 
 ## Compartición de datos
 
@@ -88,7 +92,7 @@ TrafficVibe no recopila conscientemente información personal de nadie, incluido
 
 ## Usuarios internacionales
 
-TrafficVibe funciona en todo el mundo. Como no recopila datos personales en nuestros servidores, no se produce ninguna transferencia transfronteriza de información personal. Las solicitudes a los proveedores de datos contienen solo la ubicación o región necesaria para devolver las condiciones, estés donde estés.
+TrafficVibe funciona en todo el mundo. Como no recopila datos personales en nuestros servidores, no se produce ninguna transferencia transfronteriza de información personal. Las solicitudes a los proveedores de datos contienen solo la ubicación, la región o la búsqueda de ciudad necesaria para devolver las condiciones, estés donde estés.
 
 ## Cambios en esta política
 

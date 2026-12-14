@@ -12,7 +12,7 @@ redirect_from:
 
 # どの犬にも物語がある。それを瞬時に発見。
 
-どんな犬でも写真を撮るだけで、Barkpediaが品種を識別し、その背景にある物語のすべて（性格、歴史、起源、豆知識）を解き放ちます。入力も検索も費用も不要。品種の識別は電波がなくても使えます。
+どんな犬でも写真を撮るだけで、Barkpediaが品種を識別し、その背景にある物語のすべて（性格、歴史、起源、豆知識）を解き放ちます。入力も検索も不要で、ダウンロードは無料。品種の識別は電波がなくても使えます。
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">犬の知識を深めるゲームモード、品種クイズと犬トリビア</span>
+    <span class="marketing-stat-label">犬の知識を深めるゲームモード、犬種クイズと犬のトリビア</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,9 +78,9 @@ redirect_from:
       <h3>学んで、遊ぶ</h3>
       <p>スキャンしたすべてを、本物の犬の知識を育てる2つのモードのゲームに変えましょう。</p>
       <ul class="marketing-list">
-        <li>品種クイズ：写真から品種を当てる</li>
-        <li>犬トリビア：本当か嘘かの俗説と事実</li>
-        <li>犬トリビアはいつでもオフラインで遊べる</li>
+        <li>犬種クイズ：写真から品種を当てる</li>
+        <li>犬のトリビア：本当か嘘かの俗説と事実</li>
+        <li>犬のトリビアはいつでもオフラインで遊べる</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -121,8 +121,8 @@ redirect_from:
       <h3>遊ぶ</h3>
       <p>写真、事実、俗説を織り交ぜた2つのゲームモードで知識を試そう。</p>
       <ul class="marketing-list">
-        <li>報酬タイトルを獲得できる品種クイズ</li>
-        <li>手軽な本当か嘘かの犬トリビア</li>
+        <li>報酬タイトルを獲得できる犬種クイズ</li>
+        <li>手軽な本当か嘘かの犬のトリビア</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>探索を続ける</h3>
-      <p>いつでも品種を検索したり、世界地図を閲覧したり、品種クイズや犬トリビアで遊んだり。</p>
+      <p>いつでも品種を検索したり、世界地図を閲覧したり、犬種クイズや犬のトリビアで遊んだり。</p>
     </article>
   </div>
 </section>

@@ -43,7 +43,7 @@ Oui. LinkHQ est gratuite à télécharger et à utiliser, sans publicité et san
 
 ### LinkHQ collecte-t-elle mes données ?
 
-Non. Il n'y a ni compte, ni analytique, ni pistage, ni publicité. Votre bibliothèque est stockée uniquement sur votre appareil et n'est jamais envoyée. Consultez notre [Politique de confidentialité](https://bartlettbutter.com/linkhq/privacy/fr/) complète pour plus de détails.
+Non. Il n'y a ni compte, ni analytique, ni pistage, ni publicité. Votre bibliothèque est stockée uniquement sur votre appareil et n'est jamais envoyée, sauf si vous exportez vous-même une sauvegarde. Consultez notre [Politique de confidentialité](https://bartlettbutter.com/linkhq/privacy/fr/) complète pour plus de détails.
 
 ### Comment LinkHQ classe-t-elle mes liens en catégories ?
 
@@ -93,25 +93,37 @@ Allez dans Settings et touchez Rate LinkHQ. La page de LinkHQ s'ouvre dans l'App
 
 Allez dans Settings et touchez Delete All Links. Après confirmation, tous les liens enregistrés sont supprimés de votre appareil. Cette action est irréversible.
 
+### Comment sauvegarder mes liens ou les transférer sur un nouvel appareil ?
+
+Allez dans Settings et, sous Backup, touchez Export Links. Choisissez LinkHQ Backup, qui conserve tout, y compris les notes, les tags, les favoris et ce que vous avez déjà ouvert, ou Browser Bookmarks (HTML) pour les navigateurs et d'autres apps, puis choisissez où enregistrer le fichier dans Fichiers, par exemple dans iCloud Drive. Sur votre nouvel appareil, touchez Import Links et choisissez la sauvegarde.
+
+### Puis-je importer des liens depuis une autre app ?
+
+Oui. Touchez Import Links dans Settings, sous Backup, et choisissez une sauvegarde LinkHQ, un fichier de signets de navigateur ou un export CSV de Pocket, Instapaper ou Raindrop.io. Les liens déjà enregistrés sont ignorés. Un export .zip doit d'abord être décompressé dans Fichiers.
+
+### LinkHQ peut-elle me rappeler les liens que je n'ai pas ouverts ?
+
+Oui. Dans Settings, sous Reminders, activez Weekly Reminder et choisissez le jour et l'heure. Une fois par semaine, LinkHQ vous suggère l'un des liens que vous n'avez pas encore ouverts, et toucher la notification l'ouvre dans LinkHQ. LinkHQ demande l'autorisation d'envoyer des notifications la première fois que vous l'activez, et les rappels sont programmés sur votre appareil.
+
+### Puis-je utiliser Siri, Raccourcis ou Spotlight avec LinkHQ ?
+
+Oui. Dites à Siri, par exemple, « Save a link to LinkHQ » ou « Surprise me with LinkHQ », ou utilisez l'app Raccourcis pour enregistrer un lien, ouvrir un lien enregistré ou ouvrir un lien non ouvert au hasard. Vos liens enregistrés apparaissent aussi dans Spotlight : depuis l'écran d'accueil, recherchez un titre, une note, un tag ou un mot-clé, puis touchez le résultat pour ouvrir le lien dans LinkHQ. L'index Spotlight reste sur votre appareil.
+
 ## Autorisations
 
 ### LinkHQ a-t-elle besoin d'autorisations particulières ?
 
-Non. LinkHQ ne demande pas l'accès au micro, à l'appareil photo, aux contacts, aux photos, aux données de santé ni à la localisation. Enregistrer des liens depuis la feuille de partage et les rouvrir à leur source ne nécessite pas ces autorisations.
+Seulement les notifications, et uniquement si vous activez le rappel hebdomadaire. LinkHQ ne demande pas l'accès au micro, à l'appareil photo, aux contacts, aux photos, aux données de santé ni à la localisation. Enregistrer des liens depuis la feuille de partage, les rouvrir à leur source, la sauvegarde et l'importation, Siri et Raccourcis ainsi que la recherche Spotlight ne nécessitent aucune autorisation.
 
 ### Pourquoi LinkHQ utilise-t-elle le réseau ?
 
-Uniquement pour consulter les liens que vous enregistrez. Pour afficher le titre et l'aperçu d'un lien, et vérifier qu'il est toujours disponible, LinkHQ interroge le site du lien lui-même, la même requête que ferait votre navigateur, et charge l'image d'aperçu depuis l'adresse indiquée par ce site. Les mots-clés et le classement par thème se font sur votre appareil. Votre bibliothèque elle-même n'est jamais envoyée.
+Uniquement pour consulter les liens que vous enregistrez. Pour afficher le titre et l'aperçu d'un lien, et vérifier qu'il est toujours disponible, LinkHQ interroge le site du lien lui-même, la même requête que ferait votre navigateur, et charge l'image d'aperçu depuis l'adresse indiquée par ce site. Les mots-clés et le classement par thème se font sur votre appareil. Votre bibliothèque elle-même n'est jamais envoyée, sauf si vous exportez vous-même une sauvegarde.
 
 ## Dépannage
 
 ### Un lien n'a pas obtenu de vrai titre
 
 Certains sites exigent une connexion pour afficher leur contenu ; LinkHQ ne peut alors utiliser que le texte partagé avec le lien, et un lien collé à la main garde son adresse web comme titre jusqu'à ce que vous le modifiiez. Certains sites limitent aussi la fréquence des consultations. LinkHQ réessaie à la prochaine ouverture de l'app, si bien qu'un titre manquant se complète souvent tout seul. Vous pouvez toujours modifier le titre vous-même.
-
-### Un lien enregistré n'apparaît pas tout de suite
-
-Un lien enregistré depuis la feuille de partage pendant que LinkHQ est ouverte en arrière-plan peut n'apparaître qu'après avoir fermé puis rouvert l'app.
 
 ### Open Original a ouvert le navigateur au lieu de l'app
 

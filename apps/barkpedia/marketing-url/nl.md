@@ -12,7 +12,7 @@ redirect_from:
 
 # Elke hond heeft een verhaal. Ontdek het direct.
 
-Maak een foto van een willekeurige hond en Barkpedia noemt het ras, en opent daarna het hele verhaal erachter: temperament, geschiedenis, oorsprong en leuke weetjes. Geen typen, geen zoeken en geen kosten, en rasherkenning werkt zelfs zonder bereik.
+Maak een foto van een willekeurige hond en Barkpedia noemt het ras, en opent daarna het hele verhaal erachter: temperament, geschiedenis, oorsprong en leuke weetjes. Geen typen, geen zoeken en gratis te downloaden, en rasherkenning werkt zelfs zonder bereik.
 
 <!--gallery-->
 
@@ -110,7 +110,7 @@ Maak een foto van een willekeurige hond en Barkpedia noemt het ras, en opent daa
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Verkennen</h3>
+      <h3>Ontdekken</h3>
       <p>Zoek 147 rassen op naam of blader door een interactieve wereldkaart geordend op land van herkomst.</p>
       <ul class="marketing-list">
         <li>Tik op een speld om de rassen uit die regio te zien</li>

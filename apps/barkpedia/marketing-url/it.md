@@ -12,7 +12,7 @@ redirect_from:
 
 # Ogni cane ha una storia. Scoprila all'istante.
 
-Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tutta la storia che vi si cela dietro: temperamento, storia, origine e curiosità. Niente da digitare, niente ricerche e nessun costo, e il riconoscimento della razza funziona anche senza campo.
+Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tutta la storia che vi si cela dietro: temperamento, storia, origine e curiosità. Niente da digitare, niente ricerche e gratuito da scaricare, e il riconoscimento della razza funziona anche senza campo.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tu
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">modalità di gioco, Quiz delle Razze e Curiosità Cinofile, che ampliano le tue conoscenze cinofile</span>
+    <span class="marketing-stat-label">modalità di gioco, Quiz sulle razze e Curiosità sui cani, che ampliano le tue conoscenze cinofile</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,9 +78,9 @@ Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tu
       <h3>Impara e gioca</h3>
       <p>Trasforma tutto ciò che hai scansionato in un gioco con due modalità pensate per ampliare davvero le tue conoscenze cinofile.</p>
       <ul class="marketing-list">
-        <li>Quiz delle Razze: indovina la razza a partire da una foto</li>
-        <li>Curiosità Cinofile: miti e fatti vero o falso</li>
-        <li>Curiosità Cinofile si gioca offline, in qualsiasi momento</li>
+        <li>Quiz sulle razze: indovina la razza a partire da una foto</li>
+        <li>Curiosità sui cani: miti e fatti vero o falso</li>
+        <li>Curiosità sui cani si gioca offline, in qualsiasi momento</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -121,8 +121,8 @@ Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tu
       <h3>Gioca</h3>
       <p>Metti alla prova le tue conoscenze con due modalità di gioco che mescolano foto, fatti e miti.</p>
       <ul class="marketing-list">
-        <li>Quiz delle Razze con titoli di ricompensa da guadagnare</li>
-        <li>Curiosità Cinofile per rapidi round vero o falso</li>
+        <li>Quiz sulle razze con titoli di ricompensa da guadagnare</li>
+        <li>Curiosità sui cani per rapidi round vero o falso</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tu
     </article>
     <article class="marketing-step">
       <h3>Continua a esplorare</h3>
-      <p>Cerca razze, esplora la mappa mondiale o gioca a Quiz delle Razze e Curiosità Cinofile quando vuoi.</p>
+      <p>Cerca razze, esplora la mappa mondiale o gioca a Quiz sulle razze e Curiosità sui cani quando vuoi.</p>
     </article>
   </div>
 </section>

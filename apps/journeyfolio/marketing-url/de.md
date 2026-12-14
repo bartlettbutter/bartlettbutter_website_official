@@ -85,10 +85,10 @@ Hör auf, mit Screenshots, verstreuten E-Mails und halbfertigen Tabellen zu jong
     </article>
     <article class="marketing-card">
       <h3>Standardmäßig privat</h3>
-      <p>Keine Konten, keine Analysen, keine Werbung. Alles lebt auf deinem Gerät und bleibt nutzbar, selbst wenn das Signal schwach oder nicht vorhanden ist.</p>
+      <p>Keine Konten, keine Analysen, keine Werbung. Reisen und Dokumente werden über deine eigene iCloud auf deinen Geräten synchronisiert und bleiben nutzbar, selbst wenn das Signal schwach oder nicht vorhanden ist.</p>
       <ul class="marketing-list">
         <li>Offline-bereit, wenn du bereits unterwegs bist</li>
-        <li>Einfaches Eigentumsmodell für persönliche Reisedaten</li>
+        <li>Teile eine Reise mit den Personen, die du einlädst, und plant gemeinsam</li>
       </ul>
     </article>
   </div>

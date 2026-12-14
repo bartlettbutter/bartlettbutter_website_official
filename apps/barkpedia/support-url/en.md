@@ -20,7 +20,7 @@ Barkpedia uses advanced on-device intelligence to analyze your photo and identif
 
 ### Do I need an internet connection?
 
-Not for most of the experience. Breed identification, saved favorites, breed search, the world map, and Dog Trivia all work entirely offline. Breed detail pages (temperament, history, photos) and the Breed Quiz do require an internet connection to load content.
+Not for most of the experience. Breed identification, saved favorites, breed search, and Dog Trivia all work entirely offline. Breed detail pages (temperament, history, photos) and the Breed Quiz do require an internet connection to load content, and the world map loads its map tiles from Apple Maps.
 
 ### Is Barkpedia really free?
 
@@ -47,7 +47,7 @@ Explore gives you two ways to discover breeds:
 - **Search**: Type any breed name for instant filtering across all 147 breeds.
 - **World Map**: Browse an interactive map showing breed origins by country. Tap a pin to see which breeds come from that region. Use the expand button to view the map in full screen.
 
-Both search and the map work offline.
+Search works offline. The breed origins on the map are built into the app, while the map tiles load from Apple Maps over the internet.
 
 ### How do the Quiz and Trivia games work?
 
@@ -58,7 +58,7 @@ The Breed Quiz requires an internet connection to load photos. Dog Trivia works 
 
 ### Does Barkpedia work on iPad?
 
-Yes. Barkpedia automatically adapts its layout, with tab navigation on iPhone and sidebar navigation on iPad. All five sections (Scan, Favorites, Explore, Quiz, and Trivia) are fully optimized for both devices.
+Yes. Barkpedia automatically adapts its layout, with tab navigation on iPhone and sidebar navigation on iPad. On iPhone, five tabs (Scan, Favorites, Explore, AI Art, and Play) hold everything, with Lifestyle Match, My Collection, the Breed Quiz, and Dog Trivia inside Play. On iPad, the sidebar lists all eight sections directly. Every section is fully optimized for both devices.
 
 ## Privacy and Data
 
@@ -86,11 +86,11 @@ Camera access lets you photograph dogs directly in the app for breed identificat
 
 ### Does Barkpedia need photo library access?
 
-No. To use an existing photo, Barkpedia opens the standard iOS photo picker. You choose the photo, and the app receives only that photo, never the rest of your library, so no photo library permission is requested.
+Only to save AI Art portraits, and only if you choose to. To use an existing photo, Barkpedia opens the standard iOS photo picker. You choose the photo, and the app receives only that photo, never the rest of your library, so no permission to read your library is requested. When you tap **Save to Photos** on an AI Art portrait, iOS asks whether Barkpedia may add photos to your library. This add-only access is optional and doesn't let the app see your existing photos.
 
 ### Does Barkpedia access my location or other data?
 
-No. Camera access is the only permission Barkpedia requests. It does not use location services, contacts, microphone, notifications, or any other sensitive permissions.
+No. Barkpedia requests only camera access and, if you save an AI Art portrait, add-only access to Photos. It does not use location services, contacts, microphone, notifications, or any other sensitive permissions.
 
 ## Troubleshooting
 

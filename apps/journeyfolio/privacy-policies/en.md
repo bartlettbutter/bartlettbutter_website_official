@@ -8,7 +8,7 @@ redirect_from:
   - /privacy-policies/journeyfolio/
 ---
 
-**Effective Date:** November 8, 2026
+**Effective Date:** December 13, 2026
 
 Journeyfolio ("the app") is developed by Bartlett Butter. This policy explains how the app handles your information. The short answer: we don't collect any.
 
@@ -21,6 +21,7 @@ Journeyfolio ("the app") is developed by Bartlett Butter. This policy explains h
 | Is there tracking or analytics? | No |
 | Are there ads? | No |
 | Is my data sold or shared? | No |
+| Is my trip data synced? | Only through your own iCloud account, while iCloud Sync is on |
 | Does the app access my GPS location? | No |
 | Is the app safe for children? | Yes |
 
@@ -30,7 +31,17 @@ Journeyfolio ("the app") is developed by Bartlett Butter. This policy explains h
 
 ## Your Trip Data
 
-All information you create, including destinations, dates, activities, flight numbers, hotel details, attached documents, and notes, is stored **locally on your device only**. This data never leaves your device except when the app communicates with third-party services (described below) to fetch content you've explicitly requested.
+All information you create, including destinations, dates, activities, flight numbers, hotel details, attached documents, and notes, is stored **on your device** and, while iCloud Sync is on, in **your own iCloud account** (see iCloud Sync and Sharing below). Apart from iCloud, this data leaves your device only when the app communicates with third-party services (described below) to fetch content you've explicitly requested.
+
+## iCloud Sync and Sharing
+
+Journeyfolio syncs your trips through Apple's iCloud (CloudKit). iCloud Sync is on by default when you're signed in to iCloud, and you can turn it off anytime in the app's Settings tab under **iCloud Sync**.
+
+- **What syncs.** Your trips, destinations, activities, notes, and attached documents and images are stored in Journeyfolio's area of your own iCloud account, so they appear on your devices signed in to the same Apple Account. Weather, flight, and holiday information isn't synced; each device fetches it again.
+- **Who can access it.** We have no access to your iCloud data. It is stored and protected by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/); Apple's [iCloud data security overview](https://support.apple.com/en-us/102651) explains how it is encrypted.
+- **Shared trips.** When you share a trip, the people you invite, using their own Apple Accounts, can see and edit it, including its activities and attachments. Only people you invite can join. A trip someone shares with you is stored in the owner's iCloud account.
+- **Turning sync off.** While iCloud Sync is off, nothing is sent to iCloud and your changes stay on this device until you turn it back on. Trips already in iCloud stay there.
+- **Deleting.** Deleting a trip you own removes it from your devices, from iCloud, and for everyone you shared it with. Deleting a trip someone shared with you removes it from your devices and you leave the shared trip; the owner and others keep it.
 
 ## Subscriptions and Purchases
 
@@ -46,11 +57,11 @@ When you add a destination or search for places, your search queries are sent to
 
 | Permission | When Requested | Purpose | Data Leaves Device? |
 |-----------|---------------|---------|-------------------|
-| Camera | When you photograph a document | Attach travel documents to activities | No, processed on-device via OCR |
-| Photo Library | Not requested. You choose images in the system photo picker, and the app receives only the ones you pick | Attach saved images to activities and fill in details | No, processed on-device |
+| Camera | When you photograph a document | Attach travel documents to activities | Text is read on-device via OCR; the attached photo syncs to your iCloud while iCloud Sync is on |
+| Photo Library | Not requested. You choose images in the system photo picker, and the app receives only the ones you pick | Attach saved images to activities and fill in details | Processed on-device; the attached images sync to your iCloud while iCloud Sync is on |
 | Notifications | When you turn on Trip Reminders | Remind you the day before each trip begins | No, scheduled on-device |
 
-All permissions are optional. The app functions fully without them. Tickets and documents you add from Files, Photos, or the camera are read on your device, and no images or documents are ever uploaded to external servers.
+All permissions are optional. The app functions fully without them. Tickets and documents you add from Files, Photos, or the camera are read on your device. They are stored with your trip and, while iCloud Sync is on, in your iCloud account and with anyone you share that trip with; they are never uploaded to our servers or to any other service.
 
 ## Third-Party Services
 
@@ -59,23 +70,23 @@ The app connects to the following services solely to display content you've requ
 | Service | Purpose | Data Sent | Privacy Info |
 |---------|---------|-----------|--------------|
 | Apple Weather & Maps | Weather forecasts, location search, timezone resolution | City names, coordinates | [Apple Privacy Policy](https://www.apple.com/legal/privacy/) |
-| Third-party weather service | Fallback weather data | City names | None |
-| Flight data service | Flight schedule verification and live status | Flight numbers, dates | None |
-| Public holiday service | Public holiday information | Country codes, year | None |
+| OpenWeather | Fallback weather data when Apple Weather is unavailable | City names | [OpenWeather Privacy Policy](https://openweather.co.uk/privacy-policy) |
+| FlightAware AeroAPI | Flight schedule verification and live status (Premium) | Flight numbers, dates | [FlightAware Privacy Policy](https://www.flightaware.com/about/privacy/) |
+| Nager.Date | Public holiday information | Country codes, year | [Nager.Date Privacy Policy](https://date.nager.at/legal/privacy) |
 
 ## Data Sharing
 
-We do not sell, rent, license, or share your data with any third parties. The only network communication the app makes is the service requests listed above.
+We do not sell, rent, license, or share your data with any third parties. Apart from iCloud sync and sharing, described above, the only network communication the app makes is the service requests listed above.
 
 ## Data Retention and Deletion
 
-Your trip data persists on your device until you choose to delete it, either within the app or by uninstalling. Uninstalling permanently removes all stored data. There is no cloud backup or sync.
+Your trip data persists on your device, and in your iCloud account while iCloud Sync is on, until you choose to delete it. Deleting a trip in the app also removes it from iCloud. Uninstalling the app removes the data stored on that device, but trips already synced stay in your iCloud account and return if you reinstall the app on a device signed in to the same Apple Account.
 
 **You are always in control.** Delete any trip or activity at any time by swiping left within the app.
 
 ## Your Rights
 
-Because Journeyfolio stores all data locally and collects nothing on our end, you already have complete control over your information. You can view, edit, or delete your data at any time directly within the app, with no request to us required.
+Because Journeyfolio keeps your data on your device and in your own iCloud account, and collects nothing on our end, you already have complete control over your information. You can view, edit, or delete your data at any time directly within the app, with no request to us required.
 
 ## Children's Privacy
 
@@ -83,7 +94,7 @@ Journeyfolio does not knowingly collect information from anyone, including child
 
 ## International Users
 
-No cross-border transfer of personal information occurs because no personal information is collected. Network requests to third-party services contain only destination-related queries (city names, flight numbers, country codes) and no personal data or device identifiers, regardless of your location.
+No cross-border transfer of personal information occurs on our end because no personal information is collected. Trip data you sync through iCloud is stored by Apple under its own privacy policy. Network requests to third-party services contain only destination-related queries (city names, flight numbers, country codes) and no personal data or device identifiers, regardless of your location.
 
 ## Changes to This Policy
 

@@ -10,7 +10,7 @@ redirect_from:
   - /privacy-policies/formulalens/es/
 ---
 
-**Fecha de entrada en vigor:** 28 de octubre de 2026
+**Fecha de entrada en vigor:** 13 de diciembre de 2026
 
 FormuLens te ayuda a entender las listas de ingredientes cosméticos escaneándolas y clasificándolas directamente en tu dispositivo. La construimos con la privacidad por delante: no recopilamos tus datos porque no los necesitamos.
 
@@ -43,6 +43,7 @@ Puedes permitir el acceso a la cámara o elegir fotos con el selector de fotos e
 Todo el procesamiento es local:
 
 - **Extracción de texto**: realizada en el dispositivo por los marcos integrados del sistema operativo.
+- **Limpieza del texto**: en dispositivos con Apple Intelligence activado, el modelo fundacional en el dispositivo de Apple (el framework Foundation Models) depura el texto de ingredientes reconocido, corrigiendo nombres mal leídos y descartando el texto que no es un ingrediente. Funciona íntegramente en tu dispositivo.
 - **Identificación de ingredientes**: cotejada con una base de datos incluida dentro de la aplicación.
 - **Comparaciones y análisis de rutina**: calculados en la memoria de tu dispositivo.
 
@@ -57,15 +58,21 @@ Si eliges guardar un análisis, los resultados se almacenan únicamente en tu di
 - La categoría de producto y el tipo de análisis que seleccionaste
 - Una pequeña miniatura de la foto del producto
 
+Si usas la pestaña My Goal de Premium, tus necesidades de piel y de cabello y cuero cabelludo y tu lista de vigilancia de ingredientes también se almacenan únicamente en tu dispositivo, y permanecen allí si tu suscripción termina.
+
 Estos datos residen únicamente en tu dispositivo y nunca se transmiten a ninguna parte. Se eliminan permanentemente cuando desinstalas la aplicación, o puedes retirar elementos individuales en cualquier momento dentro de la aplicación. Al eliminar un producto también se borra su miniatura. La aplicación además recuerda en tu dispositivo tus ajustes de idioma y apariencia (claro u oscuro).
 
 ## Enlaces Externos Opcionales
 
 Las pantallas de detalle de ingredientes incluyen enlaces opcionales a sitios de referencia de terceros (INCIDecoder, COSMILE Europe, EWG Skin Deep). Estos enlaces solo se abren cuando los tocas, y se abren en tu navegador. FormuLens no envía ninguna información personal a estos sitios; abrir un enlace está sujeto a las propias prácticas de privacidad de ese sitio. Del mismo modo, la opción para escribir una reseña en Ajustes abre la App Store solo cuando la tocas.
 
+## Suscripción Premium
+
+FormuLens ofrece una suscripción Premium opcional de renovación automática que desbloquea la pestaña My Goal. Las compras, la facturación, las renovaciones, las restauraciones y las cancelaciones las gestiona íntegramente Apple a través de tu cuenta de Apple, mediante StoreKit de Apple. No recibimos tu nombre, tus datos de pago ni la información de tu cuenta de Apple, y la aplicación no tiene cuentas propias. La aplicación comprueba el estado de tu suscripción con Apple mediante StoreKit y no lo almacena por su cuenta. Puedes gestionar o cancelar tu suscripción en cualquier momento en Ajustes → tu nombre → Suscripciones; eliminar la aplicación no la cancela. El tratamiento de tus datos por parte de Apple se describe en la [Política de privacidad de Apple](https://www.apple.com/legal/privacy/). Consulta los [Términos de uso](/formulens/terms/es/) para ver los detalles de la suscripción.
+
 ## Solicitudes de Red
 
-Aparte de los enlaces opcionales que elijas abrir, FormuLens **no realiza ninguna solicitud de red** durante el uso normal. No hay telemetría, ni API contactadas en segundo plano, ni transferencias de datos en segundo plano.
+Aparte de los enlaces opcionales que elijas abrir y de las solicitudes a la App Store de las que depende Premium (cargar los planes, comprar, restaurar y comprobar el estado de tu suscripción con Apple), FormuLens **no realiza ninguna solicitud de red** durante el uso normal. No hay telemetría, ni API contactadas en segundo plano, ni transferencias de datos en segundo plano.
 
 ## Servicios de Terceros
 
@@ -90,6 +97,7 @@ FormuLens **no** solicita acceso a: biblioteca de fotos, ubicación, contactos, 
 No operamos ningún servidor ni mantenemos ninguna base de datos de usuarios. Todos los datos existen únicamente en tu dispositivo. Para eliminarlos:
 
 - **Elementos individuales**: desliza para eliminar dentro de la aplicación.
+- **Necesidades y lista de vigilancia de My Goal**: en la pestaña My Goal, desmarca una necesidad o desliza una entrada de la lista de vigilancia para eliminarla.
 - **Todos los datos**: desinstala FormuLens de tu dispositivo.
 
 ## Tus Derechos
@@ -102,7 +110,7 @@ FormuLens no recopila datos de ningún usuario, independientemente de su edad. L
 
 ## Usuarios Internacionales
 
-Como FormuLens no recopila datos personales y no realiza solicitudes de red durante el uso normal, no se produce ninguna transferencia de datos transfronteriza. La aplicación funciona de la misma manera independientemente de tu ubicación.
+Como FormuLens no recopila datos personales y no opera servidores, no realizamos transferencias de datos transfronterizas. Las compras de Premium las gestiona Apple conforme a la Política de privacidad de Apple. La aplicación funciona de la misma manera independientemente de tu ubicación.
 
 ## Cambios en esta Política
 

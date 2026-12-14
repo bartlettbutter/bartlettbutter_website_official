@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">通勤者为何选择它</p>
     <h2 id="tv-why-title" class="marketing-section-title">看一眼，就清楚前方等着你的是什么。</h2>
-    <p class="marketing-section-intro">TrafficVibe 把喧闹的清晨变成一次平静的查看：你的通勤如何、什么在拖慢它、何时出发，无需注册，你的数据也不会离开设备。</p>
+    <p class="marketing-section-intro">TrafficVibe 把喧闹的清晨变成一次平静的查看：你的通勤如何、什么在拖慢它、何时出发，无需注册、无需账户，也没有追踪。</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>标出今天上午和下午的高峰时段</li>
         <li>最堵的时候临近时提醒你</li>
-        <li>可选提醒，在高峰前按你设定的时间送达</li>
+        <li>可选提醒，在高峰前按你设定的时间送达，并在可用时附上实时路况和道路警报</li>
       </ul>
     </article>
     <article class="marketing-card">

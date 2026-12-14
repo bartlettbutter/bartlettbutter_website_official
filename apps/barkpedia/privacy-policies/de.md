@@ -9,9 +9,9 @@ redirect_from:
   - /privacy-policies/barkpedia/de/
 ---
 
-**Gültig ab:** 8. November 2026
+**Gültig ab:** 13. Dezember 2026
 
-Barkpedia („die App") ist eine kostenlose iOS-Anwendung, die Hunderassen anhand von Fotos identifiziert. Ihre Privatsphäre ist grundlegend dafür, wie wir diese App entwickelt haben. Hier erfahren Sie genau, wie Ihre Informationen verarbeitet werden.
+Barkpedia („die App") ist eine iOS-Anwendung, die kostenlos heruntergeladen werden kann, ein optionales Premium-Abonnement bietet und Hunderassen anhand von Fotos identifiziert. Ihre Privatsphäre ist grundlegend dafür, wie wir diese App entwickelt haben. Hier erfahren Sie genau, wie Ihre Informationen verarbeitet werden.
 
 ## Die Kurzfassung
 
@@ -31,21 +31,33 @@ Barkpedia („die App") ist eine kostenlose iOS-Anwendung, die Hunderassen anhan
 
 ## Wie Ihre Fotos Verarbeitet Werden
 
-Die App fordert die Kamera-Berechtigung ausschließlich an, damit Sie Hunde für die Rassenerkennung fotografieren können. Um ein vorhandenes Foto zu verwenden, öffnet die App die standardmäßige iOS-Fotoauswahl. Sie wählen das Foto aus, und die App erhält nur dieses Foto, ohne Zugriff auf den Rest Ihrer Fotomediathek. Fotos, die Sie aufnehmen oder auswählen, werden vollständig auf Ihrem Gerät mit geräteinterner Intelligenz analysiert. **Ihre Fotos werden niemals auf einen Server hochgeladen.**
+Die App fordert die Kamera-Berechtigung ausschließlich an, damit Sie Hunde für die Rassenerkennung fotografieren können. Um ein vorhandenes Foto zu verwenden, öffnet die App die standardmäßige iOS-Fotoauswahl. Sie wählen das Foto aus, und die App erhält nur dieses Foto, ohne Zugriff auf den Rest Ihrer Fotomediathek. Fotos, die Sie aufnehmen oder auswählen, werden vollständig auf Ihrem Gerät mit geräteinterner Intelligenz analysiert. Wenn Sie KI-Kunst-Porträts erstellen (eine Premium-Funktion), werden diese auf Ihrem Gerät von Apples Image Playground, einem Teil von Apple Intelligence, aus Ihrem Foto und dem gewählten Stil erzeugt. Die App bewahrt die Porträts nicht auf. Wenn Sie auf „In Fotos sichern" tippen, bittet die App um Nur-Hinzufügen-Zugriff, um dieses Porträt in Ihrer Fotomediathek zu sichern; Ihre Mediathek kann sie nicht lesen. **Ihre Fotos werden niemals auf einen Server hochgeladen.**
 
 ## Was auf Ihrem Gerät Gespeichert Wird
 
 - **Favoriten**: Rassen-Scan-Ergebnisse, die Sie speichern möchten, werden ausschließlich lokal auf Ihrem Gerät gespeichert.
 - **Entdecken-Daten**: Der Rassen-Suchindex und die Herkunftsland-Kartendaten sind in der App selbst enthalten.
-- **Kartendarstellung**: Die interaktive Weltkarte verwendet Apple Karten (MapKit), die lokal auf Ihrem Gerät dargestellt wird.
+- **Kartendarstellung**: Die interaktive Weltkarte verwendet Apple Karten (MapKit). Die Rassenmarkierungen stammen aus den oben genannten integrierten Daten, die Kartenkacheln werden dagegen von Apple Karten geladen (siehe Netzwerkanfragen).
 
 Keine dieser Daten wird nach außen übertragen. Alle werden automatisch gelöscht, wenn Sie die App löschen.
 
 ## Netzwerkanfragen
 
-Die App verbindet sich ausschließlich mit externen Referenzdiensten für Hunderassen, um Anzeigeinhalte abzurufen: Rassenprofile (Temperament, Statistiken, Geschichte), Rassenbilder und Quizfotos. Dies sind standardmäßige Anfragen zum Abrufen von Inhalten.
+Die App verbindet sich mit diesen Diensten ausschließlich, um Anzeigeinhalte abzurufen:
+
+- **The Dog API** (thedogapi.com): Rassenprofile (Temperament, Statistiken, Geschichte) und Rassenfarben. Die Anfragen rufen die Rassenliste oder die Farben einer Rasse ab.
+- **dogapi.dog**: Ersatz-Rassenprofile und, wenn die App auf Englisch eingestellt ist, Hundefakten. Die Anfragen rufen die Rassenliste oder eine Reihe von Fakten ab.
+- **Dog CEO** (dog.ceo): Rassenfotos für Detailseiten und das Rassen-Quiz. Die Anfragen enthalten den Rassennamen.
+- **Wikipedia** (wikipedia.org): Ersatz-Rassenfotos, bereitgestellt von Wikimedia. Die Anfragen enthalten den Rassennamen.
+- **Apple Karten**: Kartenkacheln für den auf der Entdecken-Karte angezeigten Bereich.
+
+Dies sind standardmäßige Anfragen zum Abrufen von Inhalten. Wie bei jeder Internetverbindung können diese Dienste die IP-Adresse Ihres Geräts sehen.
 
 **In keiner Anfrage sind personenbezogene Daten, Gerätekennungen oder Tracking-Informationen enthalten.** Keine Anfrage identifiziert Sie, und es werden niemals Analyse- oder Werbedaten übertragen.
+
+## Premium-Abonnement
+
+Barkpedia Premium ist ein optionales, automatisch verlängertes Abonnement. Käufe, Verlängerungen und Wiederherstellungen werden von Apple über den App Store (StoreKit) unter Ihrem Apple Account abgewickelt, sodass Ihre Zahlungsdaten uns nie erreichen. Die App prüft Ihren Abonnementstatus bei Apple, um Premium-Funktionen freizuschalten, und diese Prüfungen übermitteln uns keine personenbezogenen Informationen. Einzelheiten zum Abonnement finden Sie in den [Nutzungsbedingungen](/barkpedia/terms/de/).
 
 ## Datenweitergabe
 
@@ -56,12 +68,13 @@ Wir verkaufen, vermieten oder teilen keine Nutzerdaten mit Dritten. Es gibt kein
 | Berechtigung | Warum Wir Sie Anfordern | Erforderlich? |
 |--------------|-------------------------|---------------|
 | Kamera | Um Hunde für die Rassenerkennung zu fotografieren | Optional. Sie können stattdessen Ihre Fotomediathek verwenden |
+| Fotos (nur hinzufügen) | Um von Ihnen erstellte KI-Kunst-Porträts in Ihrer Fotomediathek zu sichern | Optional. Wird nur abgefragt, wenn Sie auf „In Fotos sichern" tippen |
 
-**Das war's.** Die App fordert keinen Zugriff auf Standort, Kontakte, Mikrofon, Bluetooth, Tracking (ATT), Benachrichtigungen oder andere sensible Berechtigungen an.
+**Das war's.** Die App kann Ihre Fotomediathek nicht lesen, und sie fordert keinen Zugriff auf Standort, Kontakte, Mikrofon, Bluetooth, Tracking (ATT), Benachrichtigungen oder andere sensible Berechtigungen an.
 
 ## Datenaufbewahrung und -löschung
 
-Da wir keine Daten auf unseren Servern erheben, gibt es auf unserer Seite nichts aufzubewahren oder zu löschen. Alle lokal gespeicherten Daten, einschließlich Favoriten und Scan-Verlauf, werden automatisch gelöscht, wenn Sie die App von Ihrem Gerät löschen.
+Da wir keine Daten auf unseren Servern erheben, gibt es auf unserer Seite nichts aufzubewahren oder zu löschen. Alle lokal gespeicherten Daten, einschließlich Favoriten und Scan-Verlauf, werden automatisch gelöscht, wenn Sie die App von Ihrem Gerät löschen. KI-Kunst-Porträts, die Sie in Fotos gesichert haben, bleiben in Ihrer Fotomediathek, bis Sie sie dort löschen.
 
 ## Ihre Rechte
 

@@ -12,7 +12,7 @@ redirect_from:
 
 # Jeder Hund hat eine Geschichte. Entdecke sie sofort.
 
-Mach ein Foto von einem beliebigen Hund und Barkpedia nennt dir die Rasse und öffnet dann die ganze Geschichte dahinter: Temperament, Geschichte, Herkunft und wissenswerte Fakten. Kein Tippen, kein Suchen und keine Kosten, und die Rassenerkennung funktioniert sogar ohne Netz.
+Mach ein Foto von einem beliebigen Hund und Barkpedia nennt dir die Rasse und öffnet dann die ganze Geschichte dahinter: Temperament, Geschichte, Herkunft und wissenswerte Fakten. Kein Tippen, kein Suchen, kostenlos herunterladbar, und die Rassenerkennung funktioniert sogar ohne Netz.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Mach ein Foto von einem beliebigen Hund und Barkpedia nennt dir die Rasse und ö
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">Spielmodi, Rassen-Quiz und Hunde-Trivia, die dein Hundewissen erweitern</span>
+    <span class="marketing-stat-label">Spielmodi, Rassen-Quiz und Hunde-Wissen, die dein Hundewissen erweitern</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -79,8 +79,8 @@ Mach ein Foto von einem beliebigen Hund und Barkpedia nennt dir die Rasse und ö
       <p>Verwandle alles, was du gescannt hast, in ein Spiel mit zwei Modi, die echtes Hundewissen erweitern.</p>
       <ul class="marketing-list">
         <li>Rassen-Quiz: Errate die Rasse anhand eines Fotos</li>
-        <li>Hunde-Trivia: Mythen und Fakten, richtig oder falsch</li>
-        <li>Hunde-Trivia läuft jederzeit offline</li>
+        <li>Hunde-Wissen: Mythen und Fakten, richtig oder falsch</li>
+        <li>Hunde-Wissen läuft jederzeit offline</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -122,7 +122,7 @@ Mach ein Foto von einem beliebigen Hund und Barkpedia nennt dir die Rasse und ö
       <p>Teste dein Wissen mit zwei Spielmodi, die Fotos, Fakten und Mythen mischen.</p>
       <ul class="marketing-list">
         <li>Rassen-Quiz mit Belohnungstiteln zum Verdienen</li>
-        <li>Hunde-Trivia für schnelle Richtig-oder-falsch-Runden</li>
+        <li>Hunde-Wissen für schnelle Richtig-oder-falsch-Runden</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Mach ein Foto von einem beliebigen Hund und Barkpedia nennt dir die Rasse und ö
     </article>
     <article class="marketing-step">
       <h3>Entdecke weiter</h3>
-      <p>Suche Rassen, durchstöbere die Weltkarte oder spiele Rassen-Quiz und Hunde-Trivia, wann immer du möchtest.</p>
+      <p>Suche Rassen, durchstöbere die Weltkarte oder spiele Rassen-Quiz und Hunde-Wissen, wann immer du möchtest.</p>
     </article>
   </div>
 </section>

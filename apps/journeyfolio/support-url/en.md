@@ -24,15 +24,15 @@ No. If you bought the app before the pricing change, you retain permanent premiu
 
 ### Do I need to create an account?
 
-No. There's no sign-up, no login, and no account to manage. Open the app and start planning immediately.
+No. There's no sign-up, no login, and no account to manage. Open the app and start planning immediately. iCloud sync and sharing use the Apple Account you're already signed in to.
 
 ### Where is my trip data stored?
 
-All data is stored locally on your device. Nothing is uploaded to external servers. There is no cloud sync or backup.
+On your device and, while iCloud Sync is on (the default), in your own iCloud account, so your trips stay in sync across your devices signed in to the same Apple Account. Nothing is uploaded to our servers. You can turn sync off in the Settings tab under **iCloud Sync**.
 
 ### What happens if I delete the app?
 
-Uninstalling Journeyfolio permanently removes all stored trip data. Because there is no cloud backup, this cannot be undone.
+Uninstalling Journeyfolio removes the trip data stored on that device. Trips synced to iCloud stay in your iCloud account and come back when you reinstall the app on a device signed in to the same Apple Account. If iCloud Sync was off, data that was only on that device can't be recovered.
 
 ### Does Journeyfolio work on iPad?
 
@@ -64,6 +64,10 @@ Yes. Toggle "Multi-day" when adding an activity to set start and end dates. It w
 
 Open any activity, tap the attachment option, then add a file from Files, an image from Photos, or a photo from your camera. Supported formats include PDF, JPEG, and PNG. Journeyfolio reads the document on your device and fills in details such as flight number, seat, and confirmation code. Text you've already entered is never overwritten.
 
+### Can I share a trip with others?
+
+Yes. Open a trip and tap **Share** to invite people through their Apple Accounts. Everyone you invite can view and edit the trip, including its activities and attachments, and changes sync for everyone. Only people you invite can join. Tap Share again to see who has access or stop sharing. Deleting a trip you shared removes it for everyone; deleting a trip shared with you removes it from your devices and you leave it. Sharing needs iCloud Sync to be on.
+
 ### How does the location search work?
 
 When adding an activity, type a name or keyword into the built-in search. Tap a result to auto-fill details and see a map preview.
@@ -92,7 +96,7 @@ Each upcoming trip lists what's still missing: nights with no hotel booked and l
 
 ### Do I need an internet connection?
 
-Your trip data is always accessible offline. An internet connection is only needed for weather forecasts, flight verification/status, public holiday information, and location search.
+Your trip data is always accessible offline. An internet connection is only needed for weather forecasts, flight verification/status, public holiday information, location search, and iCloud sync and sharing.
 
 ### How do I pin or delete a trip?
 
@@ -110,7 +114,7 @@ Go to **Settings → your name → Subscriptions** on your device. You can switc
 
 ### Will I lose my trips if I cancel?
 
-No. Your trip data is stored locally and is completely independent of your subscription. Canceling Premium only turns off live flight status and Verify Flight. Your existing trips stay, but you can't add new ones beyond the free limit of 10.
+No. Your trip data stays on your device and in your iCloud, completely independent of your subscription. Canceling Premium only turns off live flight status and Verify Flight. Your existing trips stay, but you can't add new ones beyond the free limit of 10.
 
 ## Troubleshooting
 
@@ -146,7 +150,7 @@ Holidays require a recognized country for your destination. Try a more specific 
 
 ### My trip data seems to be missing
 
-Trip data is preserved across app updates. Try restarting the app or your device. Note: uninstalling the app permanently removes all data since there is no cloud backup. If data is missing after a restart, please contact us.
+Trip data is preserved across app updates. Try restarting the app or your device. If you use iCloud Sync, make sure each device is signed in to iCloud with the same Apple Account and that iCloud Sync is on in the Settings tab; changes can take a moment to arrive. A trip someone shared with you is removed if its owner deletes it or stops sharing it. If data is missing after a restart, please contact us.
 
 ### The app is crashing or behaving unexpectedly
 

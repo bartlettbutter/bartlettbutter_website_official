@@ -122,7 +122,7 @@ De grafiek en risicocijfers van een coin hebben de koersgeschiedenis nodig. Als 
 
 ### De Screener toont een plannenscherm in plaats van resultaten
 
-De Screener maakt deel uit van CryptoSift Premium. Als je je al hebt geabonneerd, tik je op het plannenscherm op **Restore Purchases** met het Apple-account waarmee je je hebt geabonneerd. Als je "Plans couldn't be loaded" (plannen konden niet worden geladen) ziet, controleer dan je verbinding en tik op **Try Again** (opnieuw proberen).
+De Screener maakt deel uit van CryptoSift Premium. Als je je al hebt geabonneerd, tik je op het plannenscherm op **Restore Purchases** met het Apple-account waarmee je je hebt geabonneerd. Als je "Couldn't load plans" (plannen konden niet worden geladen) ziet, controleer dan je verbinding en tik op **Try Again** (opnieuw proberen).
 
 ### De Screener toont geen overeenkomsten
 

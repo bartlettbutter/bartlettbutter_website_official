@@ -53,7 +53,7 @@ Soll ich jetzt losfahren oder warten? TrafficVibe beantwortet das, bevor du zum 
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Warum Pendler sie wählen</p>
     <h2 id="tv-why-title" class="marketing-section-title">Ein Blick, und du weißt genau, was dich erwartet.</h2>
-    <p class="marketing-section-intro">TrafficVibe macht aus einem hektischen Morgen einen einzigen ruhigen Check: wie dein Weg läuft, was ihn ausbremst und wann du losfahren solltest, alles ohne Anmeldung und ohne dass deine Daten das Gerät verlassen.</p>
+    <p class="marketing-section-intro">TrafficVibe macht aus einem hektischen Morgen einen einzigen ruhigen Check: wie dein Weg läuft, was ihn ausbremst und wann du losfahren solltest, alles ohne Anmeldung, ohne Konto und ohne Tracking.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ Soll ich jetzt losfahren oder warten? TrafficVibe beantwortet das, bevor du zum 
       <ul class="marketing-list">
         <li>Die heutigen Stoßzeiten am Morgen und Nachmittag, hervorgehoben</li>
         <li>Ein Hinweis, wenn der Höhepunkt der Stoßzeit naht</li>
-        <li>Optionale Erinnerungen eine feste Zeit vor dem Berufsverkehr</li>
+        <li>Optionale Erinnerungen eine feste Zeit vor dem Berufsverkehr, mit Live-Verkehr und Straßenwarnungen, sofern verfügbar</li>
       </ul>
     </article>
     <article class="marketing-card">

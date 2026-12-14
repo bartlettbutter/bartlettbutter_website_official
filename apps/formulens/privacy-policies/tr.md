@@ -10,7 +10,7 @@ redirect_from:
   - /privacy-policies/formulalens/tr/
 ---
 
-**Yürürlük Tarihi:** 28 Ekim 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
 FormuLens, kozmetik içerik listelerini doğrudan cihazınızda tarayıp sınıflandırarak bunları anlamanıza yardımcı olur. Onu gizlilik önceliğiyle geliştirdik: verilerinize ihtiyacımız olmadığı için onları toplamıyoruz.
 
@@ -43,6 +43,7 @@ FormuLens'in içerik listelerini okuyabilmesi için kamera erişimine izin vereb
 Tüm işleme yereldir:
 
 - **Metin çıkarma**: İşletim sisteminin yerleşik çerçeveleri tarafından cihazda gerçekleştirilir.
+- **Metin düzeltme**: Apple Intelligence'ın açık olduğu cihazlarda, Apple'ın cihaz üzeri temel modeli (Foundation Models çerçevesi) tanınan bileşen metnini düzenler; yanlış okunan adları düzeltir ve bileşen olmayan metni çıkarır. Tamamen cihazınızda çalışır.
 - **Bileşen tanımlama**: Uygulamanın içinde paketlenmiş bir veritabanıyla eşleştirilir.
 - **Karşılaştırmalar ve rutin analizi**: Cihazınızın belleğinde hesaplanır.
 
@@ -57,15 +58,21 @@ Bir analizi kaydetmeyi seçerseniz, sonuçlar yalnızca cihazınızda saklanır:
 - Seçtiğiniz ürün kategorisi ve analiz türü
 - Ürün fotoğrafının küçük bir önizlemesi
 
+Premium My Goal (Hedefim) sekmesini kullanırsanız cilt, saç ve saç derisi sorunlarınız ile bileşen izleme listeniz de yalnızca cihazınızda saklanır ve aboneliğiniz sona ererse orada kalır.
+
 Bu veriler yalnızca cihazınızda bulunur ve hiçbir yere iletilmez. Uygulamayı kaldırdığınızda kalıcı olarak silinir veya uygulama içinde istediğiniz zaman tek tek öğeleri kaldırabilirsiniz. Bir ürünü kaldırmak önizlemesini de siler. Uygulama ayrıca dil ve görünüm (açık veya koyu) ayarlarınızı cihazınızda hatırlar.
 
 ## İsteğe Bağlı Harici Bağlantılar
 
 Bileşen ayrıntı ekranları, üçüncü taraf başvuru sitelerine (INCIDecoder, COSMILE Europe, EWG Skin Deep) isteğe bağlı bağlantılar içerir. Bu bağlantılar yalnızca onlara dokunduğunuzda açılır ve tarayıcınızda açılır. FormuLens bu sitelere hiçbir kişisel bilgi göndermez; bir bağlantıyı açmak, o sitenin kendi gizlilik uygulamalarına tabidir. Aynı şekilde, Ayarlar'daki yorum yazma seçeneği de App Store'u yalnızca dokunduğunuzda açar.
 
+## Premium abonelik
+
+FormuLens, My Goal (Hedefim) sekmesinin kilidini açan, isteğe bağlı ve otomatik yenilenen bir Premium abonelik sunar. Satın alımlar, faturalandırma, yenilemeler, geri yüklemeler ve iptaller tamamen Apple tarafından, Apple'ın StoreKit'i kullanılarak Apple Hesabınız üzerinden yürütülür. Adınızı, ödeme bilgilerinizi veya Apple Hesabı bilgilerinizi almayız; uygulamanın da kendine ait hesapları yoktur. Uygulama abonelik durumunuzu StoreKit ile Apple'dan kontrol eder ve bu durumu kendisi saklamaz. Aboneliğinizi istediğiniz zaman Ayarlar → adınız → Abonelikler bölümünden yönetebilir veya iptal edebilirsiniz; uygulamayı silmek aboneliği iptal etmez. Apple'ın verilerinizi nasıl işlediği [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/)'nda açıklanmıştır. Abonelik ayrıntıları için [Kullanım Koşulları](/formulens/terms/tr/)'na bakın.
+
 ## Ağ İstekleri
 
-Açmayı seçtiğiniz isteğe bağlı bağlantılar dışında, FormuLens normal kullanım sırasında **hiçbir ağ isteği yapmaz**. Telemetri yoktur, arka planda bağlanılan API'ler yoktur ve arka planda veri aktarımı yoktur.
+Açmayı seçtiğiniz isteğe bağlı bağlantılar ve Premium'un ihtiyaç duyduğu App Store istekleri (planları yükleme, satın alma, geri yükleme ve abonelik durumunuzu Apple'dan kontrol etme) dışında, FormuLens normal kullanım sırasında **hiçbir ağ isteği yapmaz**. Telemetri yoktur, arka planda bağlanılan API'ler yoktur ve arka planda veri aktarımı yoktur.
 
 ## Üçüncü Taraf Hizmetleri
 
@@ -90,6 +97,7 @@ FormuLens şunlara erişim **istemez**: fotoğraf kitaplığı, konum, kişiler,
 Hiçbir sunucu işletmiyoruz ve hiçbir kullanıcı veritabanı tutmuyoruz. Tüm veriler yalnızca cihazınızda bulunur. Silmek için:
 
 - **Tek tek öğeler**: Uygulama içinde silmek için kaydırın.
+- **My Goal sorunları ve izleme listesi**: My Goal sekmesinde bir sorunun seçimini kaldırın veya bir izleme listesi öğesini kaldırmak için kaydırın.
 - **Tüm veriler**: FormuLens'i cihazınızdan kaldırın.
 
 ## Haklarınız
@@ -102,7 +110,7 @@ FormuLens, yaşı ne olursa olsun hiçbir kullanıcıdan veri toplamaz. Uygulama
 
 ## Uluslararası Kullanıcılar
 
-FormuLens kişisel veri toplamadığı ve normal kullanım sırasında ağ isteği yapmadığı için, sınır ötesi veri aktarımı gerçekleşmez. Uygulama, konumunuzdan bağımsız olarak aynı şekilde çalışır.
+FormuLens kişisel veri toplamadığı ve sunucu işletmediği için sınır ötesi veri aktarımı yapmayız. Premium satın alımları Apple tarafından, Apple Gizlilik Politikası kapsamında işlenir. Uygulama, konumunuzdan bağımsız olarak aynı şekilde çalışır.
 
 ## Bu Politikadaki Değişiklikler
 

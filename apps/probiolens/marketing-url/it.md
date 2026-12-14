@@ -83,11 +83,11 @@ Le etichette dei probiotici sono piene di nomi di ceppi, conteggi di UFC e misce
     </article>
     <article class="marketing-card">
       <h3>Acquista per il tuo obiettivo</h3>
-      <p>Indica a ProbioLens cosa stai cercando, come l'assunzione di antibiotici, i viaggi o la regolarità, e vedi quali ceppi la ricerca ha studiato per quell'obiettivo prima di acquistare.</p>
+      <p>Con ProbioLens Premium, la scheda My Goals (I miei obiettivi) ti permette di scegliere cosa stai cercando, come l'assunzione di antibiotici, i viaggi o la regolarità intestinale, e di vedere quali ceppi la ricerca ha studiato per ciascun obiettivo prima di acquistare.</p>
       <ul class="marketing-list">
-        <li>Ceppi e quantità studiati per il tuo obiettivo</li>
+        <li>Ceppi e quantità studiati per ciascun obiettivo</li>
         <li>Codici di ceppo da cercare sullo scaffale</li>
-        <li>Ogni scansione mostra quali ingredienti corrispondono</li>
+        <li>Note su sicurezza e idoneità in base ai dettagli che scegli di aggiungere</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ Le etichette dei probiotici sono piene di nomi di ceppi, conteggi di UFC e misce
       <p>Inizia con Scansiona uno, Confronta o una Raccolta a seconda della decisione da prendere.</p>
     </article>
     <article class="marketing-step">
-      <h3>Imposta il tuo obiettivo (facoltativo)</h3>
-      <p>Indica a ProbioLens cosa stai cercando, così ogni scansione può evidenziare gli ingredienti corrispondenti.</p>
+      <h3>Consulta la guida ai tuoi obiettivi (facoltativo)</h3>
+      <p>Con Premium, apri la scheda My Goals (I miei obiettivi) per vedere cosa cercare in etichetta per gli obiettivi dei tuoi acquisti.</p>
     </article>
     <article class="marketing-step">
       <h3>Acquisisci l'etichetta</h3>

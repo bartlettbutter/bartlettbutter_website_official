@@ -17,19 +17,19 @@ We willen dat EarnCall uitstekend voor je werkt. Blader hieronder door de onderw
 
 ### Hoe begin ik met EarnCall?
 
-Bij de eerste start biedt een welkomstscherm twee ingangen: **Betreed de briefingruimte**, die het Dashboard opent, en **Blader door het bedrijfsuniversum**, die de bedrijvenlijst opent. Je keuze wordt onthouden, zodat latere starts direct de app openen. Geen account en geen aanmelding nodig.
+Bij het starten van de app biedt een welkomstscherm twee ingangen: **Open de cijferagenda**, die de Agenda opent, en **Blader door uitgelichte bedrijven**, die de bedrijvenlijst opent. Keer je vanuit de achtergrond terug naar de app, dan wordt het welkomstscherm overgeslagen. Geen account en geen aanmelding nodig.
 
 ### Wat zijn de vijf tabbladen?
 
-- **Dashboard**: de marktpols voor het laatste kwartaal plus ranglijsten.
+- **Agenda**: waar de app opent, met de cijferagenda op datum of per bedrijf.
 - **Bedrijven**: een doorzoekbare, filterbare lijst van de geprofileerde bedrijven.
 - **Impact**: een ranglijst tussen bedrijven van koersbewegingen na cijfers.
-- **Agenda**: de cijferagenda als maandrooster of gegroepeerde lijst.
 - **Vergelijken**: kies tot vijf bedrijven en vergelijk ze naast elkaar.
+- **Instellingen**: taal, weergave, Over EarnCall en de disclaimer.
 
 ### Welke bedrijven dekt EarnCall?
 
-EarnCall profileert 20 toonaangevende bedrijven in detail, van Apple, Microsoft en NVIDIA tot TSMC, SAP en Uber, en volgt de cijferagenda van 172 van de grootste in de VS genoteerde bedrijven uit de top 100 van de S&P 500, de DJIA 30 en de Nasdaq-100.
+EarnCall profileert 42 toonaangevende bedrijven in detail, van Apple, JPMorgan en Walmart tot Eli Lilly, Exxon Mobil en Boeing, en volgt de cijferagenda van 171 van de grootste in de VS genoteerde bedrijven uit de top 100 van de S&P 500, de DJIA 30 en de Nasdaq-100.
 
 ### Is EarnCall gratis?
 
@@ -37,9 +37,9 @@ Ja. EarnCall is gratis te downloaden en alle huidige functies zijn kosteloos bes
 
 ## De app gebruiken
 
-### Wat toont het Dashboard?
+### Hoe werken de volglijst en herinneringen?
 
-Het Dashboard vat het laatste kwartaal samen: hoeveel bedrijven worden gevolgd, hoeveel analisten bullish of bearish beoordelen, de gemiddelde omzetgroei en de gemiddelde brutomarge. Ranglijsten sorteren op hoogste omzet, snelste groei en hoogste brutomarge.
+Tik op de ster op de pagina van een bedrijf om het te volgen. Tik in de Agenda op de sterknop om alleen de calls te tonen van de bedrijven die je volgt, zowel bij Op datum als bij Per bedrijf. De eerste keer dat je een bedrijf volgt, vraagt iOS of EarnCall meldingen mag sturen; sta je dat toe, dan krijg je om 18.00 uur Amerikaanse Eastern-tijd een herinnering op de avond voordat een bedrijf dat je volgt cijfers publiceert. Je volglijst en herinneringen blijven op je toestel.
 
 ### Hoe vind ik een bedrijf?
 
@@ -55,11 +55,11 @@ Voor elk van de laatste calls vergelijkt EarnCall de gemiddelde slotkoers van de
 
 ### Wat rangschikt het tabblad Impact?
 
-Impact rangschikt elk geprofileerd bedrijf naar zijn recentste reactie na cijfers, met een samenvatting van stijgers versus dalers en een Beats-vs.-Misses-kaart. Sorteer op laatste beweging, beweging versus de S&P 500, gemiddelde beweging, volatiliteit of ticker.
+Impact rangschikt elk geprofileerd bedrijf naar zijn recentste reactie na cijfers, met een samenvatting van stijgers versus dalers en een Beats-vs.-Misses-kaart. Sorteer op laatste beweging, beweging versus de S&P 500, gemiddelde beweging, gemiddelde uitslag of A tot Z.
 
 ### Hoe lees ik de Agenda?
 
-De Agenda toont de cijferagenda van de afgelopen maand tot de komende drie, als maandrooster of gegroepeerde lijst. Elke call is gemarkeerd als Gerapporteerd, Vandaag of Aankomend, en gerapporteerde calls tonen werkelijke versus verwachte WPA.
+Op datum toont de cijferagenda van de afgelopen maand tot de komende drie, als maandrooster of gegroepeerde lijst. Met Per bedrijf zoek je elk bijgehouden bedrijf op voor zijn volgende call en tot drie jaar aan eerdere calls. Elke call is gemarkeerd als Gerapporteerd, Vandaag of Aankomend, en gerapporteerde calls tonen werkelijke versus verwachte WPA.
 
 ### Hoe werkt Vergelijken?
 
@@ -99,17 +99,17 @@ Nee. Er is geen account en geen aanmelding, en EarnCall verzamelt geen persoonsg
 
 ### Wat verlaat mijn toestel?
 
-Alleen verzoeken om openbare marktdata: tickers en data die naar Yahoo Finance, SEC EDGAR, Finnhub en de eigen transcript-proxy van de app worden gestuurd om openbare financiële data, koersen, de cijferagenda en call-transcripties op te halen. Er wordt geen persoonlijke informatie en geen gebruikers-ID verzonden. Zie ons volledige [privacybeleid](https://bartlettbutter.com/earncall/privacy/nl/).
+Alleen verzoeken om openbare marktdata: tickersymbolen, datums en kwartalen die naar externe data-aanbieders worden gestuurd om openbare financiële data, koersen, de cijferagenda, analistenbeoordelingen en call-transcripties op te halen. Er wordt geen persoonlijke informatie en geen gebruikers-ID verzonden, en je volglijst verlaat je toestel nooit. Zie ons volledige [privacybeleid](https://bartlettbutter.com/earncall/privacy/nl/).
 
 ### Worden mijn gegevens ergens online opgeslagen?
 
-Nee. De laatst succesvol opgehaalde bedrijfsdata en agenda worden alleen op je toestel gecacht, zodat de app bij de volgende start iets kan tonen. De app verwijderen wist ze.
+Nee. Je volglijst en instellingen worden alleen op je toestel bewaard, en de laatst succesvol opgehaalde bedrijfsdata en agenda worden daar gecacht, zodat de app bij de volgende start iets kan tonen. De app verwijderen wist dit allemaal.
 
 ## Machtigingen
 
 ### Welke machtigingen vraagt EarnCall?
 
-Geen. EarnCall vraagt geen toegang tot je camera, locatie, contacten, microfoon of foto's. Het doet gewone uitgaande verzoeken om openbare marktdata via het netwerk, waarvoor iOS niet vraagt.
+Slechts één, en die is optioneel: **Meldingen**, gevraagd de eerste keer dat je een bedrijf volgt, zodat EarnCall je de avond vóór de cijfers van elk bedrijf dat je volgt kan herinneren. Weiger je, dan werkt volgen nog steeds, en je kunt meldingen later inschakelen in de iOS-instellingen. EarnCall vraagt geen toegang tot je camera, locatie, contacten, microfoon of foto's. Voor de gewone uitgaande verzoeken om openbare marktdata is geen machtiging nodig, en iOS vraagt er niet om.
 
 ## Compatibiliteit
 

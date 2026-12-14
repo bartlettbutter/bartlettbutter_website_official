@@ -34,7 +34,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 cuentas</span>
-    <span class="marketing-stat-label">sin inicio de sesión, sin rastreo y sin anuncios, y tu biblioteca nunca se sube</span>
+    <span class="marketing-stat-label">sin inicio de sesión, sin rastreo y sin anuncios, y tu biblioteca solo sale de tu dispositivo en una copia de seguridad que exportas tú</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">Nunca pierdas un enlace</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">Haz una copia de seguridad, recibe un recordatorio y llega a tus enlaces desde cualquier lugar.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>Copia de seguridad e importación</h3>
+      <p>Exporta tu biblioteca a Archivos o a iCloud Drive como copia de seguridad de LinkHQ o como marcadores del navegador.</p>
+      <ul class="marketing-list">
+        <li>Importa desde una copia de seguridad de LinkHQ, marcadores del navegador, Pocket, Instapaper o Raindrop.io</li>
+        <li>Los enlaces que ya tienes se omiten</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>Un recordatorio semanal</h3>
+      <p>Actívalo y, una vez por semana, LinkHQ te sugiere un enlace que aún no has abierto.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, Atajos y Spotlight</h3>
+      <p>Pídeselo a Siri o usa Atajos para guardar un enlace, abrir uno guardado o abrir un enlace sin abrir al azar, y encuentra tus enlaces guardados directamente desde la búsqueda de Spotlight.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Cómo funciona</p>
     <h2 id="lk-flow-title" class="marketing-section-title">De un enlace compartido a una publicación reabierta en cinco pasos.</h2>
@@ -161,15 +186,15 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Privada por diseño</p>
     <h2 id="lk-audience-title" class="marketing-section-title">Hecha para iPhone y iPad, y ahí se queda.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>Tu biblioteca nunca sale de tu dispositivo</h3>
-      <p>LinkHQ no tiene servidor propio y tu biblioteca nunca se sube a ningún sitio. Para mostrar el título y la vista previa de un enlace, y comprobar que sigue disponible, LinkHQ consulta el propio sitio del enlace, la misma petición que haría tu navegador. Las palabras clave y la clasificación por tema se hacen directamente en tu dispositivo.</p>
+      <h3>Tu biblioteca se queda en tu dispositivo</h3>
+      <p>LinkHQ no tiene servidor propio y tu biblioteca nunca se sube a ningún sitio, salvo que tú mismo exportes una copia de seguridad. Para mostrar el título y la vista previa de un enlace, y comprobar que sigue disponible, LinkHQ consulta el propio sitio del enlace, la misma petición que haría tu navegador. Las palabras clave y la clasificación por tema se hacen directamente en tu dispositivo.</p>
     </article>
     <article class="marketing-story-card">
       <h3>Cómoda en iPhone y iPad</h3>

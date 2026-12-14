@@ -25,15 +25,15 @@ Hayır. Uygulamayı fiyat değişikliğinden önce satın aldıysanız, ek ücre
 
 ### Bir hesap oluşturmam gerekiyor mu?
 
-Hayır. Kayıt, oturum açma veya yönetilecek hesap yoktur. Uygulamayı açın ve hemen planlamaya başlayın.
+Hayır. Kayıt, oturum açma veya yönetilecek hesap yoktur. Uygulamayı açın ve hemen planlamaya başlayın. iCloud senkronizasyonu ve paylaşım, zaten giriş yapmış olduğunuz Apple Hesabını kullanır.
 
 ### Gezi verilerim nerede saklanır?
 
-Tüm veriler cihazınızda yerel olarak saklanır. Hiçbir şey harici sunuculara yüklenmez. Bulut senkronizasyonu veya yedeklemesi yoktur.
+Cihazınızda ve iCloud Senkronizasyonu açık olduğu sürece (varsayılan) kendi iCloud hesabınızda; böylece gezileriniz aynı Apple Hesabıyla giriş yapılmış cihazlarınız arasında senkronize kalır. Hiçbir şey sunucularımıza yüklenmez. Senkronizasyonu Ayarlar sekmesinde **iCloud Senkronizasyonu** altından kapatabilirsiniz.
 
 ### Uygulamayı silersem ne olur?
 
-Journeyfolio'yu kaldırmak, saklanan tüm gezi verilerini kalıcı olarak kaldırır. Bulut yedeklemesi olmadığından bu işlem geri alınamaz.
+Journeyfolio'yu kaldırmak, o cihazda saklanan gezi verilerini kaldırır. iCloud ile senkronize edilmiş geziler iCloud hesabınızda kalır ve uygulamayı aynı Apple Hesabıyla giriş yapılmış bir cihaza yeniden yüklediğinizde geri gelir. iCloud Senkronizasyonu kapalıysa, yalnızca o cihazda bulunan veriler kurtarılamaz.
 
 ### Journeyfolio iPad'de çalışır mı?
 
@@ -65,6 +65,10 @@ Evet. Başlangıç ve bitiş tarihlerini ayarlamak için bir etkinlik eklerken "
 
 Herhangi bir etkinliği açın, ek seçeneğine dokunun, ardından Dosyalar'dan bir dosya veya Fotoğraflar'dan bir görüntü ekleyin ya da kameranızla bir fotoğraf çekin. Desteklenen formatlar arasında PDF, JPEG ve PNG bulunur. Journeyfolio belgeyi cihazınızda okur ve uçuş numarası, koltuk ve onay kodu gibi ayrıntıları doldurur. Önceden girdiğiniz metnin üzerine asla yazılmaz.
 
+### Bir geziyi başkalarıyla paylaşabilir miyim?
+
+Evet. Bir geziyi açın ve kişileri Apple Hesapları üzerinden davet etmek için **Paylaş**'a dokunun. Davet ettiğiniz herkes geziyi, etkinlikleri ve ekleri dahil görüntüleyebilir ve düzenleyebilir; değişiklikler herkes için senkronize edilir. Yalnızca davet ettiğiniz kişiler katılabilir. Kimin erişimi olduğunu görmek veya paylaşımı durdurmak için tekrar Paylaş'a dokunun. Paylaştığınız bir geziyi silmek onu herkesten kaldırır; sizinle paylaşılan bir geziyi silmek onu cihazlarınızdan kaldırır ve geziden ayrılırsınız. Paylaşım için iCloud Senkronizasyonu'nun açık olması gerekir.
+
 ### Konum arama nasıl çalışır?
 
 Bir etkinlik eklerken, yerleşik aramaya bir ad veya anahtar sözcük yazın. Ayrıntıları otomatik doldurmak ve bir harita önizlemesi görmek için bir sonuca dokunun.
@@ -93,7 +97,7 @@ Yaklaşan her gezi hâlâ eksik olanları listeler: otel ayrılmamış geceler v
 
 ### İnternet bağlantısına ihtiyacım var mı?
 
-Gezi verileriniz her zaman çevrimdışı erişilebilir. İnternet bağlantısı yalnızca hava tahminleri, uçuş doğrulama/durumu, resmi tatil bilgileri ve konum araması için gereklidir.
+Gezi verileriniz her zaman çevrimdışı erişilebilir. İnternet bağlantısı yalnızca hava tahminleri, uçuş doğrulama/durumu, resmi tatil bilgileri, konum araması ile iCloud senkronizasyonu ve paylaşım için gereklidir.
 
 ### Bir geziyi nasıl sabitler veya silerim?
 
@@ -111,7 +115,7 @@ Cihazınızda **Ayarlar → adınız → Abonelikler** bölümüne gidin. İsted
 
 ### İptal edersem gezilerimi kaybeder miyim?
 
-Hayır. Gezi verileriniz yerel olarak saklanır ve aboneliğinizden tamamen bağımsızdır. Premium'u iptal etmek yalnızca canlı uçuş durumunu ve "Uçuşu Doğrula"yı kapatır. Mevcut gezileriniz kalır, ancak 10 gezilik ücretsiz sınırın ötesinde yeni gezi ekleyemezsiniz.
+Hayır. Gezi verileriniz cihazınızda ve iCloud'unuzda kalır ve aboneliğinizden tamamen bağımsızdır. Premium'u iptal etmek yalnızca canlı uçuş durumunu ve "Uçuşu Doğrula"yı kapatır. Mevcut gezileriniz kalır, ancak 10 gezilik ücretsiz sınırın ötesinde yeni gezi ekleyemezsiniz.
 
 ## Sorun Giderme
 
@@ -147,7 +151,7 @@ Tatiller, hedefiniz için tanınan bir ülke gerektirir. Daha belirgin bir şehi
 
 ### Gezi verilerim eksik görünüyor
 
-Gezi verileri uygulama güncellemeleri boyunca korunur. Uygulamayı veya cihazınızı yeniden başlatmayı deneyin. Not: Bulut yedeklemesi olmadığından uygulamayı kaldırmak tüm verileri kalıcı olarak kaldırır. Bir yeniden başlatmanın ardından veriler eksikse lütfen bize ulaşın.
+Gezi verileri uygulama güncellemeleri boyunca korunur. Uygulamayı veya cihazınızı yeniden başlatmayı deneyin. iCloud Senkronizasyonu'nu kullanıyorsanız, her cihazda aynı Apple Hesabıyla iCloud'a giriş yapıldığından ve Ayarlar sekmesinde iCloud Senkronizasyonu'nun açık olduğundan emin olun; değişikliklerin gelmesi biraz sürebilir. Sizinle paylaşılan bir gezi, sahibi onu sildiğinde veya paylaşımı durdurduğunda kaldırılır. Bir yeniden başlatmanın ardından veriler eksikse lütfen bize ulaşın.
 
 ### Uygulama çöküyor veya beklenmedik şekilde davranıyor
 

@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Почему его выбирают в дороге</p>
     <h2 id="tv-why-title" class="marketing-section-title">Одного взгляда достаточно, чтобы точно знать, что вас ждёт впереди.</h2>
-    <p class="marketing-section-intro">TrafficVibe превращает суетливое утро в одну спокойную проверку: как проходит ваша поездка, что её замедляет и когда выезжать, и всё это без регистрации и без того, чтобы ваши данные покидали устройство.</p>
+    <p class="marketing-section-intro">TrafficVibe превращает суетливое утро в одну спокойную проверку: как проходит ваша поездка, что её замедляет и когда выезжать, и всё это без регистрации, учётной записи и отслеживания.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>Сегодняшние утренние и вечерние окна часа пик</li>
         <li>Подсказка, когда приближается самый пик</li>
-        <li>Необязательные напоминания за выбранное время до часа пик</li>
+        <li>Необязательные напоминания за выбранное время до часа пик, с текущей дорожной ситуацией и дорожными предупреждениями, если они доступны</li>
       </ul>
     </article>
     <article class="marketing-card">

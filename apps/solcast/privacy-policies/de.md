@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/de/
 ---
 
-**Gültig ab:** 15. November 2026
+**Gültig ab:** 13. Dezember 2026
 
 Solcast („die App“) ist eine Wetter- und Alltags-App für iPhone und iPad, kostenlos herunterladbar mit optionalem Premium-Abo. Diese Richtlinie erklärt, welche Daten bei der Nutzung von Solcast eine Rolle spielen, wohin sie gehen und was wir nie erfassen.
 
@@ -79,8 +79,13 @@ Weitere Berechtigungen werden nicht angefragt: weder Kamera, Fotos, Kontakte, Mi
 | [Google](https://policies.google.com/privacy) | Pollenvorhersagen | Den Standort, den du ansiehst, und die Sprache der App |
 | US Centers for Disease Control and Prevention (CDC) | Aktivität von Atemwegserkrankungen in den USA | Nur den Namen deines US-Bundesstaats |
 | UK Health Security Agency (UKHSA) | Aktivität von Atemwegserkrankungen in England | Nichts über deinen Standort |
-| Europäisches Zentrum für die Prävention und die Kontrolle von Krankheiten (ECDC), veröffentlicht auf GitHub | Aktivität von Atemwegserkrankungen in der EU/im EWR | Nichts über deinen Standort |
-| Nationale Meeres- und Wetterdienste: US National Oceanic and Atmospheric Administration (NOAA), Norwegische Kartierungsbehörde (Kartverket), Marine Institute (Irland), Land Information New Zealand (LINZ), Dänisches Meteorologisches Institut (DMI) und Pacific Islands Ocean Observing System (PacIOOS) | Gezeiten, Wassertemperatur und Wellen für Küstenstädte | Die nächstgelegene Station oder ein kleines Gebiet um die Stadt. Manche erhalten nichts über deinen Standort |
+| Public Health Scotland | Aktivität von Atemwegserkrankungen in Schottland | Nichts über deinen Standort |
+| Schweizer Bundesamt für Gesundheit (BAG) | Aktivität von Atemwegserkrankungen in der Schweiz | Nichts über deinen Standort |
+| Centre for Health Protection Hongkong (CHP) | Aktivität von Atemwegserkrankungen in Hongkong | Nichts über deinen Standort |
+| Japan Institute for Health Security (JIHS) | Aktivität von Atemwegserkrankungen in Japan | Nichts über deinen Standort (deine Präfektur wird auf deinem Gerät ausgewählt) |
+| Robert Koch-Institut (RKI), veröffentlicht auf GitHub | Aktivität von Atemwegserkrankungen in Deutschland | Nichts über deinen Standort |
+| Europäisches Zentrum für die Prävention und die Kontrolle von Krankheiten (ECDC), veröffentlicht auf GitHub | Aktivität von Atemwegserkrankungen in weiteren Ländern der EU/des EWR | Nichts über deinen Standort |
+| Nationale Meeres- und Wetterdienste: US National Oceanic and Atmospheric Administration (NOAA), Norwegische Kartierungsbehörde (Kartverket), Marine Institute (Irland), Land Information New Zealand (LINZ), Bundesamt für Seeschifffahrt und Hydrographie (BSH), Rijkswaterstaat (Niederlande), Japanische Wetterbehörde (JMA), Dänisches Meteorologisches Institut (DMI) und Pacific Islands Ocean Observing System (PacIOOS) | Gezeiten, Wassertemperatur und Wellen für Küstenstädte | Die nächstgelegene Station oder ein kleines Gebiet um die Stadt. Manche erhalten nichts über deinen Standort |
 
 **Name, Konto, Gerätekennung, Werbe-ID oder Einstellungen werden nie an diese Dienste gesendet.** Wie bei jeder Internetverbindung kann jeder Dienst die IP-Adresse deines Geräts sehen, wenn die App ihn kontaktiert. Wie er damit umgeht, regelt seine eigene Datenschutzrichtlinie.
 

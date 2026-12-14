@@ -12,7 +12,7 @@ redirect_from:
 
 # Her kedinin bir hikayesi vardır. Onu anında keşfedin.
 
-Herhangi bir kedinin fotoğrafını çekin; Nekopedia ırkı adlandırsın ve ardından ardındaki tüm hikayeyi açsın: mizaç, tarihçe, köken ve eğlenceli gerçekler. Yazma yok, arama yok, ücret yok; üstelik ırk tanıma çevrimdışı da çalışır.
+Herhangi bir kedinin fotoğrafını çekin; Nekopedia ırkı adlandırsın ve ardından ardındaki tüm hikayeyi açsın: mizaç, tarihçe, köken ve eğlenceli gerçekler. Yazma yok, arama yok, indirmesi ücretsiz; üstelik ırk tanıma çevrimdışı da çalışır.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Herhangi bir kedinin fotoğrafını çekin; Nekopedia ırkı adlandırsın ve ar
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">kedi bilginizi geliştiren oyun modu: Irk Yarışması ve Kedi Bilgi Yarışması</span>
+    <span class="marketing-stat-label">kedi bilginizi geliştiren oyun modu: Fotoğraf Testi ve Kedi Bilgileri</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,8 +78,8 @@ Herhangi bir kedinin fotoğrafını çekin; Nekopedia ırkı adlandırsın ve ar
       <h3>Öğrenin ve oynayın</h3>
       <p>Gerçek kedi bilgisini geliştirmek için tasarlanmış iki modla kendinizi sınayın.</p>
       <ul class="marketing-list">
-        <li>Irk Yarışması: bir fotoğraftan ırkı tahmin edin</li>
-        <li>Kedi Bilgi Yarışması: doğru-yanlış efsaneler ve gerçekler</li>
+        <li>Fotoğraf Testi: bir fotoğraftan ırkı tahmin edin</li>
+        <li>Kedi Bilgileri: doğru-yanlış efsaneler ve gerçekler</li>
         <li>Taze fotoğraflar ve bilgiler çevrimiçi yüklenir</li>
       </ul>
     </article>
@@ -121,8 +121,8 @@ Herhangi bir kedinin fotoğrafını çekin; Nekopedia ırkı adlandırsın ve ar
       <h3>Oyna</h3>
       <p>Fotoğrafları, gerçekleri ve efsaneleri harmanlayan iki oyun moduyla bilginizi sınayın.</p>
       <ul class="marketing-list">
-        <li>Kazanılacak ödül unvanlarıyla Irk Yarışması</li>
-        <li>Hızlı doğru-yanlış turları için Kedi Bilgi Yarışması</li>
+        <li>Kazanılacak ödül unvanlarıyla Fotoğraf Testi</li>
+        <li>Hızlı doğru-yanlış turları için Kedi Bilgileri</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Herhangi bir kedinin fotoğrafını çekin; Nekopedia ırkı adlandırsın ve ar
     </article>
     <article class="marketing-step">
       <h3>Keşfetmeye devam edin</h3>
-      <p>İstediğiniz zaman ırkları arayın, dünya haritasına göz atın ya da Irk Yarışması ve Kedi Bilgi Yarışması oynayın.</p>
+      <p>İstediğiniz zaman ırkları arayın, dünya haritasına göz atın ya da Fotoğraf Testi ve Kedi Bilgileri oynayın.</p>
     </article>
   </div>
 </section>

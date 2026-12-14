@@ -13,7 +13,7 @@ redirect_from:
 
 # Listen for what moves the quarter.
 
-**Track how 20 leading companies' stocks move after earnings, what management actually said on the call, and when the next report lands, plus the full earnings schedule for 172 of the largest US-listed companies.**
+**See when 171 of the largest US-listed companies report, get a reminder before the ones you follow do, and track how 42 leading companies' stocks move after earnings and what management actually said on the call.**
 
 <div class="marketing-coming-soon" role="status">
   <img src="/assets/app-icons/web/icon_EarnCall.webp" alt="EarnCall app icon" width="96" height="96">
@@ -31,11 +31,11 @@ Every earnings season raises the same three questions about a company: how did t
 
 <div class="marketing-stat-grid" aria-label="EarnCall at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">20</span>
-    <span class="marketing-stat-label">leading companies profiled in depth, from Apple and NVIDIA to TSMC and SAP</span>
+    <span class="marketing-stat-value">42</span>
+    <span class="marketing-stat-label">leading companies profiled in depth, from Apple and JPMorgan to Eli Lilly and Exxon Mobil</span>
   </article>
   <article class="marketing-stat">
-    <span class="marketing-stat-value">172</span>
+    <span class="marketing-stat-value">171</span>
     <span class="marketing-stat-label">US-listed companies tracked across the S&amp;P 500 top 100, the DJIA 30, and the Nasdaq-100</span>
   </article>
   <article class="marketing-stat">
@@ -50,7 +50,7 @@ Every earnings season raises the same three questions about a company: how did t
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">Free on iPhone and iPad.</p>
+  <p class="marketing-meta-note">Free on iPhone and iPad. Requires iOS 26.2 or later.</p>
 </div>
 
 </div>
@@ -63,12 +63,12 @@ Every earnings season raises the same three questions about a company: how did t
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard &amp; Leaderboards</h3>
-      <p>See the market pulse for the latest quarter at a glance: how many companies analysts rate bullish or bearish, average revenue growth, and average gross margin.</p>
+      <h3>Earnings Calendar &amp; Watchlist</h3>
+      <p>The app opens on the earnings schedule: see which companies report on any day, or pick a company to see its next call and its past calls. Star the companies you follow to see only their calls.</p>
       <ul class="marketing-list">
-        <li>Bullish versus bearish sentiment across the tracked set</li>
-        <li>Leaderboards for top revenue, fastest growing, and highest margin</li>
-        <li>A clear read on the quarter before you dig in</li>
+        <li>By Date in a month grid or a day-by-day list</li>
+        <li>By Company, with up to three years of past calls</li>
+        <li>A reminder the evening before each followed company reports</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -109,11 +109,11 @@ Every earnings season raises the same three questions about a company: how did t
   </div>
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
-      <h3>Dashboard</h3>
-      <p>Start with the market pulse and leaderboards for the latest quarter, then drill into any name.</p>
+      <h3>Calendar</h3>
+      <p>The app opens here: the earnings schedule from the past month through the next three, by date or by company.</p>
       <ul class="marketing-list">
-        <li>Sentiment, average growth, and average margin</li>
-        <li>Top revenue, fastest growing, and highest margin</li>
+        <li>Each call marked Reported, Today, or Upcoming</li>
+        <li>Reported calls show actual versus estimated EPS</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -125,11 +125,11 @@ Every earnings season raises the same three questions about a company: how did t
       </ul>
     </article>
     <article class="marketing-card">
-      <h3>Calendar</h3>
-      <p>The earnings schedule from the past month through the next three, in a month grid or a grouped list.</p>
+      <h3>Watchlist</h3>
+      <p>Star the companies you follow to filter the calendar to their calls and get a heads-up before they report.</p>
       <ul class="marketing-list">
-        <li>Each call marked Reported, Today, or Upcoming</li>
-        <li>Reported calls show actual versus estimated EPS</li>
+        <li>One star filters both By Date and By Company</li>
+        <li>A reminder at 6 PM ET the evening before each call</li>
       </ul>
     </article>
   </div>
@@ -142,8 +142,8 @@ Every earnings season raises the same three questions about a company: how did t
   </div>
   <div class="marketing-step-grid">
     <article class="marketing-step">
-      <h3>Open the briefing</h3>
-      <p>Launch into the Dashboard for the market pulse, or browse the full company universe.</p>
+      <h3>Open the calendar</h3>
+      <p>Launch into the earnings calendar to see who reports when, or browse the featured companies.</p>
     </article>
     <article class="marketing-step">
       <h3>Pick a company</h3>
@@ -195,13 +195,13 @@ Every earnings season raises the same three questions about a company: how did t
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Informational, not advice</span>
       <h3 class="marketing-price-summary">It shows the data; it never tells you what to buy.</h3>
-      <p>EarnCall is for informational purposes only and is not investment advice. Data may be delayed or incomplete; always do your own research before making investment decisions.</p>
+      <p>EarnCall is for informational purposes only and is not investment advice. EarnCall is not affiliated with or endorsed by any of its data providers. Data may be delayed or incomplete; always do your own research before making investment decisions.</p>
       <p class="marketing-price-note">Built for iPhone and iPad.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacy posture</span>
       <h3 class="marketing-price-summary">No account. No tracking. No ads.</h3>
-      <p>No sign-up required, and earnings-call takeaways are prepared right on your device. The app only fetches public market data.</p>
+      <p>No sign-up required. Earnings-call takeaways are prepared right on your device, and your watchlist and reminders stay there too. The app only fetches public market data.</p>
       <p class="marketing-price-note"><a href="/earncall/privacy/">Read privacy policy</a></p>
     </article>
   </div>

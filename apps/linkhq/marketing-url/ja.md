@@ -34,7 +34,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">アカウント 0</span>
-    <span class="marketing-stat-label">サインインも追跡も広告もなく、ライブラリがアップロードされることはありません</span>
+    <span class="marketing-stat-label">サインインも追跡も広告もなく、ライブラリがデバイスの外に出るのはあなたが書き出すバックアップだけです</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">リンクをなくさない</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">バックアップして、思い出させてもらい、どこからでもアクセス。</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>バックアップと読み込み</h3>
+      <p>ライブラリを LinkHQ バックアップまたはブラウザのブックマークとして、「ファイル」App や iCloud Drive に書き出せます。</p>
+      <ul class="marketing-list">
+        <li>LinkHQ バックアップ、ブラウザのブックマーク、Pocket、Instapaper、Raindrop.io から読み込み</li>
+        <li>すでにあるリンクはスキップ</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>毎週のリマインダー</h3>
+      <p>オンにすると、週に1回、まだ開いていないリンクを LinkHQ が1つ提案します。</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri、ショートカット、Spotlight</h3>
+      <p>Siri やショートカットで、リンクの保存、保存したリンクを開く、まだ開いていないリンクをランダムに開くことができ、保存したリンクを Spotlight 検索から直接見つけられます。</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">使い方</p>
     <h2 id="lk-flow-title" class="marketing-section-title">共有したリンクから、開き直した投稿まで 5 ステップ。</h2>
@@ -161,15 +186,15 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">設計からプライベート</p>
     <h2 id="lk-audience-title" class="marketing-section-title">iPhone と iPad のために。そして、そこにとどまる。</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>ライブラリはデバイスの外に出ません</h3>
-      <p>LinkHQ には独自のサーバーがなく、ライブラリがどこかにアップロードされることはありません。リンクのタイトルとプレビューを表示し、まだ閲覧できるかを確かめるために、LinkHQ はブラウザと同じリクエストでリンク先のサイト自体に問い合わせます。キーワードとトピックの振り分けは、デバイス上で行われます。</p>
+      <h3>ライブラリはデバイスにとどまります</h3>
+      <p>LinkHQ には独自のサーバーがなく、あなたが自分でバックアップを書き出さない限り、ライブラリがどこかにアップロードされることはありません。リンクのタイトルとプレビューを表示し、まだ閲覧できるかを確かめるために、LinkHQ はブラウザと同じリクエストでリンク先のサイト自体に問い合わせます。キーワードとトピックの振り分けは、デバイス上で行われます。</p>
     </article>
     <article class="marketing-story-card">
       <h3>iPhone でも iPad でも快適に</h3>

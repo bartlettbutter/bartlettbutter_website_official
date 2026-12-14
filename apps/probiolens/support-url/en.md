@@ -17,7 +17,7 @@ We want ProbioLens to work great for you. Browse the topics below for quick answ
 ### How do I scan a label?
 
 1. Open ProbioLens and choose how to scan: **Scan One Product**, **Compare Products**, or **Scan a Collection**.
-2. Optionally set your shopping goals so each scan can flag the ingredients that match them.
+2. Optionally, with Premium, open the **My Goals** tab first to see what to look for on a label for your shopping goals.
 3. Take a photo of the Supplement Facts panel or upload one from your library.
 4. Rotate or crop the image so only the facts panel is read.
 5. Review the quick shopper summary, then open the deep educational analysis for more.
@@ -89,9 +89,9 @@ Research on probiotics is often strain specific. ProbioLens matches a studied st
 
 Where reference amounts are available, the label amount is shown as below, within, or above the commonly studied range, with a clear note on per-serving versus per-day amounts.
 
-### How does Shop For Your Goal work?
+### How does the My Goals tab work?
 
-Set a goal, such as taking antibiotics, travel, regularity, bloating, or lactose digestion. Before you shop, ProbioLens lists what research has studied for that goal and the strain codes to look for; then every label you scan shows which of its ingredients match. It shows what was studied, not what will work for you, and it all stays on your device.
+The **My Goals** tab is part of ProbioLens Premium. Pick any of 12 shopping goals, such as taking antibiotics, traveling, bowel regularity, bloating, or lactose digestion, and optionally add details under **About you**. Then open **What to Look For**: a guide to what research has studied for each goal, at what amounts, and the strain codes to look for on a label, plus notes for you based on your details. Your goals and details appear only on the My Goals tab, not on scan results or comparisons. It shows what was studied, not what will work for you, and it all stays on your device.
 
 ### How do I save a scan?
 
@@ -127,7 +127,7 @@ None. ProbioLens has no accounts, no analytics, no tracking, and no advertising.
 
 ### How do I delete my data?
 
-Clear saved scans in Settings → Clear scan history, and clear your goals in Settings → Your goals. To remove everything, uninstall ProbioLens from your device.
+Clear saved scans in Settings → Privacy & Data → Clear scan history, and clear your goals and details in Settings → Privacy & Data → Clear goals and details (also on the My Goals tab). To remove everything, uninstall ProbioLens from your device.
 
 ## Permissions
 

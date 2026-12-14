@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">通勤者が選ぶ理由</p>
     <h2 id="tv-why-title" class="marketing-section-title">一目で、この先に何が待っているかが正確に分かります。</h2>
-    <p class="marketing-section-intro">TrafficVibeは、騒がしい朝をたった一度の穏やかなチェックに変えます。通勤の流れ、それを妨げているもの、そして出発すべきタイミングを、サインアップ不要で、データがデバイスから出ることもなくお届けします。</p>
+    <p class="marketing-section-intro">TrafficVibeは、騒がしい朝をたった一度の穏やかなチェックに変えます。通勤の流れ、それを妨げているもの、そして出発すべきタイミングを、サインアップもアカウントも不要、トラッキングもなしでお届けします。</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>今日の朝と午後のラッシュアワーの時間帯を明示</li>
         <li>ラッシュのピークが近づくとお知らせ</li>
-        <li>ラッシュの設定時間前に届く任意のリマインダー</li>
+        <li>ラッシュの設定時間前に届く任意のリマインダー（利用可能な場合はリアルタイムの交通状況と道路アラート付き）</li>
       </ul>
     </article>
     <article class="marketing-card">

@@ -20,11 +20,11 @@ Nekopedia uses on-device intelligence to analyze your photo and identify the cat
 
 ### Do I need an internet connection?
 
-Breed identification, favorites, and the built-in profiles for all 48 breeds work entirely offline, no internet required. However, breed photos and the Breed Quiz fetch content from the internet and do require a connection. Cat Trivia and breed fun facts use live content in English (connection required) and built-in content that works offline in every other language.
+Breed identification, favorites, and the built-in profiles for all 48 breeds work entirely offline, no internet required. However, breed photos and the Photo Quiz fetch content from the internet and do require a connection. Cat Trivia and breed fun facts use live content in English (connection required) and built-in content that works offline in every other language.
 
 ### Is Nekopedia free?
 
-Yes. Nekopedia is free to download, with no ads and no account. Breed scans, breed details, Favorites, Explore, My Collection, the Quiz, and Trivia are all free. Nekopedia Premium is an optional subscription that adds more. See "What is Nekopedia Premium?" below.
+Yes. Nekopedia is free to download, with no ads and no account. Breed scans, breed details, Favorites, Explore, My Collection, the Photo Quiz, and Cat Trivia are all free. Nekopedia Premium is an optional subscription that adds more. See "What is Nekopedia Premium?" below.
 
 ### What is Nekopedia Premium?
 
@@ -66,7 +66,7 @@ The Explore tab lets you search all 48 breeds by name, or browse an interactive 
 
 ### How do the Quiz and Trivia games work?
 
-The Breed Quiz requires an internet connection; Cat Trivia needs one only when the app is set to English. The Breed Quiz shows you a cat photo and asks you to pick the correct breed from four choices, with 10 questions per round. Cat Trivia presents true-or-false statements about cats, also 10 questions per round. Both games award a reward title based on your score.
+The Photo Quiz requires an internet connection; Cat Trivia needs one only when the app is set to English. The Photo Quiz shows you a cat photo and asks you to pick the correct breed from four choices, with 10 questions per round. Cat Trivia presents true-or-false statements about cats, also 10 questions per round. Both games award a reward title based on your score.
 
 ### Does Nekopedia work on iPad?
 
@@ -84,11 +84,11 @@ Camera access lets you take photos of cats directly in the app for breed identif
 
 ### Does Nekopedia need photo library access?
 
-No. To use an existing photo, Nekopedia opens the standard iOS photo picker. You choose the photo, and the app receives only that photo, never the rest of your library, so no photo library permission is requested.
+Only to save AI Art portraits, and only if you choose to. To use an existing photo, Nekopedia opens the standard iOS photo picker. You choose the photo, and the app receives only that photo, never the rest of your library, so no permission to read your library is requested. When you tap **Save to Photos** on an AI Art portrait, iOS asks whether Nekopedia may add photos to your library. This add-only access is optional and doesn't let the app see your existing photos.
 
 ### Does Nekopedia access my location or other data?
 
-No. Camera access is the only permission Nekopedia requests. It does not access your location, contacts, microphone, or any other sensitive information.
+No. Nekopedia requests only camera access and, if you save an AI Art portrait, add-only access to Photos. It does not access your location, contacts, microphone, or any other sensitive information.
 
 ## Troubleshooting
 
@@ -98,7 +98,7 @@ Open Settings, then navigate to Nekopedia and make sure Camera access is toggled
 
 ### Breed info, quiz, or trivia content isn't loading
 
-Breed photos and the Breed Quiz need an internet connection, and so do Cat Trivia and breed fun facts when the app is set to English. The built-in breed profiles work offline. Confirm you're connected to Wi-Fi or cellular data, then try again. If the issue persists, the service may be temporarily unavailable. Wait a few minutes and retry.
+Breed photos and the Photo Quiz need an internet connection, and so do Cat Trivia and breed fun facts when the app is set to English. The built-in breed profiles work offline. Confirm you're connected to Wi-Fi or cellular data, then try again. If the issue persists, the service may be temporarily unavailable. Wait a few minutes and retry.
 
 ### The app says "Not a Cat"
 

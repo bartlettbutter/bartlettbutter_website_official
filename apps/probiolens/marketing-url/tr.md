@@ -83,11 +83,11 @@ Probiyotik etiketleri, mağaza reyonunda anlaşılması zor suş adları, CFU sa
     </article>
     <article class="marketing-card">
       <h3>Hedefinize Göre Alışveriş</h3>
-      <p>ProbioLens'e ne için alışveriş yaptığınızı söyleyin; örneğin antibiyotik kullanımı, seyahat veya düzenlilik, ve satın almadan önce araştırmanın o hedef için hangi suşları incelediğini görün.</p>
+      <p>ProbioLens Premium ile My Goals (Hedeflerim) sekmesinde ne için alışveriş yaptığınızı seçin; örneğin antibiyotik kullanımı, seyahat veya bağırsak düzenliliği, ve satın almadan önce araştırmanın her hedef için hangi suşları incelediğini görün.</p>
       <ul class="marketing-list">
-        <li>Hedefiniz için çalışılmış suşlar ve miktarlar</li>
+        <li>Her hedef için çalışılmış suşlar ve miktarlar</li>
         <li>Rafta aranacak suş kodları</li>
-        <li>Her tarama hangi bileşenlerin eşleştiğini gösterir</li>
+        <li>Eklemeyi seçtiğiniz bilgilere göre güvenlik ve uygunluk notları</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ Probiyotik etiketleri, mağaza reyonunda anlaşılması zor suş adları, CFU sa
       <p>Vereceğiniz karara göre Tek Tara, Karşılaştır veya bir Koleksiyon ile başlayın.</p>
     </article>
     <article class="marketing-step">
-      <h3>Hedefinizi belirleyin (isteğe bağlı)</h3>
-      <p>Her taramanın eşleşen bileşenleri vurgulayabilmesi için ProbioLens'e ne için alışveriş yaptığınızı söyleyin.</p>
+      <h3>Hedef rehberinize göz atın (isteğe bağlı)</h3>
+      <p>Premium ile My Goals (Hedeflerim) sekmesini açarak alışveriş hedefleriniz için etikette neye bakmanız gerektiğini görün.</p>
     </article>
     <article class="marketing-step">
       <h3>Etiketi yakalayın</h3>

@@ -111,7 +111,7 @@ Escolha **Verificar minha rotina** e adicione um produto por etapa na ordem em q
 
 ### Como salvo um escaneamento?
 
-Toque no botão de salvar depois de analisar um produto e adicione um nome personalizado, tags e notas. O FormuLens sugere um nome a partir da sua foto e guarda uma pequena miniatura dela. Seu produto aparece na aba **Salvos**, onde você pode pesquisar por nome, tag ou ingrediente e filtrar por tag.
+Toque no botão de salvar depois de analisar um produto e adicione um nome personalizado, tags e notas. O FormuLens sugere um nome a partir da sua foto e guarda uma pequena miniatura dela. Seu produto aparece na aba **My Shelf**, onde você pode pesquisar por nome, tag ou ingrediente e filtrar por tag.
 
 ## Solução de problemas
 

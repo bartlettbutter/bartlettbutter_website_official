@@ -68,9 +68,9 @@ Die schnellste Erinnerung ist die, die du aussprichst. Tippe auf das Mikrofon, s
     </article>
     <article class="marketing-card">
       <h3>Es erreicht dich wirklich</h3>
-      <p>Erinnerungen lösen als durchbrechende Alarme aus, die Lautlos-Modus und Fokus durchdringen, mit Countdown auf dem Sperrbildschirm und in der Dynamic Island.</p>
+      <p>Einmalige, tägliche und wöchentliche Erinnerungen lösen als durchbrechende Alarme aus, die Lautlos-Modus und Fokus durchdringen, mit Countdown auf dem Sperrbildschirm und in der Dynamic Island.</p>
       <ul class="marketing-list">
-        <li>Weicht bei Bedarf auf eine zeitkritische Mitteilung aus</li>
+        <li>Monatliche Erinnerungen kommen als zeitkritische Mitteilungen, ebenso andere, wenn Alarme nicht erlaubt sind</li>
         <li>Vom Alarm um ein von dir gewähltes Intervall schlummern (5–60 Min.)</li>
         <li>Eine Erinnerung wird nie stillschweigend verworfen</li>
       </ul>
@@ -86,7 +86,7 @@ Die schnellste Erinnerung ist die, die du aussprichst. Tippe auf das Mikrofon, s
     </article>
     <article class="marketing-card">
       <h3>Standardmäßig privat</h3>
-      <p>Die Spracherkennung läuft auf dem Gerät, wenn deine Sprache es unterstützt, und Erinnerungen werden nur auf deinem Gerät gespeichert.</p>
+      <p>Die Spracherkennung läuft auf dem Gerät, wenn das Modell für deine Sprache verfügbar ist (sonst transkribiert Apple), und Erinnerungen werden nur auf deinem Gerät gespeichert.</p>
       <ul class="marketing-list">
         <li>Keine Konten, keine Analysen, keine Werbung</li>
         <li>Optionale Feiertage teilen nur einen Ländercode mit dem Feiertagsdienst</li>
@@ -175,7 +175,7 @@ Die schnellste Erinnerung ist die, die du aussprichst. Tippe auf das Mikrofon, s
       <h3>Für echte tägliche Routinen gemacht</h3>
       <ul class="marketing-list">
         <li>Medikamenten- und Termin-Erinnerungen, die Lautlos durchbrechen</li>
-        <li>Wiederkehrende Routinen, die sich täglich, wöchentlich oder monatlich wiederholen</li>
+        <li>Routinen, die sich täglich oder wöchentlich als Alarm wiederholen, oder monatlich als Mitteilung</li>
         <li>Eine optionale Nur-Lese-Ansicht deiner bestehenden Kalendereinträge</li>
         <li>Jeden, dem das Tippen von Erinnerungen langsamer vorkommt als das Sagen</li>
       </ul>

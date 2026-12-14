@@ -12,7 +12,7 @@ redirect_from:
 
 # ETF 투자에서의 매일의 우위.
 
-끝없는 티커를 스크롤하는 일은 그만하세요. ETFWise는 최신 시장 데이터, 뉴스 감성, 기기를 벗어나지 않는 즉각 분석을 바탕으로 다섯 개 섹션에 걸친 엄선된 매일의 ETF 추천을 제공합니다. 선택형 프리미엄 스크리너로 480개 이상의 펀드를 나만의 수익률 규칙으로 걸러 보세요.
+끝없는 티커를 스크롤하는 일은 그만하세요. ETFWise는 최신 시장 데이터, 뉴스 감성, 기기를 벗어나지 않는 즉각 분석을 바탕으로 다섯 개 섹션에 걸친 엄선된 매일의 ETF 추천을 제공합니다. 5,000개 이상의 미국 상장 ETF를 이름이나 티커로 검색하고, 장 마감 후 일일 다이제스트로 펀드를 팔로우하세요. 선택형 프리미엄으로는 480개 펀드를 나만의 규칙으로 걸러 보고 맞춤 알림도 설정할 수 있습니다.
 
 <!--gallery-->
 
@@ -26,8 +26,8 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">살펴볼 수 있는 ETF. 200개 이상의 엄선된 추천과 모든 주요 카테고리의 심볼 검색</span>
+    <span class="marketing-stat-value">5,000+</span>
+    <span class="marketing-stat-label">이름이나 티커로 검색할 수 있는 미국 상장 ETF. 모든 주요 카테고리에 걸친 200개 이상의 엄선된 추천</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5분</span>
@@ -45,7 +45,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhone과 iPad에서 무료로 다운로드할 수 있으며, 스크리너용 선택형 프리미엄 구독이 있습니다. iOS 18.0 이상에서 작동합니다.</p>
+  <p class="marketing-meta-note">iPhone과 iPad에서 무료로 다운로드할 수 있으며, 스크리너, 맞춤 알림, 더 큰 일일 다이제스트를 위한 선택형 프리미엄 구독이 있습니다. iOS 18.0 이상에서 작동합니다.</p>
 </div>
 
 <!--hero-end-->
@@ -71,7 +71,7 @@ redirect_from:
       <p>단순한 가격이 아니라 모든 펀드에 더해진 감성과 컨센서스로 숫자 뒤의 이야기를 읽어 보세요.</p>
       <ul class="marketing-list">
         <li>최근 헤드라인을 바탕으로 한 뉴스 감성</li>
-        <li>예측 시장이 해당 펀드를 언급할 때의 확률</li>
+        <li>관련 시장이 있는 경우 예측 시장의 이벤트 확률</li>
         <li>가능한 경우 애널리스트의 매수, 보유, 매도 컨센서스를 한눈에</li>
       </ul>
     </article>
@@ -81,15 +81,16 @@ redirect_from:
       <ul class="marketing-list">
         <li>분석을 위해 클라우드에 업로드하는 것은 없음</li>
         <li>펀드의 펀더멘털에 기반한 맥락이 풍부한 시나리오</li>
-        <li>시장 데이터를 가져오기 위해 티커 심볼과 날짜 범위만 전송</li>
+        <li>시장 데이터 요청에는 펀드 티커만 담기며, 이름이나 계정은 절대 포함되지 않음</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>최신 데이터, 광고 없음</h3>
-      <p>정기적으로 갱신되는 가격, 수백 개의 펀드, 즉각적인 검색을 광고와 계정 없이 이용하세요.</p>
+      <p>정기적으로 갱신되는 가격, 수천 개의 펀드, 즉각적인 검색을 광고와 계정 없이 이용하세요.</p>
       <ul class="marketing-list">
         <li>앱을 열어 두면 가격이 5분마다 갱신</li>
-        <li>심볼로 검색할 수 있는 480개 이상의 ETF</li>
+        <li>이름이나 티커로 검색할 수 있는 5,000개 이상의 미국 상장 ETF</li>
+        <li>장 마감 후 일일 다이제스트 알림, 최대 3개 펀드 무료</li>
         <li>iPhone과 iPad에서 라이트 및 다크 모드 지원</li>
       </ul>
     </article>
@@ -121,10 +122,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>스크리너 (프리미엄)</h3>
-      <p>이번 주는 하락했지만 3개월간은 상승한 펀드처럼, 나만의 규칙으로 480개 이상의 펀드를 걸러 보세요.</p>
+      <p>이번 주는 하락했지만 3개월간은 상승한 펀드처럼, 나만의 규칙으로 480개 펀드를 걸러 보세요.</p>
       <ul class="marketing-list">
-        <li>1주~1년 수익률 규칙과 펀드 규모, 보수율 같은 펀드 정보</li>
-        <li>모두 일치 또는 하나라도 일치, 또는 준비된 프리셋으로 시작</li>
+        <li>1주~1년 수익률 규칙, 펀드 규모와 보수율 같은 펀드 정보, 변동성과 최대 낙폭 같은 위험 지표</li>
+        <li>모두 일치 또는 하나라도 일치, 또는 15개 프리셋 중 하나로 시작</li>
+        <li>프리미엄은 최대 20개의 맞춤 알림과 25개 펀드의 일일 다이제스트도 추가</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -162,7 +164,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>검색하거나 걸러 보세요</h3>
-      <p>480개 이상의 펀드를 심볼로 찾거나, 프리미엄 스크리너로 나만의 수익률 규칙에 따라 걸러 보세요.</p>
+      <p>5,000개 이상의 미국 상장 ETF를 이름이나 티커로 찾거나, 프리미엄 스크리너로 480개 펀드를 나만의 규칙에 따라 걸러 보세요.</p>
     </article>
   </div>
 </section>
@@ -198,14 +200,14 @@ redirect_from:
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">무료로 시작</span>
-      <h3 class="marketing-price-summary">스크리너를 제외한 모든 기능이 무료입니다.</h3>
-      <p>일일 추천, 시장 브리핑, 깊이 있는 펀드 분석, 가격 갱신, 감성, 480개 이상 펀드의 즉각 검색을 계정과 광고 없이 이용하세요. 스크리너는 선택형 ETFWise 프리미엄에 포함됩니다.</p>
+      <h3 class="marketing-price-summary">일일 추천, 브리핑, 리서치는 무료입니다.</h3>
+      <p>일일 추천, 시장 브리핑, 깊이 있는 펀드 분석, 가격 갱신, 감성, 5,000개 이상 ETF의 즉각 검색, 최대 3개 펀드의 일일 다이제스트를 계정과 광고 없이 이용하세요. 선택형 ETFWise 프리미엄은 스크리너, 최대 20개의 맞춤 알림, 최대 25개 펀드의 일일 다이제스트를 추가합니다.</p>
       <p class="marketing-price-note">프리미엄은 연간, 6개월, 월간 플랜을 갖춘 자동 갱신 구독이며 Apple 계정을 통해 관리됩니다. iOS 18.0 이상의 iPhone 및 iPad와 호환됩니다.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">개인정보 기조</span>
       <h3 class="marketing-price-summary">계정 없음. 분석 도구 없음. 광고 없음.</h3>
-      <p>분석은 여러분의 기기에서 실행되며 데이터는 여러분에게 남습니다. 시장 가격을 가져오기 위해 금융 데이터 제공업체에는 티커 심볼과 날짜 범위만 전송됩니다.</p>
+      <p>분석은 여러분의 기기에서 실행되며 설정은 여러분에게 남습니다. 공개 시장 데이터 요청에는 펀드 티커 심볼과 넓은 주제 태그만 포함되며, 이름이나 계정은 절대 포함되지 않습니다.</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/ko/">개인정보 처리방침 읽기</a></p>
     </article>
   </div>

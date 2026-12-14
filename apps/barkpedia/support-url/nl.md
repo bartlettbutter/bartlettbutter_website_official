@@ -21,11 +21,11 @@ Barkpedia gebruikt geavanceerde intelligentie op het apparaat om je foto te anal
 
 ### Heb ik een internetverbinding nodig?
 
-Niet voor het grootste deel van de ervaring. Rasherkenning, opgeslagen favorieten, raszoeken, de wereldkaart en Hondenweetjes werken allemaal volledig offline. De rasdetailpagina's (temperament, geschiedenis, foto's) en de Rassenquiz vereisen wel een internetverbinding om inhoud te laden.
+Niet voor het grootste deel van de ervaring. Rasherkenning, opgeslagen favorieten, raszoeken en Hondenweetjes werken allemaal volledig offline. De rasdetailpagina's (temperament, geschiedenis, foto's) en de Rassenquiz vereisen wel een internetverbinding om inhoud te laden, en de wereldkaart laadt zijn kaarttegels van Apple Kaarten.
 
 ### Is Barkpedia echt gratis?
 
-Ja. Barkpedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasprofielen, Favorieten, Verkennen, Mijn collectie, de Rassenquiz, Hondenweetjes en je beste Leefstijlmatch zijn allemaal gratis. Barkpedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Barkpedia Premium?" hieronder.
+Ja. Barkpedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasprofielen, Favorieten, Ontdekken, Mijn collectie, de Rassenquiz, Hondenweetjes en je beste Leefstijlmatch zijn allemaal gratis. Barkpedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Barkpedia Premium?" hieronder.
 
 ### Wat is Barkpedia Premium?
 
@@ -41,16 +41,16 @@ Barkpedia herkent 147 hondenrassen. De rasinformatie is samengesteld uit openbar
 
 ## De App Gebruiken
 
-### Wat is het tabblad Verkennen?
+### Wat is het tabblad Ontdekken?
 
-Verkennen biedt je twee manieren om rassen te ontdekken:
+Ontdekken biedt je twee manieren om rassen te vinden:
 
 - **Zoeken**: typ een willekeurige rasnaam voor direct filteren binnen alle 147 rassen.
 - **Wereldkaart**: blader door een interactieve kaart die rasoorsprongen per land toont. Tik op een speld om te zien welke rassen uit die regio komen. Gebruik de uitvouwknop om de kaart op volledig scherm te bekijken.
 
-Zowel het zoeken als de kaart werken offline.
+Zoeken werkt offline. De rasoorsprongen op de kaart zitten in de app zelf, maar de kaarttegels worden via internet van Apple Kaarten geladen.
 
-### Hoe werken de Quiz- en Weetjes-spellen?
+### Hoe werken de Rassenquiz en Hondenweetjes?
 
 - **Rassenquiz**: je krijgt een hondenfoto te zien en kiest het juiste ras uit vier keuzes. Elke ronde heeft 10 vragen. Verdien beloningstitels op basis van je score.
 - **Hondenweetjes**: waar-of-onwaar-stellingen die echte hondenfeiten mengen met plausibele mythes. Ook 10 vragen per ronde met beloningstitels.
@@ -59,7 +59,7 @@ De Rassenquiz vereist een internetverbinding om foto's te laden. Hondenweetjes w
 
 ### Werkt Barkpedia op de iPad?
 
-Ja. Barkpedia past zijn lay-out automatisch aan, met tabnavigatie op de iPhone en zijbalknavigatie op de iPad. Alle vijf secties (Scannen, Favorieten, Verkennen, Quiz en Weetjes) zijn volledig geoptimaliseerd voor beide apparaten.
+Ja. Barkpedia past zijn lay-out automatisch aan, met tabnavigatie op de iPhone en zijbalknavigatie op de iPad. Op de iPhone staat alles in vijf tabbladen (Scannen, Favorieten, Ontdekken, AI-kunst en Spelen), met Leefstijlmatch, Mijn collectie, de Rassenquiz en Hondenweetjes onder Spelen. Op de iPad toont de zijbalk alle acht secties direct. Elke sectie is volledig geoptimaliseerd voor beide apparaten.
 
 ## Privacy en Gegevens
 
@@ -87,11 +87,11 @@ Cameratoegang stelt je in staat om honden rechtstreeks in de app te fotograferen
 
 ### Heeft Barkpedia toegang tot de fotobibliotheek nodig?
 
-Nee. Om een bestaande foto te gebruiken, opent Barkpedia de standaard fotokiezer van iOS. Jij kiest de foto en de app ontvangt alleen die foto, nooit de rest van je bibliotheek. Daarom wordt er geen toestemming voor de fotobibliotheek gevraagd.
+Alleen om AI-kunstportretten te bewaren, en alleen als je dat wilt. Om een bestaande foto te gebruiken, opent Barkpedia de standaard fotokiezer van iOS. Jij kiest de foto en de app ontvangt alleen die foto, nooit de rest van je bibliotheek. Daarom wordt er geen toestemming gevraagd om je bibliotheek te lezen. Als je bij een AI-kunstportret op **Bewaar in Foto's** tikt, vraagt iOS of Barkpedia foto's aan je bibliotheek mag toevoegen. Deze toegang voor alleen toevoegen is optioneel en laat de app je bestaande foto's niet zien.
 
 ### Heeft Barkpedia toegang tot mijn locatie of andere gegevens?
 
-Nee. Cameratoegang is de enige toestemming die Barkpedia vraagt. Het gebruikt geen locatievoorzieningen, contacten, microfoon, meldingen of enige andere gevoelige toestemming.
+Nee. Barkpedia vraagt alleen om cameratoegang en, als je een AI-kunstportret bewaart, om toegang tot Foto's voor alleen toevoegen. Het gebruikt geen locatievoorzieningen, contacten, microfoon, meldingen of enige andere gevoelige toestemming.
 
 ## Probleemoplossing
 

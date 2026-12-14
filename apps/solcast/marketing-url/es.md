@@ -103,7 +103,7 @@ Solcast lee el clima por ti y te dice qué significa para tu día: qué ponerte,
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Hasta seis consejos para tu día, lo más importante primero, en cuanto abres la app.</p>
+      <p>Hasta 10 consejos para tu día (16 con Premium), lo más importante primero, en cuanto abres la app.</p>
       <ul class="marketing-list">
         <li>Alertas de tormenta, calor, frío, calidad del aire, alergia y gripe</li>
         <li>Festivos en muchos países</li>
@@ -198,8 +198,8 @@ Solcast lee el clima por ti y te dice qué significa para tu día: qué ponerte,
       <h3 class="marketing-price-summary">Polen, información de salud y aire libre, y ciudades ilimitadas.</h3>
       <ul class="marketing-list">
         <li>Pronósticos de polen de gramíneas, árboles y malezas en muchos países, con un pronóstico de 5 días para el polen al que reaccionas</li>
-        <li>La actividad de gripe, COVID-19 y VRS de esta semana en EE. UU., Inglaterra y gran parte de Europa</li>
-        <li>Pronósticos de moho, asma y dolor articular, además de actividad de mosquitos y garrapatas</li>
+        <li>La actividad de gripe, COVID-19 y VRS de esta semana en EE. UU., Japón, Hong Kong y gran parte de Europa</li>
+        <li>Pronósticos de moho, asma, dolor articular y migraña, además de actividad de mosquitos y garrapatas</li>
         <li>Consejos de riego para tu jardín y condiciones de playa en ciudades costeras</li>
         <li>Ciudades guardadas ilimitadas</li>
       </ul>

@@ -39,7 +39,7 @@ Alle aankopen worden door Apple verwerkt, dus wij kunnen niet zelf terugbetalen.
 
 ## Geen beleggingsadvies
 
-ETFWise is uitsluitend bedoeld voor informatieve en educatieve doeleinden en is geen beleggings-, financieel of fiscaal advies. De dagelijkse selecties en Screener-resultaten zijn geen persoonlijke aanbevelingen om effecten te kopen of te verkopen. Marktgegevens en nieuws zijn afkomstig van diensten van derden en kunnen vertraagd, onvolledig of onjuist zijn, en in het verleden behaalde resultaten bieden geen garantie voor de toekomst. Doe uw eigen onderzoek of raadpleeg een erkende financieel adviseur voordat u belegt.
+ETFWise is uitsluitend bedoeld voor informatieve en educatieve doeleinden en is geen beleggings-, financieel of fiscaal advies. De dagelijkse selecties en Screener-resultaten zijn geen persoonlijke aanbevelingen om effecten te kopen of te verkopen. Marktgegevens en nieuws zijn afkomstig van diensten van derden die niet aan ETFWise verbonden zijn en ETFWise niet onderschrijven, en kunnen vertraagd, onvolledig of onjuist zijn, en in het verleden behaalde resultaten bieden geen garantie voor de toekomst. Doe uw eigen onderzoek of raadpleeg een erkende financieel adviseur voordat u belegt.
 
 ## Wijzigingen in deze Voorwaarden
 

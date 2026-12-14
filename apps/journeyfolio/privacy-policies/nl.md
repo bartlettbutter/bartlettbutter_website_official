@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/journeyfolio/nl/
 ---
 
-**Ingangsdatum:** 8 november 2026
+**Ingangsdatum:** 13 december 2026
 
 Journeyfolio ("de app") is ontwikkeld door Bartlett Butter. Dit beleid legt uit hoe de app met uw informatie omgaat. Het korte antwoord: we verzamelen er geen.
 
@@ -22,6 +22,7 @@ Journeyfolio ("de app") is ontwikkeld door Bartlett Butter. Dit beleid legt uit 
 | Is er tracking of analyse? | Nee |
 | Zijn er advertenties? | Nee |
 | Worden mijn gegevens verkocht of gedeeld? | Nee |
+| Worden mijn reisgegevens gesynchroniseerd? | Alleen via uw eigen iCloud-account, zolang iCloud-synchronisatie is ingeschakeld |
 | Heeft de app toegang tot mijn GPS-locatie? | Nee |
 | Is de app veilig voor kinderen? | Ja |
 
@@ -31,7 +32,17 @@ Journeyfolio ("de app") is ontwikkeld door Bartlett Butter. Dit beleid legt uit 
 
 ## Uw Reisgegevens
 
-Alle informatie die u aanmaakt, waaronder bestemmingen, data, activiteiten, vluchtnummers, hotelgegevens, bijgevoegde documenten en notities, wordt **alleen lokaal op uw apparaat** opgeslagen. Deze gegevens verlaten nooit uw apparaat, behalve wanneer de app communiceert met diensten van derden (hieronder beschreven) om inhoud op te halen die u expliciet hebt aangevraagd.
+Alle informatie die u aanmaakt, waaronder bestemmingen, data, activiteiten, vluchtnummers, hotelgegevens, bijgevoegde documenten en notities, wordt **op uw apparaat** opgeslagen en, zolang iCloud-synchronisatie is ingeschakeld, in **uw eigen iCloud-account** (zie iCloud-synchronisatie en Delen hieronder). Afgezien van iCloud verlaten deze gegevens uw apparaat alleen wanneer de app communiceert met diensten van derden (hieronder beschreven) om inhoud op te halen die u expliciet hebt aangevraagd.
+
+## iCloud-synchronisatie en Delen
+
+Journeyfolio synchroniseert uw reizen via iCloud van Apple (CloudKit). iCloud-synchronisatie staat standaard aan wanneer u bij iCloud bent ingelogd, en u kunt deze op elk moment uitschakelen op het tabblad Instellingen van de app onder **iCloud-synchronisatie**.
+
+- **Wat er wordt gesynchroniseerd.** Uw reizen, bestemmingen, activiteiten, notities en bijgevoegde documenten en afbeeldingen worden opgeslagen in het gedeelte van Journeyfolio in uw eigen iCloud-account, zodat ze verschijnen op uw apparaten die met hetzelfde Apple-account zijn ingelogd. Weer-, vlucht- en feestdageninformatie wordt niet gesynchroniseerd; elk apparaat haalt die opnieuw op.
+- **Wie er toegang toe heeft.** Wij hebben geen toegang tot uw iCloud-gegevens. Ze worden door Apple opgeslagen en beschermd volgens het [Privacybeleid van Apple](https://www.apple.com/legal/privacy/); Apples [overzicht van de beveiliging van iCloud-gegevens](https://support.apple.com/en-us/102651) legt uit hoe ze worden versleuteld.
+- **Gedeelde reizen.** Wanneer u een reis deelt, kunnen de mensen die u uitnodigt die met hun eigen Apple-account bekijken en bewerken, inclusief de activiteiten en bijlagen. Alleen mensen die u uitnodigt, kunnen deelnemen. Een reis die iemand met u deelt, wordt opgeslagen in het iCloud-account van de eigenaar.
+- **Synchronisatie uitschakelen.** Zolang iCloud-synchronisatie is uitgeschakeld, wordt er niets naar iCloud gestuurd en blijven uw wijzigingen op dit apparaat totdat u het weer inschakelt. Reizen die al in iCloud staan, blijven daar.
+- **Verwijderen.** Als u een reis verwijdert die van u is, wordt die verwijderd van uw apparaten, uit iCloud en voor iedereen met wie u hem hebt gedeeld. Als u een reis verwijdert die iemand met u heeft gedeeld, wordt die van uw apparaten verwijderd en verlaat u de gedeelde reis; de eigenaar en de anderen houden hem.
 
 ## Abonnementen en Aankopen
 
@@ -47,11 +58,11 @@ Wanneer u een bestemming toevoegt of naar plaatsen zoekt, worden uw zoekopdracht
 
 | Toestemming | Wanneer Gevraagd | Doel | Verlaten Gegevens het Apparaat? |
 |-------------|------------------|------|----------------------------------|
-| Camera | Wanneer u een document fotografeert | Reisdocumenten aan activiteiten koppelen | Nee, op het apparaat verwerkt via OCR |
-| Fotobibliotheek | Niet gevraagd. U kiest afbeeldingen in de fotokiezer van het systeem en de app ontvangt alleen de afbeeldingen die u kiest | Opgeslagen afbeeldingen aan activiteiten koppelen en gegevens invullen | Nee, op het apparaat verwerkt |
+| Camera | Wanneer u een document fotografeert | Reisdocumenten aan activiteiten koppelen | Tekst wordt op het apparaat gelezen via OCR; de bijgevoegde foto wordt met uw iCloud gesynchroniseerd zolang iCloud-synchronisatie is ingeschakeld |
+| Fotobibliotheek | Niet gevraagd. U kiest afbeeldingen in de fotokiezer van het systeem en de app ontvangt alleen de afbeeldingen die u kiest | Opgeslagen afbeeldingen aan activiteiten koppelen en gegevens invullen | Op het apparaat verwerkt; de bijgevoegde afbeeldingen worden met uw iCloud gesynchroniseerd zolang iCloud-synchronisatie is ingeschakeld |
 | Meldingen | Wanneer u Reisherinneringen inschakelt | Herinnering op de dag voordat elke reis begint | Nee, op het apparaat ingepland |
 
-Alle toestemmingen zijn optioneel. De app werkt volledig zonder deze. Tickets en documenten die u toevoegt vanuit Bestanden, Foto's of de camera worden op uw apparaat gelezen, en er worden nooit afbeeldingen of documenten naar externe servers geüpload.
+Alle toestemmingen zijn optioneel. De app werkt volledig zonder deze. Tickets en documenten die u toevoegt vanuit Bestanden, Foto's of de camera worden op uw apparaat gelezen. Ze worden bij uw reis bewaard en, zolang iCloud-synchronisatie is ingeschakeld, in uw iCloud-account en bij iedereen met wie u die reis deelt; ze worden nooit geüpload naar onze servers of naar een andere dienst.
 
 ## Diensten van Derden
 
@@ -60,23 +71,23 @@ De app maakt uitsluitend verbinding met de volgende diensten om de door u aangev
 | Dienst | Doel | Verzonden Gegevens | Privacy-info |
 |--------|------|--------------------|--------------|
 | Apple Weer & Kaarten | Weersvoorspellingen, locatiezoekopdrachten, tijdzoneresolutie | Plaatsnamen, coördinaten | [Privacybeleid van Apple](https://www.apple.com/legal/privacy/) |
-| Weerdienst van derden | Reserveweergegevens | Plaatsnamen | Geen |
-| Vluchtgegevensdienst | Verificatie van vluchtschema's en livestatus | Vluchtnummers, data | Geen |
-| Dienst voor feestdagen | Informatie over feestdagen | Landcodes, jaar | Geen |
+| OpenWeather | Reserveweergegevens wanneer Apple Weer niet beschikbaar is | Plaatsnamen | [Privacybeleid van OpenWeather](https://openweather.co.uk/privacy-policy) |
+| FlightAware AeroAPI | Verificatie van vluchtschema's en livestatus (Premium) | Vluchtnummers, data | [Privacybeleid van FlightAware](https://www.flightaware.com/about/privacy/) |
+| Nager.Date | Informatie over feestdagen | Landcodes, jaar | [Privacybeleid van Nager.Date](https://date.nager.at/legal/privacy) |
 
 ## Gegevens Delen
 
-We verkopen, verhuren, licentiëren of delen uw gegevens niet met derden. De enige netwerkcommunicatie die de app uitvoert, zijn de hierboven vermelde serviceverzoeken.
+We verkopen, verhuren, licentiëren of delen uw gegevens niet met derden. Afgezien van de hierboven beschreven iCloud-synchronisatie en het delen, zijn de hierboven vermelde serviceverzoeken de enige netwerkcommunicatie die de app uitvoert.
 
 ## Bewaring en Verwijdering van Gegevens
 
-Uw reisgegevens blijven op uw apparaat staan totdat u ervoor kiest ze te verwijderen, hetzij binnen de app, hetzij door deze te de-installeren. Bij de-installatie worden alle opgeslagen gegevens permanent verwijderd. Er is geen cloudback-up of -synchronisatie.
+Uw reisgegevens blijven op uw apparaat staan, en zolang iCloud-synchronisatie is ingeschakeld ook in uw iCloud-account, totdat u ervoor kiest ze te verwijderen. Als u een reis in de app verwijdert, wordt die ook uit iCloud verwijderd. Bij de-installatie van de app worden de gegevens op dat apparaat verwijderd, maar reizen die al zijn gesynchroniseerd, blijven in uw iCloud-account en komen terug als u de app opnieuw installeert op een apparaat dat met hetzelfde Apple-account is ingelogd.
 
 **U heeft altijd de controle.** Verwijder elke reis of activiteit op elk moment door binnen de app naar links te vegen.
 
 ## Uw Rechten
 
-Omdat Journeyfolio alle gegevens lokaal opslaat en wij aan onze kant niets verzamelen, heeft u al volledige controle over uw informatie. U kunt uw gegevens op elk moment rechtstreeks binnen de app bekijken, bewerken of verwijderen, zonder verzoek aan ons.
+Omdat Journeyfolio uw gegevens op uw apparaat en in uw eigen iCloud-account bewaart en wij aan onze kant niets verzamelen, heeft u al volledige controle over uw informatie. U kunt uw gegevens op elk moment rechtstreeks binnen de app bekijken, bewerken of verwijderen, zonder verzoek aan ons.
 
 ## Privacy van Kinderen
 
@@ -84,7 +95,7 @@ Journeyfolio verzamelt niet bewust informatie van iemand, ook niet van kinderen 
 
 ## Internationale Gebruikers
 
-Er vindt geen grensoverschrijdende overdracht van persoonsgegevens plaats omdat er geen persoonsgegevens worden verzameld. Netwerkverzoeken aan diensten van derden bevatten alleen bestemmingsgerelateerde zoekopdrachten (plaatsnamen, vluchtnummers, landcodes) en geen persoonsgegevens of apparaat-ID's, ongeacht uw locatie.
+Er vindt aan onze kant geen grensoverschrijdende overdracht van persoonsgegevens plaats omdat er geen persoonsgegevens worden verzameld. Reisgegevens die u via iCloud synchroniseert, worden door Apple opgeslagen volgens zijn eigen privacybeleid. Netwerkverzoeken aan diensten van derden bevatten alleen bestemmingsgerelateerde zoekopdrachten (plaatsnamen, vluchtnummers, landcodes) en geen persoonsgegevens of apparaat-ID's, ongeacht uw locatie.
 
 ## Wijzigingen in Dit Beleid
 

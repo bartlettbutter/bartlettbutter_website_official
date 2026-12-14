@@ -17,7 +17,7 @@ O Solcast é licenciado para você, e não vendido, nos termos do [Contrato de L
 
 ## Recursos Gratuitos e Premium
 
-O Solcast é gratuito para baixar, sem anúncios e sem conta. As previsões de 7 dias e por hora, o Today's Briefing e as sugestões de look, os 16 índices do dia a dia, os alertas meteorológicos oficiais, os alertas de mudança no tempo e até 4 cidades salvas são gratuitos. O Solcast Premium adiciona previsões para o pólen ao qual você reage; informações de saúde, como a atividade de gripe, COVID-19 e VSR e o risco de mofo, asma e dor nas articulações; a atividade de mosquitos e carrapatos e dicas para o jardim; as condições de praia e água para cidades litorâneas; e cidades salvas ilimitadas. Se sua assinatura terminar, os recursos Premium deixam de funcionar; as cidades além do limite gratuito continuam salvas, mas você não poderá adicionar mais.
+O Solcast é gratuito para baixar, sem anúncios e sem conta. As previsões de 7 dias e por hora, o Today's Briefing e as sugestões de look, os 16 índices do dia a dia, os alertas meteorológicos oficiais, os alertas de mudança no tempo e até 4 cidades salvas são gratuitos. O Solcast Premium adiciona previsões para o pólen ao qual você reage; informações de saúde, como a atividade de gripe, COVID-19 e VSR e o risco de mofo, asma, dor nas articulações e enxaqueca; a atividade de mosquitos e carrapatos e dicas para o jardim; as condições de praia e água para cidades litorâneas; e cidades salvas ilimitadas. Se sua assinatura terminar, os recursos Premium deixam de funcionar; as cidades além do limite gratuito continuam salvas, mas você não poderá adicionar mais.
 
 ## Assinaturas com Renovação Automática
 

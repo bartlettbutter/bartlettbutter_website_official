@@ -21,11 +21,11 @@ Nekopedia, fotoğrafınızı analiz edip kedi ırkını tanımlamak için cihaz 
 
 ### İnternet bağlantısına ihtiyacım var mı?
 
-Irk tanımlama, favoriler ve 48 ırkın tamamı için yerleşik profiller tamamen çevrimdışı çalışır, internet gerekmez. Ancak ırk fotoğrafları ve ırk yarışması internetten içerik alır ve bağlantı gerektirir. Kedi bilgi yarışması ve eğlenceli bilgiler İngilizcede canlı içerik (bağlantı gerekir), diğer tüm dillerde ise çevrimdışı çalışan yerleşik içerik kullanır.
+Irk tanımlama, favoriler ve 48 ırkın tamamı için yerleşik profiller tamamen çevrimdışı çalışır, internet gerekmez. Ancak ırk fotoğrafları ve Fotoğraf Testi internetten içerik alır ve bağlantı gerektirir. Kedi bilgi yarışması ve eğlenceli bilgiler İngilizcede canlı içerik (bağlantı gerekir), diğer tüm dillerde ise çevrimdışı çalışan yerleşik içerik kullanır.
 
 ### Nekopedia ücretsiz mi?
 
-Evet. Nekopedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk ayrıntıları, Favoriler, Keşfet, Koleksiyonum, Sınav ve Bilgi Yarışması ücretsizdir. Nekopedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Nekopedia Premium nedir?" bölümüne bakın.
+Evet. Nekopedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk ayrıntıları, Favoriler, Keşfet, Koleksiyonum, Fotoğraf Testi ve Kedi Bilgileri ücretsizdir. Nekopedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Nekopedia Premium nedir?" bölümüne bakın.
 
 ### Nekopedia Premium nedir?
 
@@ -67,7 +67,7 @@ Keşfet sekmesi, 48 ırkın tamamını ada göre aramanıza veya her ırkın ner
 
 ### Sınav ve Bilgi Yarışması oyunları nasıl çalışır?
 
-Irk Yarışması internet bağlantısı gerektirir; Kedi Bilgi Yarışması ise yalnızca uygulama İngilizceye ayarlıyken bağlantıya ihtiyaç duyar. Irk Yarışması size bir kedi fotoğrafı gösterir ve dört seçenekten doğru ırkı seçmenizi ister; tur başına 10 soru vardır. Kedi Bilgi Yarışması, kediler hakkında doğru-yanlış ifadeleri sunar; bu da tur başına 10 soru. Her iki oyun da puanınıza göre bir ödül unvanı verir.
+Fotoğraf Testi internet bağlantısı gerektirir; Kedi Bilgileri ise yalnızca uygulama İngilizceye ayarlıyken bağlantıya ihtiyaç duyar. Fotoğraf Testi size bir kedi fotoğrafı gösterir ve dört seçenekten doğru ırkı seçmenizi ister; tur başına 10 soru vardır. Kedi Bilgileri, kediler hakkında doğru-yanlış ifadeleri sunar; bu da tur başına 10 soru. Her iki oyun da puanınıza göre bir ödül unvanı verir.
 
 ### Nekopedia iPad'de çalışır mı?
 
@@ -85,11 +85,11 @@ Kamera erişimi, ırk tanımlama için uygulama içinde doğrudan kedi fotoğraf
 
 ### Nekopedia fotoğraf kitaplığı erişimine ihtiyaç duyuyor mu?
 
-Hayır. Mevcut bir fotoğrafı kullanmak için Nekopedia standart iOS fotoğraf seçicisini açar. Fotoğrafı siz seçersiniz ve uygulama yalnızca o fotoğrafı alır, kitaplığınızın geri kalanını asla görmez. Bu nedenle fotoğraf kitaplığı izni istenmez.
+Yalnızca YZ Sanatı portrelerini kaydetmek için ve yalnızca siz isterseniz. Mevcut bir fotoğrafı kullanmak için Nekopedia standart iOS fotoğraf seçicisini açar. Fotoğrafı siz seçersiniz ve uygulama yalnızca o fotoğrafı alır, kitaplığınızın geri kalanını asla görmez. Bu nedenle kitaplığınızı okuma izni istenmez. Bir YZ Sanatı portresinde **Fotoğraflar'a Kaydet**'e dokunduğunuzda iOS, Nekopedia'nın kitaplığınıza fotoğraf ekleyip ekleyemeyeceğini sorar. Bu yalnızca ekleme erişimi isteğe bağlıdır ve uygulamanın mevcut fotoğraflarınızı görmesini sağlamaz.
 
 ### Nekopedia konumuma veya diğer verilere erişiyor mu?
 
-Hayır. Nekopedia'nın istediği tek izin kamera erişimidir. Konumunuza, kişilerinize, mikrofonunuza veya diğer hassas bilgilere erişmez.
+Hayır. Nekopedia yalnızca kamera erişimi ve bir YZ Sanatı portresini kaydederseniz Fotoğraflar'a yalnızca ekleme erişimi ister. Konumunuza, kişilerinize, mikrofonunuza veya diğer hassas bilgilere erişmez.
 
 ## Sorun Giderme
 
@@ -99,9 +99,9 @@ Ayarlar'ı açın, Nekopedia'ya gidin ve Kamera erişiminin açık olduğundan e
 
 ### Irk bilgisi, sınav veya bilgi yarışması içeriği yüklenmiyor
 
-Irk fotoğrafları ve Irk Yarışması internet bağlantısı gerektirir. Uygulama İngilizceye ayarlıyken Kedi Bilgi Yarışması ve eğlenceli bilgiler de bağlantıya ihtiyaç duyar. Yerleşik ırk profilleri çevrimdışı çalışır. Wi-Fi veya hücresel veriye bağlı olduğunuzu doğrulayın, ardından yeniden deneyin. Sorun devam ederse hizmet geçici olarak kullanılamıyor olabilir. Birkaç dakika bekleyip yeniden deneyin.
+Irk fotoğrafları ve Fotoğraf Testi internet bağlantısı gerektirir. Uygulama İngilizceye ayarlıyken Kedi Bilgileri ve eğlenceli bilgiler de bağlantıya ihtiyaç duyar. Yerleşik ırk profilleri çevrimdışı çalışır. Wi-Fi veya hücresel veriye bağlı olduğunuzu doğrulayın, ardından yeniden deneyin. Sorun devam ederse hizmet geçici olarak kullanılamıyor olabilir. Birkaç dakika bekleyip yeniden deneyin.
 
-### Uygulama "Kedi Değil" diyor
+### Uygulama "Kedi değil" diyor
 
 Nekopedia, ırk tanımlamaya çalışmadan önce fotoğrafta bir kedi olup olmadığını kontrol eder. Görüntü çok bulanıksa, kötü aydınlatılmışsa veya kedi karede çok küçükse bir kedi algılamayabilir. Kediyi ana özne yapan daha net bir fotoğraf deneyin.
 

@@ -83,11 +83,11 @@ Probiotica-etiketten staan vol stamnamen, KVE-aantallen en eigen mengsels die in
     </article>
     <article class="marketing-card">
       <h3>Koop voor je doel</h3>
-      <p>Vertel ProbioLens waarvoor je winkelt, zoals antibioticagebruik, reizen of regelmaat, en zie welke stammen de wetenschap daarvoor heeft onderzocht voordat je koopt.</p>
+      <p>Met ProbioLens Premium kies je op het tabblad My Goals waarvoor je winkelt, zoals antibioticagebruik, reizen of een regelmatige stoelgang, en zie je welke stammen de wetenschap voor elk doel heeft onderzocht voordat je koopt.</p>
       <ul class="marketing-list">
-        <li>Onderzochte stammen en hoeveelheden voor je doel</li>
+        <li>Onderzochte stammen en hoeveelheden voor elk doel</li>
         <li>Stamcodes om op te letten in het schap</li>
-        <li>Elke scan toont welke ingrediënten passen</li>
+        <li>Opmerkingen over veiligheid en geschiktheid op basis van gegevens die je zelf toevoegt</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ Probiotica-etiketten staan vol stamnamen, KVE-aantallen en eigen mengsels die in
       <p>Begin met Eén scannen, Vergelijken of een Collectie, afhankelijk van de keuze die je moet maken.</p>
     </article>
     <article class="marketing-step">
-      <h3>Stel je doel in (optioneel)</h3>
-      <p>Vertel ProbioLens waarvoor je winkelt, zodat elke scan de passende ingrediënten kan markeren.</p>
+      <h3>Bekijk je doelengids (optioneel)</h3>
+      <p>Open met Premium het tabblad My Goals om te zien waar je op het etiket op moet letten voor je winkeldoelen.</p>
     </article>
     <article class="marketing-step">
       <h3>Leg het etiket vast</h3>

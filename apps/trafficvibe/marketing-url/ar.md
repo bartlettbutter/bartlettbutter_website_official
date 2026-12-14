@@ -53,7 +53,7 @@ redirect_from:
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">لماذا يختاره المتنقّلون</p>
     <h2 id="tv-why-title" class="marketing-section-title">نظرة واحدة، فتعرف بالضبط ما ينتظرك.</h2>
-    <p class="marketing-section-intro">يحوّل TrafficVibe الصباح الصاخب إلى فحص هادئ واحد: كيف يسير تنقّلك، وما الذي يُبطئه، ومتى تنطلق، كل ذلك بلا تسجيل، ودون أن تغادر بياناتك جهازك.</p>
+    <p class="marketing-section-intro">يحوّل TrafficVibe الصباح الصاخب إلى فحص هادئ واحد: كيف يسير تنقّلك، وما الذي يُبطئه، ومتى تنطلق، كل ذلك بلا تسجيل ولا حساب ولا تتبّع.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ redirect_from:
       <ul class="marketing-list">
         <li>نوافذ ساعة الذروة لهذا اليوم صباحًا وبعد الظهر، مُبرَزة</li>
         <li>تنبيه عندما يقترب أسوأ وقت في ساعة الذروة</li>
-        <li>تذكيرات اختيارية قبل الذروة بوقت تحدّده</li>
+        <li>تذكيرات اختيارية قبل الذروة بوقت تحدّده، مع حركة المرور المباشرة وتنبيهات الطرق عند توفّرها</li>
       </ul>
     </article>
     <article class="marketing-card">

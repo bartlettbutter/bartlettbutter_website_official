@@ -18,7 +18,7 @@ Queremos que o ProbioLens funcione muito bem para você. Veja os tópicos abaixo
 ### Como escaneio um rótulo?
 
 1. Abra o ProbioLens e escolha como escanear: **Escanear um produto**, **Comparar produtos** ou **Escanear uma coleção**.
-2. Opcionalmente, defina seus objetivos de compra para que cada escaneamento destaque os ingredientes que combinam.
+2. Opcionalmente, com o Premium, abra primeiro a aba **My Goals** para ver o que procurar em um rótulo para os seus objetivos de compra.
 3. Fotografe o painel de Informação Nutricional ou envie uma foto da sua biblioteca.
 4. Gire ou recorte a imagem para que apenas o painel nutricional seja lido.
 5. Veja o resumo rápido para comprar e depois abra a análise educativa aprofundada para ver mais.
@@ -90,9 +90,9 @@ A pesquisa sobre probióticos costuma ser específica da cepa. O ProbioLens asso
 
 Onde há quantidades de referência disponíveis, a quantidade do rótulo é mostrada como abaixo, dentro ou acima da faixa comumente estudada, com uma nota clara sobre quantidades por porção versus por dia.
 
-### Como funciona Compre para o seu objetivo?
+### Como funciona a aba My Goals?
 
-Defina um objetivo, como tomar antibióticos, viajar, regularidade, inchaço ou digestão de lactose. Antes de comprar, o ProbioLens lista o que a pesquisa estudou para esse objetivo e os códigos de cepa para procurar; depois cada rótulo que você escaneia mostra quais de seus ingredientes combinam. Mostra o que foi estudado, não o que vai funcionar para você, e tudo fica no seu dispositivo.
+A aba **My Goals** faz parte do ProbioLens Premium. Escolha qualquer um dos 12 objetivos de compra, como tomar antibióticos, viajar, regularidade intestinal, inchaço ou digestão de lactose, e, se quiser, adicione dados em **About you** (sobre você). Depois abra **What to Look For** (o que procurar): um guia do que a pesquisa estudou para cada objetivo, em quais quantidades e os códigos de cepa para procurar em um rótulo, além de notas para você com base nos seus dados. Seus objetivos e dados aparecem apenas na aba My Goals, não nos resultados de escaneamento nem nas comparações. Mostra o que foi estudado, não o que vai funcionar para você, e tudo fica no seu dispositivo.
 
 ### Como salvo um escaneamento?
 
@@ -128,7 +128,7 @@ Nenhum. O ProbioLens não tem contas, análises, rastreamento ou publicidade. Co
 
 ### Como excluo meus dados?
 
-Apague os escaneamentos salvos em Ajustes → Limpar histórico de escaneamentos e apague seus objetivos em Ajustes → Seus objetivos. Para remover tudo, desinstale o ProbioLens do seu dispositivo.
+Apague os escaneamentos salvos em Ajustes → Privacy & Data (privacidade e dados) → Clear scan history (limpar histórico de escaneamentos) e apague seus objetivos e dados em Ajustes → Privacy & Data → Clear goals and details (limpar objetivos e dados), também disponível na aba My Goals. Para remover tudo, desinstale o ProbioLens do seu dispositivo.
 
 ## Permissões
 

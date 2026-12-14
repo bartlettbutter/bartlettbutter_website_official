@@ -85,10 +85,10 @@ Ekran görüntüleri, dağınık e-postalar ve yarım kalmış elektronik tablol
     </article>
     <article class="marketing-card">
       <h3>Varsayılan olarak gizli</h3>
-      <p>Hesap yok, analiz yok, reklam yok. Her şey cihazınızda bulunur ve sinyal zayıf ya da hiç olmadığında bile kullanılabilir kalır.</p>
+      <p>Hesap yok, analiz yok, reklam yok. Geziler ve belgeler kendi iCloud'unuz üzerinden cihazlarınız arasında senkronize edilir ve sinyal zayıf ya da hiç olmadığında bile kullanılabilir kalır.</p>
       <ul class="marketing-list">
         <li>Zaten yoldayken çevrimdışı hazır</li>
-        <li>Kişisel gezi verileri için basit sahiplik modeli</li>
+        <li>Bir geziyi davet ettiğiniz kişilerle paylaşın ve birlikte planlayın</li>
       </ul>
     </article>
   </div>

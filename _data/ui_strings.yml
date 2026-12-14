@@ -21,6 +21,7 @@ en:
   meta_terms: "The terms of use for %app%, including how Premium subscriptions are billed, renewed, and canceled."
   whats_new: "What's new"
   privacy_legal: "Privacy & Legal"
+  footer_rights: "All rights reserved."
 
 ar:
   skip_to_content: "تخطي إلى المحتوى"
@@ -45,6 +46,7 @@ ar:
   meta_terms: "شروط استخدام %app%، بما في ذلك كيفية فوترة اشتراكات Premium وتجديدها وإلغائها."
   whats_new: "ما الجديد"
   privacy_legal: "الخصوصية والمعلومات القانونية"
+  footer_rights: "جميع الحقوق محفوظة."
 
 de:
   skip_to_content: "Zum Inhalt springen"
@@ -69,6 +71,7 @@ de:
   meta_terms: "Die Nutzungsbedingungen für %app%, einschließlich Abrechnung, Verlängerung und Kündigung von Premium-Abos."
   whats_new: "Neuigkeiten"
   privacy_legal: "Datenschutz & Rechtliches"
+  footer_rights: "Alle Rechte vorbehalten."
 
 es:
   skip_to_content: "Ir al contenido"
@@ -93,6 +96,7 @@ es:
   meta_terms: "Los términos de uso de %app%, incluido cómo se cobran, renuevan y cancelan las suscripciones Premium."
   whats_new: "Novedades"
   privacy_legal: "Privacidad y aviso legal"
+  footer_rights: "Todos los derechos reservados."
 
 fr:
   skip_to_content: "Aller au contenu"
@@ -117,6 +121,7 @@ fr:
   meta_terms: "Les conditions d'utilisation de %app%, y compris la facturation, le renouvellement et la résiliation des abonnements Premium."
   whats_new: "Nouveautés"
   privacy_legal: "Confidentialité et mentions légales"
+  footer_rights: "Tous droits réservés."
 
 hi:
   skip_to_content: "सामग्री पर जाएँ"
@@ -141,6 +146,7 @@ hi:
   meta_terms: "%app% की उपयोग की शर्तें, जिनमें Premium सदस्यता के बिलिंग, नवीनीकरण और रद्द करने की जानकारी शामिल है।"
   whats_new: "नया क्या है"
   privacy_legal: "गोपनीयता और कानूनी जानकारी"
+  footer_rights: "सर्वाधिकार सुरक्षित।"
 
 it:
   skip_to_content: "Vai al contenuto"
@@ -165,6 +171,7 @@ it:
   meta_terms: "I termini di utilizzo di %app%, incluse fatturazione, rinnovo e annullamento degli abbonamenti Premium."
   whats_new: "Novità"
   privacy_legal: "Privacy e note legali"
+  footer_rights: "Tutti i diritti riservati."
 
 ja:
   skip_to_content: "コンテンツへ移動"
@@ -189,6 +196,7 @@ ja:
   meta_terms: "%app% の利用規約：Premium サブスクリプションの請求、自動更新、解約について。"
   whats_new: "最新情報"
   privacy_legal: "プライバシーと法的情報"
+  footer_rights: "無断複写・転載を禁じます。"
 
 ko:
   skip_to_content: "콘텐츠로 건너뛰기"
@@ -213,6 +221,7 @@ ko:
   meta_terms: "%app% 이용약관: Premium 구독의 결제, 갱신, 해지 방법 안내."
   whats_new: "새 소식"
   privacy_legal: "개인정보 및 법적 고지"
+  footer_rights: "모든 권리 보유."
 
 nl:
   skip_to_content: "Ga naar inhoud"
@@ -237,6 +246,7 @@ nl:
   meta_terms: "De gebruiksvoorwaarden van %app%, inclusief hoe Premium-abonnementen worden gefactureerd, verlengd en opgezegd."
   whats_new: "Nieuws"
   privacy_legal: "Privacy en juridische informatie"
+  footer_rights: "Alle rechten voorbehouden."
 
 pt:
   skip_to_content: "Ir para o conteúdo"
@@ -261,6 +271,7 @@ pt:
   meta_terms: "Os termos de uso do %app%, incluindo como as assinaturas Premium são cobradas, renovadas e canceladas."
   whats_new: "Novidades"
   privacy_legal: "Privacidade e informações legais"
+  footer_rights: "Todos os direitos reservados."
 
 ru:
   skip_to_content: "Перейти к содержимому"
@@ -285,6 +296,7 @@ ru:
   meta_terms: "Условия использования %app%, включая оплату, продление и отмену подписок Premium."
   whats_new: "Что нового"
   privacy_legal: "Конфиденциальность и правовая информация"
+  footer_rights: "Все права защищены."
 
 tr:
   skip_to_content: "İçeriğe atla"
@@ -309,6 +321,7 @@ tr:
   meta_terms: "%app% kullanım koşulları: Premium aboneliklerin nasıl faturalandırıldığı, yenilendiği ve iptal edildiği."
   whats_new: "Yenilikler"
   privacy_legal: "Gizlilik ve yasal bilgiler"
+  footer_rights: "Tüm hakları saklıdır."
 
 zh-Hans:
   skip_to_content: "跳到内容"
@@ -333,6 +346,7 @@ zh-Hans:
   meta_terms: "%app% 的使用条款，包括 Premium 订阅的扣费、续订与取消方式。"
   whats_new: "最新动态"
   privacy_legal: "隐私与法律信息"
+  footer_rights: "版权所有。"
 
 zh-Hant:
   skip_to_content: "跳至內容"
@@ -357,3 +371,4 @@ zh-Hant:
   meta_terms: "%app% 的使用條款，包括 Premium 訂閱的扣款、續訂與取消方式。"
   whats_new: "最新動態"
   privacy_legal: "隱私與法律資訊"
+  footer_rights: "版權所有。"

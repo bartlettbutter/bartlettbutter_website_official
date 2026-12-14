@@ -110,7 +110,7 @@ Choose **Check My Routine** and add one product per step in the order you use th
 
 ### How do I save a scan?
 
-Tap the save button after analyzing a product, then add a custom name, tags, and notes. FormuLens suggests a name from your photo and keeps a small thumbnail of it. Your product appears in the **Saved** tab, where you can search by name, tag, or ingredient and filter by tag.
+Tap the save button after analyzing a product, then add a custom name, tags, and notes. FormuLens suggests a name from your photo and keeps a small thumbnail of it. Your product appears in the **My Shelf** tab, where you can search by name, tag, or ingredient and filter by tag.
 
 ## Troubleshooting
 

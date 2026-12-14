@@ -34,7 +34,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">0 حسابات</span>
-    <span class="marketing-stat-label">بلا تسجيل دخول ولا تتبّع ولا إعلانات، ولا تُرفَع مكتبتك أبدًا</span>
+    <span class="marketing-stat-label">بلا تسجيل دخول ولا تتبّع ولا إعلانات، ولا تغادر مكتبتك جهازك إلا في نسخة احتياطية تصدّرها أنت</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">لا تفقد أي رابط</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">انسخه احتياطيًا، وتلقَّ تذكيرًا، وصِل إليه من أي مكان.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>النسخ الاحتياطي والاستيراد</h3>
+      <p>صدّر مكتبتك إلى تطبيق الملفات أو iCloud Drive كنسخة احتياطية من LinkHQ أو كإشارات مرجعية للمتصفح.</p>
+      <ul class="marketing-list">
+        <li>استورد من نسخة احتياطية من LinkHQ، أو إشارات المتصفح المرجعية، أو Pocket أو Instapaper أو Raindrop.io</li>
+        <li>تُتخطّى الروابط الموجودة لديك بالفعل</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>تذكير أسبوعي</h3>
+      <p>شغّله، وسيقترح عليك LinkHQ مرة كل أسبوع رابطًا لم تفتحه بعد.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri والاختصارات وSpotlight</h3>
+      <p>اطلب من Siri أو استخدم الاختصارات لحفظ رابط، أو فتح رابط محفوظ، أو فتح رابط عشوائي لم تفتحه بعد، واعثر على روابطك المحفوظة مباشرةً من بحث Spotlight.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">كيف يعمل</p>
     <h2 id="lk-flow-title" class="marketing-section-title">من رابط مُشارَك إلى منشور يُعاد فتحه في خمس خطوات.</h2>
@@ -161,15 +186,15 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">خاص بطبيعة تصميمه</p>
     <h2 id="lk-audience-title" class="marketing-section-title">صُمّم لـ iPhone وiPad، ويبقى عليهما.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>مكتبتك لا تغادر جهازك أبدًا</h3>
-      <p>ليس لدى LinkHQ خادم خاص به، ولا تُرفَع مكتبتك إلى أي مكان. لعرض عنوان الرابط ومعاينته، والتحقّق من أنه ما زال متاحًا، يسأل LinkHQ موقع الرابط نفسه، بالطلب ذاته الذي يرسله متصفّحك. وتجري الكلمات المفتاحية والترتيب حسب الموضوع مباشرةً على جهازك.</p>
+      <h3>مكتبتك تبقى على جهازك</h3>
+      <p>ليس لدى LinkHQ خادم خاص به، ولا تُرفَع مكتبتك إلى أي مكان ما لم تصدّر نسخة احتياطية بنفسك. لعرض عنوان الرابط ومعاينته، والتحقّق من أنه ما زال متاحًا، يسأل LinkHQ موقع الرابط نفسه، بالطلب ذاته الذي يرسله متصفّحك. وتجري الكلمات المفتاحية والترتيب حسب الموضوع مباشرةً على جهازك.</p>
     </article>
     <article class="marketing-story-card">
       <h3>مريح على iPhone وiPad</h3>

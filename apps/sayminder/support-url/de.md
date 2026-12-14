@@ -39,7 +39,7 @@ Ja. Sayminder ist kostenlos herunterzuladen und zu nutzen, ohne Werbung. Möglic
 
 ### Erhebt Sayminder meine Daten?
 
-Nein. Es gibt keine Benutzerkonten, keine Analysen, kein Tracking und keine Werbung. Erinnerungen, Terminplanung und Sprachausgabe laufen alle lokal ab und werden nur auf Ihrem Gerät gespeichert. Bei der optionalen Feiertagsebene ordnet Apple Ihren ungefähren Standort einem Land zu, anschließend wird nur der Ländercode an einen öffentlichen Feiertagsdienst gesendet. Weitere Einzelheiten finden Sie in unserer vollständigen [Datenschutzerklärung](https://bartlettbutter.com/sayminder/privacy/de/).
+Nein. Es gibt keine Benutzerkonten, keine Analysen, kein Tracking und keine Werbung. Erinnerungen, Terminplanung und Sprachausgabe laufen alle lokal ab und werden nur auf Ihrem Gerät gespeichert. Ihre Sprache wird auf Ihrem Gerät transkribiert, wenn für Ihre Sprache ein geräteinternes Modell verfügbar ist; andernfalls wird Ihr Audio zur Transkription an Apple gesendet. Bei der optionalen Feiertagsebene ordnet Apple Ihren ungefähren Standort einem Land zu, anschließend wird nur der Ländercode an einen öffentlichen Feiertagsdienst gesendet. Weitere Einzelheiten finden Sie in unserer vollständigen [Datenschutzerklärung](https://bartlettbutter.com/sayminder/privacy/de/).
 
 ### Funktionieren Erinnerungen, wenn mein Telefon stummgeschaltet oder im Fokus ist?
 
@@ -77,7 +77,7 @@ Die Oberfläche der App und das Verstehen gesprochener Zeitangaben sind derzeit 
 
 ### Warum benötigt Sayminder Mikrofon und Spracherkennung?
 
-Sie treiben die Kernfunktion an: eine Erinnerung per Stimme zu erfassen und zu transkribieren. Die Spracherkennung bevorzugt die Verarbeitung auf dem Gerät, wenn Ihr Sprachmodell installiert ist.
+Sie treiben die Kernfunktion an: eine Erinnerung per Stimme zu erfassen und zu transkribieren. Die Spracherkennung läuft auf Ihrem Gerät, wenn für Ihre Sprache ein geräteinternes Modell verfügbar ist; andernfalls wird Ihr Audio zur Transkription an Apple gesendet.
 
 ### Warum fragt Sayminder nach der Wecker- und Mitteilungsberechtigung?
 

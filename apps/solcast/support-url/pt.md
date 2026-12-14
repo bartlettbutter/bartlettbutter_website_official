@@ -44,8 +44,8 @@ Sim. O Solcast é grátis para baixar, sem anúncios e sem conta. O plano gráti
 ### O que o Solcast Premium inclui?
 
 - **Previsão de pólen**: níveis de gramíneas, árvores e ervas daninhas em muitos países, as principais plantas e 5 dias de previsão para o pólen ao qual você reage
-- **Doenças respiratórias**: a atividade de gripe, COVID-19 e VSR desta semana na região da sua cidade (EUA, Inglaterra e grande parte da Europa)
-- **Mofo, asma e dor nas articulações**: níveis de risco estimados a partir da previsão para os próximos dias
+- **Doenças respiratórias**: a atividade de gripe, COVID-19 e VSR desta semana na região da sua cidade (EUA, Japão, Hong Kong e grande parte da Europa)
+- **Mofo, asma, dor nas articulações e enxaqueca**: níveis de risco estimados a partir da previsão para os próximos dias (a enxaqueca, se você indicou sensibilidade a enxaqueca em About You)
 - **Mosquitos e carrapatos**: atividade de picadas dia a dia, com repelente no look quando estiver alta
 - **My Garden**: dicas de rega e de geada para gramado, horta e plantas em vasos
 - **Praia e água**: temperatura da água, ondas, marés e o que vestir na água, para cidades litorâneas
@@ -79,7 +79,7 @@ Quando um serviço meteorológico nacional emite um alerta para sua cidade, como
 
 ### O que é o Today's Briefing?
 
-Um cartão no topo do painel com até 6 dicas para o seu dia, as mais importantes primeiro, com base nos seus ajustes e na previsão. Ele avisa sobre mudanças ao longo do dia (por exemplo, "Manhã seca, mas a chuva chega à tarde") e lembra os feriados da cidade que você está vendo.
+Um cartão no topo do painel com até 10 dicas para o seu dia (16 com o Premium), as mais importantes primeiro, com base nos seus ajustes e na previsão. Ele avisa sobre mudanças ao longo do dia (por exemplo, "Manhã seca, mas a chuva chega à tarde") e lembra os feriados da cidade que você está vendo. Ele também pergunta de vez em quando como você se sentiu com o look (**Too Cold**, **Just Right** ou **Too Warm**), e as próximas sugestões de look se ajustam à sua resposta.
 
 ### O Solcast coleta meus dados?
 

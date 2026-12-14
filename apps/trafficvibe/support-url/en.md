@@ -54,7 +54,7 @@ They're grouped by what a commuter actually asks:
 
 ### Where does the data come from?
 
-TrafficVibe draws on trusted, established mapping, weather, and public-data sources for routing and ETAs, conditions, nearby road features, holidays, and fuel prices (shown in your local currency). Your briefing and its ratings are put together on your device; nothing about your commute is uploaded. For exactly what leaves your device and why, see our [Privacy Policy](https://bartlettbutter.com/trafficvibe/privacy/).
+TrafficVibe draws on trusted, established mapping, weather, and public-data sources for routing and ETAs, conditions, nearby road features, holidays, and fuel prices (shown in your local currency). Your briefing and its ratings are put together on your device, and only the locations and city searches needed are sent to those sources, never to us. For exactly what leaves your device and why, see our [Privacy Policy](https://bartlettbutter.com/trafficvibe/privacy/).
 
 ## Notifications
 
@@ -68,7 +68,7 @@ Set your own quiet hours and turn on the weekdays-only preference. TrafficVibe a
 
 ### Why aren't my alerts firing?
 
-Departure reminders are scheduled ahead of time, so they arrive even when the app is closed, and each time you open TrafficVibe it sets up the next ones. Delay and incident alerts are different: TrafficVibe doesn't refresh in the background, so it checks for them when you open the app or pull to refresh. Make sure notifications are enabled in Settings, and that you're not inside your quiet hours or a weekday-only exclusion.
+Departure reminders are scheduled ahead of time, so they arrive even when the app is closed, and each time you open TrafficVibe it sets up the next ones. Shortly before a reminder, TrafficVibe checks live traffic and road alerts in the background and adds them to the reminder. This needs Background App Refresh in iOS Settings, and iOS decides when it runs; without it, you still get the reminder with the usual rush-hour time. Other delay and incident alerts are checked when you open the app or pull to refresh. Make sure notifications are enabled in Settings, and that you're not inside your quiet hours or a weekday-only exclusion.
 
 ## Commute Cities
 

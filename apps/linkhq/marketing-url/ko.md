@@ -34,7 +34,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">계정 0개</span>
-    <span class="marketing-stat-label">로그인도, 추적도, 광고도 없고 보관함은 절대 업로드되지 않습니다</span>
+    <span class="marketing-stat-label">로그인도, 추적도, 광고도 없고, 보관함은 직접 내보낸 백업으로만 기기를 떠납니다</span>
   </article>
 </div>
 
@@ -132,7 +132,32 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band" aria-labelledby="lk-flow-title">
+<section class="marketing-band" aria-labelledby="lk-keep-title">
+  <div class="marketing-section-head">
+    <p class="marketing-eyebrow">링크를 잃어버리지 않도록</p>
+    <h2 id="lk-keep-title" class="marketing-section-title">백업하고, 알림을 받고, 어디서든 바로 열어 보세요.</h2>
+  </div>
+  <div class="marketing-card-grid marketing-card-grid--three">
+    <article class="marketing-card marketing-card--featured">
+      <h3>백업 및 가져오기</h3>
+      <p>보관함을 LinkHQ 백업이나 브라우저 북마크로 파일 앱 또는 iCloud Drive에 내보내세요.</p>
+      <ul class="marketing-list">
+        <li>LinkHQ 백업, 브라우저 북마크, Pocket, Instapaper, Raindrop.io에서 가져오기</li>
+        <li>이미 있는 링크는 건너뜁니다</li>
+      </ul>
+    </article>
+    <article class="marketing-card">
+      <h3>주간 리마인더</h3>
+      <p>켜 두면 일주일에 한 번 LinkHQ가 아직 안 열어 본 링크 하나를 제안합니다.</p>
+    </article>
+    <article class="marketing-card">
+      <h3>Siri, 단축어, Spotlight</h3>
+      <p>Siri나 단축어로 링크를 저장하거나, 저장한 링크를 열거나, 아직 안 열어 본 링크를 무작위로 열 수 있고, 저장한 링크를 Spotlight 검색에서 바로 찾을 수 있습니다.</p>
+    </article>
+  </div>
+</section>
+
+<section class="marketing-band marketing-band--plain" aria-labelledby="lk-flow-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">사용 방법</p>
     <h2 id="lk-flow-title" class="marketing-section-title">공유한 링크에서 다시 연 게시물까지 다섯 단계.</h2>
@@ -161,15 +186,15 @@ redirect_from:
   </div>
 </section>
 
-<section class="marketing-band marketing-band--plain" aria-labelledby="lk-audience-title">
+<section class="marketing-band" aria-labelledby="lk-audience-title">
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">설계부터 프라이버시</p>
     <h2 id="lk-audience-title" class="marketing-section-title">iPhone과 iPad를 위해 만들었고, 그 안에 머뭅니다.</h2>
   </div>
   <div class="marketing-story-grid">
     <article class="marketing-story-card">
-      <h3>보관함은 기기를 떠나지 않습니다</h3>
-      <p>LinkHQ에는 자체 서버가 없고, 보관함은 어디에도 업로드되지 않습니다. 링크의 제목과 미리보기를 보여 주고 아직 볼 수 있는지 확인하기 위해, LinkHQ는 브라우저와 같은 요청으로 링크의 사이트 자체에 묻습니다. 키워드와 주제 분류는 기기에서 바로 이루어집니다.</p>
+      <h3>보관함은 기기에 남습니다</h3>
+      <p>LinkHQ에는 자체 서버가 없고, 직접 백업을 내보내지 않는 한 보관함은 어디에도 업로드되지 않습니다. 링크의 제목과 미리보기를 보여 주고 아직 볼 수 있는지 확인하기 위해, LinkHQ는 브라우저와 같은 요청으로 링크의 사이트 자체에 묻습니다. 키워드와 주제 분류는 기기에서 바로 이루어집니다.</p>
     </article>
     <article class="marketing-story-card">
       <h3>iPhone과 iPad 모두 편안하게</h3>

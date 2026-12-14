@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/probiolens/fr/
 ---
 
-**Date d'entrée en vigueur :** 14 octobre 2026
+**Date d'entrée en vigueur :** 13 décembre 2026
 
 ProbioLens est publié par Bartlett Butter LLC (« nous »). ProbioLens vous aide à comprendre les étiquettes de valeurs nutritionnelles en les scannant et en les interprétant directement sur votre appareil. Nous l'avons conçu en privilégiant la confidentialité : nous ne collectons pas vos données parce que nous n'en avons pas besoin.
 
@@ -25,7 +25,7 @@ ProbioLens est publié par Bartlett Butter LLC (« nous »). ProbioLens vous aid
 | Mes données sont-elles vendues ou partagées ? | Non |
 | L'app est-elle sûre pour les enfants ? | Oui |
 
-ProbioLens ne collecte, ne transmet, ne vend ni ne partage aucune donnée personnelle. Tout ce que fait l'app se passe sur votre appareil.
+ProbioLens ne collecte, ne transmet, ne vend ni ne partage aucune donnée personnelle. Le scan et l'analyse se déroulent sur votre appareil, et les achats Premium sont traités par Apple.
 
 ## Ce qui reste sur votre appareil
 
@@ -33,20 +33,25 @@ ProbioLens stocke les éléments suivants uniquement sur votre appareil et n'en 
 
 - **Les photos d'étiquettes** que vous prenez ou choisissez sont lues sur votre appareil avec la reconnaissance de texte d'Apple. Les photos que vous enregistrez avec un scan restent dans le stockage privé de l'app ; les photos des scans non enregistrés sont supprimées à la prochaine ouverture de l'app.
 - **Les résultats de scan et l'historique**, y compris vos modifications et les prix que vous saisissez.
-- **Vos objectifs et données personnelles** (par exemple objectifs d'achat, tranche d'âge, grossesse ou allaitement, état du système immunitaire et évitements alimentaires), si vous choisissez de les saisir. Ils sont facultatifs et servent uniquement à afficher des notes dans l'app.
+- **Vos objectifs et les informations « About you » (À propos de vous)** de l'onglet Premium My Goals (Mes objectifs) (objectifs d'achat, tranche d'âge, âge d'un enfant, grossesse ou allaitement, immunité affaiblie ou maladie grave, médicaments sur ordonnance, allergie à la levure et évitements alimentaires), si vous choisissez de les saisir. Ils sont facultatifs, servent uniquement à afficher des notes dans l'app et restent enregistrés sur votre appareil si votre abonnement prend fin.
 - **Les réglages de l'app.**
 
-Nous n'avons aucun serveur qui reçoit ces informations, et l'app fonctionne entièrement hors ligne.
+Nous n'avons aucun serveur qui reçoit ces informations, et le scan fonctionne entièrement hors ligne.
 
 ## Comment fonctionne l'analyse
 
 Tout le traitement est local :
 
 - **Reconnaissance de texte** : sur l'appareil via le framework Vision intégré d'Apple.
+- **Nettoyage du texte** : sur les appareils où Apple Intelligence est activé (iOS 26 ou version ultérieure), le modèle de fondation sur l'appareil d'Apple (le framework Foundation Models) corrige les noms d'ingrédients mal lus dans le texte reconnu avant son interprétation. Il fonctionne entièrement sur votre appareil.
 - **Interprétation** : les faits de l'étiquette sont comparés à une bibliothèque de référence intégrée à l'app.
 - **Comparaisons et calculs de coût** : calculés sur votre appareil.
 
 Aucune connexion internet n'est requise, et aucune donnée ne quitte votre appareil au cours de ces opérations.
+
+## Abonnement Premium
+
+ProbioLens propose un abonnement Premium facultatif à renouvellement automatique qui débloque l'onglet My Goals (Mes objectifs). Les achats, la facturation, les renouvellements, les restaurations et les annulations sont entièrement gérés par Apple via votre compte Apple, à l'aide de StoreKit d'Apple. Nous ne recevons ni votre nom, ni vos informations de paiement, ni les informations de votre compte Apple, et l'app n'a pas de comptes propres. L'app vérifie l'état de votre abonnement auprès d'Apple via StoreKit et ne le stocke pas elle-même. Vous pouvez gérer ou annuler votre abonnement à tout moment dans Réglages → votre nom → Abonnements ; supprimer l'app ne l'annule pas. Le traitement de vos données par Apple est décrit dans la [Politique de confidentialité d'Apple](https://www.apple.com/legal/privacy/). Consultez les [Conditions d'utilisation](/probiolens/terms/fr/) pour les détails de l'abonnement.
 
 ## Ce que nous ne faisons pas
 
@@ -72,8 +77,8 @@ ProbioLens ne demande **pas** l'accès à : la position, les contacts, le micro,
 
 Toutes les données n'existent que sur votre appareil. Pour les supprimer :
 
-- **Scans enregistrés** : Réglages → Effacer l'historique des scans.
-- **Vos objectifs** : Réglages → Vos objectifs.
+- **Scans enregistrés** : Réglages → Privacy & Data (Confidentialité et données) → Clear scan history (Effacer l'historique des scans).
+- **Vos objectifs et informations** : Réglages → Privacy & Data → Clear goals and details (Effacer les objectifs et informations), également disponible dans l'onglet My Goals.
 - **Tout** : désinstallez ProbioLens de votre appareil.
 
 ## Vos droits
@@ -90,7 +95,7 @@ ProbioLens interprète les étiquettes de valeurs nutritionnelles à des fins é
 
 ## Utilisateurs internationaux
 
-Comme ProbioLens ne collecte aucune donnée personnelle et ne fait aucune requête réseau en utilisation normale, aucun transfert transfrontalier de données n'a lieu. L'app fonctionne de la même manière quel que soit votre emplacement.
+Comme ProbioLens ne collecte aucune donnée personnelle et n'exploite aucun serveur, nous n'effectuons aucun transfert transfrontalier de données. Les achats Premium sont gérés par Apple conformément à la Politique de confidentialité d'Apple. L'app fonctionne de la même manière quel que soit votre emplacement.
 
 ## Modifications de cette politique
 

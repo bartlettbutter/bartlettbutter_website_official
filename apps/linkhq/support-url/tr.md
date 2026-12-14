@@ -43,7 +43,7 @@ Evet. LinkHQ'yu indirmek ve kullanmak ücretsizdir; reklam ve hesap yoktur. Gele
 
 ### LinkHQ verilerimi topluyor mu?
 
-Hayır. Hesap, analiz, izleme ve reklam yoktur. Kitaplığınız yalnızca cihazınızda saklanır ve asla yüklenmez. Ayrıntılar için tam [Gizlilik Politikamıza](https://bartlettbutter.com/linkhq/privacy/tr/) bakın.
+Hayır. Hesap, analiz, izleme ve reklam yoktur. Kitaplığınız yalnızca cihazınızda saklanır ve kendiniz bir yedek dışa aktarmadığınız sürece asla yüklenmez. Ayrıntılar için tam [Gizlilik Politikamıza](https://bartlettbutter.com/linkhq/privacy/tr/) bakın.
 
 ### LinkHQ bağlantılarımı kategorilere nasıl ayırır?
 
@@ -93,25 +93,37 @@ Settings'e gidin ve Rate LinkHQ'ya dokunun. LinkHQ'nun App Store sayfası açıl
 
 Settings'e gidin ve Delete All Links'e dokunun. Onayladıktan sonra kaydedilen tüm bağlantılar cihazınızdan kaldırılır. Bu işlem geri alınamaz.
 
+### Bağlantılarımı nasıl yedeklerim veya yeni bir cihaza nasıl taşırım?
+
+Settings'e gidin ve Backup altında Export Links'e dokunun. Notlar, etiketler, favoriler ve açtıklarınız dahil her şeyi koruyan LinkHQ Backup'ı ya da tarayıcılar ve diğer uygulamalar için Browser Bookmarks (HTML)'i seçin, ardından dosyanın Dosyalar'da nereye, örneğin iCloud Drive'a kaydedileceğini seçin. Yeni cihazınızda Import Links'e dokunun ve yedeği seçin.
+
+### Başka bir uygulamadan bağlantı içe aktarabilir miyim?
+
+Evet. Settings'te Backup altındaki Import Links'e dokunun ve bir LinkHQ yedeği, bir tarayıcı yer imleri dosyası ya da Pocket, Instapaper veya Raindrop.io'dan bir CSV dışa aktarımı seçin. Zaten kaydettiğiniz bağlantılar atlanır. Bir .zip dışa aktarımının önce Dosyalar'da açılması gerekir.
+
+### LinkHQ bana henüz açmadığım bağlantıları hatırlatabilir mi?
+
+Evet. Settings'te Reminders altında Weekly Reminder'ı açın ve günü ve saati seçin. LinkHQ haftada bir, henüz açmadığınız bağlantılardan birini önerir; bildirime dokunmak onu LinkHQ'da açar. LinkHQ, özelliği ilk açtığınızda bildirim izni ister ve hatırlatıcılar cihazınızda planlanır.
+
+### LinkHQ ile Siri, Kestirmeler veya Spotlight kullanabilir miyim?
+
+Evet. Siri'ye örneğin "Save a link to LinkHQ" veya "Surprise me with LinkHQ" deyin ya da bir bağlantı kaydetmek, kayıtlı bir bağlantıyı açmak veya rastgele açılmamış bir bağlantıyı açmak için Kestirmeler uygulamasını kullanın. Kayıtlı bağlantılarınız Spotlight'ta da görünür: Ana Ekran'dan bir başlık, not, etiket veya anahtar kelime arayın ve bağlantıyı LinkHQ'da açmak için sonuca dokunun. Spotlight dizini cihazınızda kalır.
+
 ## İzinler
 
 ### LinkHQ'nun özel bir izne ihtiyacı var mı?
 
-Hayır. LinkHQ mikrofon, kamera, kişiler, fotoğraflar, sağlık verileri veya konum izni istemez. Paylaşım sayfasından bağlantı kaydetmek ve onları kaynağında yeniden açmak bu izinleri gerektirmez.
+Yalnızca bildirim izni, o da yalnızca haftalık hatırlatıcıyı açarsanız. LinkHQ mikrofon, kamera, kişiler, fotoğraflar, sağlık verileri veya konum izni istemez. Paylaşım sayfasından bağlantı kaydetmek, onları kaynağında yeniden açmak, yedekleme ve içe aktarma, Siri ve Kestirmeler ile Spotlight araması hiçbir izin gerektirmez.
 
 ### LinkHQ neden ağı kullanır?
 
-Yalnızca kaydettiğiniz bağlantıları sorgulamak için. Bir bağlantının başlığını ve önizlemesini göstermek ve hâlâ erişilebilir olup olmadığını kontrol etmek için LinkHQ, tarayıcınızın yapacağı isteğin aynısıyla bağlantının kendi sitesine sorar ve önizleme görselini o sitenin gösterdiği yerden yükler. Anahtar kelimeler ve konuya göre sıralama cihazınızda yapılır. Kitaplığınızın kendisi asla yüklenmez.
+Yalnızca kaydettiğiniz bağlantıları sorgulamak için. Bir bağlantının başlığını ve önizlemesini göstermek ve hâlâ erişilebilir olup olmadığını kontrol etmek için LinkHQ, tarayıcınızın yapacağı isteğin aynısıyla bağlantının kendi sitesine sorar ve önizleme görselini o sitenin gösterdiği yerden yükler. Anahtar kelimeler ve konuya göre sıralama cihazınızda yapılır. Kitaplığınızın kendisi, kendiniz bir yedek dışa aktarmadığınız sürece asla yüklenmez.
 
 ## Sorun Giderme
 
 ### Bir bağlantı gerçek bir başlık almadı
 
 Bazı siteler içeriklerini göstermek için oturum açmayı gerektirir; bu durumda LinkHQ yalnızca bağlantıyla paylaşılan metni kullanabilir ve elle yapıştırılan bir bağlantı siz düzenleyene kadar web adresini başlık olarak tutar. Bazı siteler ne sıklıkla sorgulanabileceklerini de sınırlar. LinkHQ uygulamayı bir sonraki açışınızda yeniden dener, bu yüzden eksik bir başlık çoğu zaman kendiliğinden dolar. Başlığı her zaman kendiniz düzenleyebilirsiniz.
-
-### Kaydedilen bir bağlantı hemen görünmüyor
-
-LinkHQ arka planda açıkken paylaşım sayfasından kaydedilen bir bağlantı, uygulamayı kapatıp yeniden açana kadar görünmeyebilir.
 
 ### Open Original uygulama yerine tarayıcıyı açtı
 

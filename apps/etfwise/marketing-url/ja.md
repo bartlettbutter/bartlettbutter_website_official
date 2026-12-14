@@ -12,7 +12,7 @@ redirect_from:
 
 # ETF投資におけるあなたの日々の優位性。
 
-終わりのないティッカーのスクロールはもう終わりです。ETFWiseは、最新の市場データ、ニュースのセンチメント、デバイスの外に出ない即時分析に支えられた、5つのセクションにわたる厳選された毎日のETFピックをお届けします。オプションのプレミアムスクリーナーなら、480以上のファンドを自分だけのリターンルールで絞り込めます。
+終わりのないティッカーのスクロールはもう終わりです。ETFWiseは、最新の市場データ、ニュースのセンチメント、デバイスの外に出ない即時分析に支えられた、5つのセクションにわたる厳選された毎日のETFピックをお届けします。5,000本以上の米国上場ETFを名前やティッカーで検索し、取引終了後はデイリーダイジェストでファンドをフォロー。オプションのプレミアムなら、480本のファンドを自分だけのルールで絞り込み、カスタムアラートも設定できます。
 
 <!--gallery-->
 
@@ -26,8 +26,8 @@ redirect_from:
 
 <div class="marketing-stat-grid" aria-label="ETFWise at a glance">
   <article class="marketing-stat">
-    <span class="marketing-stat-value">480+</span>
-    <span class="marketing-stat-label">探索できるETF。200以上の厳選ピックと、あらゆる主要カテゴリーでのシンボル検索</span>
+    <span class="marketing-stat-value">5,000+</span>
+    <span class="marketing-stat-label">名前やティッカーで検索できる米国上場ETF。あらゆる主要カテゴリーに200以上の厳選ピック</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">5分</span>
@@ -45,7 +45,7 @@ redirect_from:
       <img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store">
     </a>
   </div>
-  <p class="marketing-meta-note">iPhoneとiPadで無料ダウンロード。スクリーナー用のオプションのプレミアム購読があります。iOS 18.0以降で動作します。</p>
+  <p class="marketing-meta-note">iPhoneとiPadで無料ダウンロード。スクリーナー、カスタムアラート、より大きなデイリーダイジェスト用のオプションのプレミアム購読があります。iOS 18.0以降で動作します。</p>
 </div>
 
 <!--hero-end-->
@@ -71,7 +71,7 @@ redirect_from:
       <p>単なる価格ではなく、すべてのファンドに重ねられたセンチメントとコンセンサスで、数字の裏にあるストーリーを読み解きます。</p>
       <ul class="marketing-list">
         <li>最近の見出しに基づくニュースセンチメント</li>
-        <li>予測市場がそのファンドに言及している場合の確率</li>
+        <li>関連する市場がある場合は、予測市場によるイベントの確率</li>
         <li>利用可能な場合は、アナリストの買い・保有・売りのコンセンサスをひと目で確認</li>
       </ul>
     </article>
@@ -81,15 +81,16 @@ redirect_from:
       <ul class="marketing-list">
         <li>分析のためにクラウドへアップロードするものはありません</li>
         <li>ファンドのファンダメンタルズに基づく、文脈豊かなシナリオ</li>
-        <li>市場データの取得にはティッカーシンボルと日付範囲のみを送信</li>
+        <li>市場データのリクエストにはファンドのティッカーのみを含み、氏名やアカウントは含まない</li>
       </ul>
     </article>
     <article class="marketing-card">
       <h3>新鮮なデータ、広告なし</h3>
-      <p>定期的に更新される価格、数百のファンド、即時検索を、広告もアカウントもなしでご利用いただけます。</p>
+      <p>定期的に更新される価格、数千のファンド、即時検索を、広告もアカウントもなしでご利用いただけます。</p>
       <ul class="marketing-list">
         <li>アプリを開いている間は5分ごとに価格を更新</li>
-        <li>シンボルで検索できる480以上のETF</li>
+        <li>名前やティッカーで検索できる5,000本以上の米国上場ETF</li>
+        <li>取引終了後のデイリーダイジェスト通知（3本のファンドまで無料）</li>
         <li>iPhoneとiPadでライトモードとダークモードに対応</li>
       </ul>
     </article>
@@ -121,10 +122,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>スクリーナー（プレミアム）</h3>
-      <p>今週は下落したが3か月では上昇しているなど、自分のルールで480以上のファンドを絞り込めます。</p>
+      <p>今週は下落したが3か月では上昇しているなど、自分のルールで480本のファンドを絞り込めます。</p>
       <ul class="marketing-list">
-        <li>1週間から1年のリターンルールに加え、規模や経費率などのファンド情報</li>
-        <li>すべて一致またはいずれか一致、または用意されたプリセットから開始</li>
+        <li>1週間から1年のリターンルール、規模や経費率などのファンド情報、ボラティリティや最大ドローダウンなどのリスク指標</li>
+        <li>すべて一致またはいずれか一致、または15個のプリセットから開始</li>
+        <li>プレミアムでは最大20件のカスタムアラートと25本のデイリーダイジェストも利用可能</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -162,7 +164,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>検索または絞り込み</h3>
-      <p>480以上のファンドをシンボルで検索したり、プレミアムスクリーナーで自分のリターンルールに沿って絞り込んだりできます。</p>
+      <p>5,000本以上の米国上場ETFを名前やティッカーで検索したり、プレミアムスクリーナーで480本のファンドを自分のルールに沿って絞り込んだりできます。</p>
     </article>
   </div>
 </section>
@@ -198,14 +200,14 @@ redirect_from:
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">無料で始められます</span>
-      <h3 class="marketing-price-summary">スクリーナー以外はすべて無料です。</h3>
-      <p>毎日のピック、市場ブリーフィング、深いファンド分析、価格の更新、センチメント、480以上のファンドでの即時検索を、アカウントも広告もなしでご利用いただけます。スクリーナーはオプションのETFWiseプレミアムに含まれます。</p>
+      <h3 class="marketing-price-summary">毎日のピック、ブリーフィング、リサーチは無料です。</h3>
+      <p>毎日のピック、市場ブリーフィング、深いファンド分析、価格の更新、センチメント、5,000本以上のETFでの即時検索、最大3本のファンドを対象とするデイリーダイジェストを、アカウントも広告もなしでご利用いただけます。オプションのETFWiseプレミアムでは、スクリーナー、最大20件のカスタムアラート、最大25本のファンドを対象とするデイリーダイジェストが追加されます。</p>
       <p class="marketing-price-note">プレミアムは、年間、6か月、月間のプランがある自動更新の購読で、Appleアカウントを通じて管理されます。iOS 18.0以降のiPhoneとiPadに対応しています。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">プライバシーへの姿勢</span>
       <h3 class="marketing-price-summary">アカウントなし。分析ツールなし。広告なし。</h3>
-      <p>分析はあなたのデバイス上で実行され、データはあなたの手元に残ります。市場価格を取得するために、金融データプロバイダーにはティッカーシンボルと日付範囲のみが送信されます。</p>
+      <p>分析はあなたのデバイス上で実行され、設定はあなたの手元に残ります。公開市場データのリクエストに含まれるのはファンドのティッカーシンボルと大まかなトピックタグだけで、氏名やアカウントが含まれることはありません。</p>
       <p class="marketing-price-note"><a href="/etfwise/privacy/ja/">プライバシーポリシーを読む</a></p>
     </article>
   </div>

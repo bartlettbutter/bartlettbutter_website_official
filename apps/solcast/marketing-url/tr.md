@@ -103,7 +103,7 @@ Solcast havayı sizin için okur ve gününüz için ne anlama geldiğini söyle
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>Uygulamayı açar açmaz gününüz için en önemlisi önde olmak üzere altı ipucuna kadar.</p>
+      <p>Uygulamayı açar açmaz gününüz için en önemlisi önde olmak üzere 10 ipucuna kadar (Premium ile 16).</p>
       <ul class="marketing-list">
         <li>Fırtına, sıcak, soğuk, hava kalitesi, alerji ve grip uyarıları</li>
         <li>Birçok ülkede resmi tatiller</li>
@@ -198,8 +198,8 @@ Solcast havayı sizin için okur ve gününüz için ne anlama geldiğini söyle
       <h3 class="marketing-price-summary">Polen, sağlık ve açık hava bilgileri, sınırsız şehir.</h3>
       <ul class="marketing-list">
         <li>Birçok ülkede çimen, ağaç ve yabani ot poleni tahmini, tepki verdiğiniz polenler için 5 günlük görünüm</li>
-        <li>ABD, İngiltere ve Avrupa'nın büyük bölümünde bu haftaki grip, COVID-19 ve RSV etkinliği</li>
-        <li>Küf, astım ve eklem ağrısı görünümü, ayrıca sivrisinek ve kene etkinliği</li>
+        <li>ABD, Japonya, Hong Kong ve Avrupa'nın büyük bölümünde bu haftaki grip, COVID-19 ve RSV etkinliği</li>
+        <li>Küf, astım, eklem ağrısı ve migren görünümü, ayrıca sivrisinek ve kene etkinliği</li>
         <li>Bahçeniz için sulama önerileri ve kıyı şehirleri için plaj koşulları</li>
         <li>Sınırsız kayıtlı şehir</li>
       </ul>

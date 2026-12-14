@@ -39,7 +39,7 @@ Ja. Sayminder is gratis te downloaden en te gebruiken, zonder advertenties. In d
 
 ### Verzamelt Sayminder mijn gegevens?
 
-Nee. Er zijn geen gebruikersaccounts, geen analyse, geen tracking en geen advertenties. Herinneringen, planning en tekst-naar-spraak draaien allemaal lokaal en worden alleen op je apparaat bewaard. Bij de optionele feestdagenlaag zet Apple je geschatte locatie om in een land, waarna alleen de landcode naar een openbare feestdagendienst wordt gestuurd. Zie ons volledige [Privacybeleid](https://bartlettbutter.com/sayminder/privacy/nl/) voor details.
+Nee. Er zijn geen gebruikersaccounts, geen analyse, geen tracking en geen advertenties. Herinneringen, planning en tekst-naar-spraak draaien allemaal lokaal en worden alleen op je apparaat bewaard. Je spraak wordt op je apparaat getranscribeerd wanneer er voor jouw taal een model op het apparaat beschikbaar is; anders wordt je audio voor transcriptie naar Apple gestuurd. Bij de optionele feestdagenlaag zet Apple je geschatte locatie om in een land, waarna alleen de landcode naar een openbare feestdagendienst wordt gestuurd. Zie ons volledige [Privacybeleid](https://bartlettbutter.com/sayminder/privacy/nl/) voor details.
 
 ### Werken herinneringen wanneer mijn telefoon op stil staat of in Focus?
 
@@ -77,7 +77,7 @@ De interface van de app en het begrijpen van gesproken tijden zijn momenteel in 
 
 ### Waarom heeft Sayminder de microfoon en spraakherkenning nodig?
 
-Ze vormen de basis van de kernfunctie: een herinnering met je stem vastleggen en transcriberen. Spraakherkenning geeft de voorkeur aan verwerking op het apparaat wanneer je taalmodel is geïnstalleerd.
+Ze vormen de basis van de kernfunctie: een herinnering met je stem vastleggen en transcriberen. Spraakherkenning draait op je apparaat wanneer er voor jouw taal een model op het apparaat beschikbaar is; anders wordt je audio voor transcriptie naar Apple gestuurd.
 
 ### Waarom vraagt Sayminder om toestemming voor wekker en meldingen?
 

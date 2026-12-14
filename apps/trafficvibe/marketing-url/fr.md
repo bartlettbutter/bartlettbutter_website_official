@@ -53,7 +53,7 @@ Je pars maintenant ou j'attends ? TrafficVibe vous répond avant même que vous 
   <div class="marketing-section-head">
     <p class="marketing-eyebrow">Pourquoi les conducteurs la choisissent</p>
     <h2 id="tv-why-title" class="marketing-section-title">Un coup d'œil, et vous savez exactement ce qui vous attend.</h2>
-    <p class="marketing-section-intro">TrafficVibe transforme une matinée agitée en une seule vérification sereine : comment se déroule votre trajet, ce qui le ralentit et quand partir, le tout sans inscription et sans que vos données quittent l'appareil.</p>
+    <p class="marketing-section-intro">TrafficVibe transforme une matinée agitée en une seule vérification sereine : comment se déroule votre trajet, ce qui le ralentit et quand partir, le tout sans inscription, sans compte et sans suivi.</p>
   </div>
   <div class="marketing-card-grid marketing-card-grid--two">
     <article class="marketing-card marketing-card--featured">
@@ -71,7 +71,7 @@ Je pars maintenant ou j'attends ? TrafficVibe vous répond avant même que vous 
       <ul class="marketing-list">
         <li>Les créneaux d'heure de pointe du jour, matin et après-midi, signalés</li>
         <li>Une alerte quand le pire de l'heure de pointe approche</li>
-        <li>Des rappels facultatifs un délai choisi avant la pointe</li>
+        <li>Des rappels facultatifs un délai choisi avant la pointe, avec le trafic en temps réel et les alertes routières quand ils sont disponibles</li>
       </ul>
     </article>
     <article class="marketing-card">

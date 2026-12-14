@@ -10,9 +10,9 @@ redirect_from:
 ---
 
 
-**Yürürlük Tarihi:** 8 Kasım 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
-Nekopedia ("Uygulama") fotoğraflardan kedi ırklarını tanımlayan ücretsiz bir iOS uygulamasıdır. Gizlilik burada sonradan akla gelen bir şey değil, Uygulamanın ilk günden itibaren nasıl geliştirildiğinin ta kendisidir. Bu politika, bilgilerinizin tam olarak nasıl işlendiğini sade bir dille açıklar. Kısacası: bilgileriniz sizde kalır.
+Nekopedia ("Uygulama") fotoğraflardan kedi ırklarını tanımlayan, ücretsiz indirilebilen ve isteğe bağlı bir Premium aboneliği sunan bir iOS uygulamasıdır. Gizlilik burada sonradan akla gelen bir şey değil, Uygulamanın ilk günden itibaren nasıl geliştirildiğinin ta kendisidir. Bu politika, bilgilerinizin tam olarak nasıl işlendiğini sade bir dille açıklar. Kısacası: bilgileriniz sizde kalır.
 
 ## Kısa Versiyon
 
@@ -26,7 +26,7 @@ Nekopedia ("Uygulama") fotoğraflardan kedi ırklarını tanımlayan ücretsiz b
 | Verilerim satılıyor veya paylaşılıyor mu? | Hayır |
 | Çocuklar uygulamayı güvenle kullanabilir mi? | Evet |
 
-Fotoğraflarınız tamamen cihazınızda işlenir ve asla cihazınızı terk etmez. Irk tanımlama tamamen çevrimdışı çalışır. Uygulamanın yaptığı tek ağ istekleri, görüntülemek için ırk bilgileri, görseller ve oyun içerikleri almaktır.
+Fotoğraflarınız tamamen cihazınızda işlenir ve asla cihazınızı terk etmez. Irk tanımlama tamamen çevrimdışı çalışır. Apple'ın App Store ve Haritalar hizmetleri dışında, Uygulamanın yaptığı tek ağ istekleri, görüntülemek için ırk bilgileri, görseller ve oyun içerikleri almaktır.
 
 ## Topladığımız Veriler
 
@@ -34,7 +34,7 @@ Hiçbiri. Herhangi bir kişisel veri toplamıyor, saklamıyor veya iletmiyoruz. 
 
 ## Fotoğraflar ve Kamera/Kütüphane Erişimi
 
-Uygulama, yalnızca ırk tanımlama için kedi fotoğrafı çekmenize olanak sağlamak amacıyla kamera izni ister. Mevcut bir fotoğrafı kullanmak için Uygulama standart iOS fotoğraf seçicisini açar. Fotoğrafı siz seçersiniz ve Uygulama yalnızca o fotoğrafı alır, fotoğraf kütüphanenizin geri kalanına erişemez. Çektiğiniz veya seçtiğiniz fotoğraflar, cihaz üzerinde yerleşik zeka kullanılarak tamamen cihazınızda analiz edilir. Fotoğraflarınız asla herhangi bir sunucuya yüklenmez.
+Uygulama, yalnızca ırk tanımlama için kedi fotoğrafı çekmenize olanak sağlamak amacıyla kamera izni ister. Mevcut bir fotoğrafı kullanmak için Uygulama standart iOS fotoğraf seçicisini açar. Fotoğrafı siz seçersiniz ve Uygulama yalnızca o fotoğrafı alır, fotoğraf kütüphanenizin geri kalanına erişemez. Çektiğiniz veya seçtiğiniz fotoğraflar, cihaz üzerinde yerleşik zeka kullanılarak tamamen cihazınızda analiz edilir. YZ Sanatı portreleri (bir Premium özelliği) oluşturursanız, bunlar Apple Intelligence'ın bir parçası olan Apple'ın Image Playground'u tarafından fotoğrafınız ve seçtiğiniz stil kullanılarak cihazınızda üretilir. Uygulama portreleri saklamaz. Fotoğraflar'a Kaydet'e dokunursanız Uygulama, o portreyi fotoğraf kütüphanenize kaydetmek için yalnızca ekleme erişimi ister ve kütüphanenizi okuyamaz. Fotoğraflarınız asla herhangi bir sunucuya yüklenmez.
 
 ## Yerel Olarak Saklanan Veriler
 
@@ -42,9 +42,20 @@ Favorilere kaydettiğiniz ırk tarama sonuçları yalnızca cihazınızda saklan
 
 ## Üçüncü Taraf Hizmetleri
 
-Uygulama, yalnızca görüntüleme içeriğini almak için üçüncü taraf kedi referans hizmetlerine bağlanır: ırk bilgileri (mizaç, istatistikler, tarih), ırk ve quiz görselleri ve ilginç bilgiler.
+Uygulama, yalnızca görüntüleme içeriğini almak için şu hizmetlere bağlanır:
+
+- **The Cat API** (thecatapi.com): ırk fotoğrafları, Fotoğraf Testi fotoğrafları ve cevap seçenekleri ile 48 yerleşik profilin dışındaki ırklar için İngilizce ayrıntılar. İstekler ırk listesini veya belirli bir ırkın fotoğraflarını ister.
+- **catfact.ninja**: yalnızca Uygulama İngilizceye ayarlıyken Kedi Bilgileri ve eğlenceli ırk bilgileri için kedi bilgileri. İstekler yalnızca bir sayfa numarası içerir.
+- **Wikimedia Commons** (wikimedia.org): Lykoi ırkının fotoğrafı. İstek yalnızca o görseli ister.
+- **Apple Haritalar**: Keşfet haritasında gösterilen alanın harita döşemeleri.
+
+Her internet bağlantısında olduğu gibi, bu hizmetler cihazınızın IP adresini görebilir.
 
 **Hiçbir istekte kişisel veri, cihaz tanımlayıcı veya izleme bilgisi bulunmaz.** Hiçbir istek sizi tanımlamaz ve hiçbir analiz veya reklam verisi asla iletilmez.
+
+## Premium Aboneliği
+
+Nekopedia Premium, isteğe bağlı ve otomatik yenilenen bir aboneliktir. Satın almalar, yenilemeler ve geri yüklemeler Apple Hesabınız altında App Store (StoreKit) aracılığıyla Apple tarafından işlenir; bu nedenle ödeme bilgileriniz bize hiçbir zaman ulaşmaz. Uygulama, Premium özelliklerinin kilidini açmak için abonelik durumunuzu Apple'a sorar ve bu kontroller bize hiçbir kişisel bilgi göndermez. Abonelik ayrıntıları için [Kullanım Koşulları](/nekopedia/terms/tr/) sayfasına bakın.
 
 ## Veri Paylaşımı
 
@@ -55,12 +66,13 @@ Kullanıcı verilerini üçüncü taraflarla satmaz, kiralamaz veya paylaşmayı
 | İzin | Neden İstiyoruz | Gerekli mi? |
 |------|-----------------|-------------|
 | Kamera | Irk tanımlama için kedileri fotoğraflamak | İsteğe bağlı (fotoğraf kütüphanenizi kullanabilirsiniz) |
+| Fotoğraflar (yalnızca ekleme) | Oluşturduğunuz YZ Sanatı portrelerini fotoğraf kütüphanenize kaydetmek | İsteğe bağlı (yalnızca Fotoğraflar'a Kaydet'e dokunduğunuzda istenir) |
 
-Başka hiçbir izin istenmez veya erişilmez. Uygulama konum, kişiler, mikrofon, izleme, bildirimler veya başka herhangi bir hassas erişim kullanmaz.
+Başka hiçbir izin istenmez veya erişilmez ve Uygulama fotoğraf kütüphanenizi okuyamaz. Uygulama konum, kişiler, mikrofon, izleme, bildirimler veya başka herhangi bir hassas erişim kullanmaz.
 
 ## Veri Saklama ve Silme
 
-Sunucularımızda herhangi bir veri toplamadığımız için, bizim tarafımızda saklanacak veya silinecek bir şey yoktur. Favoriler ve tarama geçmişi dahil tüm yerel olarak saklanan veriler, Uygulamayı cihazınızdan sildiğinizde otomatik olarak kaldırılır.
+Sunucularımızda herhangi bir veri toplamadığımız için, bizim tarafımızda saklanacak veya silinecek bir şey yoktur. Favoriler ve tarama geçmişi dahil tüm yerel olarak saklanan veriler, Uygulamayı cihazınızdan sildiğinizde otomatik olarak kaldırılır. Fotoğraflar'a kaydettiğiniz YZ Sanatı portreleri, siz oradan silene kadar fotoğraf kütüphanenizde kalır.
 
 ## Haklarınız
 

@@ -8,7 +8,7 @@ redirect_from:
   - /privacy-policies/sayminder/
 ---
 
-**Effective Date:** November 8, 2026
+**Effective Date:** December 13, 2026
 
 Sayminder ("the App") is a free voice-first reminder app for iPhone and iPad. Privacy is central to how we built it. This policy explains exactly what data is involved when you use Sayminder and, more importantly, what isn't.
 
@@ -24,7 +24,7 @@ Sayminder ("the App") is a free voice-first reminder app for iPhone and iPad. Pr
 | Is my data sold or shared? | No |
 | Is the app safe for children? | Yes |
 
-Your reminders, the text you speak, your scheduling, and text-to-speech all stay on your device. We operate no servers that receive your data.
+Your reminders, their transcripts, your scheduling, and text-to-speech all stay on your device. Your speech is transcribed on your device when an on-device speech model is available for your language; otherwise your audio is sent to Apple for transcription, as described below. We operate no servers that receive your data.
 
 ## What Data Is Collected
 
@@ -34,7 +34,7 @@ Your reminders, the text you speak, your scheduling, and text-to-speech all stay
 
 ### Microphone & Speech Recognition
 
-When you grant microphone and speech-recognition permission, your speech is transcribed so it can become a reminder. Recognition prefers Apple's on-device speech recognition when your language model is available; if that model is unavailable, the system's default speech-recognition path is used to transcribe your audio. Sayminder does not send your audio or transcripts to any server we control.
+When you grant microphone and speech-recognition permission, your speech is transcribed so it can become a reminder. When Apple's on-device speech model is available for your language, Sayminder requires on-device recognition, so your audio stays on your device. When it isn't available, your audio is sent to Apple, which transcribes it on its servers and returns the text, under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Sayminder does not send your audio or transcripts to any server we control.
 
 ### Reminders & Notes
 
@@ -68,11 +68,11 @@ No other permissions are requested: not camera, contacts, photos, or health data
 
 ## Third-Party Services
 
-Sayminder does not integrate any third-party analytics, advertising, or tracking services. Speech recognition uses Apple's on-device and system speech-recognition frameworks; scheduling and text-to-speech use Apple's system frameworks. These run as part of the operating system on your device. The optional holiday layer uses Apple's MapKit to resolve your country and the public Nager.Date service to look up holidays; Nager.Date receives only a country code.
+Sayminder does not integrate any third-party analytics, advertising, or tracking services. Speech recognition uses Apple's speech-recognition framework, which runs on your device when an on-device model is available for your language and otherwise sends your audio to Apple for transcription. Scheduling and text-to-speech use Apple's system frameworks, which run as part of the operating system on your device. The optional holiday layer uses Apple's MapKit to resolve your country and the public Nager.Date service to look up holidays; Nager.Date receives only a country code.
 
 ## Data Sharing
 
-We do not sell, rent, license, or share your data with anyone. Sayminder does not generate network traffic that transmits your reminders, voice, transcripts, or calendar data. The only third-party service it contacts is Nager.Date, for the optional holiday lookup described above, which receives just a country code.
+We do not sell, rent, license, or share your data with anyone. Sayminder does not generate network traffic that transmits your reminders, transcripts, or calendar data. Your voice is sent only to Apple, and only when an on-device speech model isn't available for your language, as described above. The only third-party service it contacts is Nager.Date, for the optional holiday lookup described above, which receives just a country code.
 
 ## Data Retention & Deletion
 

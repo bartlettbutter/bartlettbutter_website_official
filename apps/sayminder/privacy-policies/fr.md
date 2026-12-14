@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/sayminder/fr/
 ---
 
-**Date d'entrée en vigueur :** 8 novembre 2026
+**Date d'entrée en vigueur :** 13 décembre 2026
 
 Sayminder (« l'Application ») est une application de rappels gratuite et axée sur la voix pour iPhone et iPad. La confidentialité est au cœur de sa conception. Cette politique explique précisément quelles données sont concernées lorsque vous utilisez Sayminder et, plus important encore, lesquelles ne le sont pas.
 
@@ -25,7 +25,7 @@ Sayminder (« l'Application ») est une application de rappels gratuite et axée
 | Mes données sont-elles vendues ou partagées ? | Non |
 | L'application est-elle sûre pour les enfants ? | Oui |
 
-Vos rappels, le texte que vous dictez, votre planification et la synthèse vocale restent tous sur votre appareil. Nous n'exploitons aucun serveur qui reçoit vos données.
+Vos rappels, leurs transcriptions, votre planification et la synthèse vocale restent tous sur votre appareil. Votre parole est transcrite sur votre appareil lorsqu'un modèle vocal sur l'appareil est disponible pour votre langue ; sinon, votre audio est envoyé à Apple pour être transcrit, comme décrit ci-dessous. Nous n'exploitons aucun serveur qui reçoit vos données.
 
 ## Quelles données sont collectées
 
@@ -35,7 +35,7 @@ Vos rappels, le texte que vous dictez, votre planification et la synthèse vocal
 
 ### Microphone et reconnaissance vocale
 
-Lorsque vous accordez l'autorisation d'accès au microphone et à la reconnaissance vocale, votre parole est transcrite afin de pouvoir devenir un rappel. La reconnaissance privilégie la reconnaissance vocale sur l'appareil d'Apple lorsque votre modèle linguistique est disponible ; si ce modèle est indisponible, le chemin de reconnaissance vocale par défaut du système est utilisé pour transcrire votre audio. Sayminder n'envoie ni votre audio ni vos transcriptions à un quelconque serveur que nous contrôlons.
+Lorsque vous accordez l'autorisation d'accès au microphone et à la reconnaissance vocale, votre parole est transcrite afin de pouvoir devenir un rappel. Lorsque le modèle vocal sur l'appareil d'Apple est disponible pour votre langue, Sayminder exige la reconnaissance sur l'appareil, de sorte que votre audio reste sur votre appareil. Lorsqu'il n'est pas disponible, votre audio est envoyé à Apple, qui le transcrit sur ses serveurs et renvoie le texte, conformément à la [Politique de confidentialité d'Apple](https://www.apple.com/legal/privacy/). Sayminder n'envoie ni votre audio ni vos transcriptions à un quelconque serveur que nous contrôlons.
 
 ### Rappels et notes
 
@@ -69,11 +69,11 @@ Aucune autre autorisation n'est demandée : ni appareil photo, ni contacts, ni p
 
 ## Services tiers
 
-Sayminder n'intègre aucun service tiers d'analyse, de publicité ou de suivi. La reconnaissance vocale utilise les frameworks de reconnaissance vocale sur l'appareil et système d'Apple ; la planification et la synthèse vocale utilisent les frameworks système d'Apple. Ceux-ci s'exécutent dans le cadre du système d'exploitation sur votre appareil. La couche optionnelle des jours fériés utilise MapKit d'Apple pour déterminer votre pays et le service public Nager.Date pour consulter les jours fériés ; Nager.Date ne reçoit qu'un code pays.
+Sayminder n'intègre aucun service tiers d'analyse, de publicité ou de suivi. La reconnaissance vocale utilise le framework de reconnaissance vocale d'Apple, qui s'exécute sur votre appareil lorsqu'un modèle sur l'appareil est disponible pour votre langue et, sinon, envoie votre audio à Apple pour être transcrit. La planification et la synthèse vocale utilisent les frameworks système d'Apple, qui s'exécutent dans le cadre du système d'exploitation sur votre appareil. La couche optionnelle des jours fériés utilise MapKit d'Apple pour déterminer votre pays et le service public Nager.Date pour consulter les jours fériés ; Nager.Date ne reçoit qu'un code pays.
 
 ## Partage de données
 
-Nous ne vendons, ne louons, ne concédons sous licence ni ne partageons vos données avec qui que ce soit. Sayminder ne génère aucun trafic réseau transmettant vos rappels, votre voix, vos transcriptions ou vos données de calendrier. Le seul service tiers qu'il contacte est Nager.Date, pour la consultation optionnelle des jours fériés décrite ci-dessus, qui ne reçoit qu'un code pays.
+Nous ne vendons, ne louons, ne concédons sous licence ni ne partageons vos données avec qui que ce soit. Sayminder ne génère aucun trafic réseau transmettant vos rappels, vos transcriptions ou vos données de calendrier. Votre voix n'est envoyée qu'à Apple, et uniquement lorsqu'aucun modèle vocal sur l'appareil n'est disponible pour votre langue, comme décrit ci-dessus. Le seul service tiers qu'il contacte est Nager.Date, pour la consultation optionnelle des jours fériés décrite ci-dessus, qui ne reçoit qu'un code pays.
 
 ## Conservation et suppression des données
 

@@ -83,11 +83,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>목표에 맞춰 구매</h3>
-      <p>항생제 복용, 여행, 규칙성 등 무엇을 위해 사는지 ProbioLens에 알려주면, 구매 전에 연구가 그 목표에 대해 어떤 균주를 다루었는지 보여줍니다.</p>
+      <p>ProbioLens 프리미엄의 My Goals 탭에서 항생제 복용, 여행, 배변 규칙성 등 무엇을 위해 사는지 고르면, 구매 전에 연구가 각 목표에 대해 어떤 균주를 다루었는지 확인할 수 있습니다.</p>
       <ul class="marketing-list">
-        <li>목표에 대해 연구된 균주와 함량</li>
+        <li>목표별로 연구된 균주와 함량</li>
         <li>진열대에서 찾아야 할 균주 코드</li>
-        <li>스캔마다 어떤 성분이 일치하는지 표시</li>
+        <li>선택해 추가한 정보에 따른 안전성 및 적합성 메모</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ redirect_from:
       <p>내려야 할 결정에 따라 하나 스캔, 비교 또는 컬렉션으로 시작하세요.</p>
     </article>
     <article class="marketing-step">
-      <h3>목표 설정(선택)</h3>
-      <p>무엇을 위해 사는지 ProbioLens에 알려주면 스캔마다 일치하는 성분을 강조할 수 있습니다.</p>
+      <h3>목표 가이드 확인(선택)</h3>
+      <p>프리미엄에서는 My Goals 탭을 열어, 사려는 목표에 맞춰 라벨에서 무엇을 확인해야 하는지 볼 수 있습니다.</p>
     </article>
     <article class="marketing-step">
       <h3>라벨 촬영</h3>

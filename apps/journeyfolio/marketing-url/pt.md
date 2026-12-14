@@ -85,10 +85,10 @@ Pare de fazer malabarismos com capturas de tela, e-mails espalhados e planilhas 
     </article>
     <article class="marketing-card">
       <h3>Privado por padrão</h3>
-      <p>Sem contas, sem análises, sem anúncios. Tudo fica no seu dispositivo e permanece utilizável mesmo quando o sinal está fraco ou inexistente.</p>
+      <p>Sem contas, sem análises, sem anúncios. Viagens e documentos são sincronizados entre seus dispositivos pelo seu próprio iCloud e permanecem utilizáveis mesmo quando o sinal está fraco ou inexistente.</p>
       <ul class="marketing-list">
         <li>Pronto para uso offline quando você já está em movimento</li>
-        <li>Modelo simples de propriedade dos dados pessoais de viagem</li>
+        <li>Compartilhe uma viagem com as pessoas que você convidar e planejem juntos</li>
       </ul>
     </article>
   </div>

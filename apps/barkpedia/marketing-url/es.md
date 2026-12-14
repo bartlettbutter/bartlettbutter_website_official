@@ -12,7 +12,7 @@ redirect_from:
 
 # Cada perro tiene una historia. Descúbrela al instante.
 
-Haz una foto de cualquier perro y Barkpedia nombra la raza, luego abre toda la historia que hay detrás: temperamento, historia, origen y datos curiosos. Sin teclear, sin buscar y sin coste, y la identificación de razas funciona incluso sin cobertura.
+Haz una foto de cualquier perro y Barkpedia nombra la raza, luego abre toda la historia que hay detrás: temperamento, historia, origen y datos curiosos. Sin teclear, sin buscar y gratis de descargar, y la identificación de razas funciona incluso sin cobertura.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Haz una foto de cualquier perro y Barkpedia nombra la raza, luego abre toda la h
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">modos de juego, Concurso de Razas y Curiosidades Caninas, que amplían tus conocimientos caninos</span>
+    <span class="marketing-stat-label">modos de juego, Quiz de razas y Trivia de perros, que amplían tus conocimientos caninos</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,9 +78,9 @@ Haz una foto de cualquier perro y Barkpedia nombra la raza, luego abre toda la h
       <h3>Aprende y juega</h3>
       <p>Convierte todo lo que has escaneado en un juego con dos modos diseñados para ampliar tus conocimientos caninos reales.</p>
       <ul class="marketing-list">
-        <li>Concurso de Razas: adivina la raza a partir de una foto</li>
-        <li>Curiosidades Caninas: mitos y datos de verdadero o falso</li>
-        <li>Curiosidades Caninas funciona sin conexión, cuando quieras</li>
+        <li>Quiz de razas: adivina la raza a partir de una foto</li>
+        <li>Trivia de perros: mitos y datos de verdadero o falso</li>
+        <li>Trivia de perros funciona sin conexión, cuando quieras</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -121,8 +121,8 @@ Haz una foto de cualquier perro y Barkpedia nombra la raza, luego abre toda la h
       <h3>Juega</h3>
       <p>Pon a prueba tus conocimientos con dos modos de juego que mezclan fotos, datos y mitos.</p>
       <ul class="marketing-list">
-        <li>Concurso de Razas con títulos de recompensa por ganar</li>
-        <li>Curiosidades Caninas para rondas rápidas de verdadero o falso</li>
+        <li>Quiz de razas con títulos de recompensa por ganar</li>
+        <li>Trivia de perros para rondas rápidas de verdadero o falso</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Haz una foto de cualquier perro y Barkpedia nombra la raza, luego abre toda la h
     </article>
     <article class="marketing-step">
       <h3>Sigue explorando</h3>
-      <p>Busca razas, navega por el mapa mundial o juega al Concurso de Razas y las Curiosidades Caninas cuando quieras.</p>
+      <p>Busca razas, navega por el mapa mundial o juega al Quiz de razas y a Trivia de perros cuando quieras.</p>
     </article>
   </div>
 </section>

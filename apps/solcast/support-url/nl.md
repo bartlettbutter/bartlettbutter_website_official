@@ -44,8 +44,8 @@ Ja. Solcast is gratis te downloaden, zonder advertenties en zonder account. Het 
 ### Wat zit er in Solcast Premium?
 
 - **Pollenverwachting**: niveaus van grassen, bomen en kruiden in veel landen, de belangrijkste planten en een 5-daagse verwachting voor de pollen waarop je reageert
-- **Luchtweginfecties**: de griep-, COVID-19- en RSV-activiteit van deze week in de regio van je stad (VS, Engeland en een groot deel van Europa)
-- **Schimmel, astma en gewrichtspijn**: risiconiveaus geschat uit de verwachting voor de komende dagen
+- **Luchtweginfecties**: de griep-, COVID-19- en RSV-activiteit van deze week in de regio van je stad (VS, Japan, Hongkong en een groot deel van Europa)
+- **Schimmel, astma, gewrichtspijn en migraine**: risiconiveaus geschat uit de verwachting voor de komende dagen (migraine als je in About You gevoeligheid voor migraine hebt ingesteld)
 - **Muggen en teken**: bijtactiviteit per dag, met insectenwerend middel in je outfit als die hoog is
 - **My Garden**: water- en vorstadvies voor je gazon, groenten en potplanten
 - **Strand en water**: watertemperatuur, golven, getijden en wat je in het water draagt, voor kuststeden
@@ -79,7 +79,7 @@ Als een nationale weerdienst een waarschuwing voor je stad afgeeft, bijvoorbeeld
 
 ### Wat is Today's Briefing?
 
-Een kaart bovenaan je dashboard met tot 6 tips voor je dag, het belangrijkste eerst, op basis van je instellingen en de verwachting. Hij waarschuwt voor veranderingen later op de dag (bijvoorbeeld 'Droge ochtend, maar in de middag komt er regen') en herinnert je aan feestdagen in de stad die je bekijkt.
+Een kaart bovenaan je dashboard met tot 10 tips voor je dag (16 met Premium), het belangrijkste eerst, op basis van je instellingen en de verwachting. Hij waarschuwt voor veranderingen later op de dag (bijvoorbeeld 'Droge ochtend, maar in de middag komt er regen') en herinnert je aan feestdagen in de stad die je bekijkt. Af en toe vraagt hij ook hoe je outfit voelde (**Too Cold**, **Just Right** of **Too Warm**), en volgende outfitkeuzes passen zich aan je antwoord aan.
 
 ### Verzamelt Solcast mijn gegevens?
 

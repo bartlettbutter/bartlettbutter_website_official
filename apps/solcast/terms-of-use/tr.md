@@ -17,7 +17,7 @@ Solcast size satılmaz; Apple'ın [Lisanslı Uygulama Son Kullanıcı Lisans Sö
 
 ## Ücretsiz ve Premium Özellikler
 
-Solcast'i indirmek ücretsizdir; reklam ve hesap yoktur. 7 günlük ve saatlik tahminler, Today's Briefing ve kıyafet önerileri, 16 günlük endeksin tamamı, resmi hava uyarıları, hava değişikliği uyarıları ve en fazla 4 kayıtlı şehir ücretsizdir. Solcast Premium; tepki verdiğiniz polenler için polen tahminlerini, grip, COVID-19 ve RSV etkinliği ile küf, astım ve eklem ağrısı riski gibi sağlık bilgilerini, sivrisinek ve kene etkinliğini ve bahçe önerilerini, kıyı şehirleri için plaj ve deniz koşullarını ve sınırsız kayıtlı şehri ekler. Aboneliğiniz sona ererse Premium özellikleri çalışmayı durdurur; ücretsiz sınırı aşan şehirler kayıtlı kalır, ancak yeni şehir ekleyemezsiniz.
+Solcast'i indirmek ücretsizdir; reklam ve hesap yoktur. 7 günlük ve saatlik tahminler, Today's Briefing ve kıyafet önerileri, 16 günlük endeksin tamamı, resmi hava uyarıları, hava değişikliği uyarıları ve en fazla 4 kayıtlı şehir ücretsizdir. Solcast Premium; tepki verdiğiniz polenler için polen tahminlerini, grip, COVID-19 ve RSV etkinliği ile küf, astım, eklem ağrısı ve migren riski gibi sağlık bilgilerini, sivrisinek ve kene etkinliğini ve bahçe önerilerini, kıyı şehirleri için plaj ve deniz koşullarını ve sınırsız kayıtlı şehri ekler. Aboneliğiniz sona ererse Premium özellikleri çalışmayı durdurur; ücretsiz sınırı aşan şehirler kayıtlı kalır, ancak yeni şehir ekleyemezsiniz.
 
 ## Otomatik Yenilenen Abonelikler
 

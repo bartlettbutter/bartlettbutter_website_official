@@ -28,7 +28,7 @@ ETFWise is for informational and educational purposes only and is not investment
 
 ### How much does ETFWise cost?
 
-ETFWise is free to download from the App Store, with no ads and no account. Daily picks, the market briefing, search, and fund details are free. The Screener is part of ETFWise Premium, an optional auto-renewing subscription with yearly, 6-month, and monthly plans. See "What is ETFWise Premium?" below.
+ETFWise is free to download from the App Store, with no ads and no account. Daily picks, the market briefing, search, fund details, and a Daily Digest of up to 3 funds are free. ETFWise Premium, an optional auto-renewing subscription with yearly, 6-month, and monthly plans, adds the Screener, custom alerts, and a Daily Digest of up to 25 funds. See "What is ETFWise Premium?" below.
 
 ## Frequently Asked Questions
 
@@ -44,15 +44,19 @@ ETFWise is free to download from the App Store, with no ads and no account. Dail
 
 ### What is ETFWise Premium?
 
-ETFWise Premium is an optional auto-renewing subscription that unlocks the Screener. Everything else in ETFWise stays free. Plans are yearly, 6-month, and monthly, and prices appear in your local currency on the plan screen before you subscribe, along with any introductory offer, if one is available to you. Payment is charged to your Apple Account at confirmation of purchase.
+ETFWise Premium is an optional auto-renewing subscription that unlocks the Screener and custom alerts (up to 20) and raises the Daily Digest from 3 funds to 25. Everything else in ETFWise stays free. Plans are yearly, 6-month, and monthly, and prices appear in your local currency on the plan screen before you subscribe. There is no free trial. Payment is charged to your Apple Account at confirmation of purchase.
 
 ### What is the Screener?
 
-The Screener filters more than 480 ETFs by rules you set. A rule can be a return over a window from 1 week to 1 year (for example, "1W drops at least 2%"), or a fund fact such as size, expense ratio, launch year, or fund company. Combine rules with Match all or Match any, or start from a ready-made preset. Swipe a rule to the left to delete it. Results show each fund's value for every rule. Screener results describe funds against your rules and are not recommendations.
+The Screener filters 480 ETFs by rules you set. A rule can be a return over a window from 1 week to 1 year (for example, "1W drops at least 2%"), a fund fact such as size, expense ratio, launch year, or fund company, or a risk figure: 1-year volatility or 1-year max drawdown. Combine rules with Match all or Match any, or start from one of 15 ready-made presets. Swipe a rule to the left to delete it. Results show each fund's value for every rule. Screener results describe funds against your rules and are not recommendations.
+
+### How do the Daily Digest and alerts work?
+
+Open Settings > Daily Digest & Alerts, or the bell menu on any fund page. The Daily Digest follows up to 3 funds free (25 with Premium) and sends one quiet notification after the US market closes on weekdays, showing how each fund moved that session. With Premium, you can also set up to 20 custom alerts, each on one fund: rises or drops at least a set percentage in a day, falls a set percentage below its 52-week high, or a price at or above or at or below a level you choose. ETFWise checks prices when iOS runs Background App Refresh, so notifications can arrive late or be skipped, aren't real-time, and use delayed prices. Allow notifications and keep Background App Refresh on for ETFWise. If Premium ends, nothing is deleted: the digest covers its first 3 funds and custom alerts pause.
 
 ### How do I manage, cancel, or restore my subscription?
 
-To manage or cancel, open Settings in ETFWise and tap Manage on the Premium banner, or go to your device's Settings > Apple Account > Subscriptions. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap Restore Purchases on the plan screen or in Settings, using the same Apple Account. Refund requests are handled by Apple. See the [Terms of Use](/etfwise/terms/) for full subscription details.
+To manage or cancel, open Settings in ETFWise and tap Manage on the Premium banner, or go to your device's Settings > Apple Account > Subscriptions. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap Restore Purchases on the plan screen (open it with Upgrade on the Premium banner in Settings), using the same Apple Account. Refund requests are handled by Apple. See the [Terms of Use](/etfwise/terms/) for full subscription details.
 
 ### How are the bull and risk cases generated?
 
@@ -64,15 +68,15 @@ The app analyzes recent news articles for each ETF and scores them for positive 
 
 ### Can I search for a specific ETF?
 
-Yes. Use the search bar to find any ETF by ticker symbol. The search covers more than 480 ETFs, including 200+ curated picks and an extended library of additional funds.
+Yes. Use the search bar to find an ETF by ticker symbol or name. Search covers more than 5,000 US-listed ETFs, from a directory ETFWise downloads from Nasdaq Trader and refreshes about once a day, plus the 480 funds built into the app (until the directory first downloads, only those 480). Picks, the Overview movers, and the Screener cover the 480 built-in funds.
 
 ### Is my data private?
 
-Yes. No accounts, no analytics, no tracking. Only ticker symbols and date ranges are sent to financial data providers. See our full [Privacy Policy](https://bartlettbutter.com/etfwise/privacy/) for details.
+Yes. No accounts, no analytics, no tracking. To fetch public market data, ETFWise sends only fund ticker symbols and broad topic tags to third-party data services. No name, account, or device identifier is sent. See our full [Privacy Policy](https://bartlettbutter.com/etfwise/privacy/) for details.
 
 ### What happens if I delete the app?
 
-Uninstalling ETFWise permanently removes all locally stored data, including cached recommendations, generated analysis, your settings, and your Screener rules. Since there is no cloud backup, this cannot be undone. Premium is tied to your Apple Account, not the app, so you can restore it after reinstalling.
+Uninstalling ETFWise permanently removes all locally stored data, including cached recommendations, generated analysis, your settings, your Screener rules, and your Daily Digest funds and alerts. Since there is no cloud backup, this cannot be undone. Premium is tied to your Apple Account, not the app, so you can restore it after reinstalling.
 
 ## Troubleshooting
 
@@ -80,9 +84,9 @@ Uninstalling ETFWise permanently removes all locally stored data, including cach
 
 Check that your device is connected to the internet. Prices refresh automatically every 5 minutes; if a refresh fails, they update on the next cycle or when you reopen the app.
 
-### "Unable to load ETF data" error
+### "Unable to load" errors
 
-This usually means a network request failed. Check your internet connection and tap "Retry."
+If today's picks can't load, ETFWise shows "Unable to load ETF data. Please check your connection and try again." If a single fund can't load, it shows "Unable to load [symbol]. Please try again later." Both usually mean a network request failed. Check your internet connection and tap "Retry."
 
 ### Bull and risk cases aren't showing
 

@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/etfwise/es/
 ---
 
-**Fecha de vigencia:** 8 de noviembre de 2026
+**Fecha de vigencia:** 13 de diciembre de 2026
 
 ETFWise ("la Aplicación") es una aplicación iOS de descarga gratuita con una suscripción Premium opcional, que ofrece selecciones diarias de ETF con datos de mercado y análisis instantáneo en el dispositivo. Tu privacidad es fundamental en el diseño de esta aplicación. Aquí explicamos exactamente cómo se maneja tu información.
 
@@ -26,7 +26,7 @@ ETFWise ("la Aplicación") es una aplicación iOS de descarga gratuita con una s
 | ¿Reciben mis datos de pago? | No. Apple gestiona las compras Premium |
 | ¿Los niños pueden usar la aplicación de forma segura? | Sí |
 
-Los únicos datos que la aplicación envía a proveedores de datos financieros son los símbolos de ETF y los rangos de fechas para obtener datos de mercado. Apple procesa las compras Premium.
+La aplicación solicita datos de mercado públicos a los servicios que se indican abajo. Esas solicitudes contienen símbolos de fondos y detalles similares de la solicitud, pero ningún nombre, cuenta ni otra información personal. Apple procesa las compras Premium.
 
 ## Qué Datos Recopilamos
 
@@ -38,24 +38,31 @@ Todos los datos de la aplicación se almacenan localmente en tu dispositivo:
 
 - Recomendaciones diarias de ETF y precios de mercado en caché
 - Puntuaciones de sentimiento de noticias y análisis generado
-- Tus ajustes, como la apariencia y el periodo de rendimiento
+- Tus ajustes, como la apariencia y el periodo de rendimiento, y algunos contadores de uso que solo sirven para decidir cuándo puede aparecer la solicitud de valoración de Apple
 - Tus reglas del Screener y el modo de coincidencia
+- Los fondos de tu resumen diario y tus reglas de alertas personalizadas, además de un registro de qué alertas ya se han enviado
+- Una copia del directorio de ETF que cotizan en EE. UU. de Nasdaq Trader, usado para la búsqueda
 
-Los datos de mercado se actualizan con regularidad y ninguno de estos datos se sube a servidores externos.
+Nada de esto se sube a nuestros servidores ni a los de nadie más. Para comprobar precios, la aplicación solicita a Yahoo Finance los símbolos de los fondos de tu resumen diario y de tus alertas, pero tus condiciones de alerta, umbrales y reglas del Screener nunca salen de tu dispositivo.
 
 ## Servicios de Terceros
 
-ETFWise se conecta a proveedores de datos financieros de terceros únicamente para obtener datos de mercado para su visualización.
+ETFWise no tiene servidor propio. Tu dispositivo se conecta directamente a los servicios que se indican abajo para obtener datos de mercado públicos y, como cualquier sitio web, estos pueden ver la dirección IP de tu dispositivo.
 
-| Datos Enviados | Datos Personales Incluidos |
-|---|---|
-| Símbolos de ETF y rangos de fechas | Ninguno |
+| Servicio | Se usa para | Qué contiene la solicitud |
+|---|---|---|
+| [Yahoo Finance](https://legal.yahoo.com/us/en/yahoo/privacy/index.html) | Precios, historial de precios, datos de fondos, participaciones, rendimiento, valoraciones de analistas, titulares recientes y la puntuación de sentimiento de noticias, y las comprobaciones del resumen diario y las alertas | Un símbolo, un rango del gráfico y las cookies estándar que establece el servicio |
+| [Polymarket](https://polymarket.com/privacy) | Probabilidades de eventos en la página de detalle de un fondo | Una etiqueta de tema general, como "finance" o "crypto". Ningún símbolo: la asociación de eventos con el fondo se hace en tu dispositivo |
+| [Nasdaq Trader](https://www.nasdaq.com/privacy-statement) | Descargar el directorio de ETF que cotizan en EE. UU. para la búsqueda, como mucho una vez al día aproximadamente | Solo la dirección fija del archivo. El sitio puede establecer cookies, que se devuelven en la siguiente descarga |
+| [Apple App Store](https://www.apple.com/legal/privacy/) | Planes Premium, compras, restauraciones y la solicitud de valoración | Lo gestiona Apple con tu cuenta de Apple |
 
-No se incluye ningún identificador de dispositivo, ubicación ni información de rastreo en ninguna solicitud.
+
+
+No se incluye ningún identificador de dispositivo, ubicación ni información de rastreo en ninguna solicitud. Como las solicitudes de detalles de fondos, noticias, búsqueda, resumen diario y alertas nombran fondos concretos, Yahoo puede ver qué fondos consultas o sigues, junto con tu dirección IP. Los enlaces que tocas en la aplicación, como un titular de noticias, se abren en tu navegador y se rigen por las políticas de esos sitios.
 
 ## Suscripción Premium
 
-ETFWise ofrece una suscripción Premium opcional de renovación automática que desbloquea el Screener. Apple gestiona por completo las compras, la facturación, las renovaciones, las restauraciones y las cancelaciones a través de tu cuenta de Apple. No recibimos tu nombre, tus datos de pago ni información de tu cuenta de Apple, y la Aplicación no tiene cuentas propias. La Aplicación comprueba el estado de tu suscripción en tu dispositivo a partir de los registros de compra de Apple. Puedes gestionar o cancelar tu suscripción en cualquier momento en Ajustes > Cuenta de Apple > Suscripciones. El tratamiento de tus datos por parte de Apple se describe en la [Política de Privacidad de Apple](https://www.apple.com/legal/privacy/).
+ETFWise ofrece una suscripción Premium opcional de renovación automática que desbloquea el Screener y las alertas personalizadas y amplía el resumen diario de 3 a 25 fondos. Apple gestiona por completo las compras, la facturación, las renovaciones, las restauraciones y las cancelaciones a través de tu cuenta de Apple. No recibimos tu nombre, tus datos de pago ni información de tu cuenta de Apple, y la Aplicación no tiene cuentas propias. La Aplicación comprueba el estado de tu suscripción en tu dispositivo a partir de los registros de compra de Apple. Puedes gestionar o cancelar tu suscripción en cualquier momento en Ajustes > Cuenta de Apple > Suscripciones. El tratamiento de tus datos por parte de Apple se describe en la [Política de Privacidad de Apple](https://www.apple.com/legal/privacy/).
 
 ## Análisis en el Dispositivo
 
@@ -67,11 +74,11 @@ No vendemos, alquilamos ni compartimos tus datos con ningún tercero. No tenemos
 
 ## Permisos
 
-ETFWise no solicita acceso a tu cámara, ubicación, contactos, micrófono, datos de salud, fotos ni Transparencia de Seguimiento de Apps. No se requieren permisos especiales para usar la aplicación.
+ETFWise no solicita acceso a tu cámara, ubicación, contactos, micrófono, datos de salud, fotos ni Transparencia de Seguimiento de Apps. La primera vez que añades un fondo al resumen diario o creas una alerta, la aplicación pide permiso para enviar notificaciones. Estas notificaciones se crean en tu dispositivo; no interviene ningún servidor de notificaciones push. Las comprobaciones del resumen y las alertas funcionan mediante la Actualización en segundo plano de iOS. Puedes desactivar cualquiera de las dos en cualquier momento en los Ajustes de tu dispositivo; solo el resumen diario y las alertas dependen de ellas.
 
 ## Retención y Eliminación de Datos
 
-Ya que no recopilamos datos personales en nuestros servidores, no hay nada que retener o eliminar de nuestro lado. Todos los datos almacenados localmente, incluidas las recomendaciones, los precios en caché, los ajustes, las reglas del Screener y el análisis generado, se eliminan permanentemente cuando desinstalas la aplicación de tu dispositivo. Eliminar la aplicación no cancela una suscripción Premium; gestiónala en los ajustes de tu cuenta de Apple.
+Ya que no recopilamos datos personales en nuestros servidores, no hay nada que retener o eliminar de nuestro lado. Todos los datos almacenados localmente, incluidas las recomendaciones, los precios en caché, los ajustes, las reglas del Screener, los fondos del resumen diario, las reglas de alertas, el directorio de ETF y el análisis generado, se eliminan permanentemente cuando desinstalas la aplicación de tu dispositivo. Eliminar la aplicación no cancela una suscripción Premium; gestiónala en los ajustes de tu cuenta de Apple.
 
 ## Tus Derechos
 
@@ -83,7 +90,7 @@ ETFWise no recopila conscientemente información personal de nadie, incluidos lo
 
 ## Usuarios Internacionales
 
-Dado que ETFWise no recopila datos personales, no se produce ninguna transferencia transfronteriza de información personal. Las solicitudes de símbolos a proveedores de datos financieros no contienen datos personales ni identificadores de dispositivo, independientemente de tu ubicación.
+Dado que ETFWise no recopila datos personales, no se produce ninguna transferencia transfronteriza de información personal. Las solicitudes a los servicios indicados arriba no contienen nombre, cuenta ni identificadores de dispositivo, independientemente de tu ubicación. Como con cualquier conexión a internet, esos servicios pueden ver tu dirección IP.
 
 ## Cambios en Esta Política
 

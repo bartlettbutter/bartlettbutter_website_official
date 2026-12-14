@@ -25,15 +25,15 @@ Nee. Als je de app vóór de prijswijziging hebt gekocht, behoud je permanente p
 
 ### Moet ik een account aanmaken?
 
-Nee. Er is geen aanmelding, geen login en geen account om te beheren. Open de app en begin meteen met plannen.
+Nee. Er is geen aanmelding, geen login en geen account om te beheren. Open de app en begin meteen met plannen. iCloud-synchronisatie en delen gebruiken het Apple-account waarmee je al bent ingelogd.
 
 ### Waar worden mijn reisgegevens opgeslagen?
 
-Alle gegevens worden lokaal op je apparaat opgeslagen. Niets wordt naar externe servers geüpload. Er is geen cloudsynchronisatie of -back-up.
+Op je apparaat en, zolang iCloud-synchronisatie is ingeschakeld (standaard), in je eigen iCloud-account, zodat je reizen gesynchroniseerd blijven op je apparaten die met hetzelfde Apple-account zijn ingelogd. Niets wordt naar onze servers geüpload. Je kunt synchronisatie uitschakelen op het tabblad Instellingen onder **iCloud-synchronisatie**.
 
 ### Wat gebeurt er als ik de app verwijder?
 
-Het de-installeren van Journeyfolio verwijdert permanent alle opgeslagen reisgegevens. Omdat er geen cloudback-up is, kan dit niet ongedaan worden gemaakt.
+Het de-installeren van Journeyfolio verwijdert de reisgegevens op dat apparaat. Reizen die met iCloud zijn gesynchroniseerd, blijven in je iCloud-account en komen terug als je de app opnieuw installeert op een apparaat dat met hetzelfde Apple-account is ingelogd. Stond iCloud-synchronisatie uit, dan kunnen gegevens die alleen op dat apparaat stonden niet worden hersteld.
 
 ### Werkt Journeyfolio op de iPad?
 
@@ -65,6 +65,10 @@ Ja. Schakel "Meerdaags" in bij het toevoegen van een activiteit om start- en ein
 
 Open een willekeurige activiteit, tik op de bijlage-optie en voeg dan een bestand toe uit Bestanden, een afbeelding uit Foto's of een foto met je camera. Ondersteunde formaten zijn PDF, JPEG en PNG. Journeyfolio leest het document op je apparaat en vult gegevens in zoals vluchtnummer, stoel en bevestigingscode. Tekst die je al hebt ingevoerd, wordt nooit overschreven.
 
+### Kan ik een reis met anderen delen?
+
+Ja. Open een reis en tik op **Deel** om mensen uit te nodigen via hun Apple-account. Iedereen die je uitnodigt, kan de reis bekijken en bewerken, inclusief de activiteiten en bijlagen, en wijzigingen worden voor iedereen gesynchroniseerd. Alleen mensen die je uitnodigt, kunnen deelnemen. Tik nogmaals op Deel om te zien wie toegang heeft of om het delen te stoppen. Verwijder je een reis die je hebt gedeeld, dan verdwijnt die voor iedereen; verwijder je een reis die met jou is gedeeld, dan verdwijnt die van je apparaten en verlaat je hem. Voor delen moet iCloud-synchronisatie zijn ingeschakeld.
+
 ### Hoe werkt het zoeken naar locaties?
 
 Bij het toevoegen van een activiteit typ je een naam of trefwoord in de ingebouwde zoekfunctie. Tik op een resultaat om de details automatisch in te vullen en een kaartvoorbeeld te zien.
@@ -93,7 +97,7 @@ Elke komende reis toont wat er nog ontbreekt: nachten zonder geboekt hotel en tr
 
 ### Heb ik een internetverbinding nodig?
 
-Je reisgegevens zijn altijd offline toegankelijk. Een internetverbinding is alleen nodig voor weersvoorspellingen, vluchtverificatie/-status, informatie over feestdagen en het zoeken naar locaties.
+Je reisgegevens zijn altijd offline toegankelijk. Een internetverbinding is alleen nodig voor weersvoorspellingen, vluchtverificatie/-status, informatie over feestdagen, het zoeken naar locaties en iCloud-synchronisatie en delen.
 
 ### Hoe zet ik een reis vast of verwijder ik deze?
 
@@ -111,7 +115,7 @@ Ga naar **Instellingen → je naam → Abonnementen** op je apparaat. Je kunt op
 
 ### Verlies ik mijn reizen als ik annuleer?
 
-Nee. Je reisgegevens worden lokaal opgeslagen en zijn volledig onafhankelijk van je abonnement. Het annuleren van Premium schakelt alleen de live vluchtstatus en "Vlucht verifiëren" uit. Je bestaande reizen blijven behouden, maar je kunt geen nieuwe reizen toevoegen boven de gratis limiet van 10.
+Nee. Je reisgegevens blijven op je apparaat en in je iCloud, volledig onafhankelijk van je abonnement. Het annuleren van Premium schakelt alleen de live vluchtstatus en "Vlucht verifiëren" uit. Je bestaande reizen blijven behouden, maar je kunt geen nieuwe reizen toevoegen boven de gratis limiet van 10.
 
 ## Probleemoplossing
 
@@ -147,7 +151,7 @@ Feestdagen vereisen een herkend land voor je bestemming. Probeer een specifieker
 
 ### Mijn reisgegevens lijken te ontbreken
 
-Reisgegevens blijven behouden tijdens app-updates. Probeer de app of je apparaat opnieuw te starten. Opmerking: het de-installeren van de app verwijdert permanent alle gegevens, aangezien er geen cloudback-up is. Als gegevens ontbreken na een herstart, neem dan contact met ons op.
+Reisgegevens blijven behouden tijdens app-updates. Probeer de app of je apparaat opnieuw te starten. Als je iCloud-synchronisatie gebruikt, controleer dan of elk apparaat met hetzelfde Apple-account bij iCloud is ingelogd en of iCloud-synchronisatie is ingeschakeld op het tabblad Instellingen; wijzigingen kunnen even nodig hebben om binnen te komen. Een reis die iemand met je heeft gedeeld, verdwijnt als de eigenaar die verwijdert of stopt met delen. Als gegevens ontbreken na een herstart, neem dan contact met ons op.
 
 ### De app crasht of gedraagt zich onverwacht
 

@@ -83,11 +83,11 @@ Les étiquettes de probiotiques regorgent de noms de souches, de taux d'UFC et d
     </article>
     <article class="marketing-card">
       <h3>Achetez selon votre objectif</h3>
-      <p>Indiquez à ProbioLens ce que vous recherchez, comme la prise d'antibiotiques, un voyage ou la régularité, et voyez quelles souches la recherche a étudiées pour cet objectif avant d'acheter.</p>
+      <p>Avec ProbioLens Premium, l'onglet My Goals (Mes objectifs) vous permet de choisir ce que vous recherchez, comme la prise d'antibiotiques, un voyage ou la régularité intestinale, et de voir quelles souches la recherche a étudiées pour chaque objectif avant d'acheter.</p>
       <ul class="marketing-list">
-        <li>Souches et quantités étudiées pour votre objectif</li>
+        <li>Souches et quantités étudiées pour chaque objectif</li>
         <li>Codes de souche à rechercher en rayon</li>
-        <li>Chaque scan montre quels ingrédients correspondent</li>
+        <li>Des notes de sécurité et d'adéquation selon les informations que vous choisissez d'ajouter</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -147,8 +147,8 @@ Les étiquettes de probiotiques regorgent de noms de souches, de taux d'UFC et d
       <p>Commencez par Scanner un produit, Comparer ou une Collection selon la décision à prendre.</p>
     </article>
     <article class="marketing-step">
-      <h3>Définissez votre objectif (facultatif)</h3>
-      <p>Indiquez à ProbioLens ce que vous recherchez pour que chaque scan mette en avant les ingrédients correspondants.</p>
+      <h3>Consultez le guide de votre objectif (facultatif)</h3>
+      <p>Avec Premium, ouvrez l'onglet My Goals (Mes objectifs) pour voir ce qu'il faut rechercher sur l'étiquette selon les objectifs de vos achats.</p>
     </article>
     <article class="marketing-step">
       <h3>Capturez l'étiquette</h3>

@@ -8,7 +8,7 @@ redirect_from:
   - /privacy-policies/trafficvibe/
 ---
 
-**Effective Date:** September 17, 2026
+**Effective Date:** December 13, 2026
 
 TrafficVibe ("the App") is a free iOS application that gives you a plain-language morning commute briefing built from live traffic, weather, and map data. Your privacy is fundamental to how we built this app. Here's exactly how your information is handled.
 
@@ -21,10 +21,10 @@ TrafficVibe ("the App") is a free iOS application that gives you a plain-languag
 | Is there tracking or analytics? | No |
 | Are there ads? | No |
 | Is my data sold or shared? | No |
-| Does the app use my location? | Only if you enable it, and only on your device |
+| Does the app use my location? | Only if you enable it, and it's sent only to the data providers below, never to us |
 | Can children use the app safely? | Yes |
 
-The only data sent externally is what's needed to fetch conditions, such as a place name or coordinates, to the mapping, weather, and public-data providers that power your briefing.
+The only data sent externally is what's needed to fetch conditions, such as a place name, a city search, or coordinates, to the mapping, weather, and public-data providers that power your briefing.
 
 ## What Data We Collect
 
@@ -32,7 +32,7 @@ None on our servers. TrafficVibe has no user accounts, no usage analytics, and n
 
 ## Location
 
-TrafficVibe can use your location to set up a "Current Location" city so your briefing reflects where you actually are. This is optional and only requested with your permission (the "When In Use" location permission). Your location is used on your device to look up conditions and is included in requests to those providers only as coordinates needed to return a result. It is never stored on our servers, because we have none.
+TrafficVibe can use your location to set up a "Current Location" city so your briefing reflects where you actually are. This is optional and only requested with your permission (the "When In Use" location permission). Your location is included in requests to the providers listed below only as the coordinates needed to return a result. It is never stored on our servers, because we have none.
 
 ## What Stays on Your Device
 
@@ -42,28 +42,32 @@ All app data is stored locally on your device:
 - Preferences such as units, time format, and alert settings
 - A saved copy of recent conditions so the app opens quickly
 
-This data lives only on your device and is never uploaded to external servers.
+This data is stored only on your device. Your cities' locations leave it only as part of the requests described below.
 
 ## Third-Party Services
 
-To build your briefing, TrafficVibe requests data from established mapping, weather, and public-data providers. Each request carries only what's needed to return a result for the place you're viewing (a location or a region) and never your identity.
+To build your briefing, TrafficVibe requests data from established mapping, weather, and public-data providers. Each request carries only what's needed to return a result for the place you're viewing (a location, a region, or the city you're searching for) and never your identity.
 
-| What we request | Why | What's sent |
+| Provider | What it provides | What's sent |
 |---|---|---|
-| Routing, ETAs, and nearby places | To estimate your commute and show map features | The relevant coordinates |
-| Weather conditions | To flag rain, snow, ice, fog, and glare on your route | The relevant coordinates |
-| Local map features and holidays | To surface tolls, crossings, cameras, and quieter days | An area or country/date |
-| Fuel prices | To show whether it's a cheap or pricey week to fill up | A region or country |
+| [Apple Maps](https://www.apple.com/legal/privacy/) | Routes and travel times, the traffic map, city search, place names and time zones, and nearby EV charging, parking, and transit | Coordinates in and around your city, and the text you type when searching for a city |
+| [Apple Weather](https://www.apple.com/legal/privacy/) | Rain, snow, ice, fog, and sun glare conditions | Your city's coordinates |
+| [TomTom](https://www.tomtom.com/privacy/) | Live traffic incidents and road speeds | Your city's coordinates and an area around them |
+| [Open-Meteo](https://open-meteo.com/en/terms) | Backup weather when Apple Weather is unavailable, and city population and country | Your city's coordinates (backup weather only), or the city's name |
+| OpenStreetMap data from public Overpass servers: overpass-api.de and the third-party mirrors overpass.kumi.systems and maps.mail.ru | Speed limits, highways, tolls, rail crossings, speed cameras, bike share, and street lighting | Your city's coordinates and a search radius |
+| [US Energy Information Administration (EIA)](https://www.eia.gov/about/privacy_security_policy.php) | US gas prices | A US area code (metro area, state, or region), no coordinates |
+| [OpenVan.camp](https://openvan.camp/en/privacy) | Gas prices outside the US | Nothing about your location (prices for all countries are downloaded) |
+| [Nager.Date](https://date.nager.at/) | Public holidays | A country code and year only |
 
-No accounts, device identifiers, contacts, or tracking information are ever included in these requests, and no provider receives a profile of you.
+No accounts, device identifiers, contacts, or tracking information are ever included in these requests, and no provider receives a profile of you. As with any internet connection, each provider can see your device's IP address when the app contacts it. How they handle that is covered by their own privacy policies.
 
 ## On-Device Processing
 
-Your briefing and all of its ratings are put together on your device from the conditions TrafficVibe fetches. Your commute, the cities and routes you care about, is used on your device to request those conditions and is never uploaded, profiled, or shared.
+Your briefing and all of its ratings are put together on your device from the conditions TrafficVibe fetches. Your commute, the cities and routes you care about, is used on your device to request those conditions. Only the locations described above leave your device, and we never profile or share them.
 
 ## Notifications
 
-Departure reminders, delay warnings, and incident alerts are scheduled and evaluated on your device. Enabling notifications does not send any personal data to us or to any third party.
+Departure reminders, delay warnings, and incident alerts are scheduled and evaluated on your device. If Background App Refresh is on, TrafficVibe may check live traffic and road alerts in the background shortly before a departure reminder, sending that reminder city's coordinates to Apple Maps and TomTom, and adds what it finds to the reminder. When you leave the app, it may also use the few seconds iOS allows to finish refreshing saved map data for your cities from the providers above. Enabling notifications does not send any personal data to us, and no provider receives anything beyond what's described above.
 
 ## Data Sharing
 
@@ -87,7 +91,7 @@ TrafficVibe does not knowingly collect personal information from anyone, includi
 
 ## International Users
 
-TrafficVibe works worldwide. Because it collects no personal data on our servers, no cross-border transfer of personal information occurs. Requests to data providers contain only the location or region needed to return conditions, regardless of where you are.
+TrafficVibe works worldwide. Because it collects no personal data on our servers, no cross-border transfer of personal information occurs. Requests to data providers contain only the location, region, or city search needed to return conditions, regardless of where you are.
 
 ## Changes to This Policy
 

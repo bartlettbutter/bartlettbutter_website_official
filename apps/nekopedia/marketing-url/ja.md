@@ -12,7 +12,7 @@ redirect_from:
 
 # どの猫にも物語がある。今すぐ見つけよう。
 
-どんな猫でも写真を撮れば、Nekopediaが品種を言い当て、その背後にある物語をまるごと開いてくれます。性格、歴史、起源、そして楽しい豆知識まで。入力も、検索も、費用も一切不要。品種の識別はオフラインでも使えます。
+どんな猫でも写真を撮れば、Nekopediaが品種を言い当て、その背後にある物語をまるごと開いてくれます。性格、歴史、起源、そして楽しい豆知識まで。入力も検索も不要で、ダウンロードは無料。品種の識別はオフラインでも使えます。
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">猫の知識を深める、品種クイズと猫トリビアのゲームモード</span>
+    <span class="marketing-stat-label">猫の知識を深める、写真クイズと猫トリビアのゲームモード</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,7 +78,7 @@ redirect_from:
       <h3>学んで遊ぶ</h3>
       <p>本物の猫の知識を育てるよう設計された2つのモードで、腕試しをしましょう。</p>
       <ul class="marketing-list">
-        <li>品種クイズ: 写真から品種を当てる</li>
+        <li>写真クイズ: 写真から品種を当てる</li>
         <li>猫トリビア: ○×形式の俗説と事実</li>
         <li>新しい写真と豆知識をオンラインで読み込み</li>
       </ul>
@@ -121,7 +121,7 @@ redirect_from:
       <h3>遊ぶ</h3>
       <p>写真、事実、俗説を組み合わせた2つのゲームモードで知識を試しましょう。</p>
       <ul class="marketing-list">
-        <li>獲得できる報酬タイトル付きの品種クイズ</li>
+        <li>獲得できる報酬タイトル付きの写真クイズ</li>
         <li>手軽な○×ラウンドの猫トリビア</li>
       </ul>
     </article>
@@ -152,7 +152,7 @@ redirect_from:
     </article>
     <article class="marketing-step">
       <h3>探索を続ける</h3>
-      <p>品種を検索したり、世界地図を巡ったり、いつでも品種クイズや猫トリビアで遊んだりできます。</p>
+      <p>品種を検索したり、世界地図を巡ったり、いつでも写真クイズや猫トリビアで遊んだりできます。</p>
     </article>
   </div>
 </section>
@@ -188,8 +188,8 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">無料で始められます</span>
       <h3 class="marketing-price-summary">スキャン、プロフィール、ゲームは無料です。</h3>
-      <p>品種の識別、完全なプロフィールの閲覧、お気に入りの保存、地図の探索、そして2つのゲーム。アカウントなしで楽しめます。ライフスタイル診断とAIアートは、任意のNekopediaプレミアムに含まれます。</p>
-      <p class="marketing-price-note">プレミアムは、年額、6か月、月額のプランがある自動更新サブスクリプションで、Appleアカウントを通じて管理されます。iOS 18.0以降のiPhoneおよびiPadに対応。</p>
+      <p>品種の識別、完全なプロフィールの閲覧、お気に入りの保存、地図の探索、そして2つのゲーム。アカウントなしで楽しめます。ライフスタイル診断とAIアートは、任意のNekopedia Premiumに含まれます。</p>
+      <p class="marketing-price-note">Premiumは、年額、6か月、月額のプランがある自動更新サブスクリプションで、Appleアカウントを通じて管理されます。iOS 18.0以降のiPhoneおよびiPadに対応。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">プライバシーの姿勢</span>

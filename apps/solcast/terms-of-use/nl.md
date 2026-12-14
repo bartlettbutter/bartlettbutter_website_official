@@ -17,7 +17,7 @@ Solcast wordt niet aan u verkocht, maar in licentie gegeven onder Apples [Licent
 
 ## Gratis functies en Premium
 
-Solcast is gratis te downloaden, zonder advertenties en zonder account. De 7-daagse en uurverwachting, Today's Briefing en outfitkeuzes, alle 16 dagelijkse indexen, officiële weerwaarschuwingen, waarschuwingen bij weersveranderingen en tot 4 bewaarde steden zijn gratis. Solcast Premium biedt daarnaast pollenverwachtingen voor de pollen waarop u reageert; gezondheidsinzichten zoals griep-, COVID-19- en RSV-activiteit en het risico op schimmel, astma en gewrichtspijn; activiteit van muggen en teken en tuinadvies; strand- en wateromstandigheden voor kuststeden; en onbeperkt bewaarde steden. Als uw abonnement afloopt, stoppen de Premium-functies; steden boven de gratis limiet blijven bewaard, maar u kunt er geen meer toevoegen.
+Solcast is gratis te downloaden, zonder advertenties en zonder account. De 7-daagse en uurverwachting, Today's Briefing en outfitkeuzes, alle 16 dagelijkse indexen, officiële weerwaarschuwingen, waarschuwingen bij weersveranderingen en tot 4 bewaarde steden zijn gratis. Solcast Premium biedt daarnaast pollenverwachtingen voor de pollen waarop u reageert; gezondheidsinzichten zoals griep-, COVID-19- en RSV-activiteit en het risico op schimmel, astma, gewrichtspijn en migraine; activiteit van muggen en teken en tuinadvies; strand- en wateromstandigheden voor kuststeden; en onbeperkt bewaarde steden. Als uw abonnement afloopt, stoppen de Premium-functies; steden boven de gratis limiet blijven bewaard, maar u kunt er geen meer toevoegen.
 
 ## Automatisch verlengde abonnementen
 

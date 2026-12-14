@@ -103,7 +103,7 @@ Solcast 替您读懂天气，告诉您它对今天意味着什么：穿什么、
   <div class="marketing-card-grid marketing-card-grid--three">
     <article class="marketing-card marketing-card--featured">
       <h3>Today's Briefing</h3>
-      <p>一打开应用，就按重要程度给出最多六条今日提示。</p>
+      <p>一打开应用，就按重要程度给出最多 10 条今日提示（Premium 可达 16 条）。</p>
       <ul class="marketing-list">
         <li>雷暴、高温、寒冷、空气质量、过敏和流感风险提醒</li>
         <li>许多国家的公共假日</li>
@@ -198,8 +198,8 @@ Solcast 替您读懂天气，告诉您它对今天意味着什么：穿什么、
       <h3 class="marketing-price-summary">花粉、健康与户外信息，城市数量不限。</h3>
       <ul class="marketing-list">
         <li>许多国家的草类、树木和杂草花粉预报，并提供您过敏花粉的 5 天展望</li>
-        <li>美国、英格兰和欧洲大部分地区本周的流感、新冠和 RSV 活动情况</li>
-        <li>霉菌、哮喘和关节痛展望，以及蚊子和蜱虫活动</li>
+        <li>美国、日本、香港和欧洲大部分地区本周的流感、新冠和 RSV 活动情况</li>
+        <li>霉菌、哮喘、关节痛和偏头痛展望，以及蚊子和蜱虫活动</li>
         <li>花园浇水建议，以及沿海城市的海滩状况</li>
         <li>保存城市数量不限</li>
       </ul>

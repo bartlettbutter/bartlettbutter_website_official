@@ -39,7 +39,7 @@ Tous les achats sont traités par Apple ; nous ne pouvons donc pas effectuer de 
 
 ## Absence de Conseil en Investissement
 
-ETFWise est fourni à titre informatif et éducatif uniquement et ne constitue pas un conseil en investissement, financier ou fiscal. Ses sélections quotidiennes et les résultats du Screener ne sont pas des recommandations personnalisées d'achat ou de vente d'un quelconque titre. Les données de marché et les actualités proviennent de services tiers et peuvent être différées, incomplètes ou inexactes, et les performances passées ne préjugent pas des résultats futurs. Faites vos propres recherches ou consultez un conseiller financier agréé avant d'investir.
+ETFWise est fourni à titre informatif et éducatif uniquement et ne constitue pas un conseil en investissement, financier ou fiscal. Ses sélections quotidiennes et les résultats du Screener ne sont pas des recommandations personnalisées d'achat ou de vente d'un quelconque titre. Les données de marché et les actualités proviennent de services tiers qui ne sont pas affiliés à ETFWise et ne le cautionnent pas, et peuvent être différées, incomplètes ou inexactes, et les performances passées ne préjugent pas des résultats futurs. Faites vos propres recherches ou consultez un conseiller financier agréé avant d'investir.
 
 ## Modifications de ces Conditions
 

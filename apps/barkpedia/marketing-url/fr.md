@@ -12,7 +12,7 @@ redirect_from:
 
 # Chaque chien a une histoire. Découvrez-la instantanément.
 
-Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoile toute l'histoire qui se cache derrière : tempérament, histoire, origine et anecdotes. Sans rien taper, sans rien chercher et sans coût, et l'identification de la race fonctionne même sans réseau.
+Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoile toute l'histoire qui se cache derrière : tempérament, histoire, origine et anecdotes. Sans rien taper, sans rien chercher et gratuit à télécharger, et l'identification de la race fonctionne même sans réseau.
 
 <!--gallery-->
 
@@ -30,7 +30,7 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">2</span>
-    <span class="marketing-stat-label">modes de jeu, Quiz des Races et Anecdotes Canines, qui développent vos connaissances canines</span>
+    <span class="marketing-stat-label">modes de jeu, Quiz des races et Anecdotes canines, qui développent vos connaissances canines</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">100%</span>
@@ -78,9 +78,9 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
       <h3>Apprenez et jouez</h3>
       <p>Transformez tout ce que vous avez scanné en un jeu avec deux modes conçus pour développer de vraies connaissances canines.</p>
       <ul class="marketing-list">
-        <li>Quiz des Races : devinez la race à partir d'une photo</li>
-        <li>Anecdotes Canines : mythes et faits vrai ou faux</li>
-        <li>Anecdotes Canines se joue hors ligne, à tout moment</li>
+        <li>Quiz des races : devinez la race à partir d'une photo</li>
+        <li>Anecdotes canines : mythes et faits vrai ou faux</li>
+        <li>Anecdotes canines se joue hors ligne, à tout moment</li>
       </ul>
     </article>
     <article class="marketing-card">
@@ -121,8 +121,8 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
       <h3>Jouer</h3>
       <p>Testez vos connaissances avec deux modes de jeu qui mêlent photos, faits et mythes.</p>
       <ul class="marketing-list">
-        <li>Quiz des Races avec des titres de récompense à gagner</li>
-        <li>Anecdotes Canines pour des manches rapides de vrai ou faux</li>
+        <li>Quiz des races avec des titres de récompense à gagner</li>
+        <li>Anecdotes canines pour des manches rapides de vrai ou faux</li>
       </ul>
     </article>
   </div>
@@ -152,7 +152,7 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
     </article>
     <article class="marketing-step">
       <h3>Continuez à explorer</h3>
-      <p>Recherchez des races, parcourez la carte du monde ou jouez au Quiz des Races et aux Anecdotes Canines quand vous voulez.</p>
+      <p>Recherchez des races, parcourez la carte du monde ou jouez au Quiz des races et aux Anecdotes canines quand vous voulez.</p>
     </article>
   </div>
 </section>

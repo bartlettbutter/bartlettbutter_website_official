@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/formulalens/
 ---
 
-**Effective Date:** October 28, 2026
+**Effective Date:** December 13, 2026
 
 FormuLens helps you understand cosmetic ingredient lists by scanning and classifying them right on your device. We built it privacy-first: we don't collect your data because we don't need it.
 
@@ -42,6 +42,7 @@ You can allow camera access, or choose photos with the standard iOS photo picker
 All processing is local:
 
 - **Text extraction**: performed on-device by the operating system's built-in frameworks.
+- **Text clean-up**: on devices with Apple Intelligence turned on, Apple's on-device foundation model (the Foundation Models framework) tidies the recognized ingredient text, fixing misread names and dropping text that isn't an ingredient. It runs entirely on your device.
 - **Ingredient identification**: matched against a database bundled inside the app.
 - **Comparisons and routine analysis**: computed in memory on your device.
 
@@ -56,15 +57,21 @@ If you choose to save an analysis, the results are stored on your device only:
 - The product category and analysis type you selected
 - A small thumbnail of the product photo
 
+If you use the Premium My Goal tab, your skin and hair & scalp concerns and your ingredient watchlist are also stored on your device only, and stay there if your subscription ends.
+
 This data lives solely on your device and is never transmitted anywhere. It is permanently deleted when you uninstall the app, or you can remove individual items at any time within the app. Removing a product also deletes its thumbnail. The app also remembers your language and appearance (light or dark) settings on your device.
 
 ## Optional External Links
 
 Ingredient detail screens include optional links to third-party reference sites (INCIDecoder, COSMILE Europe, EWG Skin Deep). These links only open when you tap them, and they open in your browser. FormuLens does not send these sites any personal information; opening a link is subject to that site's own privacy practices. Likewise, the Write a Review row in Settings opens the App Store only when you tap it.
 
+## Premium Subscription
+
+FormuLens offers an optional auto-renewing Premium subscription that unlocks the My Goal tab. Purchases, billing, renewals, restores, and cancellations are handled entirely by Apple through your Apple Account, using Apple's StoreKit. We do not receive your name, payment details, or Apple Account information, and the app has no accounts of its own. The app checks your subscription status with Apple using StoreKit and does not store it itself. You can manage or cancel your subscription anytime in Settings → your name → Subscriptions; deleting the app does not cancel it. Apple's handling of your data is described in [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). See the [Terms of Use](/formulens/terms/) for subscription details.
+
 ## Network Requests
 
-Aside from optional links you choose to open, FormuLens makes **no network requests** during normal use. There is no telemetry, no APIs contacted in the background, and no background data transfers.
+Aside from optional links you choose to open and the App Store requests Premium relies on (loading plans, purchasing, restoring, and checking your subscription status with Apple), FormuLens makes **no network requests** during normal use. There is no telemetry, no APIs contacted in the background, and no background data transfers.
 
 ## Third-Party Services
 
@@ -89,6 +96,7 @@ FormuLens does **not** request access to: photo library, location, contacts, mic
 We operate no servers and maintain no user databases. All data exists only on your device. To delete it:
 
 - **Individual items**: swipe to delete within the app.
+- **My Goal concerns and watchlist**: on the My Goal tab, deselect a concern or swipe a watchlist entry to remove it.
 - **All data**: uninstall FormuLens from your device.
 
 ## Your Rights
@@ -101,7 +109,7 @@ FormuLens collects no data from any user, regardless of age. The app is safe for
 
 ## International Users
 
-Because FormuLens collects no personal data and makes no network requests during normal use, no cross-border data transfer occurs. The app operates the same way regardless of your location.
+Because FormuLens collects no personal data and operates no servers, we make no cross-border data transfers. Premium purchases are handled by Apple under Apple's Privacy Policy. The app operates the same way regardless of your location.
 
 ## Changes to This Policy
 

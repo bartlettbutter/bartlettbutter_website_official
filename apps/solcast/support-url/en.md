@@ -41,8 +41,8 @@ Yes. Solcast is free to download, with no ads and no account. The free plan incl
 ### What does Solcast Premium include?
 
 - **Pollen forecasts**: grass, tree, and weed levels in many countries, the main plants, and a 5-day outlook for the pollen you react to
-- **Respiratory illness**: this week's flu, COVID-19, and RSV activity in your city's region (US, England, and much of Europe)
-- **Mold, asthma, and joint pain**: risk levels estimated from the forecast for each day ahead
+- **Respiratory illness**: this week's flu, COVID-19, and RSV activity in your city's region (US, Japan, Hong Kong, and much of Europe)
+- **Mold, asthma, joint pain, and migraine**: risk levels estimated from the forecast for each day ahead (migraine if you've set migraine sensitivity in About You)
 - **Mosquitoes and ticks**: bite activity day by day, with insect repellent added to your outfit when it's high
 - **My Garden**: watering advice and frost tips for your lawn, vegetables, and potted plants
 - **Beach and water**: water temperature, waves, tides, and what to wear in the water, for coastal cities
@@ -76,7 +76,7 @@ When a national weather agency issues a warning for your city, such as a storm, 
 
 ### What is Today's Briefing?
 
-A card at the top of your dashboard with up to 6 tips for your day, most important first, based on your settings and the forecast. It warns you about changes later in the day (for example, "Dry morning, but rain arrives in the afternoon") and reminds you of public holidays in the city you're viewing.
+A card at the top of your dashboard with up to 10 tips for your day (16 with Premium), most important first, based on your settings and the forecast. It warns you about changes later in the day (for example, "Dry morning, but rain arrives in the afternoon") and reminds you of public holidays in the city you're viewing. It also asks now and then how your outfit felt (**Too Cold**, **Just Right**, or **Too Warm**), and future outfit picks adjust to your answer.
 
 ### Does Solcast collect my data?
 

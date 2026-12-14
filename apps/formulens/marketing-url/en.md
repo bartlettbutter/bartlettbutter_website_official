@@ -211,10 +211,10 @@ Ingredient labels are written for chemists, not for you. FormuLens translates th
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Included today</span>
-      <h3 class="marketing-price-summary">All core features are available at no cost.</h3>
-      <p>Scan labels, compare products, check routines, and save analyses without creating an account or unlocking a paid tier first.</p>
-      <p class="marketing-price-note">Compatible with iPhone and iPad on iOS 26.2 or later.</p>
+      <span class="marketing-price-tier">Free to start</span>
+      <h3 class="marketing-price-summary">Every analysis is free and complete.</h3>
+      <p>Scan labels, compare products, check routines, and save analyses without an account. My Goal, with fit verdicts, an ingredient watchlist, and shelf ratings, is part of optional FormuLens Premium.</p>
+      <p class="marketing-price-note">Premium is an auto-renewing subscription with yearly, 6-month, and monthly plans, managed through your Apple Account. For iPhone and iPad on iOS 26.2 or later.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacy posture</span>
@@ -232,6 +232,7 @@ Ingredient labels are written for chemists, not for you. FormuLens translates th
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/">Visit support</a>
     <a class="marketing-inline-link" href="/formulens/privacy/">Read privacy policy</a>
+    <a class="marketing-inline-link" href="/formulens/terms/">Read terms of use</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

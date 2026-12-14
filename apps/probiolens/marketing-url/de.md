@@ -197,7 +197,7 @@ Probiotika-Etiketten stecken voller Stammnamen, KBE-Angaben und proprietärer Mi
       <span class="marketing-price-tier">Bildend, nicht vorschreibend</span>
       <h3 class="marketing-price-summary">Es erklärt Etiketten; es stellt nie Diagnosen und erstellt kein Ranking.</h3>
       <p>Scanne, vergleiche und speichere ohne Konto. ProbioLens zeigt, was untersucht wurde, nicht was bei dir wirkt – die Entscheidung bleibt bei dir.</p>
-      <p class="marketing-price-note">Kompatibel mit iPhone und iPad ab iOS 18.0.</p>
+      <p class="marketing-price-note">Der Tab My Goals gehört zum optionalen ProbioLens Premium, einem automatisch verlängernden Abo mit Jahres-, 6-Monats- und Monatsplan, verwaltet über deinen Apple Account. Für iPhone und iPad ab iOS 18.0 oder neuer.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Datenschutz-Haltung</span>
@@ -215,6 +215,7 @@ Probiotika-Etiketten stecken voller Stammnamen, KBE-Angaben und proprietärer Mi
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/de/">Support besuchen</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/de/">Datenschutzerklärung lesen</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/de/">Nutzungsbedingungen lesen</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

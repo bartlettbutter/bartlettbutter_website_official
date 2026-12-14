@@ -7,7 +7,7 @@ lang: pt
 permalink: /etfwise/terms/pt/
 ---
 
-**Data de vigência:** 8 de novembro de 2026
+**Data de vigência:** 13 de dezembro de 2026
 
 Estes Termos de Uso ("Termos") se aplicam ao ETFWise ("o aplicativo"), desenvolvido pela Bartlett Butter. Ao baixar ou usar o aplicativo, você concorda com estes Termos. Nossa [Política de Privacidade](/etfwise/privacy/pt/) explica como o aplicativo trata suas informações.
 
@@ -17,7 +17,7 @@ O ETFWise é licenciado para você, e não vendido, nos termos do [Contrato de L
 
 ## Recursos Gratuitos e Premium
 
-O ETFWise é gratuito para baixar, sem anúncios e sem conta. As seleções diárias, o resumo do mercado, a busca e os detalhes dos fundos são gratuitos. O ETFWise Premium adiciona o Screener, que filtra mais de 480 ETFs com as regras que você define.
+O ETFWise é gratuito para baixar, sem anúncios e sem conta. As seleções diárias, o resumo do mercado, a busca, os detalhes dos fundos e um boletim diário de até 3 fundos são gratuitos. O ETFWise Premium adiciona o Screener, que filtra 480 ETFs com as regras que você define; alertas personalizados, com até 20 regras; e um boletim diário de até 25 fundos.
 
 ## Assinaturas com Renovação Automática
 
@@ -26,7 +26,7 @@ O ETFWise é gratuito para baixar, sem anúncios e sem conta. As seleções diá
 - Sua assinatura é renovada automaticamente, a menos que a renovação automática seja desativada pelo menos 24 horas antes do fim do período atual.
 - A renovação é cobrada na sua Conta Apple nas 24 horas anteriores ao fim do período atual, pelo preço do seu plano.
 - Se o preço do seu plano mudar, a Apple avisa você com antecedência e, quando necessário, pede seu consentimento antes que o novo preço seja aplicado.
-- Se houver um teste gratuito ou outra oferta introdutória disponível para você, isso será exibido na tela de planos. Qualquer parte não utilizada de um teste gratuito termina quando você compra uma assinatura.
+- No momento, o ETFWise Premium não inclui teste gratuito nem outra oferta introdutória.
 - O Premium fica vinculado à sua Conta Apple e está disponível nos seus dispositivos iPhone e iPad conectados à mesma conta. Para restaurá-lo em um novo dispositivo ou após reinstalar, toque em Restaurar Compras no aplicativo.
 
 ## Gerenciar e Cancelar sua Assinatura

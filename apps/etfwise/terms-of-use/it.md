@@ -7,7 +7,7 @@ lang: it
 permalink: /etfwise/terms/it/
 ---
 
-**Data di entrata in vigore:** 8 novembre 2026
+**Data di entrata in vigore:** 13 dicembre 2026
 
 I presenti Termini di utilizzo ("Termini") si applicano a ETFWise ("l'app"), sviluppata da Bartlett Butter. Scaricando o utilizzando l'app, accetti questi Termini. La nostra [Informativa sulla privacy](/etfwise/privacy/it/) spiega come l'app gestisce le tue informazioni.
 
@@ -17,7 +17,7 @@ L'app ETFWise ti viene concessa in licenza, non venduta, ai sensi del [Contratto
 
 ## Funzioni Gratuite e Premium
 
-ETFWise è gratuito da scaricare, senza pubblicità e senza account. Selezioni giornaliere, briefing di mercato, ricerca e dettagli dei fondi sono gratuiti. ETFWise Premium aggiunge lo Screener, che filtra oltre 480 ETF in base alle regole che imposti.
+ETFWise è gratuito da scaricare, senza pubblicità e senza account. Selezioni giornaliere, briefing di mercato, ricerca, dettagli dei fondi e un riepilogo giornaliero di massimo 3 fondi sono gratuiti. ETFWise Premium aggiunge lo Screener, che filtra 480 ETF in base alle regole che imposti; avvisi personalizzati, con un massimo di 20 regole; e un riepilogo giornaliero di massimo 25 fondi.
 
 ## Abbonamenti a Rinnovo Automatico
 
@@ -26,7 +26,7 @@ ETFWise è gratuito da scaricare, senza pubblicità e senza account. Selezioni g
 - L'abbonamento si rinnova automaticamente, a meno che il rinnovo automatico non venga disattivato almeno 24 ore prima della fine del periodo in corso.
 - Il rinnovo viene addebitato sul tuo Account Apple nelle 24 ore precedenti la fine del periodo in corso, al prezzo del tuo piano.
 - Se il prezzo del tuo piano cambia, Apple ti avvisa in anticipo e, ove richiesto, ti chiede il consenso prima di applicare il nuovo prezzo.
-- Se hai a disposizione una prova gratuita o un'altra offerta introduttiva, viene mostrata nella schermata dei piani. L'eventuale parte non utilizzata di una prova gratuita termina quando acquisti un abbonamento.
+- Al momento ETFWise Premium non include una prova gratuita né altre offerte introduttive.
 - Premium è associato al tuo Account Apple ed è disponibile sui tuoi iPhone e iPad collegati allo stesso account. Per ripristinarlo su un nuovo dispositivo o dopo una reinstallazione, tocca Ripristina acquisti nell'app.
 
 ## Gestire e Annullare l'Abbonamento

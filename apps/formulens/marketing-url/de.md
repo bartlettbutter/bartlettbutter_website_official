@@ -212,10 +212,10 @@ Inhaltsstofflisten sind für Chemiker geschrieben, nicht für dich. FormuLens ü
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Heute enthalten</span>
-      <h3 class="marketing-price-summary">Alle Kernfunktionen sind kostenlos verfügbar.</h3>
-      <p>Scanne Listen, vergleiche Produkte, prüfe Routinen und speichere Analysen, ohne zuerst ein Konto zu erstellen oder eine kostenpflichtige Stufe freizuschalten.</p>
-      <p class="marketing-price-note">Kompatibel mit iPhone und iPad unter iOS 26.2 oder neuer.</p>
+      <span class="marketing-price-tier">Kostenlos starten</span>
+      <h3 class="marketing-price-summary">Jede Analyse ist kostenlos und vollständig.</h3>
+      <p>Scanne Listen, vergleiche Produkte, prüfe Routinen und speichere Analysen ohne Konto. My Goal mit Eignungseinschätzungen, einer Beobachtungsliste für Inhaltsstoffe und Bewertungen für My Shelf gehört zum optionalen FormuLens Premium.</p>
+      <p class="marketing-price-note">Premium ist ein automatisch verlängerndes Abo mit Jahres-, 6-Monats- und Monatsplan, verwaltet über deinen Apple Account. Für iPhone und iPad ab iOS 26.2 oder neuer.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Datenschutz</span>
@@ -233,6 +233,7 @@ Inhaltsstofflisten sind für Chemiker geschrieben, nicht für dich. FormuLens ü
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/de/">Support besuchen</a>
     <a class="marketing-inline-link" href="/formulens/privacy/de/">Datenschutzrichtlinie lesen</a>
+    <a class="marketing-inline-link" href="/formulens/terms/de/">Nutzungsbedingungen lesen</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

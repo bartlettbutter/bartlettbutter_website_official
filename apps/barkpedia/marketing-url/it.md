@@ -88,7 +88,7 @@ Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tu
       <p>Nessun account, nessuna analisi, nessuna pubblicità. Le tue foto vengono analizzate sul tuo dispositivo e non vengono mai caricate.</p>
       <ul class="marketing-list">
         <li>Scansioni e preferiti restano memorizzati localmente</li>
-        <li>Niente per cui registrarsi, e gratis da usare</li>
+        <li>Niente per cui registrarsi, e gratis da scaricare</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tu
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Incluso oggi</span>
-      <h3 class="marketing-price-summary">Tutte le funzioni attuali sono disponibili senza costi.</h3>
-      <p>Identifica le razze, leggi profili completi, salva i preferiti, esplora la mappa e gioca a entrambi i giochi senza account.</p>
-      <p class="marketing-price-note">Compatibile con iPhone e iPad su iOS 18.0 o successivo.</p>
+      <span class="marketing-price-tier">Gratis per iniziare</span>
+      <h3 class="marketing-price-summary">Scansioni, profili e giochi sono gratuiti.</h3>
+      <p>Identifica le razze, leggi profili completi, salva i preferiti, esplora la mappa, gioca a entrambi i giochi e scopri il tuo miglior risultato di Razza su misura senza account. Arte IA e tutti e cinque i risultati di Razza su misura fanno parte di Barkpedia Premium, opzionale.</p>
+      <p class="marketing-price-note">Premium è un abbonamento a rinnovo automatico con piani annuale, semestrale e mensile, gestito tramite il tuo Account Apple. Per iPhone e iPad con iOS 18.0 o successivo.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Approccio alla privacy</span>
@@ -206,6 +206,7 @@ Scatta una foto di un cane qualsiasi e Barkpedia ne indica la razza, poi apre tu
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/barkpedia/support/it/">Visita il supporto</a>
     <a class="marketing-inline-link" href="/barkpedia/privacy/it/">Leggi l'informativa sulla privacy</a>
+    <a class="marketing-inline-link" href="/barkpedia/terms/it/">Leggi i termini di utilizzo</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

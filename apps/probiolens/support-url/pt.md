@@ -37,7 +37,15 @@ O ProbioLens lê rótulos de Informação Nutricional em inglês para produtos p
 
 ### O ProbioLens é gratuito?
 
-Sim. O ProbioLens é gratuito para baixar e todos os recursos atuais estão disponíveis sem custo, sem anúncios e sem conta. Podemos introduzir recursos premium opcionais no futuro.
+Sim. O ProbioLens é gratuito para baixar, sem anúncios e sem conta. Os escaneamentos de rótulos, a biblioteca de ingredientes, seu histórico de escaneamentos e as comparações de produtos são gratuitos. O ProbioLens Premium é uma assinatura opcional que adiciona a aba My Goals. Veja "O que é o ProbioLens Premium?" abaixo.
+
+### O que é o ProbioLens Premium?
+
+O ProbioLens Premium é uma assinatura opcional de renovação automática com planos mensal, semestral e anual. Ele desbloqueia a aba My Goals: escolha entre 12 objetivos de compra, como apoio imunológico ou uso de antibióticos, e receba um guia para cada objetivo (cepas estudadas, quantidades e o que procurar no rótulo), além de observações de segurança e adequação com base nos dados que você escolher adicionar, como idade, medicamentos, alergias e dieta. Se sua assinatura terminar, seus objetivos e dados continuam salvos no dispositivo e voltam se você assinar novamente. Os preços aparecem na sua moeda local na tela de planos antes de você assinar, e o pagamento é cobrado na sua Conta Apple.
+
+### Como gerencio, cancelo ou restauro minha assinatura?
+
+Para gerenciar ou cancelar, abra os **Ajustes** do ProbioLens e toque em **Manage Subscription** (gerenciar assinatura) no banner Premium, ou vá em **Ajustes → seu nome → Assinaturas** no seu dispositivo. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual, e o Premium continua ativo até o fim desse período. Para restaurar o Premium em um novo dispositivo ou após reinstalar, toque em **Restore Purchases** (restaurar compras) na tela de planos, usando a mesma Conta Apple. Os pedidos de reembolso são tratados pela Apple. Consulte os [Termos de Uso](/probiolens/terms/pt/) para ver todos os detalhes da assinatura.
 
 ### Preciso de internet para usar?
 

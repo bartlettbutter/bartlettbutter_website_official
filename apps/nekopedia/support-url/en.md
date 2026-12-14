@@ -24,7 +24,15 @@ Breed identification, favorites, and the built-in profiles for all 48 breeds wor
 
 ### Is Nekopedia free?
 
-Yes. Nekopedia is free to download and all current features are available at no cost, with no ads and no account required. We may introduce optional premium features in the future.
+Yes. Nekopedia is free to download, with no ads and no account. Breed scans, breed details, Favorites, Explore, My Collection, the Quiz, and Trivia are all free. Nekopedia Premium is an optional subscription that adds more. See "What is Nekopedia Premium?" below.
+
+### What is Nekopedia Premium?
+
+Nekopedia Premium is an optional auto-renewing subscription with monthly, 6-month, and yearly plans. It unlocks Lifestyle Match, which answers 10 quick questions with the five breeds that best fit your home, and AI Art portraits of your cat in six styles. AI Art uses Apple Intelligence and works only on devices that support it. Prices appear in your local currency on the plan screen before you subscribe, and payment is charged to your Apple Account.
+
+### How do I manage, cancel, or restore my subscription?
+
+To manage or cancel, open **Settings** in Nekopedia and tap **Manage Subscription** on the Premium banner, or go to your device's **Settings → your name → Subscriptions**. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period, and Premium stays active until that period ends. To restore Premium on a new device or after reinstalling, tap **Restore Purchases** on the plan screen, using the same Apple Account. Refund requests are handled by Apple. See the [Terms of Use](/nekopedia/terms/) for full subscription details.
 
 ### How many breeds can Nekopedia identify?
 

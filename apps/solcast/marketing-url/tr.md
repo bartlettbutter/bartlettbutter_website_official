@@ -215,7 +215,7 @@ Solcast havayı sizin için okur ve gününüz için ne anlama geldiğini söyle
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/tr/">Destek</a>
     <a class="marketing-inline-link" href="/solcast/privacy/tr/">Gizlilik politikası</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım Koşulları</a>
+    <a class="marketing-inline-link" href="/solcast/terms/tr/">Kullanım koşullarını okuyun</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

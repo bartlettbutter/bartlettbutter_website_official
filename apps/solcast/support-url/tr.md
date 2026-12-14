@@ -59,7 +59,7 @@ Ayarlar'ı açın ve "Solcast Premium" afişine dokunun. Aylık, 6 aylık veya y
 
 ### Aboneliğimi nasıl iptal eder veya değiştiririm?
 
-Cihazınızda **Ayarlar > [adınız] > Abonelikler**'e gidin ve Solcast'i seçin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Premium, ödediğiniz dönemin sonuna kadar etkin kalır. Ayrıntılar için Apple'ın [Kullanım Koşulları](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)'na bakın.
+Cihazınızda **Ayarlar > [adınız] > Abonelikler**'e gidin ve Solcast'i seçin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Premium, ödediğiniz dönemin sonuna kadar etkin kalır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/solcast/terms/tr/) sayfasına bakın.
 
 ### Abone oldum ama Premium görünmüyor. Ne yapmalıyım?
 

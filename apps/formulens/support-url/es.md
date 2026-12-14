@@ -44,7 +44,15 @@ FormuLens admite 23 categorías en cinco grupos:
 
 ### ¿FormuLens es gratis?
 
-Sí. FormuLens es gratis para descargar y todas sus funciones actuales están disponibles sin coste alguno, sin anuncios y sin necesidad de cuenta. Es posible que en el futuro añadamos funciones premium opcionales.
+Sí. FormuLens es gratis de descargar, sin anuncios y sin cuenta. El análisis de ingredientes, la búsqueda de ingredientes, My Shelf y los resultados de Compare, Routine y Collection son gratuitos y completos. FormuLens Premium es una suscripción opcional que añade My Goal. Consulta "¿Qué es FormuLens Premium?" más abajo.
+
+### ¿Qué es FormuLens Premium?
+
+FormuLens Premium es una suscripción opcional de renovación automática con planes mensual, de 6 meses y anual. Desbloquea My Goal: un veredicto claro de adecuación para tus necesidades de piel y cabello, una lista de vigilancia que señala los ingredientes que evitas en los escaneos y los productos guardados, y valoraciones de adecuación para los productos de tu estante, incluida la mejor opción en Compare. Los precios aparecen en tu moneda local en la pantalla de planes antes de suscribirte, y el pago se carga a tu cuenta de Apple.
+
+### ¿Cómo gestiono, cancelo o restauro mi suscripción?
+
+Para gestionar o cancelar, abre **Settings** en FormuLens, toca el banner FormuLens Premium y elige **Manage Subscription** (gestionar suscripción), o ve a **Ajustes → tu nombre → Suscripciones** en tu dispositivo. Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del período actual, y Premium sigue activo hasta que termine ese período. Para restaurar Premium en un dispositivo nuevo o tras reinstalar, toca **Restore Purchases** (restaurar compras) en la pantalla de planes, con la misma cuenta de Apple. Las solicitudes de reembolso las gestiona Apple. Consulta los [Términos de uso](/formulens/terms/es/) para ver todos los detalles de la suscripción.
 
 ### ¿Necesito internet para usarlo?
 

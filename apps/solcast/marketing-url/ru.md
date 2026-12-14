@@ -215,7 +215,7 @@ Solcast читает прогноз за вас и объясняет, что о
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/ru/">Поддержка</a>
     <a class="marketing-inline-link" href="/solcast/privacy/ru/">Политика конфиденциальности</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Условия использования</a>
+    <a class="marketing-inline-link" href="/solcast/terms/ru/">Читать условия использования</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

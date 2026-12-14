@@ -25,7 +25,15 @@ Niet voor het grootste deel van de ervaring. Rasherkenning, opgeslagen favoriete
 
 ### Is Barkpedia echt gratis?
 
-Ja. Barkpedia is gratis te downloaden en alle huidige functies zijn kosteloos beschikbaar, zonder advertenties en zonder account. In de toekomst kunnen we optionele premiumfuncties introduceren.
+Ja. Barkpedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasprofielen, Favorieten, Verkennen, Mijn collectie, de Rassenquiz, Hondenweetjes en je beste Leefstijlmatch zijn allemaal gratis. Barkpedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Barkpedia Premium?" hieronder.
+
+### Wat is Barkpedia Premium?
+
+Barkpedia Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt al je vijf beste Leefstijlmatch-resultaten, met matchpercentages en eigenschapsmeters, en AI-kunstportretten van je hond in zes stijlen: Anime, Koninklijk, Superheld, Astronaut, Chef-kok en Detective. AI-kunst gebruikt Apple Intelligence en werkt alleen op apparaten die dit ondersteunen. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
+
+### Hoe kan ik mijn abonnement beheren, opzeggen of herstellen?
+
+Om je abonnement te beheren of op te zeggen, open je **Instellingen** in Barkpedia en tik je op **Beheer abonnement**, of ga je op je apparaat naar **Instellingen → je naam → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij je ten minste 24 uur vóór het einde van de huidige periode opzegt, en Premium blijft actief tot het einde van die periode. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op het plannenscherm op **Herstel aankopen**, met hetzelfde Apple-account. Verzoeken om terugbetaling worden door Apple afgehandeld. Zie de [Gebruiksvoorwaarden](/barkpedia/terms/nl/) voor alle details over het abonnement.
 
 ### Hoeveel rassen kan Barkpedia herkennen?
 

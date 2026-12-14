@@ -2,9 +2,17 @@
    Studio-wide pages (What's new, Privacy & Legal): pages with
    `site_page: true`, whose <main> gets `.content-body--site` plus
    `.content-body--<page>` (news, legal). Loaded for those pages only, after
-   subpage.css. One header style and one reading style so the pages match in
-   every language.
+   subpage.css. Both pages share one column width, header, card style, and
+   section rhythm (the tokens below), so they match in every language.
    ============================================ */
+
+.content-body.content-body--site {
+  --site-card-border: 1px solid var(--color-border);
+  --site-card-radius: 16px;
+  --site-card-shadow: 0 1px 2px rgba(3, 7, 18, 0.04);
+  --site-section-gap: 32px;
+  max-width: 800px;
+}
 
 /* ─── Page header: large left-aligned title, muted intro ─── */
 /* Outranks `.content-body h1:first-child` in subpage.css (centered, 24px). */
@@ -19,7 +27,7 @@
 }
 
 .site-page-header {
-  padding-bottom: 32px;
+  padding-bottom: var(--site-section-gap);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -79,8 +87,7 @@
 
 .content-body--legal > h1:first-child + p + p {
   margin: 0;
-  max-width: none;
-  padding-bottom: 32px;
+  padding-bottom: var(--site-section-gap);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -91,7 +98,7 @@
 /* Contents: a plain two-column link list instead of the boxed chip row. */
 .content-body--legal .page-toc {
   margin: 0;
-  padding: 32px 0;
+  padding: var(--site-section-gap) 0;
   border: 0;
   border-bottom: 1px solid var(--color-border);
   border-radius: 0;
@@ -140,32 +147,29 @@
   letter-spacing: -0.01em;
 }
 
+/* The first section starts one section gap below the contents divider,
+   matching the gap above the first What's new card. */
+.content-body--legal .page-toc + h2 {
+  margin-top: var(--site-section-gap);
+}
+
 .content-body--legal p,
 .content-body--legal li {
   line-height: 1.7;
 }
 
-/* Comfortable line length for body text (not the contents list). */
-.content-body--legal > p,
-.content-body--legal > ul {
-  max-width: 68ch;
-}
-
-/* "The short version" table: hairline rows, no box or tinted header. */
+/* "The short version" table: a card matching the What's new entries. */
 .content-body--legal .table-wrapper {
   margin: 16px 0 8px;
-  border: 0;
-  border-top: 1px solid var(--color-border);
-  border-radius: 0;
-}
-
-.content-body--legal .table-wrapper tr:last-child td {
-  border-bottom: 1px solid var(--color-border);
+  border: var(--site-card-border);
+  border-radius: var(--site-card-radius);
+  background: var(--color-bg);
+  box-shadow: var(--site-card-shadow);
 }
 
 .content-body--legal th {
-  padding: 12px 16px 12px 0;
-  background: none;
+  padding: 12px 20px;
+  background: var(--color-bg-subtle);
   font-size: 12px;
   font-weight: 600;
   color: var(--color-text-muted);
@@ -173,14 +177,14 @@
 }
 
 .content-body--legal td {
-  padding: 14px 16px 14px 0;
+  padding: 14px 20px;
   font-size: 16px;
 }
 
 .content-body--legal td:first-child {
+  width: 55%;
   font-weight: 400;
   color: var(--color-text);
-  white-space: normal;
 }
 
 .content-body--legal td:last-child {
@@ -216,18 +220,13 @@
 }
 
 @media (max-width: 720px) {
-  .site-page-header,
-  .content-body--legal > h1:first-child + p + p {
-    padding-bottom: 24px;
+  .content-body.content-body--site {
+    --site-section-gap: 24px;
   }
 
   .content-body .site-page-intro,
   .content-body--legal > h1:first-child + p + p {
     font-size: 17px;
-  }
-
-  .content-body--legal .page-toc {
-    padding: 24px 0;
   }
 
   .content-body--legal .page-toc ul {

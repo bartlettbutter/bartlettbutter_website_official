@@ -87,7 +87,7 @@ Snap a photo of any dog and Barkpedia names the breed, then opens the whole stor
       <p>No accounts, no analytics, no ads. Your photos are analyzed on your device and never uploaded.</p>
       <ul class="marketing-list">
         <li>Scans and favorites stay stored locally</li>
-        <li>Nothing to sign up for, and free to use</li>
+        <li>Nothing to sign up for, and free to download</li>
       </ul>
     </article>
   </div>
@@ -185,10 +185,10 @@ Snap a photo of any dog and Barkpedia names the breed, then opens the whole stor
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Included today</span>
-      <h3 class="marketing-price-summary">All current features are available at no cost.</h3>
-      <p>Identify breeds, read full profiles, save favorites, explore the map, and play both games without an account.</p>
-      <p class="marketing-price-note">Compatible with iPhone and iPad on iOS 18.0 or later.</p>
+      <span class="marketing-price-tier">Free to start</span>
+      <h3 class="marketing-price-summary">Scans, profiles, and games are free.</h3>
+      <p>Identify breeds, read full profiles, save favorites, explore the map, play both games, and see your best Lifestyle Match without an account. AI Art and all five Lifestyle Match results are part of optional Barkpedia Premium.</p>
+      <p class="marketing-price-note">Premium is an auto-renewing subscription with yearly, 6-month, and monthly plans, managed through your Apple Account. For iPhone and iPad on iOS 18.0 or later.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacy posture</span>
@@ -205,6 +205,7 @@ Snap a photo of any dog and Barkpedia names the breed, then opens the whole stor
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/barkpedia/support/">Visit support</a>
     <a class="marketing-inline-link" href="/barkpedia/privacy/">Read privacy policy</a>
+    <a class="marketing-inline-link" href="/barkpedia/terms/">Read terms of use</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

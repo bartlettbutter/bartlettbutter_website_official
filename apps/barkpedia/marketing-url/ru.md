@@ -88,7 +88,7 @@ redirect_from:
       <p>Никаких учётных записей, аналитики и рекламы. Ваши фотографии анализируются на устройстве и никогда не загружаются.</p>
       <ul class="marketing-list">
         <li>Результаты сканирования и избранное хранятся локально</li>
-        <li>Не нужно регистрироваться, и пользоваться можно бесплатно</li>
+        <li>Не нужно регистрироваться, и скачать можно бесплатно</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Включено сегодня</span>
-      <h3 class="marketing-price-summary">Все текущие функции доступны бесплатно.</h3>
-      <p>Определяйте породы, читайте полные профили, сохраняйте избранное, исследуйте карту и играйте в обе игры без учётной записи.</p>
-      <p class="marketing-price-note">Совместимо с iPhone и iPad на iOS 18.0 или новее.</p>
+      <span class="marketing-price-tier">Бесплатно для начала</span>
+      <h3 class="marketing-price-summary">Сканирование, профили и игры бесплатны.</h3>
+      <p>Определяйте породы, читайте полные профили, сохраняйте избранное, исследуйте карту, играйте в обе игры и узнавайте свой лучший результат функции «Порода по образу жизни» без учётной записи. «ИИ-арт» и все пять результатов функции «Порода по образу жизни» входят в необязательную подписку Barkpedia Premium.</p>
+      <p class="marketing-price-note">Premium — это подписка с автоматическим продлением с годовым, шестимесячным и месячным планами, управляемая через ваш Аккаунт Apple. Для iPhone и iPad на iOS 18.0 или новее.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Принцип конфиденциальности</span>
@@ -206,6 +206,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/barkpedia/support/ru/">Перейти в поддержку</a>
     <a class="marketing-inline-link" href="/barkpedia/privacy/ru/">Читать политику конфиденциальности</a>
+    <a class="marketing-inline-link" href="/barkpedia/terms/ru/">Читать условия использования</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

@@ -197,7 +197,7 @@ Probiotica-etiketten staan vol stamnamen, KVE-aantallen en eigen mengsels die in
       <span class="marketing-price-tier">Educatief, niet voorschrijvend</span>
       <h3 class="marketing-price-summary">Het legt etiketten uit; het stelt nooit een diagnose en maakt geen ranglijst.</h3>
       <p>Scan, vergelijk en bewaar zonder account. ProbioLens toont wat is onderzocht, niet wat voor jou werkt, zodat de keuze aan jou blijft.</p>
-      <p class="marketing-price-note">Compatibel met iPhone en iPad op iOS 18.0 of nieuwer.</p>
+      <p class="marketing-price-note">Het tabblad My Goals maakt deel uit van het optionele ProbioLens Premium, een automatisch verlengend abonnement met jaar-, halfjaar- en maandplannen, beheerd via je Apple-account. Voor iPhone en iPad op iOS 18.0 of hoger.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacyhouding</span>
@@ -215,6 +215,7 @@ Probiotica-etiketten staan vol stamnamen, KVE-aantallen en eigen mengsels die in
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/nl/">Ga naar support</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/nl/">Lees het privacybeleid</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/nl/">Lees de gebruiksvoorwaarden</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

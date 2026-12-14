@@ -215,7 +215,7 @@ O Solcast lê a previsão por você e diz o que ela significa para o seu dia: o 
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/pt/">Suporte</a>
     <a class="marketing-inline-link" href="/solcast/privacy/pt/">Política de privacidade</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de Uso</a>
+    <a class="marketing-inline-link" href="/solcast/terms/pt/">Ler termos de uso</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

@@ -88,7 +88,7 @@ redirect_from:
       <p>لا حسابات، ولا تحليلات، ولا إعلانات. لا تغادر صورك جهازك أبدًا، والتعرّف على السلالة يعمل دون اتصال.</p>
       <ul class="marketing-list">
         <li>تبقى عمليات المسح والمفضلة مخزّنة محليًا</li>
-        <li>لا شيء للتسجيل فيه، والاستخدام مجاني</li>
+        <li>لا شيء للتسجيل فيه، والتنزيل مجاني</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">مُتاح اليوم</span>
-      <h3 class="marketing-price-summary">جميع الميزات الحالية متاحة دون أي تكلفة.</h3>
-      <p>تعرّف على السلالات، واقرأ الملفات التعريفية الكاملة، واحفظ المفضلة، واستكشف الخريطة، والعب اللعبتين دون حساب.</p>
-      <p class="marketing-price-note">متوافق مع iPhone وiPad على iOS 18.0 أو أحدث.</p>
+      <span class="marketing-price-tier">مجاني للبدء</span>
+      <h3 class="marketing-price-summary">مسح السلالات والملفات التعريفية والألعاب مجانية.</h3>
+      <p>تعرّف على السلالات، واقرأ الملفات التعريفية الكاملة، واحفظ المفضلة، واستكشف الخريطة، والعب اللعبتين دون حساب. مطابقة نمط الحياة وفن AI جزء من Nekopedia Premium الاختياري.</p>
+      <p class="marketing-price-note">Premium اشتراك يتجدد تلقائيًا بخطط سنوية ونصف سنوية وشهرية، ويُدار عبر حساب Apple الخاص بك. لأجهزة iPhone وiPad على iOS 18.0 أو أحدث.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">موقف الخصوصية</span>
@@ -206,6 +206,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/nekopedia/support/ar/">زيارة الدعم</a>
     <a class="marketing-inline-link" href="/nekopedia/privacy/ar/">اقرأ سياسة الخصوصية</a>
+    <a class="marketing-inline-link" href="/nekopedia/terms/ar/">اقرأ شروط الاستخدام</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

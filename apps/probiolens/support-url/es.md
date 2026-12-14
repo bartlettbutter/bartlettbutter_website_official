@@ -37,7 +37,15 @@ ProbioLens lee etiquetas de Información del suplemento en inglés para producto
 
 ### ¿ProbioLens es gratis?
 
-Sí. ProbioLens es gratis de descargar y todas las funciones actuales están disponibles sin costo, sin anuncios y sin necesidad de cuenta. Es posible que en el futuro añadamos funciones premium opcionales.
+Sí. ProbioLens es gratis de descargar, sin anuncios y sin cuenta. Los escaneos de etiquetas, la biblioteca de ingredientes, tu historial de escaneos y las comparaciones de productos son gratuitos. ProbioLens Premium es una suscripción opcional que añade la pestaña My Goals. Consulta "¿Qué es ProbioLens Premium?" más abajo.
+
+### ¿Qué es ProbioLens Premium?
+
+ProbioLens Premium es una suscripción opcional de renovación automática con planes mensual, de 6 meses y anual. Desbloquea la pestaña My Goals: elige entre 12 objetivos de compra, como el apoyo inmunitario o la toma de antibióticos, y obtén una guía para cada objetivo (cepas estudiadas, cantidades y qué buscar en una etiqueta), además de notas de seguridad y adecuación basadas en los datos que decidas añadir, como tu edad, tus medicamentos, tus alergias y tu dieta. Si tu suscripción termina, tus objetivos y datos siguen guardados en tu dispositivo y vuelven si te suscribes de nuevo. Los precios aparecen en tu moneda local en la pantalla de planes antes de suscribirte, y el pago se carga a tu cuenta de Apple.
+
+### ¿Cómo gestiono, cancelo o restauro mi suscripción?
+
+Para gestionar o cancelar, abre **Ajustes** en ProbioLens y toca **Manage Subscription** (gestionar suscripción) en el banner Premium, o ve a **Ajustes → tu nombre → Suscripciones** en tu dispositivo. Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del período actual, y Premium sigue activo hasta que termine ese período. Para restaurar Premium en un dispositivo nuevo o tras reinstalar, toca **Restore Purchases** (restaurar compras) en la pantalla de planes, con la misma cuenta de Apple. Las solicitudes de reembolso las gestiona Apple. Consulta los [Términos de uso](/probiolens/terms/es/) para ver todos los detalles de la suscripción.
 
 ### ¿Necesito internet para usarlo?
 

@@ -197,7 +197,7 @@ Le etichette dei probiotici sono piene di nomi di ceppi, conteggi di UFC e misce
       <span class="marketing-price-tier">Educativo, non prescrittivo</span>
       <h3 class="marketing-price-summary">Spiega le etichette; non diagnostica né classifica mai.</h3>
       <p>Scansiona, confronta e salva senza account. ProbioLens mostra ciò che è stato studiato, non ciò che funzionerà per te, così la decisione resta tua.</p>
-      <p class="marketing-price-note">Compatibile con iPhone e iPad su iOS 18.0 o successivo.</p>
+      <p class="marketing-price-note">La scheda My Goals (I miei obiettivi) fa parte di ProbioLens Premium, un abbonamento opzionale a rinnovo automatico con piani annuale, semestrale e mensile, gestito tramite il tuo Account Apple. Per iPhone e iPad con iOS 18.0 o successivo.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Approccio alla privacy</span>
@@ -215,6 +215,7 @@ Le etichette dei probiotici sono piene di nomi di ceppi, conteggi di UFC e misce
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/it/">Vai al supporto</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/it/">Leggi l'informativa sulla privacy</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/it/">Leggi i termini di utilizzo</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

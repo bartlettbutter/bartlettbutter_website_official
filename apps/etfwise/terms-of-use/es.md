@@ -7,7 +7,7 @@ lang: es
 permalink: /etfwise/terms/es/
 ---
 
-**Fecha de vigencia:** 8 de noviembre de 2026
+**Fecha de vigencia:** 13 de diciembre de 2026
 
 Estos Términos de uso ("Términos") se aplican a ETFWise ("la aplicación"), desarrollada por Bartlett Butter. Al descargar o usar la aplicación, aceptas estos Términos. Nuestra [Política de privacidad](/etfwise/privacy/es/) explica cómo la aplicación trata tu información.
 
@@ -17,7 +17,7 @@ ETFWise se te concede bajo licencia, no se vende, conforme al [Contrato de licen
 
 ## Funciones Gratuitas y Premium
 
-ETFWise es gratis de descargar, sin anuncios y sin cuenta. Las selecciones diarias, el informe del mercado, la búsqueda y los detalles de los fondos son gratuitos. ETFWise Premium añade el Screener, que filtra más de 480 ETF según las reglas que tú definas.
+ETFWise es gratis de descargar, sin anuncios y sin cuenta. Las selecciones diarias, el informe del mercado, la búsqueda, los detalles de los fondos y un resumen diario de hasta 3 fondos son gratuitos. ETFWise Premium añade el Screener, que filtra 480 ETF según las reglas que tú definas; alertas personalizadas, con hasta 20 reglas; y un resumen diario de hasta 25 fondos.
 
 ## Suscripciones de Renovación Automática
 
@@ -26,7 +26,7 @@ ETFWise es gratis de descargar, sin anuncios y sin cuenta. Las selecciones diari
 - Tu suscripción se renueva automáticamente a menos que la renovación automática se desactive al menos 24 horas antes de que termine el período actual.
 - La renovación se cobra a tu cuenta de Apple dentro de las 24 horas previas al final del período actual, al precio de tu plan.
 - Si el precio de tu plan cambia, Apple te avisa con antelación y, cuando es necesario, te pide tu consentimiento antes de aplicar el nuevo precio.
-- Si tienes disponible una prueba gratuita u otra oferta introductoria, se muestra en la pantalla de planes. Cualquier parte no utilizada de una prueba gratuita termina cuando compras una suscripción.
+- Actualmente, ETFWise Premium no incluye ninguna prueba gratuita ni otra oferta introductoria.
 - Premium está vinculado a tu cuenta de Apple y está disponible en tus dispositivos iPhone y iPad que hayan iniciado sesión con la misma cuenta. Para restaurarlo en un dispositivo nuevo o tras reinstalar, toca Restaurar compras en la aplicación.
 
 ## Gestionar y Cancelar tu Suscripción

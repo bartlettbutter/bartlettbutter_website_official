@@ -215,7 +215,7 @@ Solcast liest das Wetter für dich und sagt dir, was es für deinen Tag bedeutet
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/de/">Zum Support</a>
     <a class="marketing-inline-link" href="/solcast/privacy/de/">Datenschutzrichtlinie lesen</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen</a>
+    <a class="marketing-inline-link" href="/solcast/terms/de/">Nutzungsbedingungen lesen</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

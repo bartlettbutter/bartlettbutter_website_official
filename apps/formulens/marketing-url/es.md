@@ -212,10 +212,10 @@ Las listas de ingredientes están escritas para químicos, no para ti. FormuLens
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Incluido hoy</span>
-      <h3 class="marketing-price-summary">Todas las funciones principales están disponibles sin coste alguno.</h3>
-      <p>Escanea etiquetas, compara productos, revisa rutinas y guarda análisis sin crear una cuenta ni desbloquear primero un nivel de pago.</p>
-      <p class="marketing-price-note">Compatible con iPhone y iPad en iOS 26.2 o posterior.</p>
+      <span class="marketing-price-tier">Gratis para empezar</span>
+      <h3 class="marketing-price-summary">Cada análisis es gratuito y completo.</h3>
+      <p>Escanea etiquetas, compara productos, revisa rutinas y guarda análisis sin cuenta. My Goal, con veredictos de adecuación, una lista de vigilancia de ingredientes y valoraciones de tu estante, forma parte de FormuLens Premium, que es opcional.</p>
+      <p class="marketing-price-note">Premium es una suscripción de renovación automática con planes anual, de 6 meses y mensual, gestionada a través de tu cuenta de Apple. Para iPhone y iPad con iOS 26.2 o posterior.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Postura de privacidad</span>
@@ -233,6 +233,7 @@ Las listas de ingredientes están escritas para químicos, no para ti. FormuLens
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/es/">Visitar soporte</a>
     <a class="marketing-inline-link" href="/formulens/privacy/es/">Leer política de privacidad</a>
+    <a class="marketing-inline-link" href="/formulens/terms/es/">Leer términos de uso</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

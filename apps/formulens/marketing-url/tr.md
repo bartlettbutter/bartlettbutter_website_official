@@ -212,10 +212,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Bugün dahil</span>
-      <h3 class="marketing-price-summary">Tüm temel özellikler ücretsiz olarak kullanılabilir.</h3>
-      <p>Etiketleri tarayın, ürünleri karşılaştırın, rutinleri kontrol edin ve analizleri kaydedin; önce bir hesap oluşturmanıza veya ücretli bir katmanın kilidini açmanıza gerek yok.</p>
-      <p class="marketing-price-note">iOS 26.2 veya sonrasında iPhone ve iPad ile uyumludur.</p>
+      <span class="marketing-price-tier">Ücretsiz başlayın</span>
+      <h3 class="marketing-price-summary">Her analiz ücretsiz ve eksiksizdir.</h3>
+      <p>Hesap olmadan etiketleri tarayın, ürünleri karşılaştırın, rutinleri kontrol edin ve analizleri kaydedin. Uygunluk değerlendirmeleri, bileşen izleme listesi ve raf puanlarıyla My Goal (Hedefim), isteğe bağlı FormuLens Premium'un bir parçasıdır.</p>
+      <p class="marketing-price-note">Premium; yıllık, 6 aylık ve aylık planlarla otomatik yenilenen bir aboneliktir ve Apple Hesabınız üzerinden yönetilir. iOS 26.2 veya sonrasında iPhone ve iPad için.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Gizlilik duruşu</span>
@@ -233,6 +233,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/tr/">Desteği ziyaret edin</a>
     <a class="marketing-inline-link" href="/formulens/privacy/tr/">Gizlilik politikasını okuyun</a>
+    <a class="marketing-inline-link" href="/formulens/terms/tr/">Kullanım koşullarını okuyun</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

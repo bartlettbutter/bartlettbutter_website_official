@@ -197,7 +197,7 @@ redirect_from:
       <span class="marketing-price-tier">शैक्षिक, आदेशात्मक नहीं</span>
       <h3 class="marketing-price-summary">यह लेबल समझाता है; कभी निदान या रैंकिंग नहीं करता।</h3>
       <p>बिना खाते के स्कैन, तुलना और सहेजें। ProbioLens दिखाता है कि क्या अध्ययन हुआ है, यह नहीं कि आपके लिए क्या काम करेगा, ताकि निर्णय आपका ही रहे।</p>
-      <p class="marketing-price-note">iOS 18.0 या बाद वाले iPhone और iPad के साथ संगत।</p>
+      <p class="marketing-price-note">My Goals (मेरे लक्ष्य) टैब वैकल्पिक ProbioLens प्रीमियम का हिस्सा है, जो एक स्वतः नवीनीकृत होने वाली सदस्यता है, जिसमें वार्षिक, 6-माह और मासिक योजनाएँ हैं, और इसे आपके Apple खाते के माध्यम से प्रबंधित किया जाता है। iOS 18.0 या बाद के संस्करण पर iPhone और iPad के लिए।</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">गोपनीयता रुख</span>
@@ -215,6 +215,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/hi/">सहायता देखें</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/hi/">गोपनीयता नीति पढ़ें</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/hi/">उपयोग की शर्तें पढ़ें</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

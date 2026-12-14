@@ -88,7 +88,7 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
       <p>Hesap yok, analiz yok, reklam yok. Fotoğraflarınız cihazınızda analiz edilir ve asla yüklenmez.</p>
       <ul class="marketing-list">
         <li>Taramalar ve favoriler yerel olarak saklanır</li>
-        <li>Kayıt olacak hiçbir şey yok ve kullanımı ücretsiz</li>
+        <li>Kayıt olacak hiçbir şey yok ve indirmesi ücretsiz</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Bugün dahil</span>
-      <h3 class="marketing-price-summary">Mevcut tüm özellikler ücretsiz olarak sunulur.</h3>
-      <p>Hesap olmadan ırkları tanımlayın, tam profilleri okuyun, favorileri kaydedin, haritayı keşfedin ve her iki oyunu da oynayın.</p>
-      <p class="marketing-price-note">iOS 18.0 veya sonrasındaki iPhone ve iPad ile uyumludur.</p>
+      <span class="marketing-price-tier">Ücretsiz başlayın</span>
+      <h3 class="marketing-price-summary">Taramalar, profiller ve oyunlar ücretsizdir.</h3>
+      <p>Hesap olmadan ırkları tanımlayın, tam profilleri okuyun, favorileri kaydedin, haritayı keşfedin, her iki oyunu da oynayın ve en iyi "Yaşam tarzı eşleşmesi" sonucunuzu görün. YZ Sanatı ve beş "Yaşam tarzı eşleşmesi" sonucunun tamamı, isteğe bağlı Barkpedia Premium'un bir parçasıdır.</p>
+      <p class="marketing-price-note">Premium; yıllık, 6 aylık ve aylık planlarla otomatik yenilenen bir aboneliktir ve Apple Hesabınız üzerinden yönetilir. iOS 18.0 veya sonrasında iPhone ve iPad için.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Gizlilik duruşu</span>
@@ -206,6 +206,7 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/barkpedia/support/tr/">Desteği ziyaret edin</a>
     <a class="marketing-inline-link" href="/barkpedia/privacy/tr/">Gizlilik politikasını okuyun</a>
+    <a class="marketing-inline-link" href="/barkpedia/terms/tr/">Kullanım koşullarını okuyun</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

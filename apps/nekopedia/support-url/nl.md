@@ -25,7 +25,15 @@ Rasherkenning, favorieten en de ingebouwde profielen van alle 48 rassen werken v
 
 ### Is Nekopedia gratis?
 
-Ja. Nekopedia is gratis te downloaden en alle huidige functies zijn kosteloos beschikbaar, zonder advertenties en zonder account. In de toekomst kunnen we optionele premiumfuncties introduceren.
+Ja. Nekopedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasdetails, Favorieten, Verkennen, Mijn collectie, de Quiz en Weetjes zijn allemaal gratis. Nekopedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Nekopedia Premium?" hieronder.
+
+### Wat is Nekopedia Premium?
+
+Nekopedia Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt Leefstijlmatch, dat op basis van 10 korte vragen de vijf rassen vindt die het best bij je huishouden passen, en AI-kunstportretten van je kat in zes stijlen. AI-kunst gebruikt Apple Intelligence en werkt alleen op apparaten die dit ondersteunen. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
+
+### Hoe kan ik mijn abonnement beheren, opzeggen of herstellen?
+
+Om je abonnement te beheren of op te zeggen, open je **Instellingen** in Nekopedia en tik je op **Abonnement beheren** op de Premium-banner, of ga je op je apparaat naar **Instellingen → je naam → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij je ten minste 24 uur vóór het einde van de huidige periode opzegt, en Premium blijft actief tot het einde van die periode. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op het plannenscherm op **Aankopen herstellen**, met hetzelfde Apple-account. Verzoeken om terugbetaling worden door Apple afgehandeld. Zie de [Gebruiksvoorwaarden](/nekopedia/terms/nl/) voor alle details over het abonnement.
 
 ### Hoeveel rassen kan Nekopedia herkennen?
 

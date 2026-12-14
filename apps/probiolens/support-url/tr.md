@@ -37,7 +37,15 @@ ProbioLens, probiyotik, prebiyotik, sinbiyotik ve postbiyotik ürünler için İ
 
 ### ProbioLens ücretsiz mi?
 
-Evet. ProbioLens'i indirmek ücretsizdir ve mevcut tüm özellikler reklamsız ve hesapsız olarak ücretsiz sunulur. İleride isteğe bağlı premium özellikler sunabiliriz.
+Evet. ProbioLens'i indirmek ücretsizdir; reklam ve hesap yoktur. Etiket taramaları, bileşen kitaplığı, tarama geçmişiniz ve ürün karşılaştırmaları ücretsizdir. ProbioLens Premium, My Goals (Hedeflerim) sekmesini ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "ProbioLens Premium nedir?" bölümüne bakın.
+
+### ProbioLens Premium nedir?
+
+ProbioLens Premium; aylık, 6 aylık ve yıllık planları olan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. My Goals (Hedeflerim) sekmesinin kilidini açar: bağışıklık desteği veya antibiyotik kullanımı gibi 12 alışveriş hedefi arasından seçim yapın ve her hedef için bir rehber (araştırılmış suşlar, miktarlar ve etikette nelere bakılacağı) ile yaşınız, ilaçlarınız, alerjileriniz ve beslenmeniz gibi eklemeyi seçtiğiniz ayrıntılara dayalı güvenlik ve uygunluk notları alın. Aboneliğiniz sona ererse hedefleriniz ve ayrıntılarınız cihazınızda kayıtlı kalır ve yeniden abone olursanız geri gelir. Fiyatlar, abone olmadan önce plan ekranında yerel para biriminizde gösterilir ve ödeme Apple Hesabınızdan tahsil edilir.
+
+### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
+
+Yönetmek veya iptal etmek için ProbioLens'te **Settings** bölümünü açıp Premium bannerındaki **Manage Subscription**'a (Aboneliği Yönet) dokunun ya da cihazınızın **Ayarlar → adınız → Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir ve Premium bu dönemin sonuna kadar etkin kalır. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Restore Purchases**'a (Satın Alımları Geri Yükle) dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/probiolens/terms/tr/) sayfasına bakın.
 
 ### Kullanmak için internet gerekir mi?
 

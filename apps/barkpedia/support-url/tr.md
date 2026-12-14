@@ -25,7 +25,15 @@ Temel deneyim için gerekmez. Irk tanımlama, kaydedilen favoriler, ırk arama, 
 
 ### Barkpedia gerçekten ücretsiz mi?
 
-Evet. Barkpedia'yı indirmek ücretsizdir ve mevcut tüm özellikler reklamsız ve hesapsız olarak ücretsiz sunulur. İleride isteğe bağlı premium özellikler sunabiliriz.
+Evet. Barkpedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk profilleri, Favoriler, Keşfet, Koleksiyonum, Irk Yarışması, Köpek Bilgi Yarışması ve en iyi "Yaşam tarzı eşleşmesi" sonucunuz ücretsizdir. Barkpedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Barkpedia Premium nedir?" bölümüne bakın.
+
+### Barkpedia Premium nedir?
+
+Barkpedia Premium; aylık, 6 aylık ve yıllık planları olan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. Uyum yüzdeleri ve özellik göstergeleriyle birlikte ilk beş "Yaşam tarzı eşleşmesi" sonucunuzun tamamının ve köpeğinizin altı stilde YZ Sanatı portrelerinin kilidini açar: Anime, Kraliyet, Süper kahraman, Astronot, Aşçı ve Dedektif. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır. Fiyatlar, abone olmadan önce plan ekranında yerel para biriminizde gösterilir ve ödeme Apple Hesabınızdan tahsil edilir.
+
+### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
+
+Yönetmek veya iptal etmek için Barkpedia'da **Ayarlar**'ı açıp **Aboneliği yönet**'e dokunun ya da cihazınızın **Ayarlar → adınız → Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir ve Premium bu dönemin sonuna kadar etkin kalır. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Satın alınanları geri yükle**'ye dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/barkpedia/terms/tr/) sayfasına bakın.
 
 ### Barkpedia kaç ırkı tanıyabilir?
 

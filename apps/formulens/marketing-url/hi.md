@@ -212,10 +212,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">आज शामिल</span>
-      <h3 class="marketing-price-summary">सभी मुख्य सुविधाएँ बिना किसी शुल्क के उपलब्ध हैं।</h3>
-      <p>लेबल स्कैन करें, उत्पादों की तुलना करें, रूटीन जाँचें, और विश्लेषण सहेजें, बिना पहले खाता बनाए या कोई भुगतान वाला स्तर अनलॉक किए।</p>
-      <p class="marketing-price-note">iOS 26.2 या बाद के संस्करण पर iPhone और iPad के साथ संगत।</p>
+      <span class="marketing-price-tier">निःशुल्क शुरुआत</span>
+      <h3 class="marketing-price-summary">हर विश्लेषण निःशुल्क और संपूर्ण है।</h3>
+      <p>बिना खाते के लेबल स्कैन करें, उत्पादों की तुलना करें, रूटीन जाँचें, और विश्लेषण सहेजें। My Goal (मेरा लक्ष्य), उपयुक्तता फ़ैसलों, सामग्री वॉचलिस्ट और शेल्फ़ रेटिंग के साथ, वैकल्पिक FormuLens प्रीमियम का हिस्सा है।</p>
+      <p class="marketing-price-note">प्रीमियम एक स्वतः नवीनीकृत होने वाली सदस्यता है, जिसमें वार्षिक, 6-माह और मासिक योजनाएँ हैं, और इसे आपके Apple खाते के माध्यम से प्रबंधित किया जाता है। iOS 26.2 या बाद के संस्करण पर iPhone और iPad के लिए।</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">निजता का रुख</span>
@@ -233,6 +233,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/hi/">सहायता देखें</a>
     <a class="marketing-inline-link" href="/formulens/privacy/hi/">निजता नीति पढ़ें</a>
+    <a class="marketing-inline-link" href="/formulens/terms/hi/">उपयोग की शर्तें पढ़ें</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

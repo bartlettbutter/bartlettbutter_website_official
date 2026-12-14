@@ -197,7 +197,7 @@ Las etiquetas de probióticos están llenas de nombres de cepas, recuentos de UF
       <span class="marketing-price-tier">Educativo, no prescriptivo</span>
       <h3 class="marketing-price-summary">Explica etiquetas; nunca diagnostica ni clasifica.</h3>
       <p>Escanea, compara y guarda sin cuenta. ProbioLens muestra lo que se ha estudiado, no lo que te funcionará, para que la decisión siga siendo tuya.</p>
-      <p class="marketing-price-note">Compatible con iPhone y iPad en iOS 18.0 o posterior.</p>
+      <p class="marketing-price-note">La pestaña My Goals forma parte de ProbioLens Premium, una suscripción opcional de renovación automática con planes anual, de 6 meses y mensual, gestionada a través de tu cuenta de Apple. Para iPhone y iPad con iOS 18.0 o posterior.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Postura de privacidad</span>
@@ -215,6 +215,7 @@ Las etiquetas de probióticos están llenas de nombres de cepas, recuentos de UF
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/es/">Visitar soporte</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/es/">Leer la política de privacidad</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/es/">Leer términos de uso</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

@@ -212,10 +212,10 @@ Le etichette degli ingredienti sono scritte per i chimici, non per te. FormuLens
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Incluso oggi</span>
-      <h3 class="marketing-price-summary">Tutte le funzioni principali sono disponibili senza alcun costo.</h3>
-      <p>Scansiona etichette, confronta prodotti, controlla routine e salva analisi senza creare un account o sbloccare prima un piano a pagamento.</p>
-      <p class="marketing-price-note">Compatibile con iPhone e iPad su iOS 26.2 o successivo.</p>
+      <span class="marketing-price-tier">Gratis per iniziare</span>
+      <h3 class="marketing-price-summary">Ogni analisi è gratuita e completa.</h3>
+      <p>Scansiona etichette, confronta prodotti, controlla routine e salva analisi senza account. My Goal (Il mio obiettivo), con verdetti di compatibilità, una lista di ingredienti da tenere d'occhio e valutazioni dello scaffale, fa parte di FormuLens Premium, opzionale.</p>
+      <p class="marketing-price-note">Premium è un abbonamento a rinnovo automatico con piani annuale, semestrale e mensile, gestito tramite il tuo Account Apple. Per iPhone e iPad con iOS 26.2 o successivo.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Approccio alla privacy</span>
@@ -233,6 +233,7 @@ Le etichette degli ingredienti sono scritte per i chimici, non per te. FormuLens
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/it/">Visita il supporto</a>
     <a class="marketing-inline-link" href="/formulens/privacy/it/">Leggi l'informativa sulla privacy</a>
+    <a class="marketing-inline-link" href="/formulens/terms/it/">Leggi i termini di utilizzo</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

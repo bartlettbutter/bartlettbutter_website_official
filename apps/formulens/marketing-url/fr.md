@@ -212,10 +212,10 @@ Les étiquettes d'ingrédients sont écrites pour des chimistes, pas pour vous. 
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Inclus dès aujourd'hui</span>
-      <h3 class="marketing-price-summary">Toutes les fonctionnalités essentielles sont disponibles sans frais.</h3>
-      <p>Scannez des étiquettes, comparez des produits, vérifiez des routines et enregistrez des analyses sans créer de compte ni débloquer une formule payante au préalable.</p>
-      <p class="marketing-price-note">Compatible avec iPhone et iPad sous iOS 26.2 ou version ultérieure.</p>
+      <span class="marketing-price-tier">Gratuit pour commencer</span>
+      <h3 class="marketing-price-summary">Chaque analyse est gratuite et complète.</h3>
+      <p>Scannez des étiquettes, comparez des produits, vérifiez des routines et enregistrez des analyses sans compte. My Goal (Mon objectif), avec des verdicts d'adéquation, une liste d'ingrédients à surveiller et des notes pour votre étagère, fait partie de FormuLens Premium, proposé en option.</p>
+      <p class="marketing-price-note">Premium est un abonnement à renouvellement automatique avec des formules annuelle, de 6 mois et mensuelle, géré via votre compte Apple. Pour iPhone et iPad sous iOS 26.2 ou version ultérieure.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Posture de confidentialité</span>
@@ -233,6 +233,7 @@ Les étiquettes d'ingrédients sont écrites pour des chimistes, pas pour vous. 
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/fr/">Consulter l'assistance</a>
     <a class="marketing-inline-link" href="/formulens/privacy/fr/">Lire la politique de confidentialité</a>
+    <a class="marketing-inline-link" href="/formulens/terms/fr/">Lire les conditions d'utilisation</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

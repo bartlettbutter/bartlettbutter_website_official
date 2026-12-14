@@ -7,7 +7,7 @@ lang: tr
 permalink: /etfwise/terms/tr/
 ---
 
-**Yürürlük Tarihi:** 8 Kasım 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
 Bu Kullanım Koşulları ("Koşullar"), Bartlett Butter tarafından geliştirilen ETFWise ("uygulama") için geçerlidir. Uygulamayı indirerek veya kullanarak bu Koşulları kabul etmiş olursunuz. [Gizlilik Politikamız](/etfwise/privacy/tr/), uygulamanın bilgilerinizi nasıl ele aldığını açıklar.
 
@@ -17,7 +17,7 @@ ETFWise size satılmaz; Apple'ın [Lisanslı Uygulama Son Kullanıcı Lisans Sö
 
 ## Ücretsiz ve Premium Özellikler
 
-ETFWise'ı indirmek ücretsizdir; reklam ve hesap yoktur. Günlük seçimler, piyasa brifingi, arama ve fon ayrıntıları ücretsizdir. ETFWise Premium, 480'den fazla ETF'yi sizin belirlediğiniz kurallara göre filtreleyen Screener'ı ekler.
+ETFWise'ı indirmek ücretsizdir; reklam ve hesap yoktur. Günlük seçimler, piyasa brifingi, arama, fon ayrıntıları ve en fazla 3 fonluk günlük özet ücretsizdir. ETFWise Premium; 480 ETF'yi sizin belirlediğiniz kurallara göre filtreleyen Screener'ı, en fazla 20 kural içeren özel uyarıları ve en fazla 25 fonluk günlük özeti ekler.
 
 ## Otomatik Yenilenen Abonelikler
 
@@ -26,7 +26,7 @@ ETFWise'ı indirmek ücretsizdir; reklam ve hesap yoktur. Günlük seçimler, pi
 - Otomatik yenileme, mevcut dönemin bitiminden en az 24 saat önce kapatılmadığı sürece aboneliğiniz otomatik olarak yenilenir.
 - Yenileme ücreti, mevcut dönemin bitiminden önceki 24 saat içinde planınızın fiyatı üzerinden Apple Hesabınızdan tahsil edilir.
 - Planınızın fiyatı değişirse Apple sizi önceden bilgilendirir ve gerektiğinde yeni fiyat uygulanmadan önce onayınızı ister.
-- Size ücretsiz deneme veya başka bir tanıtım teklifi sunuluyorsa plan ekranında gösterilir. Abonelik satın aldığınızda ücretsiz denemenin kullanılmayan kısmı sona erer.
+- ETFWise Premium şu anda ücretsiz deneme veya başka bir tanıtım teklifi içermez.
 - Premium, Apple Hesabınıza bağlıdır ve aynı hesapla oturum açılmış iPhone ve iPad cihazlarınızda kullanılabilir. Yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için uygulamada Satın Alımları Geri Yükle'ye dokunun.
 
 ## Aboneliğinizi Yönetme ve İptal Etme

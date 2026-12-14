@@ -25,7 +25,15 @@ Pas pour la majeure partie de l'expérience. L'identification des races, les fav
 
 ### Barkpedia est-il vraiment gratuit ?
 
-Oui. Barkpedia est gratuit à télécharger et toutes les fonctionnalités actuelles sont disponibles sans frais, sans publicité et sans compte requis. Nous pourrions proposer des fonctionnalités premium optionnelles à l'avenir.
+Oui. Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des Races, les Anecdotes Canines et votre meilleur résultat Race sur mesure sont tous gratuits. Barkpedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Barkpedia Premium ? » ci-dessous.
+
+### Qu'est-ce que Barkpedia Premium ?
+
+Barkpedia Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque vos cinq meilleurs résultats Race sur mesure, avec les pourcentages de correspondance et les jauges de traits, ainsi que des portraits Art IA de votre chien dans six styles : Anime, Royal, Super-héros, Astronaute, Chef cuisinier et Détective. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
+
+### Comment gérer, annuler ou restaurer mon abonnement ?
+
+Pour gérer ou annuler, ouvrez les **Réglages** de Barkpedia et touchez **Gérer l'abonnement**, ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restaurer les achats** sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/barkpedia/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Combien de races Barkpedia peut-il reconnaître ?
 

@@ -7,7 +7,7 @@ lang: nl
 permalink: /etfwise/terms/nl/
 ---
 
-**Ingangsdatum:** 8 november 2026
+**Ingangsdatum:** 13 december 2026
 
 Deze gebruiksvoorwaarden ("Voorwaarden") zijn van toepassing op ETFWise ("de app"), ontwikkeld door Bartlett Butter. Door de app te downloaden of te gebruiken, gaat u akkoord met deze Voorwaarden. Ons [privacybeleid](/etfwise/privacy/nl/) legt uit hoe de app met uw informatie omgaat.
 
@@ -17,7 +17,7 @@ ETFWise wordt niet aan u verkocht, maar in licentie gegeven onder Apples [Licent
 
 ## Gratis functies en Premium
 
-ETFWise is gratis te downloaden, zonder advertenties en zonder account. Dagelijkse selecties, de marktbriefing, zoeken en fondsdetails zijn gratis. ETFWise Premium voegt de Screener toe, die meer dan 480 ETF's filtert op regels die u instelt.
+ETFWise is gratis te downloaden, zonder advertenties en zonder account. Dagelijkse selecties, de marktbriefing, zoeken, fondsdetails en een dagelijkse samenvatting van maximaal 3 fondsen zijn gratis. ETFWise Premium voegt de Screener toe, die 480 ETF's filtert op regels die u instelt, plus eigen meldingen met maximaal 20 regels en een dagelijkse samenvatting van maximaal 25 fondsen.
 
 ## Automatisch verlengde abonnementen
 
@@ -26,7 +26,7 @@ ETFWise is gratis te downloaden, zonder advertenties en zonder account. Dagelijk
 - Uw abonnement wordt automatisch verlengd, tenzij automatisch verlengen ten minste 24 uur vóór het einde van de huidige periode wordt uitgeschakeld.
 - De verlenging wordt binnen 24 uur vóór het einde van de huidige periode in rekening gebracht bij uw Apple Account, tegen de prijs van uw abonnement.
 - Als de prijs van uw abonnement verandert, brengt Apple u daarvan vooraf op de hoogte en vraagt Apple, waar vereist, uw toestemming voordat de nieuwe prijs geldt.
-- Als er een gratis proefperiode of een andere introductieaanbieding voor u beschikbaar is, wordt die op het plannenscherm getoond. Het ongebruikte deel van een gratis proefperiode vervalt zodra u een abonnement aanschaft.
+- ETFWise Premium bevat momenteel geen gratis proefperiode of andere introductieaanbieding.
 - Premium is gekoppeld aan uw Apple Account en is beschikbaar op uw iPhone en iPad die met hetzelfde account zijn ingelogd. Om het op een nieuw apparaat of na een herinstallatie te herstellen, tikt u in de app op Aankopen herstellen.
 
 ## Uw abonnement beheren en opzeggen

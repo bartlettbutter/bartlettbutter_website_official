@@ -37,7 +37,15 @@ ProbioLens lit les étiquettes de valeurs nutritionnelles en anglais pour les pr
 
 ### ProbioLens est-il gratuit ?
 
-Oui. ProbioLens est gratuit à télécharger et toutes les fonctionnalités actuelles sont disponibles sans frais, sans publicité et sans compte. Nous pourrions proposer des fonctionnalités premium optionnelles à l'avenir.
+Oui. ProbioLens est gratuit à télécharger, sans publicité et sans compte. Les scans d'étiquettes, la bibliothèque d'ingrédients, votre historique de scans et les comparaisons de produits sont tous gratuits. ProbioLens Premium est un abonnement optionnel qui ajoute l'onglet My Goals (Mes objectifs). Voir « Qu'est-ce que ProbioLens Premium ? » ci-dessous.
+
+### Qu'est-ce que ProbioLens Premium ?
+
+ProbioLens Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque l'onglet My Goals (Mes objectifs) : choisissez parmi 12 objectifs d'achat, comme le soutien immunitaire ou la prise d'antibiotiques, et obtenez un guide pour chaque objectif (souches étudiées, quantités et éléments à rechercher sur une étiquette), ainsi que des remarques de sécurité et d'adéquation fondées sur les informations que vous choisissez d'ajouter, comme votre âge, vos médicaments, vos allergies et votre alimentation. Si votre abonnement prend fin, vos objectifs et informations restent enregistrés sur votre appareil et sont de nouveau pris en compte si vous vous réabonnez. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
+
+### Comment gérer, annuler ou restaurer mon abonnement ?
+
+Pour gérer ou annuler, ouvrez les **Réglages** de ProbioLens et touchez **Manage Subscription** (gérer l'abonnement) sur la bannière Premium, ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restore Purchases** (restaurer les achats) sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/probiolens/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Ai-je besoin d'internet pour l'utiliser ?
 

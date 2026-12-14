@@ -197,7 +197,7 @@ redirect_from:
       <span class="marketing-price-tier">教育的で、指図しない</span>
       <h3 class="marketing-price-summary">ラベルを説明します。診断もランク付けもしません。</h3>
       <p>アカウントなしでスキャン・比較・保存。ProbioLens は何が研究されたかを示し、あなたに効くかは示しません。判断はあなたに委ねられます。</p>
-      <p class="marketing-price-note">iOS 18.0 以降の iPhone・iPad に対応。</p>
+      <p class="marketing-price-note">My Goalsタブは任意のProbioLensプレミアムに含まれます。年額、6か月、月額のプランがある自動更新サブスクリプションで、Appleアカウントを通じて管理されます。iOS 18.0 以降の iPhone・iPad に対応。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">プライバシーの姿勢</span>
@@ -215,6 +215,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/ja/">サポートへ</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/ja/">プライバシーポリシーを読む</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/ja/">利用規約を読む</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

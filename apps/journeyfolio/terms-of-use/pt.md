@@ -7,7 +7,7 @@ lang: pt
 permalink: /journeyfolio/terms/pt/
 ---
 
-**Data de vigência:** 8 de novembro de 2026
+**Data de vigência:** 13 de dezembro de 2026
 
 Estes Termos de Uso ("Termos") se aplicam ao Journeyfolio ("o aplicativo"), desenvolvido pela Bartlett Butter. Ao baixar ou usar o aplicativo, você concorda com estes Termos. Nossa [Política de Privacidade](/journeyfolio/privacy/pt/) explica como o aplicativo trata suas informações.
 
@@ -26,12 +26,12 @@ O Journeyfolio é gratuito para baixar e permite planejar até 10 viagens sem cu
 - Sua assinatura é renovada automaticamente, a menos que a renovação automática seja desativada pelo menos 24 horas antes do fim do período atual.
 - A renovação é cobrada na sua Conta Apple nas 24 horas anteriores ao fim do período atual, pelo preço do seu plano.
 - Se o preço do seu plano mudar, a Apple avisa você com antecedência e, quando necessário, pede seu consentimento antes que o novo preço seja aplicado.
-- Se houver um teste gratuito, qualquer parte não utilizada dele termina quando você compra uma assinatura.
-- O Premium fica vinculado à sua Conta Apple e está disponível nos seus dispositivos iPhone e iPad conectados à mesma conta.
+- No momento, o Journeyfolio Premium não inclui teste gratuito nem outra oferta introdutória.
+- O Premium fica vinculado à sua Conta Apple e está disponível nos seus dispositivos iPhone e iPad conectados à mesma conta. Para restaurá-lo em um novo dispositivo ou após reinstalar, toque em Restaurar compras na tela de planos Premium.
 
 ## Gerenciar e Cancelar sua Assinatura
 
-Você pode trocar de plano ou cancelar a qualquer momento em **Ajustes → seu nome → Assinaturas** no seu dispositivo, ou na App Store, na sua conta. O cancelamento interrompe a próxima renovação; o Premium continua ativo até o fim do período de cobrança atual. Apagar o aplicativo não cancela sua assinatura.
+Você pode trocar de plano ou cancelar a qualquer momento em **Ajustes → seu nome → Assinaturas** no seu dispositivo, tocando em **Gerenciar assinatura** no banner Premium dos Ajustes do aplicativo, ou na App Store, na sua conta. O cancelamento interrompe a próxima renovação; o Premium continua ativo até o fim do período de cobrança atual. Apagar o aplicativo não cancela sua assinatura.
 
 ## Reembolsos
 

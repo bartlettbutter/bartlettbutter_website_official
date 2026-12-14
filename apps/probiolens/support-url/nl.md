@@ -37,7 +37,15 @@ ProbioLens leest Engelstalige Supplement Facts-etiketten voor probiotische, preb
 
 ### Is ProbioLens gratis?
 
-Ja. ProbioLens is gratis te downloaden en alle huidige functies zijn zonder kosten beschikbaar, zonder advertenties en zonder account. In de toekomst kunnen we optionele premiumfuncties introduceren.
+Ja. ProbioLens is gratis te downloaden, zonder advertenties en zonder account. Etiketscans, de ingrediëntenbibliotheek, je scangeschiedenis en productvergelijkingen zijn allemaal gratis. ProbioLens Premium is een optioneel abonnement dat het tabblad My Goals toevoegt. Zie "Wat is ProbioLens Premium?" hieronder.
+
+### Wat is ProbioLens Premium?
+
+ProbioLens Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt het tabblad My Goals: kies uit 12 winkeldoelen, zoals ondersteuning van het immuunsysteem of antibioticagebruik, en krijg voor elk doel een gids (onderzochte stammen, hoeveelheden en waar je op het etiket op moet letten), plus opmerkingen over veiligheid en geschiktheid op basis van gegevens die je zelf toevoegt, zoals je leeftijd, medicijnen, allergieën en voedingspatroon. Als je abonnement afloopt, blijven je doelen en gegevens op je apparaat bewaard en komen ze terug als je je opnieuw abonneert. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
+
+### Hoe kan ik mijn abonnement beheren, opzeggen of herstellen?
+
+Om je abonnement te beheren of op te zeggen, open je **Instellingen** in ProbioLens en tik je op **Manage Subscription** (abonnement beheren) op de Premium-banner, of ga je op je apparaat naar **Instellingen → je naam → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij je ten minste 24 uur vóór het einde van de huidige periode opzegt, en Premium blijft actief tot het einde van die periode. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op het plannenscherm op **Restore Purchases** (aankopen herstellen), met hetzelfde Apple-account. Verzoeken om terugbetaling worden door Apple afgehandeld. Zie de [Gebruiksvoorwaarden](/probiolens/terms/nl/) voor alle details over het abonnement.
 
 ### Heb ik internet nodig om het te gebruiken?
 

@@ -212,10 +212,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Доступно сегодня</span>
-      <h3 class="marketing-price-summary">Все основные функции доступны бесплатно.</h3>
-      <p>Сканируйте этикетки, сравнивайте продукты, проверяйте уход и сохраняйте анализы без создания аккаунта и без предварительной покупки платного тарифа.</p>
-      <p class="marketing-price-note">Совместимо с iPhone и iPad на iOS 26.2 или новее.</p>
+      <span class="marketing-price-tier">Бесплатно для начала</span>
+      <h3 class="marketing-price-summary">Каждый анализ бесплатен и доступен полностью.</h3>
+      <p>Сканируйте этикетки, сравнивайте продукты, проверяйте уход и сохраняйте анализы без аккаунта. My Goal («Моя цель») с выводами о соответствии, списком отслеживаемых ингредиентов и оценками продуктов на полке входит в необязательную подписку FormuLens Premium.</p>
+      <p class="marketing-price-note">Premium — это подписка с автоматическим продлением с годовым, шестимесячным и месячным планами, управляемая через ваш Аккаунт Apple. Для iPhone и iPad на iOS 26.2 или новее.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Подход к приватности</span>
@@ -233,6 +233,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/ru/">Перейти в поддержку</a>
     <a class="marketing-inline-link" href="/formulens/privacy/ru/">Читать политику конфиденциальности</a>
+    <a class="marketing-inline-link" href="/formulens/terms/ru/">Читать условия использования</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

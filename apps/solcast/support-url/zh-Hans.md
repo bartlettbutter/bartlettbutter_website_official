@@ -59,7 +59,7 @@ redirect_from:
 
 ### 如何取消或更改订阅？
 
-在设备上前往 **设置 > [您的姓名] > 订阅**，然后选择 Solcast。除非在当前周期结束前至少 24 小时取消，否则订阅会自动续订。Premium 会持续有效至已付费周期结束。详情请参阅 Apple 的[使用条款](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)。
+在设备上前往 **设置 > [您的姓名] > 订阅**，然后选择 Solcast。除非在当前周期结束前至少 24 小时取消，否则订阅会自动续订。Premium 会持续有效至已付费周期结束。完整的订阅详情请参阅[使用条款](/solcast/terms/zh-Hans/)。
 
 ### 我已订阅，但没有看到 Premium，怎么办？
 

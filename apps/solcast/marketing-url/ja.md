@@ -215,7 +215,7 @@ Solcastは天気を読み解き、あなたの一日にとっての意味を伝�
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/ja/">サポート</a>
     <a class="marketing-inline-link" href="/solcast/privacy/ja/">プライバシーポリシー</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約</a>
+    <a class="marketing-inline-link" href="/solcast/terms/ja/">利用規約を読む</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

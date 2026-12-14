@@ -196,7 +196,7 @@ Probiotic labels are full of strain names, CFU counts, and proprietary blends th
       <span class="marketing-price-tier">Educational, not prescriptive</span>
       <h3 class="marketing-price-summary">It explains labels; it never diagnoses or ranks.</h3>
       <p>Scan, compare, and save without an account. ProbioLens shows what was studied, not what will work for you, so the decision stays yours.</p>
-      <p class="marketing-price-note">Compatible with iPhone and iPad on iOS 18.0 or later.</p>
+      <p class="marketing-price-note">The My Goals tab is part of optional ProbioLens Premium, an auto-renewing subscription with yearly, 6-month, and monthly plans, managed through your Apple Account. For iPhone and iPad on iOS 18.0 or later.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacy posture</span>
@@ -214,6 +214,7 @@ Probiotic labels are full of strain names, CFU counts, and proprietary blends th
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/">Visit support</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/">Read privacy policy</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/">Read terms of use</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

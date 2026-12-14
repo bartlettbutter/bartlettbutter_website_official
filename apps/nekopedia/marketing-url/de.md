@@ -88,7 +88,7 @@ Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öf
       <p>Keine Konten, keine Analysen, keine Werbung. Deine Fotos verlassen niemals dein Gerät, und die Rassenerkennung funktioniert ohne Verbindung.</p>
       <ul class="marketing-list">
         <li>Scans und Favoriten bleiben lokal gespeichert</li>
-        <li>Keine Anmeldung nötig und kostenlos nutzbar</li>
+        <li>Keine Anmeldung nötig und kostenlos herunterladbar</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öf
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Heute enthalten</span>
-      <h3 class="marketing-price-summary">Alle aktuellen Funktionen sind ohne Kosten verfügbar.</h3>
-      <p>Identifiziere Rassen, lies vollständige Profile, speichere Favoriten, erkunde die Karte und spiele beide Spiele ohne Konto.</p>
-      <p class="marketing-price-note">Kompatibel mit iPhone und iPad ab iOS 18.0 oder neuer.</p>
+      <span class="marketing-price-tier">Kostenlos starten</span>
+      <h3 class="marketing-price-summary">Scans, Profile und Spiele sind kostenlos.</h3>
+      <p>Identifiziere Rassen, lies vollständige Profile, speichere Favoriten, erkunde die Karte und spiele beide Spiele ohne Konto. Lifestyle-Match und KI-Kunst gehören zum optionalen Nekopedia Premium.</p>
+      <p class="marketing-price-note">Premium ist ein automatisch verlängerndes Abo mit Jahres-, 6-Monats- und Monatsplan, verwaltet über deinen Apple Account. Für iPhone und iPad ab iOS 18.0 oder neuer.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Datenschutzhaltung</span>
@@ -206,6 +206,7 @@ Mach ein Foto von einer beliebigen Katze und Nekopedia benennt die Rasse und öf
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/nekopedia/support/de/">Support besuchen</a>
     <a class="marketing-inline-link" href="/nekopedia/privacy/de/">Datenschutzrichtlinie lesen</a>
+    <a class="marketing-inline-link" href="/nekopedia/terms/de/">Nutzungsbedingungen lesen</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

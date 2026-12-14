@@ -215,7 +215,7 @@ Solcast는 날씨를 대신 읽고 하루에 어떤 의미인지 알려 줍니�
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/ko/">지원</a>
     <a class="marketing-inline-link" href="/solcast/privacy/ko/">개인정보 처리방침</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용 약관</a>
+    <a class="marketing-inline-link" href="/solcast/terms/ko/">이용약관 읽기</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

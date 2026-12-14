@@ -7,7 +7,7 @@ lang: it
 permalink: /journeyfolio/terms/it/
 ---
 
-**Data di entrata in vigore:** 8 novembre 2026
+**Data di entrata in vigore:** 13 dicembre 2026
 
 I presenti Termini di utilizzo ("Termini") si applicano a Journeyfolio ("l'app"), sviluppata da Bartlett Butter. Scaricando o utilizzando l'app, accetti questi Termini. La nostra [Informativa sulla privacy](/journeyfolio/privacy/it/) spiega come l'app gestisce le tue informazioni.
 
@@ -26,12 +26,12 @@ Journeyfolio è gratuito da scaricare e ti permette di pianificare fino a 10 via
 - L'abbonamento si rinnova automaticamente, a meno che il rinnovo automatico non venga disattivato almeno 24 ore prima della fine del periodo in corso.
 - Il rinnovo viene addebitato sul tuo Account Apple nelle 24 ore precedenti la fine del periodo in corso, al prezzo del tuo piano.
 - Se il prezzo del tuo piano cambia, Apple ti avvisa in anticipo e, ove richiesto, ti chiede il consenso prima di applicare il nuovo prezzo.
-- Se è disponibile una prova gratuita, l'eventuale parte non utilizzata termina quando acquisti un abbonamento.
-- Premium è associato al tuo Account Apple ed è disponibile sui tuoi iPhone e iPad collegati allo stesso account.
+- Al momento Journeyfolio Premium non include una prova gratuita né altre offerte introduttive.
+- Premium è associato al tuo Account Apple ed è disponibile sui tuoi iPhone e iPad collegati allo stesso account. Per ripristinarlo su un nuovo dispositivo o dopo una reinstallazione, tocca Restore Purchases (ripristina acquisti) nella schermata dei piani Premium.
 
 ## Gestire e Annullare l'Abbonamento
 
-Puoi cambiare piano o annullare in qualsiasi momento da **Impostazioni → il tuo nome → Abbonamenti** sul tuo dispositivo, oppure dall'App Store nel tuo account. L'annullamento interrompe il rinnovo successivo; Premium resta attivo fino alla fine del periodo di fatturazione in corso. Eliminare l'app non annulla l'abbonamento.
+Puoi cambiare piano o annullare in qualsiasi momento da **Impostazioni → il tuo nome → Abbonamenti** sul tuo dispositivo, toccando **Manage Subscription** (gestisci abbonamento) sul banner Premium nelle Impostazioni dell'app, oppure dall'App Store nel tuo account. L'annullamento interrompe il rinnovo successivo; Premium resta attivo fino alla fine del periodo di fatturazione in corso. Eliminare l'app non annulla l'abbonamento.
 
 ## Rimborsi
 

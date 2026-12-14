@@ -59,7 +59,7 @@ Du kannst jede Premium-Funktion oder Teile davon unter Einstellungen > Premium a
 
 ### Wie kündige oder ändere ich mein Abo?
 
-Öffne auf deinem Gerät **Einstellungen > [dein Name] > Abonnements** und wähle Solcast. Abos verlängern sich automatisch, wenn du nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv. Details findest du in Apples [Nutzungsbedingungen](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
+Öffne auf deinem Gerät **Einstellungen > [dein Name] > Abonnements** und wähle Solcast. Abos verlängern sich automatisch, wenn du nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv. Alle Details zum Abo findest du in den [Nutzungsbedingungen](/solcast/terms/de/).
 
 ### Ich habe ein Abo abgeschlossen, aber Premium wird nicht angezeigt. Was tun?
 

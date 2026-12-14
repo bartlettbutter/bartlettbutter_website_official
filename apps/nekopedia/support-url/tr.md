@@ -25,7 +25,15 @@ Irk tanımlama, favoriler ve 48 ırkın tamamı için yerleşik profiller tamame
 
 ### Nekopedia ücretsiz mi?
 
-Evet. Nekopedia'yı indirmek ücretsizdir ve mevcut tüm özellikler reklamsız ve hesapsız olarak ücretsiz sunulur. İleride isteğe bağlı premium özellikler sunabiliriz.
+Evet. Nekopedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk ayrıntıları, Favoriler, Keşfet, Koleksiyonum, Sınav ve Bilgi Yarışması ücretsizdir. Nekopedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Nekopedia Premium nedir?" bölümüne bakın.
+
+### Nekopedia Premium nedir?
+
+Nekopedia Premium; aylık, 6 aylık ve yıllık planları olan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. 10 kısa soruya verdiğiniz yanıtlara göre evinize en uygun beş ırkı sunan Yaşam Tarzı Eşleşmesi'nin ve kedinizin altı stilde YZ Sanatı portrelerinin kilidini açar. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır. Fiyatlar, abone olmadan önce plan ekranında yerel para biriminizde gösterilir ve ödeme Apple Hesabınızdan tahsil edilir.
+
+### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
+
+Yönetmek veya iptal etmek için Nekopedia'da **Ayarlar**'ı açıp Premium bannerındaki **Aboneliği Yönet**'e dokunun ya da cihazınızın **Ayarlar → adınız → Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir ve Premium bu dönemin sonuna kadar etkin kalır. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Satın alımları geri yükle**'ye dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/nekopedia/terms/tr/) sayfasına bakın.
 
 ### Nekopedia kaç ırkı tanımlayabilir?
 

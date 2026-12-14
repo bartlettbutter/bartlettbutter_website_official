@@ -44,7 +44,15 @@ FormuLens prend en charge 23 catégories réparties en cinq groupes :
 
 ### FormuLens est-il gratuit ?
 
-Oui. FormuLens est gratuit à télécharger et toutes les fonctionnalités actuelles sont disponibles gratuitement, sans publicité et sans compte requis. Nous pourrions proposer des fonctionnalités premium optionnelles à l'avenir.
+Oui. FormuLens est gratuit à télécharger, sans publicité et sans compte. L'analyse des ingrédients, la recherche d'ingrédients, My Shelf (Mon étagère) et les résultats de Comparer, Vérifier ma routine et Scanner ma collection sont gratuits et complets. FormuLens Premium est un abonnement optionnel qui ajoute My Goal (Mon objectif). Voir « Qu'est-ce que FormuLens Premium ? » ci-dessous.
+
+### Qu'est-ce que FormuLens Premium ?
+
+FormuLens Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque My Goal (Mon objectif) : un verdict clair sur l'adéquation avec vos préoccupations de peau et de cheveux, une liste d'ingrédients à surveiller qui signale les ingrédients que vous évitez dans les scans et les produits enregistrés, et des notes d'adéquation pour les produits de votre étagère, y compris le meilleur choix dans Comparer. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
+
+### Comment gérer, annuler ou restaurer mon abonnement ?
+
+Pour gérer ou annuler, ouvrez les **Réglages** de FormuLens, touchez la bannière FormuLens Premium, puis choisissez **Manage Subscription** (gérer l'abonnement), ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restore Purchases** (restaurer les achats) sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/formulens/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Ai-je besoin d'internet pour l'utiliser ?
 

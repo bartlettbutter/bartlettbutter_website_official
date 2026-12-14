@@ -197,7 +197,7 @@ redirect_from:
       <span class="marketing-price-tier">科普而非指令</span>
       <h3 class="marketing-price-summary">它解释标签，从不诊断或排名。</h3>
       <p>无需账户即可扫描、比较与保存。ProbioLens 展示的是研究过什么，而非对你是否有效，让决定权始终在你手中。</p>
-      <p class="marketing-price-note">兼容 iOS 18.0 或更高版本的 iPhone 和 iPad。</p>
+      <p class="marketing-price-note">“My Goals”（我的目标）标签页属于可选的 ProbioLens 高级版。高级版是自动续订的订阅，提供年度、6 个月和月度方案，通过你的 Apple 账户管理。适用于 iOS 18.0 或更高版本的 iPhone 和 iPad。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隐私立场</span>
@@ -215,6 +215,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/zh-Hans/">访问支持</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/zh-Hans/">阅读隐私政策</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/zh-Hans/">阅读使用条款</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

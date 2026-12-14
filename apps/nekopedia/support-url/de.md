@@ -25,7 +25,15 @@ Die Rassenerkennung, die Favoriten und die integrierten Profile aller 48 Rassen 
 
 ### Ist Nekopedia kostenlos?
 
-Ja. Nekopedia ist kostenlos herunterzuladen und alle aktuellen Funktionen sind ohne Kosten verfügbar, ohne Werbung und ohne erforderliches Konto. Möglicherweise führen wir in Zukunft optionale Premium-Funktionen ein.
+Ja. Nekopedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassendetails, Favoriten, Entdecken, Meine Sammlung, das Quiz und Trivia sind kostenlos. Nekopedia Premium ist ein optionales Abonnement, das noch mehr bietet. Siehe „Was ist Nekopedia Premium?" weiter unten.
+
+### Was ist Nekopedia Premium?
+
+Nekopedia Premium ist ein optionales, automatisch verlängertes Abonnement mit monatlichem, 6-monatigem und jährlichem Tarif. Es schaltet Lifestyle-Match frei, das anhand von 10 kurzen Fragen die fünf Rassen ermittelt, die am besten zu deinem Zuhause passen, sowie KI-Kunst-Porträts deiner Katze in sechs Stilen. KI-Kunst nutzt Apple Intelligence und funktioniert nur auf Geräten, die dies unterstützen. Die Preise werden dir vor dem Abschluss auf dem Planbildschirm in deiner Landeswährung angezeigt, und die Zahlung wird deinem Apple Account belastet.
+
+### Wie verwalte, kündige oder stelle ich mein Abonnement wieder her?
+
+Zum Verwalten oder Kündigen öffne in Nekopedia die **Einstellungen** und tippe im Premium-Banner auf **Abo verwalten**, oder öffne auf deinem Gerät **Einstellungen → dein Name → Abonnements**. Abonnements verlängern sich automatisch, sofern du nicht spätestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst, und Premium bleibt bis zum Ende dieses Zeitraums aktiv. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm auf **Käufe wiederherstellen** und verwende dabei denselben Apple Account. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/nekopedia/terms/de/).
 
 ### Wie viele Rassen kann Nekopedia identifizieren?
 

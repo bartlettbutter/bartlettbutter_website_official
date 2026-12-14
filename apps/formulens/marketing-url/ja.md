@@ -212,10 +212,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">今日から利用可能</span>
-      <h3 class="marketing-price-summary">すべてのコア機能を無料でご利用いただけます。</h3>
-      <p>アカウントを作成したり有料プランを解放したりせずに、ラベルのスキャン、製品の比較、ルーティンのチェック、分析の保存ができます。</p>
-      <p class="marketing-price-note">iOS 26.2以降のiPhoneおよびiPadに対応。</p>
+      <span class="marketing-price-tier">無料で始められます</span>
+      <h3 class="marketing-price-summary">すべての分析を無料で、制限なくご利用いただけます。</h3>
+      <p>アカウントなしで、ラベルのスキャン、製品の比較、ルーティンのチェック、分析の保存ができます。適合判定、成分ウォッチリスト、My Shelfの適合評価を備えたMy Goalは、任意のFormuLensプレミアムに含まれます。</p>
+      <p class="marketing-price-note">プレミアムは、年額、6か月、月額のプランがある自動更新サブスクリプションで、Appleアカウントを通じて管理されます。iOS 26.2以降のiPhoneおよびiPadに対応。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">プライバシーの姿勢</span>
@@ -233,6 +233,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/ja/">サポートを見る</a>
     <a class="marketing-inline-link" href="/formulens/privacy/ja/">プライバシーポリシーを読む</a>
+    <a class="marketing-inline-link" href="/formulens/terms/ja/">利用規約を読む</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

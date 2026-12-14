@@ -88,7 +88,7 @@ redirect_from:
       <p>アカウントなし、分析なし、広告なし。あなたの写真がデバイスから出ることは一切なく、品種の識別は接続なしで動作します。</p>
       <ul class="marketing-list">
         <li>スキャンとお気に入りはローカルに保存</li>
-        <li>サインアップ不要で、無料で使えます</li>
+        <li>サインアップ不要で、無料でダウンロードできます</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">今日から使える</span>
-      <h3 class="marketing-price-summary">現在のすべての機能を無料で利用できます。</h3>
-      <p>品種の識別、完全なプロフィールの閲覧、お気に入りの保存、地図の探索、そして2つのゲーム。アカウントなしで楽しめます。</p>
-      <p class="marketing-price-note">iOS 18.0以降のiPhoneおよびiPadに対応。</p>
+      <span class="marketing-price-tier">無料で始められます</span>
+      <h3 class="marketing-price-summary">スキャン、プロフィール、ゲームは無料です。</h3>
+      <p>品種の識別、完全なプロフィールの閲覧、お気に入りの保存、地図の探索、そして2つのゲーム。アカウントなしで楽しめます。ライフスタイル診断とAIアートは、任意のNekopediaプレミアムに含まれます。</p>
+      <p class="marketing-price-note">プレミアムは、年額、6か月、月額のプランがある自動更新サブスクリプションで、Appleアカウントを通じて管理されます。iOS 18.0以降のiPhoneおよびiPadに対応。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">プライバシーの姿勢</span>
@@ -206,6 +206,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/nekopedia/support/ja/">サポートを見る</a>
     <a class="marketing-inline-link" href="/nekopedia/privacy/ja/">プライバシーポリシーを読む</a>
+    <a class="marketing-inline-link" href="/nekopedia/terms/ja/">利用規約を読む</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

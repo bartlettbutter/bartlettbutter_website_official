@@ -44,7 +44,15 @@ FormuLens, beş grupta 23 kategoriyi destekler:
 
 ### FormuLens ücretsiz mi?
 
-Evet. FormuLens'in indirilmesi ücretsizdir ve mevcut tüm özellikler reklamsız ve hesap gerektirmeden ücretsiz olarak kullanılabilir. İleride isteğe bağlı premium özellikler sunabiliriz.
+Evet. FormuLens'in indirilmesi ücretsizdir; reklam ve hesap yoktur. Bileşen analizi, bileşen arama, My Shelf (Rafım) ile Karşılaştır, Rutinimi Kontrol Et ve Koleksiyon Tara sonuçları ücretsiz ve eksiksizdir. FormuLens Premium, My Goal (Hedefim) özelliğini ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "FormuLens Premium nedir?" bölümüne bakın.
+
+### FormuLens Premium nedir?
+
+FormuLens Premium; aylık, 6 aylık ve yıllık planları olan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. My Goal (Hedefim) özelliğinin kilidini açar: cilt ve saç sorunlarınız için net bir uygunluk değerlendirmesi, kaçındığınız bileşenleri taramalarda ve kayıtlı ürünlerde işaretleyen bir bileşen izleme listesi ve Karşılaştır'daki en iyi seçim dahil rafınızdaki ürünler için uygunluk puanları. Fiyatlar, abone olmadan önce plan ekranında yerel para biriminizde gösterilir ve ödeme Apple Hesabınızdan tahsil edilir.
+
+### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
+
+Yönetmek veya iptal etmek için FormuLens'te **Settings** bölümünü açıp FormuLens Premium bannerına dokunun ve **Manage Subscription**'ı (Aboneliği Yönet) seçin ya da cihazınızın **Ayarlar → adınız → Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir ve Premium bu dönemin sonuna kadar etkin kalır. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Restore Purchases**'a (Satın Alımları Geri Yükle) dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/formulens/terms/tr/) sayfasına bakın.
 
 ### Kullanmak için internete ihtiyacım var mı?
 

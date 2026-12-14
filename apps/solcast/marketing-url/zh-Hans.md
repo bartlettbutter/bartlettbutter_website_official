@@ -215,7 +215,7 @@ Solcast 替您读懂天气，告诉您它对今天意味着什么：穿什么、
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/zh-Hans/">获取支持</a>
     <a class="marketing-inline-link" href="/solcast/privacy/zh-Hans/">隐私政策</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款</a>
+    <a class="marketing-inline-link" href="/solcast/terms/zh-Hans/">阅读使用条款</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

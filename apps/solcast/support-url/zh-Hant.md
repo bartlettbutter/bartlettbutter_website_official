@@ -59,7 +59,7 @@ App 介面為英文，因此本頁中的 App 內名稱與您在 Solcast 中看�
 
 ### 如何取消或變更訂閱？
 
-在裝置上前往 **設定 > [您的名稱] > 訂閱項目**，然後選擇 Solcast。除非在目前週期結束前至少 24 小時取消，否則訂閱會自動續訂。Premium 會維持有效至已付費週期結束。詳情請參閱 Apple 的[使用條款](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)。
+在裝置上前往 **設定 > [您的名稱] > 訂閱項目**，然後選擇 Solcast。除非在目前週期結束前至少 24 小時取消，否則訂閱會自動續訂。Premium 會維持有效至已付費週期結束。完整的訂閱詳情請參閱[使用條款](/solcast/terms/zh-Hant/)。
 
 ### 我已訂閱，但沒有看到 Premium，怎麼辦？
 

@@ -1,82 +1,45 @@
 /* ============================================
-   What's new (/news/) — a changelog timeline of app launches, updates, and
-   upcoming apps rendered from _data/news.yml. Loaded only on that page via
-   its `extra_css` front matter. Uses the shared subpage tokens.
-
-   Wide screens: [date column] [rail + dot] [entry body], hairline-separated.
-   Phones: the date stacks above the body and the rail is dropped.
-   The page header is shared with Privacy & Legal (site-page.css).
+   What's new (/news/ and /news/<lang>/) — a stack of entry cards rendered
+   from _data/news.yml: icon, kind badge and date, title, summary, release
+   notes in an inset panel, and a link to the app. Loaded via the pages'
+   `extra_css`. The page header, column width, and card tokens
+   (--site-card-*) are shared with Privacy & Legal in site-page.css.
    ============================================ */
 
-/* ─── Timeline ─── */
 /* `.content-body` prefix: outranks the shared list rules in subpage.css. */
 .content-body .news-list {
-  list-style: none;
-  margin: 0;
+  display: grid;
+  gap: 16px;
+  margin: var(--site-section-gap) 0 0;
   padding: 0;
+  list-style: none;
 }
 
 .content-body .news-item {
-  --news-date-col: 168px;
-  --news-rail-gap: 40px;
-  position: relative;
-  display: grid;
-  grid-template-columns: var(--news-date-col) minmax(0, 1fr);
-  column-gap: var(--news-rail-gap);
   margin: 0;
-  padding: 40px 0;
+  padding: 24px 28px;
+  border: var(--site-card-border);
+  border-radius: var(--site-card-radius);
+  background: var(--color-bg);
+  box-shadow: var(--site-card-shadow);
   scroll-margin-top: 96px;
 }
 
-.content-body .news-item + .news-item {
-  border-top: 1px solid var(--color-border);
+.news-item--launch { --news-accent: #16A34A; --news-accent-soft: #ECFDF3; --news-accent-text: #15803D; }
+.news-item--coming-soon { --news-accent: #D97706; --news-accent-soft: #FFF7E8; --news-accent-text: #B45309; }
+.news-item--update { --news-accent: #2563EB; --news-accent-soft: #EFF4FF; --news-accent-text: #1D4ED8; }
+
+/* Deep link (#<date>-<app>-<kind>): outline the card in its accent. */
+.content-body .news-item:target {
+  border-color: var(--news-accent);
+  box-shadow: 0 0 0 3px var(--news-accent-soft);
 }
 
-/* Vertical rail between the date column and the body. */
-.content-body .news-item::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  inset-inline-start: calc(var(--news-date-col) + var(--news-rail-gap) / 2);
-  width: 1px;
-  background: var(--color-border);
-}
-
-/* Dot on the rail, centered on the date's first line (40px item padding +
-   2px date padding + half of the 22.4px line − half the dot). The ring
-   matches the page background so the dot sits "on top of" the rail. */
-.content-body .news-item::after {
-  content: "";
-  position: absolute;
-  top: 49px;
-  inset-inline-start: calc(var(--news-date-col) + var(--news-rail-gap) / 2 - 4px);
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--news-accent, var(--neutral-40));
-  box-shadow: 0 0 0 4px var(--color-bg);
-}
-
-.news-item--launch { --news-accent: #16A34A; --news-accent-text: #15803D; }
-.news-item--coming-soon { --news-accent: #D97706; --news-accent-text: #B45309; }
-.news-item--update { --news-accent: #2563EB; --news-accent-text: #1D4ED8; }
-
-.content-body .news-date {
-  margin: 0;
-  padding-top: 2px;
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.6;
-  color: var(--color-text-muted);
-  font-variant-numeric: tabular-nums;
-}
-
+/* ─── Card header: icon, then badge + date over the title ─── */
 .news-head {
   display: flex;
   align-items: center;
-  gap: 14px;
-  margin-bottom: 14px;
+  gap: 16px;
 }
 
 .news-icon {
@@ -85,9 +48,9 @@
 
 .news-icon img {
   display: block;
-  width: 48px;
-  height: 48px;
-  border-radius: 11px;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
   box-shadow: 0 0 0 1px rgba(3, 7, 18, 0.06), 0 2px 6px rgba(3, 7, 18, 0.08);
 }
 
@@ -95,20 +58,32 @@
   min-width: 0;
 }
 
-.content-body .news-kind {
-  margin: 0 0 2px;
+.content-body .news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 0 0 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.news-kind {
+  padding: 1px 8px;
+  border-radius: 6px;
+  background: var(--news-accent-soft);
+  color: var(--news-accent-text);
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--news-accent-text, var(--color-text-muted));
 }
 
 .content-body .news-title {
   margin: 0;
   padding: 0;
   border: 0;
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 650;
   line-height: 1.3;
   letter-spacing: -0.01em;
@@ -126,37 +101,43 @@
   text-underline-offset: 3px;
 }
 
+/* ─── Card body ─── */
 .content-body .news-summary {
-  margin: 0;
-  max-width: 62ch;
+  margin: 16px 0 0;
   line-height: 1.6;
 }
 
+/* Release notes: an inset panel with small dot bullets. */
 .content-body .news-notes {
   margin: 16px 0 0;
-  padding: 0;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: var(--color-bg-subtle);
   list-style: none;
-  max-width: 62ch;
   font-size: 15px;
   line-height: 1.55;
-  color: var(--neutral-60);
+  color: var(--neutral-70);
 }
 
 .content-body .news-notes li {
   position: relative;
-  margin: 0 0 6px;
-  padding-inline-start: 18px;
+  margin: 0;
+  padding-inline-start: 16px;
   color: inherit;
+}
+
+.content-body .news-notes li + li {
+  margin-top: 6px;
 }
 
 .content-body .news-notes li::before {
   content: "";
   position: absolute;
-  top: 0.68em;
+  top: 0.62em;
   inset-inline-start: 2px;
-  width: 6px;
-  height: 1.5px;
-  border-radius: 1px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
   background: var(--neutral-40);
 }
 
@@ -164,9 +145,16 @@
   display: inline-block;
   margin-top: 16px;
   font-size: 14px;
-  font-weight: 600;
-  color: var(--color-text-strong);
+  font-weight: 500;
+  color: var(--neutral-60);
   text-decoration: none;
+}
+
+.content-body .news-more:hover,
+.content-body .news-more:focus-visible {
+  color: var(--color-text-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .news-more-arrow {
@@ -178,46 +166,18 @@
   transform: scaleX(-1);
 }
 
-.content-body .news-more:hover,
-.content-body .news-more:focus-visible {
-  color: var(--color-text-strong);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-/* Deep link (#<date>-<app>-<kind>) highlight. */
-.content-body .news-item:target .news-title a {
-  text-decoration: underline;
-  text-decoration-color: var(--news-accent, currentColor);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
-}
-
-.content-body .news-item:target::after {
-  box-shadow: 0 0 0 4px var(--color-bg), 0 0 0 7px var(--neutral-20);
-}
-
-/* ─── Phones / narrow ─── */
+/* ─── Phones ─── */
 @media (max-width: 720px) {
+  .content-body .news-list {
+    gap: 12px;
+  }
+
   .content-body .news-item {
-    display: block;
-    padding: 28px 0;
-  }
-
-  .content-body .news-item::before,
-  .content-body .news-item::after {
-    content: none;
-  }
-
-  .content-body .news-date {
-    margin-bottom: 12px;
-    padding-top: 0;
-    font-size: 13px;
+    padding: 20px;
   }
 
   .news-head {
-    gap: 12px;
-    margin-bottom: 12px;
+    gap: 14px;
   }
 
   .news-icon img {
@@ -227,6 +187,10 @@
   }
 
   .content-body .news-title {
-    font-size: 18px;
+    font-size: 17px;
+  }
+
+  .content-body .news-notes {
+    padding: 12px 14px;
   }
 }

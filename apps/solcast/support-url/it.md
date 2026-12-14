@@ -59,7 +59,7 @@ Apri Impostazioni e tocca il banner «Solcast Premium». Puoi scegliere un piano
 
 ### Come annullo o cambio l'abbonamento?
 
-Sul dispositivo, vai in **Impostazioni > [il tuo nome] > Abbonamenti** e scegli Solcast. Gli abbonamenti si rinnovano automaticamente se non li annulli almeno 24 ore prima della fine del periodo in corso. Premium resta attivo fino alla fine del periodo pagato. Per i dettagli consulta i [Termini di utilizzo](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) di Apple.
+Sul dispositivo, vai in **Impostazioni > [il tuo nome] > Abbonamenti** e scegli Solcast. Gli abbonamenti si rinnovano automaticamente se non li annulli almeno 24 ore prima della fine del periodo in corso. Premium resta attivo fino alla fine del periodo pagato. Consulta i [Termini di utilizzo](/solcast/terms/it/) per tutti i dettagli sull'abbonamento.
 
 ### Mi sono abbonato, ma Premium non compare. Cosa faccio?
 

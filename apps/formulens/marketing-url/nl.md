@@ -212,10 +212,10 @@ Ingrediëntenetiketten zijn geschreven voor scheikundigen, niet voor jou. FormuL
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Vandaag inbegrepen</span>
-      <h3 class="marketing-price-summary">Alle kernfuncties zijn kosteloos beschikbaar.</h3>
-      <p>Scan etiketten, vergelijk producten, controleer routines en bewaar analyses zonder eerst een account aan te maken of een betaalde laag te ontgrendelen.</p>
-      <p class="marketing-price-note">Compatibel met iPhone en iPad op iOS 26.2 of later.</p>
+      <span class="marketing-price-tier">Gratis om te beginnen</span>
+      <h3 class="marketing-price-summary">Elke analyse is gratis en volledig.</h3>
+      <p>Scan etiketten, vergelijk producten, controleer routines en bewaar analyses zonder account. My Goal, met geschiktheidsoordelen, een volglijst voor ingrediënten en beoordelingen in My Shelf, maakt deel uit van het optionele FormuLens Premium.</p>
+      <p class="marketing-price-note">Premium is een automatisch verlengend abonnement met jaar-, halfjaar- en maandplannen, beheerd via je Apple-account. Voor iPhone en iPad op iOS 26.2 of hoger.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacyhouding</span>
@@ -233,6 +233,7 @@ Ingrediëntenetiketten zijn geschreven voor scheikundigen, niet voor jou. FormuL
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/nl/">Bezoek ondersteuning</a>
     <a class="marketing-inline-link" href="/formulens/privacy/nl/">Lees het privacybeleid</a>
+    <a class="marketing-inline-link" href="/formulens/terms/nl/">Lees de gebruiksvoorwaarden</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

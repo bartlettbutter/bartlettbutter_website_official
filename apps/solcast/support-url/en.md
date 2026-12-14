@@ -56,7 +56,7 @@ Open Settings and tap the Solcast Premium banner. You can choose a monthly, 6-mo
 
 ### How do I cancel or change my subscription?
 
-Go to your device's **Settings > your name > Subscriptions**, then choose Solcast. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period. Premium stays active until the end of the period you've paid for. See Apple's [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) for details.
+Go to your device's **Settings > your name > Subscriptions**, then choose Solcast. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period. Premium stays active until the end of the period you've paid for. See the [Terms of Use](/solcast/terms/) for full subscription details.
 
 ### I subscribed, but Premium isn't showing. What should I do?
 

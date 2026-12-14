@@ -197,7 +197,7 @@ Os rótulos de probióticos estão cheios de nomes de cepas, contagens de UFC e 
       <span class="marketing-price-tier">Educativo, não prescritivo</span>
       <h3 class="marketing-price-summary">Ele explica rótulos; nunca diagnostica nem classifica.</h3>
       <p>Escaneie, compare e salve sem conta. O ProbioLens mostra o que foi estudado, não o que vai funcionar para você, para que a decisão continue sendo sua.</p>
-      <p class="marketing-price-note">Compatível com iPhone e iPad no iOS 18.0 ou posterior.</p>
+      <p class="marketing-price-note">A aba My Goals faz parte do ProbioLens Premium, uma assinatura opcional de renovação automática com planos anual, semestral e mensal, gerenciada pela sua Conta Apple. Para iPhone e iPad no iOS 18.0 ou posterior.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Postura de privacidade</span>
@@ -215,6 +215,7 @@ Os rótulos de probióticos estão cheios de nomes de cepas, contagens de UFC e 
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/pt/">Acessar o suporte</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/pt/">Ler a política de privacidade</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/pt/">Ler termos de uso</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

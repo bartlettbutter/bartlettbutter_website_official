@@ -99,8 +99,10 @@
 
       var updateCue = function () {
         var overflowing = wrapper.scrollWidth > wrapper.clientWidth + 1;
-        var atEnd = wrapper.scrollLeft + wrapper.clientWidth >= wrapper.scrollWidth - 1;
+        // scrollLeft is negative in right-to-left pages, so compare its magnitude.
+        var atEnd = Math.abs(wrapper.scrollLeft) + wrapper.clientWidth >= wrapper.scrollWidth - 1;
         hint.classList.toggle('is-visible', overflowing && !atEnd);
+        wrapper.classList.toggle('is-scrollable', overflowing);
       };
 
       wrapper.addEventListener('scroll', updateCue, { passive: true });

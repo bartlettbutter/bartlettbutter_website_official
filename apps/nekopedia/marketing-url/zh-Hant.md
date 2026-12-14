@@ -88,7 +88,7 @@ redirect_from:
       <p>沒有賬戶，沒有分析，沒有廣告。您的照片永遠不會離開您的裝置，品種識別無需連線即可運作。</p>
       <ul class="marketing-list">
         <li>掃描與收藏都儲存在本機</li>
-        <li>無需註冊，且可免費使用</li>
+        <li>無需註冊，且可免費下載</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">今日已包含</span>
-      <h3 class="marketing-price-summary">目前所有功能均可免費使用。</h3>
-      <p>識別品種、閱讀完整資料、儲存收藏、探索地圖，並遊玩兩款遊戲，全都無需賬戶。</p>
-      <p class="marketing-price-note">相容於iOS 18.0或更高版本的iPhone和iPad。</p>
+      <span class="marketing-price-tier">免費開始</span>
+      <h3 class="marketing-price-summary">掃描、品種資料和遊戲均免費。</h3>
+      <p>識別品種、閱讀完整資料、儲存收藏、探索地圖，並遊玩兩款遊戲，全都無需帳戶。生活風格配對和AI藝術屬於可選的Nekopedia Premium。</p>
+      <p class="marketing-price-note">Premium是自動續訂的訂閱，提供年度、6個月和月度方案，透過您的Apple帳號管理。適用於iOS 18.0或更高版本的iPhone和iPad。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隱私姿態</span>
@@ -206,6 +206,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/nekopedia/support/zh-Hant/">前往支援</a>
     <a class="marketing-inline-link" href="/nekopedia/privacy/zh-Hant/">閱讀隱私政策</a>
+    <a class="marketing-inline-link" href="/nekopedia/terms/zh-Hant/">閱讀使用條款</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

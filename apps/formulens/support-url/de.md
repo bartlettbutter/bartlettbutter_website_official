@@ -44,7 +44,15 @@ FormuLens unterstützt 23 Kategorien in fünf Gruppen:
 
 ### Ist FormuLens kostenlos?
 
-Ja. FormuLens ist kostenlos herunterzuladen und alle aktuellen Funktionen sind ohne Kosten verfügbar, ohne Werbung und ohne erforderliches Konto. Möglicherweise führen wir in Zukunft optionale Premium-Funktionen ein.
+Ja. FormuLens ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Inhaltsstoffanalyse, Inhaltsstoffsuche, My Shelf sowie die Ergebnisse von Vergleichen, Routine und Sammlung sind kostenlos und vollständig. FormuLens Premium ist ein optionales Abonnement, das My Goal hinzufügt. Siehe „Was ist FormuLens Premium?" weiter unten.
+
+### Was ist FormuLens Premium?
+
+FormuLens Premium ist ein optionales, automatisch verlängertes Abonnement mit monatlichem, 6-monatigem und jährlichem Tarif. Es schaltet My Goal frei: eine klare Einschätzung, wie gut ein Produkt zu deinen Haut- und Haaranliegen passt, eine Beobachtungsliste, die in Scans und gespeicherten Produkten die Inhaltsstoffe markiert, die du meidest, sowie Eignungsbewertungen für die Produkte in My Shelf, einschließlich der besten Wahl in Vergleichen. Die Preise werden dir vor dem Abschluss auf dem Planbildschirm in deiner Landeswährung angezeigt, und die Zahlung wird deinem Apple Account belastet.
+
+### Wie verwalte, kündige oder stelle ich mein Abonnement wieder her?
+
+Zum Verwalten oder Kündigen öffne in FormuLens die **Einstellungen**, tippe auf das Banner „FormuLens Premium" und wähle **Manage Subscription** (Abo verwalten), oder öffne auf deinem Gerät **Einstellungen → dein Name → Abonnements**. Abonnements verlängern sich automatisch, sofern du nicht spätestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst, und Premium bleibt bis zum Ende dieses Zeitraums aktiv. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm auf **Restore Purchases** (Käufe wiederherstellen) und verwende dabei denselben Apple Account. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/formulens/terms/de/).
 
 ### Brauche ich Internet, um es zu nutzen?
 

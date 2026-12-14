@@ -274,7 +274,7 @@ body {
   margin-bottom: 12px;
 }
 
-.page-toc ul {
+.content-body .page-toc ul {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
@@ -321,6 +321,12 @@ body {
   max-width: 880px;
   margin: 0 auto;
   padding: clamp(44px, 5vw, 56px) clamp(20px, 4vw, 40px) clamp(56px, 7vw, 72px);
+}
+
+/* Support, privacy, and terms pages use the marketing pages' 1120px measure
+   and gutters, so every tab of an app lines up edge to edge. */
+.content-body--doc {
+  max-width: calc(1120px + 2 * 40px);
 }
 
 .content-body h1:first-child {
@@ -428,15 +434,17 @@ body {
   color: var(--color-text-strong);
   background: var(--app-accent-soft, var(--color-bg-subtle));
   font-size: 13px;
+  line-height: 1.45;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  white-space: nowrap;
 }
 
+/* Cells wrap so one long name can't stretch a column across the page; the
+   first column keeps a floor width so labels don't break word by word. */
 .content-body td:first-child {
+  min-width: 9em;
   font-weight: 500;
   color: var(--color-text-strong);
-  white-space: nowrap;
 }
 
 .content-body img {
@@ -551,7 +559,38 @@ body {
 
 .table-wrapper table {
   margin: 0;
-  min-width: 540px;
+}
+
+/* Two-column tables fit a phone screen; wider tables keep a readable minimum
+   and scroll sideways instead of crushing every column. */
+.table-wrapper table:has(th:nth-child(3)) {
+  min-width: 640px;
+  /* Equal columns: automatic sizing hands nearly all the width to whichever
+     column has the longest cell and squeezes the rest into narrow strips. */
+  table-layout: fixed;
+}
+
+.table-wrapper table:has(th:nth-child(4)) {
+  min-width: 800px;
+}
+
+/* While a table scrolls, pin its first column so each row stays labeled. */
+.table-wrapper.is-scrollable th:first-child,
+.table-wrapper.is-scrollable td:first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  border-inline-end: 1px solid var(--color-border);
+}
+
+.table-wrapper.is-scrollable td:first-child {
+  background: var(--color-bg);
+}
+
+.table-wrapper.is-scrollable th:first-child {
+  background:
+    linear-gradient(var(--app-accent-soft, var(--color-bg-subtle)), var(--app-accent-soft, var(--color-bg-subtle))),
+    var(--color-bg);
 }
 
 .table-wrapper th, .table-wrapper td {

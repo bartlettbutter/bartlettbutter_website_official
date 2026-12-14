@@ -197,7 +197,7 @@ Probiyotik etiketleri, mağaza reyonunda anlaşılması zor suş adları, CFU sa
       <span class="marketing-price-tier">Eğitici, buyurgan değil</span>
       <h3 class="marketing-price-summary">Etiketleri açıklar; asla teşhis koymaz ya da sıralamaz.</h3>
       <p>Hesapsız tarayın, karşılaştırın ve kaydedin. ProbioLens size neyin işe yarayacağını değil, neyin çalışıldığını gösterir; böylece karar size kalır.</p>
-      <p class="marketing-price-note">iOS 18.0 veya üzeri iPhone ve iPad ile uyumlu.</p>
+      <p class="marketing-price-note">My Goals (Hedeflerim) sekmesi; yıllık, 6 aylık ve aylık planlarla otomatik yenilenen ve Apple Hesabınız üzerinden yönetilen isteğe bağlı ProbioLens Premium aboneliğinin bir parçasıdır. iOS 18.0 veya üzeri iPhone ve iPad için.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Gizlilik duruşu</span>
@@ -215,6 +215,7 @@ Probiyotik etiketleri, mağaza reyonunda anlaşılması zor suş adları, CFU sa
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/tr/">Desteğe gidin</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/tr/">Gizlilik politikasını okuyun</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/tr/">Kullanım koşullarını okuyun</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

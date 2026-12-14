@@ -59,7 +59,7 @@ Abre Ajustes y toca el banner «Solcast Premium». Puedes elegir un plan mensual
 
 ### ¿Cómo cancelo o cambio mi suscripción?
 
-En tu dispositivo, ve a **Ajustes > [tu nombre] > Suscripciones** y elige Solcast. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes del final del periodo actual. Premium sigue activo hasta el final del periodo pagado. Consulta las [Condiciones de uso](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) de Apple para más detalles.
+En tu dispositivo, ve a **Ajustes > [tu nombre] > Suscripciones** y elige Solcast. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes del final del periodo actual. Premium sigue activo hasta el final del periodo pagado. Consulta los [Términos de uso](/solcast/terms/es/) para ver todos los detalles de la suscripción.
 
 ### Me suscribí, pero no veo Premium. ¿Qué hago?
 

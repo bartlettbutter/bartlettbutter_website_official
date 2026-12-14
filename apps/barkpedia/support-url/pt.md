@@ -25,7 +25,15 @@ Não para a maior parte da experiência. A identificação de raças, os favorit
 
 ### O Barkpedia é realmente gratuito?
 
-Sim. O Barkpedia é gratuito para baixar e todos os recursos atuais estão disponíveis sem custo, sem anúncios e sem conta. Podemos introduzir recursos premium opcionais no futuro.
+Sim. O Barkpedia é gratuito para baixar, sem anúncios e sem conta. Os escaneamentos de raças, os perfis de raças, Favoritos, Explorar, Minha coleção, o Quiz de raças, as Curiosidades caninas e o seu melhor resultado do Raça sob medida são gratuitos. O Barkpedia Premium é uma assinatura opcional que adiciona mais. Veja "O que é o Barkpedia Premium?" abaixo.
+
+### O que é o Barkpedia Premium?
+
+O Barkpedia Premium é uma assinatura opcional de renovação automática com planos mensal, semestral e anual. Ele desbloqueia os seus cinco melhores resultados do Raça sob medida, com porcentagens de compatibilidade e medidores de características, e retratos em Arte IA do seu cão em seis estilos: Anime, Realeza, Super-herói, Astronauta, Chef e Detetive. A Arte IA usa a Apple Intelligence e só funciona nos dispositivos compatíveis. Os preços aparecem na sua moeda local na tela de planos antes de você assinar, e o pagamento é cobrado na sua Conta Apple.
+
+### Como gerencio, cancelo ou restauro minha assinatura?
+
+Para gerenciar ou cancelar, abra as **Configurações** do Barkpedia e toque em **Gerenciar assinatura**, ou vá em **Ajustes → seu nome → Assinaturas** no seu dispositivo. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual, e o Premium continua ativo até o fim desse período. Para restaurar o Premium em um novo dispositivo ou após reinstalar, toque em **Restaurar compras** na tela de planos, usando a mesma Conta Apple. Os pedidos de reembolso são tratados pela Apple. Consulte os [Termos de Uso](/barkpedia/terms/pt/) para ver todos os detalhes da assinatura.
 
 ### Quantas raças o Barkpedia pode reconhecer?
 

@@ -7,7 +7,7 @@ lang: tr
 permalink: /journeyfolio/terms/tr/
 ---
 
-**Yürürlük Tarihi:** 8 Kasım 2026
+**Yürürlük Tarihi:** 13 Aralık 2026
 
 Bu Kullanım Koşulları ("Koşullar"), Bartlett Butter tarafından geliştirilen Journeyfolio ("uygulama") için geçerlidir. Uygulamayı indirerek veya kullanarak bu Koşulları kabul etmiş olursunuz. [Gizlilik Politikamız](/journeyfolio/privacy/tr/), uygulamanın bilgilerinizi nasıl ele aldığını açıklar.
 
@@ -26,12 +26,12 @@ Journeyfolio'yu indirmek ücretsizdir ve en fazla 10 geziyi ücretsiz olarak pla
 - Otomatik yenileme, mevcut dönemin bitiminden en az 24 saat önce kapatılmadığı sürece aboneliğiniz otomatik olarak yenilenir.
 - Yenileme ücreti, mevcut dönemin bitiminden önceki 24 saat içinde planınızın fiyatı üzerinden Apple Hesabınızdan tahsil edilir.
 - Planınızın fiyatı değişirse Apple sizi önceden bilgilendirir ve gerektiğinde yeni fiyat uygulanmadan önce onayınızı ister.
-- Ücretsiz deneme sunuluyorsa, abonelik satın aldığınızda denemenin kullanılmayan kısmı sona erer.
-- Premium, Apple Hesabınıza bağlıdır ve aynı hesapla oturum açılmış iPhone ve iPad cihazlarınızda kullanılabilir.
+- Journeyfolio Premium şu anda ücretsiz deneme veya başka bir tanıtım teklifi içermez.
+- Premium, Apple Hesabınıza bağlıdır ve aynı hesapla oturum açılmış iPhone ve iPad cihazlarınızda kullanılabilir. Yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için Premium plan ekranında Restore Purchases'a (Satın Alımları Geri Yükle) dokunun.
 
 ## Aboneliğinizi Yönetme ve İptal Etme
 
-İstediğiniz zaman cihazınızda **Ayarlar → adınız → Abonelikler** bölümünden veya App Store'da hesabınızın altından plan değiştirebilir ya da iptal edebilirsiniz. İptal, bir sonraki yenilemeyi durdurur; Premium mevcut faturalandırma döneminin sonuna kadar etkin kalır. Uygulamayı silmek aboneliğinizi iptal etmez.
+İstediğiniz zaman cihazınızda **Ayarlar → adınız → Abonelikler** bölümünden, uygulamanın Settings bölümünde Premium bannerındaki **Manage Subscription**'a (Aboneliği Yönet) dokunarak veya App Store'da hesabınızın altından plan değiştirebilir ya da iptal edebilirsiniz. İptal, bir sonraki yenilemeyi durdurur; Premium mevcut faturalandırma döneminin sonuna kadar etkin kalır. Uygulamayı silmek aboneliğinizi iptal etmez.
 
 ## Para İadeleri
 

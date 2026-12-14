@@ -25,7 +25,15 @@ No per la maggior parte dell'esperienza. L'identificazione delle razze, i prefer
 
 ### Barkpedia è davvero gratuito?
 
-Sì. Barkpedia è gratuito da scaricare e tutte le funzioni attuali sono disponibili senza costi, senza pubblicità e senza account. In futuro potremmo introdurre funzioni premium opzionali.
+Sì. Barkpedia è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle razze, profili delle razze, Preferiti, Esplora, La mia collezione, il Quiz delle Razze, le Curiosità Cinofile e il tuo miglior risultato di Razza su misura sono tutti gratuiti. Barkpedia Premium è un abbonamento opzionale che aggiunge altre funzioni. Vedi "Cos'è Barkpedia Premium?" qui sotto.
+
+### Cos'è Barkpedia Premium?
+
+Barkpedia Premium è un abbonamento opzionale a rinnovo automatico con piani mensile, semestrale e annuale. Sblocca tutti e cinque i tuoi migliori risultati di Razza su misura, con percentuali di affinità e indicatori dei tratti, e i ritratti Arte IA del tuo cane in sei stili: Anime, Reale, Supereroe, Astronauta, Chef e Detective. Arte IA è realizzata con Apple Intelligence e funziona solo sui dispositivi che la supportano. I prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti, e il pagamento viene addebitato sul tuo Account Apple.
+
+### Come gestisco, annullo o ripristino il mio abbonamento?
+
+Per gestire o annullare, apri **Impostazioni** in Barkpedia e tocca **Gestisci abbonamento**, oppure vai in **Impostazioni → il tuo nome → Abbonamenti** sul tuo dispositivo. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso, e Premium resta attivo fino alla fine di quel periodo. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca **Ripristina acquisti** nella schermata dei piani, con lo stesso Account Apple. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/barkpedia/terms/it/) per tutti i dettagli sull'abbonamento.
 
 ### Quante razze può riconoscere Barkpedia?
 

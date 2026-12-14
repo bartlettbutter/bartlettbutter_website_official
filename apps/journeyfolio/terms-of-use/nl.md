@@ -7,7 +7,7 @@ lang: nl
 permalink: /journeyfolio/terms/nl/
 ---
 
-**Ingangsdatum:** 8 november 2026
+**Ingangsdatum:** 13 december 2026
 
 Deze gebruiksvoorwaarden ("Voorwaarden") zijn van toepassing op Journeyfolio ("de app"), ontwikkeld door Bartlett Butter. Door de app te downloaden of te gebruiken, gaat u akkoord met deze Voorwaarden. Ons [privacybeleid](/journeyfolio/privacy/nl/) legt uit hoe de app met uw informatie omgaat.
 
@@ -26,12 +26,12 @@ Journeyfolio is gratis te downloaden en u kunt kosteloos tot 10 reizen plannen, 
 - Uw abonnement wordt automatisch verlengd, tenzij automatisch verlengen ten minste 24 uur vóór het einde van de huidige periode wordt uitgeschakeld.
 - De verlenging wordt binnen 24 uur vóór het einde van de huidige periode in rekening gebracht bij uw Apple Account, tegen de prijs van uw abonnement.
 - Als de prijs van uw abonnement verandert, brengt Apple u daarvan vooraf op de hoogte en vraagt Apple, waar vereist, uw toestemming voordat de nieuwe prijs geldt.
-- Als er een gratis proefperiode wordt aangeboden, vervalt het ongebruikte deel daarvan zodra u een abonnement aanschaft.
-- Premium is gekoppeld aan uw Apple Account en is beschikbaar op uw iPhone en iPad die met hetzelfde account zijn ingelogd.
+- Journeyfolio Premium bevat momenteel geen gratis proefperiode of andere introductieaanbieding.
+- Premium is gekoppeld aan uw Apple Account en is beschikbaar op uw iPhone en iPad die met hetzelfde account zijn ingelogd. Om het op een nieuw apparaat of na een herinstallatie te herstellen, tikt u op het Premium-plannenscherm op Aankopen herstellen.
 
 ## Uw abonnement beheren en opzeggen
 
-U kunt op elk moment van abonnement wisselen of opzeggen via **Instellingen → uw naam → Abonnementen** op uw apparaat, of in de App Store onder uw account. Opzeggen stopt de volgende verlenging; Premium blijft actief tot het einde van de huidige factureringsperiode. Het verwijderen van de app zegt uw abonnement niet op.
+U kunt op elk moment van abonnement wisselen of opzeggen via **Instellingen → uw naam → Abonnementen** op uw apparaat, door in de Instellingen van de app op **Abonnement beheren** op de Premium-banner te tikken, of in de App Store onder uw account. Opzeggen stopt de volgende verlenging; Premium blijft actief tot het einde van de huidige factureringsperiode. Het verwijderen van de app zegt uw abonnement niet op.
 
 ## Terugbetalingen
 

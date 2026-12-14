@@ -6,7 +6,7 @@ app_description: "Terms of Use"
 permalink: /journeyfolio/terms/
 ---
 
-**Effective Date:** November 8, 2026
+**Effective Date:** December 13, 2026
 
 These Terms of Use ("Terms") apply to Journeyfolio ("the app"), developed by Bartlett Butter. By downloading or using the app, you agree to these Terms. Our [Privacy Policy](/journeyfolio/privacy/) explains how the app handles your information.
 
@@ -25,12 +25,12 @@ Journeyfolio is free to download and lets you plan up to 10 trips at no cost, wi
 - Your subscription renews automatically unless auto-renew is turned off at least 24 hours before the end of the current period.
 - Your Apple Account is charged for the renewal within 24 hours before the end of the current period, at the price of your plan.
 - If the price of your plan changes, Apple notifies you in advance and, where required, asks for your consent before the new price applies.
-- If a free trial is offered, any unused portion of it ends when you purchase a subscription.
-- Premium is linked to your Apple Account and is available on your iPhone and iPad devices signed in to the same account.
+- Journeyfolio Premium does not currently include a free trial or other introductory offer.
+- Premium is linked to your Apple Account and is available on your iPhone and iPad devices signed in to the same account. To restore it on a new device or after reinstalling, tap Restore Purchases on the Premium plan screen.
 
 ## Managing and Canceling Your Subscription
 
-You can switch plans or cancel anytime in **Settings → your name → Subscriptions** on your device, or in the App Store under your account. Canceling stops the next renewal; Premium stays active until the end of the current billing period. Deleting the app does not cancel your subscription.
+You can switch plans or cancel anytime in **Settings → your name → Subscriptions** on your device, by tapping **Manage Subscription** on the Premium banner in the app's Settings, or in the App Store under your account. Canceling stops the next renewal; Premium stays active until the end of the current billing period. Deleting the app does not cancel your subscription.
 
 ## Refunds
 

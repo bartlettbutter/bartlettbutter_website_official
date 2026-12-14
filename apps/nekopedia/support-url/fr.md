@@ -25,7 +25,15 @@ L'identification des races, les favoris et les profils intégrés des 48 races f
 
 ### Nekopedia est-il gratuit ?
 
-Oui. Nekopedia est gratuit à télécharger et toutes les fonctionnalités actuelles sont disponibles sans frais, sans publicité et sans compte requis. Nous pourrions proposer des fonctionnalités premium optionnelles à l'avenir.
+Oui. Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les fiches de race, Favoris, Explorer, Ma collection, le Quiz des Races et les Anecdotes Félines sont tous gratuits. Nekopedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Nekopedia Premium ? » ci-dessous.
+
+### Qu'est-ce que Nekopedia Premium ?
+
+Nekopedia Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque Compatibilité mode de vie, qui, à partir de 10 questions rapides, vous indique les cinq races les mieux adaptées à votre foyer, ainsi que des portraits Art IA de votre chat dans six styles. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
+
+### Comment gérer, annuler ou restaurer mon abonnement ?
+
+Pour gérer ou annuler, ouvrez les **Réglages** de Nekopedia et touchez **Gérer l'abonnement** sur la bannière Premium, ou allez dans **Réglages → votre nom → Abonnements** sur votre appareil. Les abonnements se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours, et Premium reste actif jusqu'à la fin de cette période. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restaurer les achats** sur l'écran des formules, avec le même compte Apple. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/nekopedia/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Combien de races Nekopedia peut-il identifier ?
 

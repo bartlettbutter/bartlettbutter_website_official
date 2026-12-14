@@ -211,14 +211,14 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">今日包含</span>
-      <h3 class="marketing-price-summary">所有核心功能均免費提供。</h3>
-      <p>掃描標籤、對比產品、檢查護膚流程並儲存分析，無需先建立賬戶或解鎖付費層級。</p>
-      <p class="marketing-price-note">相容執行 iOS 26.2 或更高版本的 iPhone 和 iPad。</p>
+      <span class="marketing-price-tier">免費開始</span>
+      <h3 class="marketing-price-summary">每項分析都免費且完整。</h3>
+      <p>掃描標籤、對比產品、檢查護膚流程並儲存分析，無需帳戶。「My Goal」（我的目標）提供適合度結論、成分關注清單和產品架評分，屬於可選的 FormuLens 進階版。</p>
+      <p class="marketing-price-note">進階版是自動續訂的訂閱，提供年度、6 個月和月度方案，透過你的 Apple 帳號管理。適用於 iOS 26.2 或更高版本的 iPhone 和 iPad。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隱私立場</span>
-      <h3 class="marketing-price-summary">沒有伺服器。沒有云端。沒有追蹤。</h3>
+      <h3 class="marketing-price-summary">沒有伺服器。沒有雲端。沒有追蹤。</h3>
       <p>你的照片永遠不會離開你的裝置。識別和分析都在本地進行。</p>
       <p class="marketing-price-note"><a href="/formulens/privacy/zh-Hant/">閱讀隱私政策</a></p>
     </article>
@@ -232,6 +232,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/zh-Hant/">訪問支援</a>
     <a class="marketing-inline-link" href="/formulens/privacy/zh-Hant/">閱讀隱私政策</a>
+    <a class="marketing-inline-link" href="/formulens/terms/zh-Hant/">閱讀使用條款</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

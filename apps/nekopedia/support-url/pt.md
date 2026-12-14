@@ -25,7 +25,15 @@ A identificação de raças, os favoritos e os perfis integrados das 48 raças f
 
 ### O Nekopedia é gratuito?
 
-Sim. O Nekopedia é gratuito para baixar e todos os recursos atuais estão disponíveis sem custo, sem anúncios e sem conta. Podemos introduzir recursos premium opcionais no futuro.
+Sim. O Nekopedia é gratuito para baixar, sem anúncios e sem conta. Os escaneamentos de raças, os detalhes das raças, Favoritos, Explorar, Minha coleção, o Quiz de fotos e o Trivia de gatos são gratuitos. O Nekopedia Premium é uma assinatura opcional que adiciona mais. Veja "O que é o Nekopedia Premium?" abaixo.
+
+### O que é o Nekopedia Premium?
+
+O Nekopedia Premium é uma assinatura opcional de renovação automática com planos mensal, semestral e anual. Ele desbloqueia a Afinidade de estilo de vida, que, a partir de 10 perguntas rápidas, mostra as cinco raças que melhor combinam com a sua casa, e retratos em Arte IA do seu gato em seis estilos. A Arte IA usa a Apple Intelligence e só funciona nos dispositivos compatíveis. Os preços aparecem na sua moeda local na tela de planos antes de você assinar, e o pagamento é cobrado na sua Conta Apple.
+
+### Como gerencio, cancelo ou restauro minha assinatura?
+
+Para gerenciar ou cancelar, abra os **Ajustes** do Nekopedia e toque em **Gerenciar assinatura** no banner Premium, ou vá em **Ajustes → seu nome → Assinaturas** no seu dispositivo. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual, e o Premium continua ativo até o fim desse período. Para restaurar o Premium em um novo dispositivo ou após reinstalar, toque em **Restaurar compras** na tela de planos, usando a mesma Conta Apple. Os pedidos de reembolso são tratados pela Apple. Consulte os [Termos de Uso](/nekopedia/terms/pt/) para ver todos os detalhes da assinatura.
 
 ### Quantas raças o Nekopedia pode identificar?
 

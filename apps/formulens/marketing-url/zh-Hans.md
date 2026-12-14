@@ -212,10 +212,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">现已包含</span>
-      <h3 class="marketing-price-summary">所有核心功能均可免费使用。</h3>
-      <p>扫描标签、对比产品、检查护肤流程并保存分析结果，无需先创建账户或解锁付费版本。</p>
-      <p class="marketing-price-note">兼容 iOS 26.2 或更高版本的 iPhone 和 iPad。</p>
+      <span class="marketing-price-tier">免费开始</span>
+      <h3 class="marketing-price-summary">每项分析都免费且完整。</h3>
+      <p>扫描标签、对比产品、检查护肤流程并保存分析结果，无需账户。“My Goal”（我的目标）提供适合度结论、成分关注清单和产品架评级，属于可选的 FormuLens 高级版。</p>
+      <p class="marketing-price-note">高级版是自动续订的订阅，提供年度、6 个月和月度方案，通过你的 Apple 账户管理。适用于 iOS 26.2 或更高版本的 iPhone 和 iPad。</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">隐私立场</span>
@@ -233,6 +233,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/zh-Hans/">访问支持</a>
     <a class="marketing-inline-link" href="/formulens/privacy/zh-Hans/">阅读隐私政策</a>
+    <a class="marketing-inline-link" href="/formulens/terms/zh-Hans/">阅读使用条款</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

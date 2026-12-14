@@ -88,7 +88,7 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
       <p>Geen accounts, geen analyse, geen advertenties. Je foto's verlaten nooit je apparaat en rasherkenning werkt zonder verbinding.</p>
       <ul class="marketing-list">
         <li>Scans en favorieten blijven lokaal opgeslagen</li>
-        <li>Niets om je voor aan te melden en gratis te gebruiken</li>
+        <li>Niets om je voor aan te melden en gratis te downloaden</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Vandaag inbegrepen</span>
-      <h3 class="marketing-price-summary">Alle huidige functies zijn kosteloos beschikbaar.</h3>
-      <p>Herken rassen, lees volledige profielen, bewaar favorieten, verken de kaart en speel beide spellen zonder account.</p>
-      <p class="marketing-price-note">Compatibel met iPhone en iPad op iOS 18.0 of hoger.</p>
+      <span class="marketing-price-tier">Gratis om te beginnen</span>
+      <h3 class="marketing-price-summary">Scans, profielen en spellen zijn gratis.</h3>
+      <p>Herken rassen, lees volledige profielen, bewaar favorieten, verken de kaart en speel beide spellen zonder account. Leefstijlmatch en AI-kunst maken deel uit van het optionele Nekopedia Premium.</p>
+      <p class="marketing-price-note">Premium is een automatisch verlengend abonnement met jaar-, halfjaar- en maandplannen, beheerd via je Apple-account. Voor iPhone en iPad op iOS 18.0 of hoger.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Privacyhouding</span>
@@ -206,6 +206,7 @@ Maak een foto van een willekeurige kat en Nekopedia benoemt het ras, en opent ve
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/nekopedia/support/nl/">Ga naar ondersteuning</a>
     <a class="marketing-inline-link" href="/nekopedia/privacy/nl/">Lees het privacybeleid</a>
+    <a class="marketing-inline-link" href="/nekopedia/terms/nl/">Lees de gebruiksvoorwaarden</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

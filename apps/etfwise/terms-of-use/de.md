@@ -7,7 +7,7 @@ lang: de
 permalink: /etfwise/terms/de/
 ---
 
-**Gültig ab:** 8. November 2026
+**Gültig ab:** 13. Dezember 2026
 
 Diese Nutzungsbedingungen („Bedingungen") gelten für ETFWise („die App"), entwickelt von Bartlett Butter. Indem Sie die App herunterladen oder nutzen, stimmen Sie diesen Bedingungen zu. Unsere [Datenschutzrichtlinie](/etfwise/privacy/de/) erklärt, wie die App mit Ihren Informationen umgeht.
 
@@ -17,7 +17,7 @@ ETFWise wird Ihnen nicht verkauft, sondern lizenziert, und zwar gemäß Apples [
 
 ## Kostenlose Funktionen und Premium
 
-ETFWise ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Tägliche Auswahl, Markt-Briefing, Suche und Fondsdetails sind kostenlos. ETFWise Premium bietet zusätzlich den Screener, der mehr als 480 ETFs nach Regeln filtert, die Sie festlegen.
+ETFWise ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Tägliche Auswahl, Markt-Briefing, Suche, Fondsdetails und eine tägliche Zusammenfassung für bis zu 3 Fonds sind kostenlos. ETFWise Premium bietet zusätzlich den Screener, der 480 ETFs nach Regeln filtert, die Sie festlegen, eigene Benachrichtigungen mit bis zu 20 Regeln sowie eine tägliche Zusammenfassung für bis zu 25 Fonds.
 
 ## Automatisch verlängerte Abonnements
 
@@ -26,7 +26,7 @@ ETFWise ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Tägliche Au
 - Ihr Abonnement verlängert sich automatisch, sofern die automatische Verlängerung nicht spätestens 24 Stunden vor Ende des aktuellen Zeitraums deaktiviert wird.
 - Die Verlängerung wird Ihrem Apple Account innerhalb von 24 Stunden vor Ende des aktuellen Zeitraums zum Preis Ihres Tarifs belastet.
 - Ändert sich der Preis Ihres Tarifs, benachrichtigt Apple Sie im Voraus und bittet Sie, sofern erforderlich, um Ihre Zustimmung, bevor der neue Preis gilt.
-- Ist eine kostenlose Testphase oder ein anderes Einführungsangebot für Sie verfügbar, wird es auf dem Planbildschirm angezeigt. Der ungenutzte Teil einer kostenlosen Testphase endet, sobald Sie ein Abonnement abschließen.
+- ETFWise Premium umfasst derzeit keine kostenlose Testphase und kein anderes Einführungsangebot.
 - Premium ist an Ihren Apple Account gebunden und auf Ihren iPhone- und iPad-Geräten verfügbar, die mit demselben Account angemeldet sind. Um es auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippen Sie in der App auf „Käufe wiederherstellen".
 
 ## Abonnement verwalten und kündigen

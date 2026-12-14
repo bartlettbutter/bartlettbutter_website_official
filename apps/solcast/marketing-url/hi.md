@@ -215,7 +215,7 @@ Solcast आपके लिए मौसम पढ़ता है और बत
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/hi/">सहायता</a>
     <a class="marketing-inline-link" href="/solcast/privacy/hi/">गोपनीयता नीति</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">उपयोग की शर्तें</a>
+    <a class="marketing-inline-link" href="/solcast/terms/hi/">उपयोग की शर्तें पढ़ें</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

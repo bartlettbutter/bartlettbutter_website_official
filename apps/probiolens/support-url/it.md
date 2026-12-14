@@ -37,7 +37,15 @@ ProbioLens legge etichette nutrizionali in inglese per prodotti probiotici, preb
 
 ### ProbioLens è gratuito?
 
-Sì. ProbioLens è gratuito da scaricare e tutte le funzioni attuali sono disponibili senza costi, senza pubblicità e senza account. In futuro potremmo introdurre funzioni premium opzionali.
+Sì. ProbioLens è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle etichette, libreria degli ingredienti, cronologia delle scansioni e confronti tra prodotti sono tutti gratuiti. ProbioLens Premium è un abbonamento opzionale che aggiunge la scheda My Goals (I miei obiettivi). Vedi "Cos'è ProbioLens Premium?" qui sotto.
+
+### Cos'è ProbioLens Premium?
+
+ProbioLens Premium è un abbonamento opzionale a rinnovo automatico con piani mensile, semestrale e annuale. Sblocca la scheda My Goals (I miei obiettivi): scegli tra 12 obiettivi di acquisto, come il supporto immunitario o l'assunzione di antibiotici, e ottieni una guida per ciascun obiettivo (ceppi studiati, quantità e cosa cercare in etichetta), oltre a note su sicurezza e idoneità basate sui dati che scegli di aggiungere, come età, farmaci, allergie e alimentazione. Se l'abbonamento termina, i tuoi obiettivi e i tuoi dati restano salvati sul dispositivo e tornano attivi se ti abboni di nuovo. I prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti, e il pagamento viene addebitato sul tuo Account Apple.
+
+### Come gestisco, annullo o ripristino il mio abbonamento?
+
+Per gestire o annullare, apri **Impostazioni** in ProbioLens e tocca **Manage Subscription** (gestisci abbonamento) sul banner Premium, oppure vai in **Impostazioni → il tuo nome → Abbonamenti** sul tuo dispositivo. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso, e Premium resta attivo fino alla fine di quel periodo. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca **Restore Purchases** (ripristina acquisti) nella schermata dei piani, con lo stesso Account Apple. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/probiolens/terms/it/) per tutti i dettagli sull'abbonamento.
 
 ### Serve internet per usarlo?
 

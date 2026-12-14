@@ -37,7 +37,15 @@ ProbioLens liest englischsprachige Supplement-Facts-Etiketten für probiotische,
 
 ### Ist ProbioLens kostenlos?
 
-Ja. ProbioLens ist kostenlos und alle aktuellen Funktionen sind ohne Kosten verfügbar, ohne Werbung und ohne Konto. Möglicherweise führen wir in Zukunft optionale Premium-Funktionen ein.
+Ja. ProbioLens ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Etikettenscans, die Inhaltsstoffbibliothek, dein Scanverlauf und Produktvergleiche sind kostenlos. ProbioLens Premium ist ein optionales Abonnement, das den Tab My Goals hinzufügt. Siehe „Was ist ProbioLens Premium?" weiter unten.
+
+### Was ist ProbioLens Premium?
+
+ProbioLens Premium ist ein optionales, automatisch verlängertes Abonnement mit monatlichem, 6-monatigem und jährlichem Tarif. Es schaltet den Tab My Goals frei: Wähle aus 12 Einkaufszielen, etwa Unterstützung des Immunsystems oder Antibiotika-Einnahme, und erhalte zu jedem Ziel einen Leitfaden (untersuchte Stämme, Mengen und worauf du auf dem Etikett achten solltest) sowie Hinweise zu Sicherheit und Eignung auf Grundlage von Angaben, die du selbst hinzufügst, etwa dein Alter, deine Medikamente, Allergien und Ernährungsweise. Endet dein Abonnement, bleiben deine Ziele und Angaben auf deinem Gerät gespeichert und stehen wieder zur Verfügung, wenn du erneut ein Abonnement abschließt. Die Preise werden dir vor dem Abschluss auf dem Planbildschirm in deiner Landeswährung angezeigt, und die Zahlung wird deinem Apple Account belastet.
+
+### Wie verwalte, kündige oder stelle ich mein Abonnement wieder her?
+
+Zum Verwalten oder Kündigen öffne in ProbioLens die **Einstellungen** und tippe im Premium-Banner auf **Manage Subscription** (Abo verwalten), oder öffne auf deinem Gerät **Einstellungen → dein Name → Abonnements**. Abonnements verlängern sich automatisch, sofern du nicht spätestens 24 Stunden vor Ende des aktuellen Zeitraums kündigst, und Premium bleibt bis zum Ende dieses Zeitraums aktiv. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm auf **Restore Purchases** (Käufe wiederherstellen) und verwende dabei denselben Apple Account. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/probiolens/terms/de/).
 
 ### Brauche ich das Internet dafür?
 

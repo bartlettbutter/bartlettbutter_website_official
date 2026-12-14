@@ -197,7 +197,7 @@ redirect_from:
       <span class="marketing-price-tier">Образовательный, не предписывающий</span>
       <h3 class="marketing-price-summary">Он объясняет этикетки; он никогда не ставит диагнозов и не составляет рейтингов.</h3>
       <p>Сканируйте, сравнивайте и сохраняйте без аккаунта. ProbioLens показывает, что изучалось, а не то, что сработает для вас, поэтому решение остаётся за вами.</p>
-      <p class="marketing-price-note">Совместимо с iPhone и iPad на iOS 18.0 или новее.</p>
+      <p class="marketing-price-note">Вкладка My Goals («Мои цели») входит в необязательный ProbioLens Premium — подписку с автоматическим продлением с годовым, шестимесячным и месячным планами, управляемую через ваш Аккаунт Apple. Для iPhone и iPad на iOS 18.0 или новее.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Подход к конфиденциальности</span>
@@ -215,6 +215,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/ru/">Перейти в поддержку</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/ru/">Читать политику конфиденциальности</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/ru/">Читать условия использования</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

@@ -292,7 +292,7 @@
   {% endif %}
 
   <!-- Main content -->
-  <main id="main" class="content-body{% if page.site_page %} content-body--site content-body--{{ url_parts[1] }}{% endif %}"{% if page_kind != "" or page.toc %} data-toc="true"{% endif %} tabindex="-1">
+  <main id="main" class="content-body{% if page.site_page %} content-body--site content-body--{{ url_parts[1] }}{% elsif section != "marketing" %} content-body--doc{% endif %}"{% if page_kind != "" or page.toc %} data-toc="true"{% endif %} tabindex="-1">
     {{ content }}
   </main>
 

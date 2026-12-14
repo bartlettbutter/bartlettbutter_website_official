@@ -7,7 +7,7 @@ lang: fr
 permalink: /etfwise/terms/fr/
 ---
 
-**Date d'entrée en vigueur :** 8 novembre 2026
+**Date d'entrée en vigueur :** 13 décembre 2026
 
 Les présentes Conditions d'utilisation (les « Conditions ») s'appliquent à ETFWise (« l'application »), développée par Bartlett Butter. En téléchargeant ou en utilisant l'application, vous acceptez ces Conditions. Notre [Politique de confidentialité](/etfwise/privacy/fr/) explique comment l'application traite vos informations.
 
@@ -17,7 +17,7 @@ L'application ETFWise vous est concédée sous licence, et non vendue, conformé
 
 ## Fonctionnalités Gratuites et Premium
 
-ETFWise est gratuit à télécharger, sans publicité et sans compte. Les sélections quotidiennes, le briefing du marché, la recherche et les détails des fonds sont gratuits. ETFWise Premium ajoute le Screener, qui filtre plus de 480 ETF selon les règles que vous définissez.
+ETFWise est gratuit à télécharger, sans publicité et sans compte. Les sélections quotidiennes, le briefing du marché, la recherche, les détails des fonds et un résumé quotidien de 3 fonds au maximum sont gratuits. ETFWise Premium ajoute le Screener, qui filtre 480 ETF selon les règles que vous définissez ; des alertes personnalisées, avec jusqu'à 20 règles ; et un résumé quotidien de 25 fonds au maximum.
 
 ## Abonnements à Renouvellement Automatique
 
@@ -26,7 +26,7 @@ ETFWise est gratuit à télécharger, sans publicité et sans compte. Les sélec
 - Votre abonnement se renouvelle automatiquement, sauf si le renouvellement automatique est désactivé au moins 24 heures avant la fin de la période en cours.
 - Le renouvellement est débité de votre compte Apple dans les 24 heures précédant la fin de la période en cours, au prix de votre forfait.
 - Si le prix de votre forfait change, Apple vous en informe à l'avance et, si nécessaire, vous demande votre consentement avant l'application du nouveau prix.
-- Tout essai gratuit ou autre offre d'introduction disponible pour vous est indiqué sur l'écran des formules. Toute partie non utilisée d'un essai gratuit prend fin lorsque vous achetez un abonnement.
+- ETFWise Premium n'inclut actuellement aucun essai gratuit ni aucune autre offre d'introduction.
 - Premium est associé à votre compte Apple et disponible sur vos iPhone et iPad connectés au même compte. Pour le restaurer sur un nouvel appareil ou après une réinstallation, touchez Restaurer les achats dans l'application.
 
 ## Gérer et Annuler votre Abonnement

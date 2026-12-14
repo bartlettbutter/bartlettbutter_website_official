@@ -215,7 +215,7 @@ Solcast leest het weer voor je en vertelt wat het betekent voor je dag: wat je a
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/solcast/support/nl/">Naar ondersteuning</a>
     <a class="marketing-inline-link" href="/solcast/privacy/nl/">Lees het privacybeleid</a>
-    <a class="marketing-inline-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Gebruiksvoorwaarden</a>
+    <a class="marketing-inline-link" href="/solcast/terms/nl/">Lees de gebruiksvoorwaarden</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

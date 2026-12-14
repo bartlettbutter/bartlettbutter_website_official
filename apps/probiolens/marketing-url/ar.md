@@ -197,7 +197,7 @@ redirect_from:
       <span class="marketing-price-tier">تعليمي لا توجيهي</span>
       <h3 class="marketing-price-summary">يشرح الملصقات؛ ولا يشخّص أو يرتّب أبداً.</h3>
       <p>امسح وقارن واحفظ دون حساب. يُظهر ProbioLens ما جرت دراسته، لا ما سينجح معك، ليبقى القرار لك.</p>
-      <p class="marketing-price-note">متوافق مع iPhone و iPad على iOS 18.0 أو أحدث.</p>
+      <p class="marketing-price-note">علامة تبويب My Goals (أهدافي) جزء من ProbioLens Premium الاختياري، وهو اشتراك يتجدد تلقائيًا بخطط سنوية ونصف سنوية وشهرية، ويُدار عبر حساب Apple الخاص بك. لأجهزة iPhone و iPad على iOS 18.0 أو أحدث.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">موقف الخصوصية</span>
@@ -215,6 +215,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/ar/">زيارة الدعم</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/ar/">اقرأ سياسة الخصوصية</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/ar/">اقرأ شروط الاستخدام</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

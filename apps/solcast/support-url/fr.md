@@ -59,7 +59,7 @@ Ouvrez les Réglages et touchez la bannière « Solcast Premium ». Vous pouvez 
 
 ### Comment résilier ou modifier mon abonnement ?
 
-Sur votre appareil, allez dans **Réglages > [votre nom] > Abonnements**, puis choisissez Solcast. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Premium reste actif jusqu'à la fin de la période payée. Consultez les [Conditions d'utilisation](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) d'Apple pour en savoir plus.
+Sur votre appareil, allez dans **Réglages > [votre nom] > Abonnements**, puis choisissez Solcast. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Premium reste actif jusqu'à la fin de la période payée. Consultez les [Conditions d'utilisation](/solcast/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Je suis abonné, mais Premium ne s'affiche pas. Que faire ?
 

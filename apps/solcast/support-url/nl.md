@@ -59,7 +59,7 @@ Open Instellingen en tik op de banner 'Solcast Premium'. Je kiest een maand-, ha
 
 ### Hoe zeg ik mijn abonnement op of wijzig ik het?
 
-Ga op je apparaat naar **Instellingen > [je naam] > Abonnementen** en kies Solcast. Abonnementen worden automatisch verlengd, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. Premium blijft actief tot het einde van de betaalde periode. Zie de [Gebruiksvoorwaarden](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) van Apple voor details.
+Ga op je apparaat naar **Instellingen > [je naam] > Abonnementen** en kies Solcast. Abonnementen worden automatisch verlengd, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. Premium blijft actief tot het einde van de betaalde periode. Zie de [Gebruiksvoorwaarden](/solcast/terms/nl/) voor alle details over het abonnement.
 
 ### Ik heb een abonnement, maar Premium verschijnt niet. Wat nu?
 

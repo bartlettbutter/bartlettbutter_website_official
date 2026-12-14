@@ -212,10 +212,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">오늘 포함된 것</span>
-      <h3 class="marketing-price-summary">모든 핵심 기능을 무료로 이용할 수 있습니다.</h3>
-      <p>계정을 만들거나 유료 등급을 먼저 잠금 해제하지 않고도 성분표를 스캔하고, 제품을 비교하고, 루틴을 점검하고, 분석을 저장하세요.</p>
-      <p class="marketing-price-note">iOS 26.2 이상의 iPhone 및 iPad와 호환됩니다.</p>
+      <span class="marketing-price-tier">무료로 시작</span>
+      <h3 class="marketing-price-summary">모든 분석이 무료이며 제한 없이 제공됩니다.</h3>
+      <p>계정 없이 성분표를 스캔하고, 제품을 비교하고, 루틴을 점검하고, 분석을 저장하세요. 적합 판정, 성분 주의 목록, My Shelf 적합도 평가를 갖춘 My Goal은 선택형 FormuLens 프리미엄에 포함됩니다.</p>
+      <p class="marketing-price-note">프리미엄은 연간, 6개월, 월간 플랜을 갖춘 자동 갱신 구독이며 Apple 계정을 통해 관리됩니다. iOS 26.2 이상의 iPhone 및 iPad와 호환됩니다.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">프라이버시 자세</span>
@@ -233,6 +233,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/ko/">지원 방문</a>
     <a class="marketing-inline-link" href="/formulens/privacy/ko/">개인정보 처리방침 읽기</a>
+    <a class="marketing-inline-link" href="/formulens/terms/ko/">이용약관 읽기</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

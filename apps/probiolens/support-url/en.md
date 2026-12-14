@@ -36,7 +36,15 @@ ProbioLens reads English-language Supplement Facts labels for probiotic, prebiot
 
 ### Is ProbioLens free?
 
-Yes. ProbioLens is free to download and all current features are available at no cost, with no ads and no account required. We may introduce optional premium features in the future.
+Yes. ProbioLens is free to download, with no ads and no account. Label scans, the ingredient library, your scan history, and product comparisons are all free. ProbioLens Premium is an optional subscription that adds the My Goals tab. See "What is ProbioLens Premium?" below.
+
+### What is ProbioLens Premium?
+
+ProbioLens Premium is an optional auto-renewing subscription with monthly, 6-month, and yearly plans. It unlocks the My Goals tab: choose from 12 shopping goals, such as immune support or taking antibiotics, and get a guide for each goal (studied strains, amounts, and what to look for on a label), plus safety and fit notes based on details you choose to add, such as your age, medicines, allergies, and diet. If your subscription ends, your goals and details stay saved on your device and return if you subscribe again. Prices appear in your local currency on the plan screen before you subscribe, and payment is charged to your Apple Account.
+
+### How do I manage, cancel, or restore my subscription?
+
+To manage or cancel, open **Settings** in ProbioLens and tap **Manage Subscription** on the Premium banner, or go to your device's **Settings → your name → Subscriptions**. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period, and Premium stays active until that period ends. To restore Premium on a new device or after reinstalling, tap **Restore Purchases** on the plan screen, using the same Apple Account. Refund requests are handled by Apple. See the [Terms of Use](/probiolens/terms/) for full subscription details.
 
 ### Do I need the internet to use it?
 

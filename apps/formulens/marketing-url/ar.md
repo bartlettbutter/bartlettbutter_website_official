@@ -212,10 +212,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">متاح اليوم</span>
-      <h3 class="marketing-price-summary">جميع الميزات الأساسية متاحة دون أي تكلفة.</h3>
-      <p>امسح الملصقات، وقارن بين المنتجات، وتحقّق من الروتين، واحفظ التحليلات دون إنشاء حساب أو فتح باقة مدفوعة أولًا.</p>
-      <p class="marketing-price-note">متوافق مع iPhone و iPad على iOS 26.2 أو أحدث.</p>
+      <span class="marketing-price-tier">مجاني للبدء</span>
+      <h3 class="marketing-price-summary">كل تحليل مجاني وكامل.</h3>
+      <p>امسح الملصقات، وقارن بين المنتجات، وتحقّق من الروتين، واحفظ التحليلات دون حساب. ميزة My Goal (هدفي)، مع أحكام الملاءمة وقائمة مراقبة المكوّنات وتقييمات الرف، جزء من FormuLens Premium الاختياري.</p>
+      <p class="marketing-price-note">Premium اشتراك يتجدد تلقائيًا بخطط سنوية ونصف سنوية وشهرية، ويُدار عبر حساب Apple الخاص بك. لأجهزة iPhone و iPad على iOS 26.2 أو أحدث.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">نهج الخصوصية</span>
@@ -233,6 +233,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/ar/">تفضّل بزيارة الدعم</a>
     <a class="marketing-inline-link" href="/formulens/privacy/ar/">اقرأ سياسة الخصوصية</a>
+    <a class="marketing-inline-link" href="/formulens/terms/ar/">اقرأ شروط الاستخدام</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

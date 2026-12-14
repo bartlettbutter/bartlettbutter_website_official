@@ -197,7 +197,7 @@ Les étiquettes de probiotiques regorgent de noms de souches, de taux d'UFC et d
       <span class="marketing-price-tier">Pédagogique, pas prescriptif</span>
       <h3 class="marketing-price-summary">Il explique les étiquettes ; il ne diagnostique ni ne classe jamais.</h3>
       <p>Scannez, comparez et enregistrez sans compte. ProbioLens montre ce qui a été étudié, pas ce qui marchera pour vous ; la décision reste la vôtre.</p>
-      <p class="marketing-price-note">Compatible avec iPhone et iPad sous iOS 18.0 ou version ultérieure.</p>
+      <p class="marketing-price-note">L'onglet My Goals (Mes objectifs) fait partie de ProbioLens Premium, un abonnement optionnel à renouvellement automatique avec des formules annuelle, de 6 mois et mensuelle, géré via votre compte Apple. Pour iPhone et iPad sous iOS 18.0 ou version ultérieure.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Posture de confidentialité</span>
@@ -215,6 +215,7 @@ Les étiquettes de probiotiques regorgent de noms de souches, de taux d'UFC et d
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/probiolens/support/fr/">Accéder au support</a>
     <a class="marketing-inline-link" href="/probiolens/privacy/fr/">Lire la politique de confidentialité</a>
+    <a class="marketing-inline-link" href="/probiolens/terms/fr/">Lire les conditions d'utilisation</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

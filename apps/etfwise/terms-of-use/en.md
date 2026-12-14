@@ -6,7 +6,7 @@ app_description: "Terms of Use"
 permalink: /etfwise/terms/
 ---
 
-**Effective Date:** November 8, 2026
+**Effective Date:** December 13, 2026
 
 These Terms of Use ("Terms") apply to ETFWise ("the app"), developed by Bartlett Butter. By downloading or using the app, you agree to these Terms. Our [Privacy Policy](/etfwise/privacy/) explains how the app handles your information.
 
@@ -16,7 +16,7 @@ ETFWise is licensed to you, not sold, under Apple's [Licensed Application End Us
 
 ## Free and Premium Features
 
-ETFWise is free to download, with no ads and no account. Daily picks, the market briefing, search, and fund details are free. ETFWise Premium adds the Screener, which filters more than 480 ETFs by rules you set.
+ETFWise is free to download, with no ads and no account. Daily picks, the market briefing, search, fund details, and a daily digest of up to 3 funds are free. ETFWise Premium adds the Screener, which filters 480 ETFs by rules you set; custom alerts, with up to 20 rules; and a daily digest of up to 25 funds.
 
 ## Auto-Renewable Subscriptions
 
@@ -25,7 +25,7 @@ ETFWise is free to download, with no ads and no account. Daily picks, the market
 - Your subscription renews automatically unless auto-renew is turned off at least 24 hours before the end of the current period.
 - Your Apple Account is charged for the renewal within 24 hours before the end of the current period, at the price of your plan.
 - If the price of your plan changes, Apple notifies you in advance and, where required, asks for your consent before the new price applies.
-- If a free trial or other introductory offer is available to you, it is shown on the plan screen. Any unused portion of a free trial ends when you purchase a subscription.
+- ETFWise Premium does not currently include a free trial or other introductory offer.
 - Premium is linked to your Apple Account and is available on your iPhone and iPad devices signed in to the same account. To restore it on a new device or after reinstalling, tap Restore Purchases in the app.
 
 ## Managing and Canceling Your Subscription

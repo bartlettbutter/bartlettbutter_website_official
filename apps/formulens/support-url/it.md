@@ -44,7 +44,15 @@ FormuLens supporta 23 categorie suddivise in cinque gruppi:
 
 ### FormuLens è gratuito?
 
-Sì. FormuLens è gratuito da scaricare e tutte le funzioni attuali sono disponibili senza alcun costo, senza pubblicità e senza account richiesto. In futuro potremmo introdurre funzioni premium opzionali.
+Sì. FormuLens è gratuito da scaricare, senza pubblicità e senza account. Analisi degli ingredienti, ricerca degli ingredienti, My Shelf (Il mio scaffale) e i risultati di Confronta, Controlla la mia routine e Scansiona collezione sono gratuiti e completi. FormuLens Premium è un abbonamento opzionale che aggiunge My Goal (Il mio obiettivo). Vedi "Cos'è FormuLens Premium?" qui sotto.
+
+### Cos'è FormuLens Premium?
+
+FormuLens Premium è un abbonamento opzionale a rinnovo automatico con piani mensile, semestrale e annuale. Sblocca My Goal (Il mio obiettivo): un verdetto chiaro sulla compatibilità con le tue esigenze di pelle e capelli, una lista di ingredienti da tenere d'occhio che segnala quelli che eviti nelle scansioni e nei prodotti salvati, e valutazioni di compatibilità per i prodotti del tuo scaffale, inclusa la scelta migliore in Confronta. I prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti, e il pagamento viene addebitato sul tuo Account Apple.
+
+### Come gestisco, annullo o ripristino il mio abbonamento?
+
+Per gestire o annullare, apri **Impostazioni** in FormuLens, tocca il banner FormuLens Premium e scegli **Manage Subscription** (gestisci abbonamento), oppure vai in **Impostazioni → il tuo nome → Abbonamenti** sul tuo dispositivo. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso, e Premium resta attivo fino alla fine di quel periodo. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca **Restore Purchases** (ripristina acquisti) nella schermata dei piani, con lo stesso Account Apple. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/formulens/terms/it/) per tutti i dettagli sull'abbonamento.
 
 ### Serve internet per usarlo?
 

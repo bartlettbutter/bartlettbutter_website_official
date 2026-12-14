@@ -44,7 +44,15 @@ FormuLens ondersteunt 23 categorieën verdeeld over vijf groepen:
 
 ### Is FormuLens gratis?
 
-Ja. FormuLens is gratis te downloaden en alle huidige functies zijn kosteloos beschikbaar, zonder advertenties en zonder dat een account nodig is. In de toekomst kunnen we optionele premiumfuncties introduceren.
+Ja. FormuLens is gratis te downloaden, zonder advertenties en zonder account. Ingrediëntenanalyse, ingrediënten zoeken, My Shelf en de resultaten van Vergelijken, Routine en Collectie zijn gratis en volledig. FormuLens Premium is een optioneel abonnement dat My Goal toevoegt. Zie "Wat is FormuLens Premium?" hieronder.
+
+### Wat is FormuLens Premium?
+
+FormuLens Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt My Goal: een duidelijk oordeel over hoe goed een product past bij je huid- en haarproblemen, een volglijst die in scans en bewaarde producten de ingrediënten markeert die je vermijdt, en geschiktheidsbeoordelingen voor de producten in My Shelf, inclusief de beste keuze bij Vergelijken. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
+
+### Hoe kan ik mijn abonnement beheren, opzeggen of herstellen?
+
+Om je abonnement te beheren of op te zeggen, open je **Instellingen** in FormuLens, tik je op de FormuLens Premium-banner en kies je **Manage Subscription** (abonnement beheren), of ga je op je apparaat naar **Instellingen → je naam → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij je ten minste 24 uur vóór het einde van de huidige periode opzegt, en Premium blijft actief tot het einde van die periode. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op het plannenscherm op **Restore Purchases** (aankopen herstellen), met hetzelfde Apple-account. Verzoeken om terugbetaling worden door Apple afgehandeld. Zie de [Gebruiksvoorwaarden](/formulens/terms/nl/) voor alle details over het abonnement.
 
 ### Heb ik internet nodig om het te gebruiken?
 

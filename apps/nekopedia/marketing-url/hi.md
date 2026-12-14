@@ -88,7 +88,7 @@ redirect_from:
       <p>कोई खाता नहीं, कोई एनालिटिक्स नहीं, कोई विज्ञापन नहीं। आपकी तस्वीरें कभी आपके डिवाइस से बाहर नहीं जातीं, और नस्ल पहचान बिना कनेक्शन के काम करती है।</p>
       <ul class="marketing-list">
         <li>स्कैन और पसंदीदा स्थानीय रूप से संग्रहीत रहते हैं</li>
-        <li>साइन अप करने को कुछ नहीं, और उपयोग के लिए निःशुल्क</li>
+        <li>साइन अप करने को कुछ नहीं, और डाउनलोड के लिए निःशुल्क</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ redirect_from:
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">आज शामिल</span>
-      <h3 class="marketing-price-summary">सभी मौजूदा सुविधाएँ बिना किसी शुल्क के उपलब्ध हैं।</h3>
-      <p>बिना किसी खाते के नस्लें पहचानें, पूरी प्रोफ़ाइल पढ़ें, पसंदीदा सहेजें, मानचित्र एक्सप्लोर करें, और दोनों गेम खेलें।</p>
-      <p class="marketing-price-note">iOS 18.0 या बाद के संस्करण पर iPhone और iPad के साथ संगत।</p>
+      <span class="marketing-price-tier">निःशुल्क शुरुआत</span>
+      <h3 class="marketing-price-summary">स्कैन, प्रोफ़ाइल और गेम निःशुल्क हैं।</h3>
+      <p>बिना किसी खाते के नस्लें पहचानें, पूरी प्रोफ़ाइल पढ़ें, पसंदीदा सहेजें, मानचित्र एक्सप्लोर करें, और दोनों गेम खेलें। जीवनशैली मैच और AI कला वैकल्पिक Nekopedia Premium का हिस्सा हैं।</p>
+      <p class="marketing-price-note">Premium एक स्वतः नवीनीकृत होने वाली सदस्यता है, जिसमें वार्षिक, 6-माह और मासिक योजनाएँ हैं, और इसे आपके Apple खाते के माध्यम से प्रबंधित किया जाता है। iOS 18.0 या बाद के संस्करण पर iPhone और iPad के लिए।</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">गोपनीयता रुख</span>
@@ -206,6 +206,7 @@ redirect_from:
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/nekopedia/support/hi/">सहायता पर जाएँ</a>
     <a class="marketing-inline-link" href="/nekopedia/privacy/hi/">गोपनीयता नीति पढ़ें</a>
+    <a class="marketing-inline-link" href="/nekopedia/terms/hi/">उपयोग की शर्तें पढ़ें</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

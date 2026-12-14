@@ -212,10 +212,10 @@ Os rótulos de ingredientes são escritos para químicos, não para você. O For
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Incluído hoje</span>
-      <h3 class="marketing-price-summary">Todos os recursos essenciais estão disponíveis sem custo.</h3>
-      <p>Escaneie rótulos, compare produtos, verifique rotinas e salve análises sem criar uma conta ou desbloquear um plano pago primeiro.</p>
-      <p class="marketing-price-note">Compatível com iPhone e iPad no iOS 26.2 ou posterior.</p>
+      <span class="marketing-price-tier">Grátis para começar</span>
+      <h3 class="marketing-price-summary">Toda análise é gratuita e completa.</h3>
+      <p>Escaneie rótulos, compare produtos, verifique rotinas e salve análises sem conta. O My Goal, com vereditos de adequação, uma lista de observação de ingredientes e avaliações da prateleira, faz parte do FormuLens Premium, que é opcional.</p>
+      <p class="marketing-price-note">O Premium é uma assinatura de renovação automática com planos anual, semestral e mensal, gerenciada pela sua Conta Apple. Para iPhone e iPad no iOS 26.2 ou posterior.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Postura de privacidade</span>
@@ -233,6 +233,7 @@ Os rótulos de ingredientes são escritos para químicos, não para você. O For
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/formulens/support/pt/">Acessar suporte</a>
     <a class="marketing-inline-link" href="/formulens/privacy/pt/">Ler política de privacidade</a>
+    <a class="marketing-inline-link" href="/formulens/terms/pt/">Ler termos de uso</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

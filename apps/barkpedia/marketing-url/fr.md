@@ -88,7 +88,7 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
       <p>Aucun compte, aucune analyse, aucune publicité. Vos photos sont analysées sur votre appareil et ne sont jamais envoyées.</p>
       <ul class="marketing-list">
         <li>Les scans et favoris restent stockés localement</li>
-        <li>Aucune inscription requise, et gratuit à l'usage</li>
+        <li>Aucune inscription requise, et gratuit à télécharger</li>
       </ul>
     </article>
   </div>
@@ -186,10 +186,10 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
   </div>
   <div class="marketing-price-grid">
     <article class="marketing-price-card is-featured">
-      <span class="marketing-price-tier">Inclus dès aujourd'hui</span>
-      <h3 class="marketing-price-summary">Toutes les fonctionnalités actuelles sont disponibles sans frais.</h3>
-      <p>Identifiez des races, lisez des profils complets, enregistrez des favoris, explorez la carte et jouez aux deux jeux sans compte.</p>
-      <p class="marketing-price-note">Compatible avec iPhone et iPad sous iOS 18.0 ou version ultérieure.</p>
+      <span class="marketing-price-tier">Gratuit pour commencer</span>
+      <h3 class="marketing-price-summary">Les scans, les profils et les jeux sont gratuits.</h3>
+      <p>Identifiez des races, lisez des profils complets, enregistrez des favoris, explorez la carte, jouez aux deux jeux et découvrez votre meilleur résultat Race sur mesure sans compte. Art IA et les cinq résultats Race sur mesure font partie de Barkpedia Premium, proposé en option.</p>
+      <p class="marketing-price-note">Premium est un abonnement à renouvellement automatique avec des formules annuelle, de 6 mois et mensuelle, géré via votre compte Apple. Pour iPhone et iPad sous iOS 18.0 ou version ultérieure.</p>
     </article>
     <article class="marketing-price-card">
       <span class="marketing-price-tier">Posture de confidentialité</span>
@@ -206,6 +206,7 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
   <div class="marketing-link-row">
     <a class="marketing-inline-link" href="/barkpedia/support/fr/">Voir l'assistance</a>
     <a class="marketing-inline-link" href="/barkpedia/privacy/fr/">Lire la politique de confidentialité</a>
+    <a class="marketing-inline-link" href="/barkpedia/terms/fr/">Lire les conditions d'utilisation</a>
     <span class="marketing-inline-link marketing-inline-link--static">contact@bartlettbutter.com</span>
   </div>
 </section>

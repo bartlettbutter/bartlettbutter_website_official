@@ -33,7 +33,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">前300</span>
-    <span class="marketing-stat-label">個市值最大的幣種加上全部114個精選幣種，構成搜尋和篩選器的範圍，不含穩定幣以及封裝或代幣化資產</span>
+    <span class="marketing-stat-label">個市值最大的幣種加上全部114個精選幣種，構成搜尋的範圍；篩選器使用同一份列表，但不含穩定幣以及封裝或代幣化資產</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>只有真正的加密資產</h3>
-      <p>穩定幣、封裝代幣、質押憑證代幣，以及代幣化的股票、大宗商品和基金，都會從精選、市場的漲跌榜和版塊、搜尋以及篩選器中排除。</p>
+      <p>穩定幣、封裝代幣、質押憑證代幣，以及代幣化的股票、大宗商品和基金，都會從精選、市場的漲跌榜和版塊、簡報以及篩選器中排除。</p>
       <ul class="marketing-list">
         <li>每個精選本身都是一種加密資產</li>
         <li>版塊表現不會被錨定其他資產的幣種扭曲</li>
-        <li>搜尋和篩選器使用同一份經過篩選的列表</li>
+        <li>搜尋仍能找到它們，並註明它們追蹤的是另一種資產</li>
       </ul>
     </article>
   </div>

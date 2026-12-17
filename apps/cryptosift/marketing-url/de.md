@@ -33,7 +33,7 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">Coins nach Marktkapitalisierung plus alle 114 kuratierten Coins bilden Suche und Screener, ohne Stablecoins sowie Wrapped- oder tokenisierte Assets</span>
+    <span class="marketing-stat-label">Coins nach Marktkapitalisierung plus alle 114 kuratierten Coins bilden die Suche, und der Screener nutzt dieselbe Liste ohne Stablecoins sowie Wrapped- oder tokenisierte Assets</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ Krypto schläft nie, aber du musst den Markt nicht den ganzen Tag beobachten. Be
     </article>
     <article class="marketing-card">
       <h3>Nur echte Krypto-Assets</h3>
-      <p>Stablecoins, Wrapped-Token, Staking-Quittungstoken sowie tokenisierte Aktien, Rohstoffe und Fonds werden aus Picks, den Bewegungen und Sektoren in Markets, der Suche und dem Screener herausgefiltert.</p>
+      <p>Stablecoins, Wrapped-Token, Staking-Quittungstoken sowie tokenisierte Aktien, Rohstoffe und Fonds werden aus Picks, den Bewegungen und Sektoren in Markets, dem Briefing und dem Screener herausgefiltert.</p>
       <ul class="marketing-list">
         <li>Jede Auswahl ist ein eigenständiges Krypto-Asset</li>
         <li>Die Sektorperformance wird nicht durch Coins verzerrt, die an etwas anderes gekoppelt sind</li>
-        <li>Suche und Screener verwenden dieselbe gefilterte Liste</li>
+        <li>Die Suche findet sie weiterhin, mit einem Hinweis, dass sie einen anderen Vermögenswert abbilden</li>
       </ul>
     </article>
   </div>

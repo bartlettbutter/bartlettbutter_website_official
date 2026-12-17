@@ -56,13 +56,13 @@ Picks abarca seis secciones con 22 grupos y 114 monedas curadas. Cada sección m
 | Real-World Assets (activos del mundo real) | Tokenization, On-chain Credit, Enterprise |
 | AI, Gaming & Memes (IA, gaming y memes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
-### ¿Por qué no encuentro stablecoins ni tokens envueltos?
+### ¿Por qué no aparecen stablecoins ni tokens envueltos en Picks?
 
-Las stablecoins, los tokens envueltos (wrapped), los recibos de tokens en staking y las acciones, materias primas y fondos tokenizados siguen el valor de otro activo, por lo que se excluyen de Picks, de los movimientos y sectores de Markets, de la búsqueda y del Screener. Así, cada selección es un criptoactivo por derecho propio y las rentabilidades de los sectores no se distorsionan. El grupo Liquid Staking & Restaking reúne los tokens propios de los protocolos de staking, nunca los tokens en staking en sí.
+Las stablecoins, los tokens envueltos (wrapped), los recibos de tokens en staking y las acciones, materias primas y fondos tokenizados siguen el valor de otro activo, por lo que se excluyen de Picks, de los movimientos y sectores de Markets, del Briefing y del Screener. Así, cada selección es un criptoactivo por derecho propio y las rentabilidades de los sectores no se distorsionan. La búsqueda los sigue encontrando: el resultado indica que la moneda sigue el valor de otro activo, y su página de moneda muestra una breve nota en lugar de los argumentos alcistas y de riesgo. El grupo Liquid Staking & Restaking reúne los tokens propios de los protocolos de staking, nunca los tokens en staking en sí.
 
 ### ¿Qué monedas puedo buscar?
 
-La búsqueda abarca las 300 monedas más grandes por capitalización de mercado más todas las monedas curadas, por nombre o símbolo, después de las exclusiones anteriores. Los resultados aparecen al instante mientras escribes.
+La búsqueda abarca las 300 monedas más grandes por capitalización de mercado más todas las monedas curadas, por nombre o símbolo, incluidas las stablecoins y otras monedas que siguen el valor de otro activo. Los resultados aparecen al instante mientras escribes.
 
 ### ¿Cómo se redacta el Briefing?
 
@@ -80,7 +80,7 @@ El Briefing se genera en tu dispositivo con reglas fijas a partir de los mismos 
 
 ### ¿Qué es CryptoSift Premium?
 
-CryptoSift Premium es una suscripción opcional de renovación automática que desbloquea el Screener. Todo lo demás en CryptoSift sigue siendo gratuito. Los planes son anual, de 6 meses y mensual, y los precios aparecen en tu moneda local en la pantalla de planes antes de suscribirte. El pago se carga a tu cuenta de Apple al confirmar la compra.
+CryptoSift Premium es una suscripción opcional de renovación automática que desbloquea el Screener. Todo lo demás en CryptoSift es gratuito actualmente. Los planes son anual, de 6 meses y mensual, y los precios aparecen en tu moneda local en la pantalla de planes antes de suscribirte. El pago se carga a tu cuenta de Apple al confirmar la compra.
 
 ### ¿Qué es el Screener?
 
@@ -88,7 +88,7 @@ El Screener filtra las 300 monedas más grandes más todas las monedas curadas s
 
 ### ¿Cómo gestiono, cancelo o restauro mi suscripción?
 
-Para gestionar o cancelar, abre **Settings** en CryptoSift y toca **Manage Subscription** (gestionar suscripción) en el banner Premium, o ve a **Ajustes → Cuenta de Apple → Suscripciones** en tu dispositivo. Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del periodo actual. Para restaurar Premium en un dispositivo nuevo o tras reinstalar, toca **Restore Purchases** (restaurar compras) en la pantalla de planes, con la misma cuenta de Apple. Para abrir la pantalla de planes, toca el banner Premium en Settings o la pestaña Screener. Las solicitudes de reembolso las gestiona Apple. Consulta los [Términos de uso](/cryptosift/terms/es/) para ver todos los detalles de la suscripción.
+Para gestionar o cancelar, abre **Settings** en CryptoSift y toca el banner Premium, o ve a **Ajustes → Cuenta de Apple → Suscripciones** en tu dispositivo. Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del periodo actual. Para restaurar Premium en un dispositivo nuevo o tras reinstalar, toca **Restore Purchases** (restaurar compras) en la pantalla de planes, con la misma cuenta de Apple. Para abrir la pantalla de planes, toca el banner Premium en Settings o la pestaña Screener. Las solicitudes de reembolso las gestiona Apple. Consulta los [Términos de uso](/cryptosift/terms/es/) para ver todos los detalles de la suscripción.
 
 ### ¿Qué tan actualizados están los datos?
 
@@ -118,7 +118,7 @@ Algunas notas y secciones necesitan datos para el periodo de rentabilidad que el
 
 ### El gráfico de precios o la sección de riesgo no se muestran
 
-El gráfico y las cifras de riesgo de una moneda necesitan su historial de precios. Cuando el historial no se puede cargar, por ejemplo si no tienes conexión o el servicio de historial ha alcanzado su límite diario, la página lo indica en lugar de quedarse cargando indefinidamente. Comprueba tu conexión y vuelve a abrir la moneda más tarde.
+El gráfico y las cifras de riesgo de una moneda necesitan su historial de precios. Cuando el historial no se puede cargar, por ejemplo si no tienes conexión o el historial de precios no está disponible temporalmente, la página lo indica en lugar de quedarse cargando indefinidamente. Comprueba tu conexión y vuelve a abrir la moneda más tarde.
 
 ### El Screener muestra una pantalla de planes en lugar de resultados
 
@@ -134,7 +134,7 @@ Asegúrate de estar ejecutando la última versión de la App Store, luego fuerza
 
 ## Fuentes de Datos
 
-Los datos de mercado de CryptoSift provienen de [CoinMarketCap](https://coinmarketcap.com) y se entregan a través del servicio de datos propio de CryptoSift (alojado en Cloudflare), que los almacena en caché y los envía a la app. Los logotipos de las monedas se cargan desde CoinMarketCap. Apple gestiona las compras.
+Los datos de mercado de CryptoSift provienen de [CoinMarketCap](https://coinmarketcap.com) y se entregan a través del servicio de datos propio de CryptoSift, que los almacena en caché y los envía a la app. Los logotipos de las monedas se cargan desde CoinMarketCap. Apple gestiona las compras.
 
 ## Compatibilidad
 

@@ -45,7 +45,7 @@ ETFWise ist kostenlos im App Store erhältlich, ohne Werbung und ohne Konto. Tä
 
 ### Was ist ETFWise Premium?
 
-ETFWise Premium ist ein optionales, automatisch verlängerndes Abo, das den Screener und eigene Benachrichtigungen (bis zu 20) freischaltet und die tägliche Zusammenfassung von 3 auf 25 Fonds erweitert. Alles andere in ETFWise bleibt kostenlos. Die Pläne sind jährlich, 6-monatlich und monatlich. Die Preise erscheinen vor dem Abschluss in deiner Landeswährung auf dem Planbildschirm. Es gibt keine kostenlose Testphase. Die Zahlung wird bei Kaufbestätigung deiner Apple-ID belastet.
+ETFWise Premium ist ein optionales, automatisch verlängerndes Abo, das den Screener und eigene Benachrichtigungen (bis zu 20) freischaltet und die tägliche Zusammenfassung von 3 auf 25 Fonds erweitert. Alles andere in ETFWise ist derzeit kostenlos. Die Pläne sind jährlich, 6-monatlich und monatlich. Die Preise erscheinen vor dem Abschluss in deiner Landeswährung auf dem Planbildschirm. Es gibt keine kostenlose Testphase. Die Zahlung wird bei Kaufbestätigung deiner Apple-ID belastet.
 
 ### Was ist der Screener?
 
@@ -57,7 +57,7 @@ Der Screener filtert 480 ETFs nach Regeln, die du festlegst. Eine Regel kann ein
 
 ### Wie verwalte, kündige oder stelle ich mein Abo wieder her?
 
-Zum Verwalten oder Kündigen öffne die Einstellungen in ETFWise und tippe im Premium-Banner auf „Verwalten", oder gehe in den Geräteeinstellungen zu Apple-ID > Abos. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm (öffne ihn in den Einstellungen über „Upgrade" im Premium-Banner) auf „Käufe wiederherstellen" und verwende dieselbe Apple-ID. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/etfwise/terms/de/).
+Zum Verwalten oder Kündigen öffne die Einstellungen in ETFWise und tippe auf das Premium-Banner, oder gehe in den Geräteeinstellungen zu Apple-ID > Abos. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm (öffne ihn in den Einstellungen über „Upgrade" im Premium-Banner) auf „Käufe wiederherstellen" und verwende dieselbe Apple-ID. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/etfwise/terms/de/).
 
 ### Wie werden die Bull- und Risiko-Szenarien erstellt?
 
@@ -69,7 +69,7 @@ Die App analysiert aktuelle Nachrichtenartikel für jeden ETF und bewertet sie h
 
 ### Kann ich nach einem bestimmten ETF suchen?
 
-Ja. Verwende die Suchleiste, um einen ETF nach Tickersymbol oder Name zu finden. Die Suche umfasst mehr als 5.000 in den USA gelistete ETFs aus einem Verzeichnis, das ETFWise von Nasdaq Trader herunterlädt und etwa einmal täglich aktualisiert, sowie die 480 in die App integrierten Fonds (bis das Verzeichnis zum ersten Mal heruntergeladen ist, nur diese 480). Die tägliche Auswahl, die Gewinner und Verlierer im Überblick und der Screener umfassen die 480 integrierten Fonds.
+Ja. Verwende die Suchleiste, um einen ETF nach Tickersymbol oder Name zu finden. Die Suche umfasst mehr als 5.000 in den USA gelistete ETFs aus einem Verzeichnis, das ETFWise etwa einmal täglich aktualisiert, sowie die 480 in die App integrierten Fonds (bis das Verzeichnis zum ersten Mal heruntergeladen ist, nur diese 480). Die tägliche Auswahl, die Gewinner und Verlierer im Überblick und der Screener umfassen die 480 integrierten Fonds.
 
 ### Sind meine Daten privat?
 

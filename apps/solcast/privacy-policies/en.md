@@ -8,7 +8,7 @@ redirect_from:
   - /privacy-policies/solcast/
 ---
 
-**Effective Date:** December 13, 2026
+**Effective Date:** December 16, 2026
 
 Solcast ("the App") is a weather and lifestyle guidance app for iPhone and iPad, free to download with an optional Premium subscription. This policy explains what data is involved when you use Solcast, where it goes, and what we never collect.
 
@@ -40,7 +40,7 @@ Cities you save are kept on your device only. They leave your device only as loc
 
 ### Preferences
 
-Your settings (temperature unit, sensitivities, dressing style, household, and Premium choices such as the pollen you react to and your garden) are stored on your device and are never sent anywhere.
+Your settings (unit format, sensitivities, dressing style, household, and Premium choices such as the pollen you react to and your garden) are stored on your device and are never sent anywhere.
 
 ### Advice Worked Out on Your Device
 

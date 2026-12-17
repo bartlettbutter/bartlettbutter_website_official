@@ -25,11 +25,11 @@ Solcast'i açmanız yeterli. Hesap yok, kayıt yok. İstendiğinde konum erişim
 
 Ayarlar'ı açmak için sağ üstteki dişli simgesine dokunun. Önerilerinizi şu bölümler belirler:
 
-- **About You**: sıcaklık birimi (°C/°F), genelde üşüyüp üşümediğiniz, güneşe, gözlere, alerjiye ve migrene duyarlılık
-- **Style**: giyim tarzı (Casual, Business Casual, Formal, Sporty) ve açık havada spor yapıp yapmadığınız
-- **Household**: çocuklar, evcil hayvanlar ve araba
+- **About You**: genelde üşüyüp üşümediğiniz, güneşe, gözlere, alerjiye ve migrene duyarlılık
+- **Style**: giyim tarzı (Casual, Business Casual, Formal, Sporty) ve açık havada spor yapıp yapmadığınız ya da bisiklete binip binmediğiniz
+- **Household**: çocuklar, evcil hayvanlar, araba ve çamaşırları dışarıda kurutma
 
-Her değişiklik hemen uygulanır. Ayrıca sistem, açık veya koyu görünüm seçtiğiniz **General** ile abone olabileceğiniz veya Premium özelliklerini ayarlayabileceğiniz **Premium** bölümleri de vardır.
+Her değişiklik hemen uygulanır. Ayrıca Imperial veya Metric birimleri seçtiğiniz **Unit Format**, sistem, açık veya koyu mod seçtiğiniz **Appearance** ve abone olabileceğiniz veya Premium özelliklerini ayarlayabileceğiniz **Premium** bölümleri de vardır.
 
 ### Konumları nasıl yönetirim?
 
@@ -79,7 +79,7 @@ Ulusal bir meteoroloji kurumu şehriniz için fırtına, sel veya sıcak hava gi
 
 ### Today's Briefing nedir?
 
-Panonuzun en üstünde, ayarlarınıza ve tahmine göre en önemlisi önde olmak üzere gününüz için 10 ipucuna kadar (Premium ile 16) sunan bir kart. Gün içindeki değişiklikler konusunda uyarır (örneğin "Sabah kuru, ama öğleden sonra yağmur geliyor") ve baktığınız şehirdeki resmi tatilleri hatırlatır. Ayrıca ara sıra kıyafetinizin nasıl hissettirdiğini sorar (**Too Cold**, **Just Right** veya **Too Warm**) ve sonraki kıyafet önerileri yanıtınıza göre ayarlanır.
+Panonuzun en üstünde, ayarlarınıza ve tahmine göre en önemlisi önde olmak üzere gününüz için 10 ipucuna kadar (Premium ile 16) sunan bir kart. Gün içindeki değişiklikler konusunda uyarır (örneğin "Sabah kuru, ama öğleden sonra yağmur geliyor") ve baktığınız şehirdeki resmi tatilleri hatırlatır.
 
 ### Solcast verilerimi topluyor mu?
 
@@ -93,9 +93,9 @@ Evet, güncel hava için. Kayıtlı şehirler arasında geçiş yaptığınızda
 
 Evet. Solcast, büyük ekrana uygun bir düzenle iPhone ve iPad'de çalışır.
 
-### Celsius ile Fahrenheit arasında geçiş yapabilir miyim?
+### Metrik ve emperyal birimler arasında geçiş yapabilir miyim?
 
-Evet. Ayarlar > About You'ya gidin ve en üstteki "Temperature Unit" seçicisini kullanın. Tüm sıcaklıklar hemen güncellenir.
+Evet. Ayarlar > Unit Format'a gidin ve Imperial (°F, mph, in) ya da Metric (°C, km/h, mm) seçeneğini belirleyin. Sıcaklık, rüzgâr, yağmur, kar, basınç ve mesafeler hemen güncellenir.
 
 ### Hava verileri nereden geliyor?
 

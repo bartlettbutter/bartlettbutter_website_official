@@ -33,7 +33,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">상위 300</span>
-    <span class="marketing-stat-label">시가총액 기준 코인과 엄선된 114개 코인 전부가 검색과 스크리너 대상이며, 스테이블코인과 래핑·토큰화 자산은 제외</span>
+    <span class="marketing-stat-label">시가총액 기준 코인과 엄선된 114개 코인 전부가 검색 대상이며, 스크리너는 같은 목록에서 스테이블코인과 래핑·토큰화 자산을 제외해 사용</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>진짜 암호화폐 자산만</h3>
-      <p>스테이블코인, 래핑 토큰, 스테이킹 영수증 토큰, 토큰화된 주식·원자재·펀드는 추천(Picks), 시장(Markets)의 변동 코인과 섹터, 검색, 스크리너에서 제외됩니다.</p>
+      <p>스테이블코인, 래핑 토큰, 스테이킹 영수증 토큰, 토큰화된 주식·원자재·펀드는 추천(Picks), 시장(Markets)의 변동 코인과 섹터, 브리핑, 스크리너에서 제외됩니다.</p>
       <ul class="marketing-list">
         <li>모든 추천은 그 자체로 하나의 암호화폐 자산</li>
         <li>다른 자산에 가치가 고정된 코인 때문에 섹터 성과가 왜곡되지 않음</li>
-        <li>검색과 스크리너도 같은 필터링된 목록을 사용</li>
+        <li>검색에서는 계속 찾을 수 있으며, 다른 자산을 추종한다는 안내가 표시됨</li>
       </ul>
     </article>
   </div>

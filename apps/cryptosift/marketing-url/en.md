@@ -32,7 +32,7 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">coins by market cap plus all 114 curated coins make up search and the Screener, minus stablecoins and wrapped or tokenized assets</span>
+    <span class="marketing-stat-label">coins by market cap plus all 114 curated coins make up search, and the Screener uses the same list minus stablecoins and wrapped or tokenized assets</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -87,11 +87,11 @@ Crypto never sleeps, but you don't have to watch it all day. Every time you open
     </article>
     <article class="marketing-card">
       <h3>Only real crypto assets</h3>
-      <p>Stablecoins, wrapped tokens, staked-token receipts, and tokenized stocks, commodities, and funds are filtered out of Picks, the Markets movers and sectors, search, and the Screener.</p>
+      <p>Stablecoins, wrapped tokens, staked-token receipts, and tokenized stocks, commodities, and funds are filtered out of Picks, the Markets movers and sectors, the Briefing, and the Screener.</p>
       <ul class="marketing-list">
         <li>Every pick is a crypto asset in its own right</li>
         <li>Sector performance isn't skewed by coins pegged to something else</li>
-        <li>Search and the Screener use the same filtered list</li>
+        <li>Search still finds them, with a note that they track another asset</li>
       </ul>
     </article>
   </div>

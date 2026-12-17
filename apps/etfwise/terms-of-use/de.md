@@ -31,7 +31,7 @@ ETFWise ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Tägliche Au
 
 ## Abonnement verwalten und kündigen
 
-Sie können jederzeit den Tarif wechseln oder kündigen, und zwar auf Ihrem Gerät unter **Einstellungen → Ihr Name → Abonnements** oder indem Sie in den Einstellungen der App im Premium-Banner auf „Verwalten" tippen. Eine Kündigung stoppt die nächste Verlängerung; Premium bleibt bis zum Ende des aktuellen Abrechnungszeitraums aktiv. Durch das Löschen der App wird Ihr Abonnement nicht gekündigt.
+Sie können jederzeit den Tarif wechseln oder kündigen, und zwar auf Ihrem Gerät unter **Einstellungen → Ihr Name → Abonnements** oder indem Sie in den Einstellungen der App auf das Premium-Banner tippen. Eine Kündigung stoppt die nächste Verlängerung; Premium bleibt bis zum Ende des aktuellen Abrechnungszeitraums aktiv. Durch das Löschen der App wird Ihr Abonnement nicht gekündigt.
 
 ## Rückerstattungen
 

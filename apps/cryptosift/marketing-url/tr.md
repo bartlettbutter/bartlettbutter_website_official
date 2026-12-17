@@ -33,7 +33,7 @@ Kripto piyasası hiç uyumaz, ama sizin onu bütün gün izlemeniz gerekmez. Cry
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">İlk 300</span>
-    <span class="marketing-stat-label">coin (piyasa değerine göre) ile özenle seçilmiş 114 coin'in tamamı arama ve Screener'ı oluşturur; stablecoin'ler ile sarmalanmış veya tokenize edilmiş varlıklar hariç</span>
+    <span class="marketing-stat-label">coin (piyasa değerine göre) ile özenle seçilmiş 114 coin'in tamamı aramayı oluşturur; Screener ise stablecoin'ler ile sarmalanmış veya tokenize edilmiş varlıklar hariç aynı listeyi kullanır</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ Kripto piyasası hiç uyumaz, ama sizin onu bütün gün izlemeniz gerekmez. Cry
     </article>
     <article class="marketing-card">
       <h3>Yalnızca gerçek kripto varlıklar</h3>
-      <p>Stablecoin'ler, sarmalanmış (wrapped) token'lar, stake edilmiş token makbuzları ile tokenize edilmiş hisseler, emtialar ve fonlar; Seçimler (Picks), Piyasalar (Markets) sekmesindeki en çok hareket edenler ve sektörler, arama ve Screener dışında bırakılır.</p>
+      <p>Stablecoin'ler, sarmalanmış (wrapped) token'lar, stake edilmiş token makbuzları ile tokenize edilmiş hisseler, emtialar ve fonlar; Seçimler (Picks), Piyasalar (Markets) sekmesindeki en çok hareket edenler ve sektörler, Brifing ve Screener dışında bırakılır.</p>
       <ul class="marketing-list">
         <li>Her seçim kendi başına bir kripto varlıktır</li>
         <li>Sektör performansı, başka bir şeye sabitlenmiş coin'ler yüzünden çarpıtılmaz</li>
-        <li>Arama ve Screener aynı filtrelenmiş listeyi kullanır</li>
+        <li>Arama onları yine de bulur ve başka bir varlığı takip ettiklerini belirten bir not gösterir</li>
       </ul>
     </article>
   </div>

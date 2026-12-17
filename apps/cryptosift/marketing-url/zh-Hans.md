@@ -33,7 +33,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">前300</span>
-    <span class="marketing-stat-label">个市值最大的币种加上全部114个精选币种，构成搜索和筛选器的范围，不含稳定币以及封装或代币化资产</span>
+    <span class="marketing-stat-label">个市值最大的币种加上全部114个精选币种，构成搜索的范围；筛选器使用同一份列表，但不含稳定币以及封装或代币化资产</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>只有真正的加密资产</h3>
-      <p>稳定币、封装代币、质押凭证代币，以及代币化的股票、大宗商品和基金，都会从精选、市场的涨跌榜和板块、搜索以及筛选器中排除。</p>
+      <p>稳定币、封装代币、质押凭证代币，以及代币化的股票、大宗商品和基金，都会从精选、市场的涨跌榜和板块、简报以及筛选器中排除。</p>
       <ul class="marketing-list">
         <li>每个精选本身都是一种加密资产</li>
         <li>板块表现不会被锚定其他资产的币种扭曲</li>
-        <li>搜索和筛选器使用同一份经过筛选的列表</li>
+        <li>搜索仍能找到它们，并注明它们追踪的是另一种资产</li>
       </ul>
     </article>
   </div>

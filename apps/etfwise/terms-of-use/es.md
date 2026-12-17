@@ -31,7 +31,7 @@ ETFWise es gratis de descargar, sin anuncios y sin cuenta. Las selecciones diari
 
 ## Gestionar y Cancelar tu Suscripción
 
-Puedes cambiar de plan o cancelar en cualquier momento en **Configuración → tu nombre → Suscripciones** en tu dispositivo, o tocando Gestionar en el banner Premium en los Ajustes de la aplicación. Al cancelar se detiene la próxima renovación; Premium sigue activo hasta el final del período de facturación actual. Eliminar la aplicación no cancela tu suscripción.
+Puedes cambiar de plan o cancelar en cualquier momento en **Configuración → tu nombre → Suscripciones** en tu dispositivo, o tocando el banner Premium en los Ajustes de la aplicación. Al cancelar se detiene la próxima renovación; Premium sigue activo hasta el final del período de facturación actual. Eliminar la aplicación no cancela tu suscripción.
 
 ## Reembolsos
 

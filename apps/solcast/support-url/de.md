@@ -25,11 +25,11 @@ Die App ist auf Englisch, daher stehen Bezeichnungen aus der App hier so, wie du
 
 Tippe oben rechts auf das Zahnrad, um die Einstellungen zu öffnen. Diese Bereiche bestimmen deine Hinweise:
 
-- **About You**: Temperatureinheit (°C/°F), ob dir eher kalt oder warm ist, sowie Empfindlichkeit für Sonne, Augen, Allergien und Migräne
-- **Style**: Kleidungsstil (Casual, Business Casual, Formal, Sporty) und ob du draußen Sport machst
-- **Household**: Kinder, Haustiere und Auto
+- **About You**: ob dir eher kalt oder warm ist, sowie Empfindlichkeit für Sonne, Augen, Allergien und Migräne
+- **Style**: Kleidungsstil (Casual, Business Casual, Formal, Sporty) und ob du draußen Sport machst oder Rad fährst
+- **Household**: Kinder, Haustiere, Auto und Wäschetrocknen im Freien
 
-Jede Änderung wirkt sofort. Außerdem gibt es **General**, wo du helles, dunkles oder System-Erscheinungsbild wählst, und **Premium**, wo du ein Abo abschließen oder Premium-Funktionen anpassen kannst.
+Jede Änderung wirkt sofort. Außerdem gibt es **Unit Format**, wo du Imperial oder Metric als Einheiten wählst, **Appearance**, wo du System-, hellen oder dunklen Modus wählst, und **Premium**, wo du ein Abo abschließen oder Premium-Funktionen anpassen kannst.
 
 ### Wie verwalte ich Orte?
 
@@ -79,7 +79,7 @@ Wenn ein nationaler Wetterdienst eine Warnung für deine Stadt herausgibt, etwa 
 
 ### Was ist Today's Briefing?
 
-Eine Karte oben im Dashboard mit bis zu 10 Tipps für deinen Tag (16 mit Premium), das Wichtigste zuerst, basierend auf deinen Einstellungen und der Vorhersage. Sie warnt dich vor Wetterwechseln im Tagesverlauf (zum Beispiel „Trockener Morgen, aber am Nachmittag kommt Regen“) und erinnert an Feiertage in der Stadt, die du ansiehst. Ab und zu fragt sie außerdem, wie sich dein Outfit angefühlt hat (**Too Cold**, **Just Right** oder **Too Warm**), und künftige Outfit-Vorschläge passen sich deiner Antwort an.
+Eine Karte oben im Dashboard mit bis zu 10 Tipps für deinen Tag (16 mit Premium), das Wichtigste zuerst, basierend auf deinen Einstellungen und der Vorhersage. Sie warnt dich vor Wetterwechseln im Tagesverlauf (zum Beispiel „Trockener Morgen, aber am Nachmittag kommt Regen“) und erinnert an Feiertage in der Stadt, die du ansiehst.
 
 ### Sammelt Solcast meine Daten?
 
@@ -93,9 +93,9 @@ Ja, für aktuelles Wetter. Wenn du zwischen gespeicherten Städten wechselst, er
 
 Ja. Solcast läuft auf iPhone und iPad, mit einem Layout für den größeren Bildschirm.
 
-### Kann ich zwischen Celsius und Fahrenheit wechseln?
+### Kann ich zwischen metrischen und imperialen Einheiten wechseln?
 
-Ja. Öffne Einstellungen > About You und nutze ganz oben die Auswahl „Temperature Unit“. Alle Temperaturen passen sich sofort an.
+Ja. Öffne Einstellungen > Unit Format und wähle Imperial (°F, mph, in) oder Metric (°C, km/h, mm). Temperatur, Wind, Regen, Schnee, Luftdruck und Entfernungen passen sich sofort an.
 
 ### Woher kommen die Wetterdaten?
 

@@ -25,11 +25,11 @@ redirect_from:
 
 点按右上角的齿轮图标打开设置。以下部分决定您的建议：
 
-- **About You**：温度单位（°C/°F）、您通常怕冷还是怕热，以及对阳光、眼睛、过敏和偏头痛的敏感程度
-- **Style**：穿衣风格（Casual、Business Casual、Formal、Sporty）以及是否在户外运动
-- **Household**：孩子、宠物和汽车
+- **About You**：您通常怕冷还是怕热，以及对阳光、眼睛、过敏和偏头痛的敏感程度
+- **Style**：穿衣风格（Casual、Business Casual、Formal、Sporty）以及是否在户外运动或骑行
+- **Household**：孩子、宠物、汽车和户外晾衣
 
-每项更改都会立即生效。设置中还有 **General**（选择跟随系统、浅色或深色外观）和 **Premium**（订阅或调整 Premium 功能）。
+每项更改都会立即生效。设置中还有 **Unit Format**（选择 Imperial 或 Metric 单位）、**Appearance**（选择跟随系统、浅色或深色模式）和 **Premium**（订阅或调整 Premium 功能）。
 
 ### 如何管理地点？
 
@@ -79,7 +79,7 @@ redirect_from:
 
 ### 什么是 Today's Briefing？
 
-主页面顶部的一张卡片，根据您的设置和预报，按重要程度列出最多 10 条今日提示（Premium 可达 16 条）。它会提醒一天中的变化（例如"上午干燥，但下午有雨"），并提示您正在查看的城市的公共假日。它还会不时询问您穿搭感觉如何（**Too Cold**、**Just Right** 或 **Too Warm**），之后的穿搭建议会根据您的回答调整。
+主页面顶部的一张卡片，根据您的设置和预报，按重要程度列出最多 10 条今日提示（Premium 可达 16 条）。它会提醒一天中的变化（例如"上午干燥，但下午有雨"），并提示您正在查看的城市的公共假日。
 
 ### Solcast 会收集我的数据吗？
 
@@ -93,9 +93,9 @@ redirect_from:
 
 支持。Solcast 可在 iPhone 和 iPad 上使用，并为大屏幕设计了布局。
 
-### 可以在摄氏度和华氏度之间切换吗？
+### 可以在公制和英制单位之间切换吗？
 
-可以。前往 设置 > About You，使用顶部的"Temperature Unit"选择器。所有温度会立即更新。
+可以。前往 设置 > Unit Format，选择 Imperial（°F、mph、in）或 Metric（°C、km/h、mm）。温度、风、雨、雪、气压和距离都会立即更新。
 
 ### 天气数据来自哪里？
 

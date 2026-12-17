@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/de/
 ---
 
-**Gültig ab:** 13. Dezember 2026
+**Gültig ab:** 16. Dezember 2026
 
 Solcast („die App“) ist eine Wetter- und Alltags-App für iPhone und iPad, kostenlos herunterladbar mit optionalem Premium-Abo. Diese Richtlinie erklärt, welche Daten bei der Nutzung von Solcast eine Rolle spielen, wohin sie gehen und was wir nie erfassen.
 
@@ -41,7 +41,7 @@ Gespeicherte Städte bleiben nur auf deinem Gerät. Sie verlassen dein Gerät nu
 
 ### Einstellungen
 
-Deine Einstellungen (Temperatureinheit, Empfindlichkeiten, Kleidungsstil, Haushalt und Premium-Auswahl wie die Pollen, auf die du reagierst, und dein Garten) werden auf deinem Gerät gespeichert und nirgendwohin gesendet.
+Deine Einstellungen (Einheitenformat, Empfindlichkeiten, Kleidungsstil, Haushalt und Premium-Auswahl wie die Pollen, auf die du reagierst, und dein Garten) werden auf deinem Gerät gespeichert und nirgendwohin gesendet.
 
 ### Auf deinem Gerät berechnete Hinweise
 

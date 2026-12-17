@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/nl/
 ---
 
-**Ingangsdatum:** 13 december 2026
+**Ingangsdatum:** 16 december 2026
 
 Solcast ('de App') is een weer- en dagelijkse adviesapp voor iPhone en iPad, gratis te downloaden met een optioneel Premium-abonnement. Dit beleid legt uit welke gegevens een rol spelen als je Solcast gebruikt, waar ze naartoe gaan en wat we nooit verzamelen.
 
@@ -41,7 +41,7 @@ Steden die je bewaart, blijven alleen op je apparaat. Ze verlaten je apparaat al
 
 ### Voorkeuren
 
-Je instellingen (temperatuureenheid, gevoeligheden, kledingstijl, huishouden en Premium-keuzes zoals de pollen waarop je reageert en je tuin) worden op je apparaat bewaard en nergens naartoe gestuurd.
+Je instellingen (eenheidsformaat, gevoeligheden, kledingstijl, huishouden en Premium-keuzes zoals de pollen waarop je reageert en je tuin) worden op je apparaat bewaard en nergens naartoe gestuurd.
 
 ### Advies Berekend op Je Apparaat
 

@@ -45,7 +45,7 @@ ETFWise es gratis de descargar en la App Store, sin anuncios y sin cuenta. Las s
 
 ### ¿Qué es ETFWise Premium?
 
-ETFWise Premium es una suscripción opcional de renovación automática que desbloquea el Screener y las alertas personalizadas (hasta 20) y amplía el resumen diario de 3 a 25 fondos. Todo lo demás en ETFWise sigue siendo gratuito. Los planes son anual, de 6 meses y mensual, y los precios aparecen en tu moneda local en la pantalla de planes antes de suscribirte. No hay prueba gratuita. El pago se carga a tu cuenta de Apple al confirmar la compra.
+ETFWise Premium es una suscripción opcional de renovación automática que desbloquea el Screener y las alertas personalizadas (hasta 20) y amplía el resumen diario de 3 a 25 fondos. Todo lo demás en ETFWise es actualmente gratuito. Los planes son anual, de 6 meses y mensual, y los precios aparecen en tu moneda local en la pantalla de planes antes de suscribirte. No hay prueba gratuita. El pago se carga a tu cuenta de Apple al confirmar la compra.
 
 ### ¿Qué es el Screener?
 
@@ -57,7 +57,7 @@ Abre Ajustes > Resumen diario y alertas, o el menú de la campana en la página 
 
 ### ¿Cómo gestiono, cancelo o restauro mi suscripción?
 
-Para gestionar o cancelar, abre Ajustes en ETFWise y toca Gestionar en el banner Premium, o ve a los Ajustes de tu dispositivo > Cuenta de Apple > Suscripciones. Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del periodo actual. Para restaurar Premium en un dispositivo nuevo o tras reinstalar, toca Restaurar compras en la pantalla de planes (ábrela con Mejorar en el banner Premium de Ajustes), con la misma cuenta de Apple. Las solicitudes de reembolso las gestiona Apple. Consulta los [Términos de uso](/etfwise/terms/es/) para ver todos los detalles de la suscripción.
+Para gestionar o cancelar, abre Ajustes en ETFWise y toca el banner Premium, o ve a los Ajustes de tu dispositivo > Cuenta de Apple > Suscripciones. Las suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes del final del periodo actual. Para restaurar Premium en un dispositivo nuevo o tras reinstalar, toca Restaurar compras en la pantalla de planes (ábrela con Mejorar en el banner Premium de Ajustes), con la misma cuenta de Apple. Las solicitudes de reembolso las gestiona Apple. Consulta los [Términos de uso](/etfwise/terms/es/) para ver todos los detalles de la suscripción.
 
 ### ¿Cómo se generan los argumentos alcistas y de riesgo?
 
@@ -69,7 +69,7 @@ La aplicación analiza artículos de noticias recientes para cada ETF y los punt
 
 ### ¿Puedo buscar un ETF específico?
 
-Sí. Usa la barra de búsqueda para encontrar un ETF por símbolo o nombre. La búsqueda cubre más de 5000 ETF que cotizan en EE. UU., a partir de un directorio que ETFWise descarga de Nasdaq Trader y actualiza aproximadamente una vez al día, además de los 480 fondos integrados en la aplicación (hasta que el directorio se descarga por primera vez, solo esos 480). Las selecciones, los mayores movimientos de Resumen y el Screener cubren los 480 fondos integrados.
+Sí. Usa la barra de búsqueda para encontrar un ETF por símbolo o nombre. La búsqueda cubre más de 5000 ETF que cotizan en EE. UU., a partir de un directorio que ETFWise actualiza aproximadamente una vez al día, además de los 480 fondos integrados en la aplicación (hasta que el directorio se descarga por primera vez, solo esos 480). Las selecciones, los mayores movimientos de Resumen y el Screener cubren los 480 fondos integrados.
 
 ### ¿Mis datos son privados?
 

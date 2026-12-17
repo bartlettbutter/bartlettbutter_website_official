@@ -56,13 +56,13 @@ Les Picks couvrent six sections comprenant 22 groupes et 114 cryptomonnaies sél
 | Real-World Assets (actifs du monde réel) | Tokenization, On-chain Credit, Enterprise |
 | AI, Gaming & Memes (IA, jeu vidéo et mèmes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
-### Pourquoi ne puis-je pas trouver de stablecoins ni de jetons encapsulés ?
+### Pourquoi les stablecoins et les jetons encapsulés n'apparaissent-ils pas dans Picks ?
 
-Les stablecoins, les jetons encapsulés (wrapped), les reçus de jetons stakés, ainsi que les actions, matières premières et fonds tokenisés suivent la valeur d'un autre actif ; ils sont donc exclus de Picks, des mouvements et secteurs de Markets, de la recherche et du Screener. Ainsi, chaque sélection reste un crypto-actif à part entière et les rendements des secteurs ne sont pas faussés. Le groupe Liquid Staking & Restaking regroupe les jetons propres aux protocoles de staking, jamais les jetons stakés eux-mêmes.
+Les stablecoins, les jetons encapsulés (wrapped), les reçus de jetons stakés, ainsi que les actions, matières premières et fonds tokenisés suivent la valeur d'un autre actif ; ils sont donc exclus de Picks, des mouvements et secteurs de Markets, du Briefing et du Screener. Ainsi, chaque sélection reste un crypto-actif à part entière et les rendements des secteurs ne sont pas faussés. La recherche les trouve toujours : le résultat indique que la cryptomonnaie suit un autre actif, et sa page affiche une courte note à la place des arguments haussiers et de risque. Le groupe Liquid Staking & Restaking regroupe les jetons propres aux protocoles de staking, jamais les jetons stakés eux-mêmes.
 
 ### Quelles cryptomonnaies puis-je rechercher ?
 
-La recherche couvre les 300 plus grandes cryptomonnaies par capitalisation, plus chaque cryptomonnaie sélectionnée, par nom ou par symbole, après les exclusions ci-dessus. Les résultats s'affichent instantanément pendant la saisie.
+La recherche couvre les 300 plus grandes cryptomonnaies par capitalisation, plus chaque cryptomonnaie sélectionnée, par nom ou par symbole, y compris les stablecoins et les autres cryptomonnaies qui suivent un autre actif. Les résultats s'affichent instantanément pendant la saisie.
 
 ### Comment le Briefing est-il rédigé ?
 
@@ -80,7 +80,7 @@ Le Briefing est généré sur votre appareil selon des règles fixes, à partir 
 
 ### Qu'est-ce que CryptoSift Premium ?
 
-CryptoSift Premium est un abonnement optionnel à renouvellement automatique qui débloque le Screener. Tout le reste de CryptoSift reste gratuit. Les formules sont annuelle, de 6 mois et mensuelle, et les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner. Le paiement est débité de votre compte Apple à la confirmation de l'achat.
+CryptoSift Premium est un abonnement optionnel à renouvellement automatique qui débloque le Screener. Tout le reste de CryptoSift est actuellement gratuit. Les formules sont annuelle, de 6 mois et mensuelle, et les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner. Le paiement est débité de votre compte Apple à la confirmation de l'achat.
 
 ### Qu'est-ce que le Screener ?
 
@@ -88,7 +88,7 @@ Le Screener filtre les 300 plus grandes cryptomonnaies, plus chaque cryptomonnai
 
 ### Comment gérer, résilier ou restaurer mon abonnement ?
 
-Pour gérer ou résilier, ouvrez **Settings** dans CryptoSift et touchez **Manage Subscription** (gérer l'abonnement) sur la bannière Premium, ou allez dans les **Réglages → Compte Apple → Abonnements** de votre appareil. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restore Purchases** (restaurer les achats) sur l'écran des formules, avec le même compte Apple. Pour ouvrir l'écran des formules, touchez la bannière Premium dans Settings ou l'onglet Screener. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/cryptosift/terms/fr/) pour tous les détails sur l'abonnement.
+Pour gérer ou résilier, ouvrez **Settings** dans CryptoSift et touchez la bannière Premium, ou allez dans les **Réglages → Compte Apple → Abonnements** de votre appareil. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Pour restaurer Premium sur un nouvel appareil ou après une réinstallation, touchez **Restore Purchases** (restaurer les achats) sur l'écran des formules, avec le même compte Apple. Pour ouvrir l'écran des formules, touchez la bannière Premium dans Settings ou l'onglet Screener. Les demandes de remboursement sont traitées par Apple. Consultez les [Conditions d'utilisation](/cryptosift/terms/fr/) pour tous les détails sur l'abonnement.
 
 ### Les données sont-elles à jour ?
 
@@ -118,7 +118,7 @@ Certaines notes et sections nécessitent des données pour la fenêtre de rendem
 
 ### Le graphique des prix ou la section de risque ne s'affiche pas
 
-Le graphique et les chiffres de risque d'une cryptomonnaie nécessitent son historique de prix. Lorsque l'historique ne peut pas être chargé, par exemple si vous êtes hors ligne ou si le service d'historique a atteint sa limite quotidienne, la page l'indique au lieu de charger indéfiniment. Vérifiez votre connexion et rouvrez la cryptomonnaie plus tard.
+Le graphique et les chiffres de risque d'une cryptomonnaie nécessitent son historique de prix. Lorsque l'historique ne peut pas être chargé, par exemple si vous êtes hors ligne ou si l'historique de prix est temporairement indisponible, la page l'indique au lieu de charger indéfiniment. Vérifiez votre connexion et rouvrez la cryptomonnaie plus tard.
 
 ### Le Screener affiche un écran de formules au lieu des résultats
 
@@ -134,7 +134,7 @@ Assurez-vous d'utiliser la dernière version de l'App Store, puis forcez la ferm
 
 ## Sources de Données
 
-Les données de marché de CryptoSift proviennent de [CoinMarketCap](https://coinmarketcap.com) et sont transmises via le service de données propre à CryptoSift (hébergé sur Cloudflare), qui les met en cache et les envoie à l'application. Les logos des cryptomonnaies sont chargés depuis CoinMarketCap. Les achats sont gérés par Apple.
+Les données de marché de CryptoSift proviennent de [CoinMarketCap](https://coinmarketcap.com) et sont transmises via le service de données propre à CryptoSift, qui les met en cache et les envoie à l'application. Les logos des cryptomonnaies sont chargés depuis CoinMarketCap. Les achats sont gérés par Apple.
 
 ## Compatibilité
 

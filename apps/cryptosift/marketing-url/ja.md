@@ -33,7 +33,7 @@ redirect_from:
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">上位300</span>
-    <span class="marketing-stat-label">（時価総額順）のコインと厳選114コインすべてが、検索とスクリーナーの対象。ステーブルコインとラップド・トークン化資産は除きます</span>
+    <span class="marketing-stat-label">（時価総額順）のコインと厳選114コインすべてが検索の対象。スクリーナーは同じリストから、ステーブルコインとラップド・トークン化資産を除いて使用します</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ redirect_from:
     </article>
     <article class="marketing-card">
       <h3>本物の暗号資産だけ</h3>
-      <p>ステーブルコイン、ラップドトークン、ステーキングのレシートトークン、トークン化された株式・コモディティ・ファンドは、ピック、マーケットの値動きランキングとセクター、検索、スクリーナーから除外されます。</p>
+      <p>ステーブルコイン、ラップドトークン、ステーキングのレシートトークン、トークン化された株式・コモディティ・ファンドは、ピック、マーケットの値動きランキングとセクター、ブリーフィング、スクリーナーから除外されます。</p>
       <ul class="marketing-list">
         <li>すべてのピックがそれ自体で暗号資産です</li>
         <li>セクターのパフォーマンスが、他の資産に連動するコインでゆがみません</li>
-        <li>検索とスクリーナーは、同じ除外済みのリストを使用します</li>
+        <li>検索では引き続き見つかり、別の資産に連動している旨が表示されます</li>
       </ul>
     </article>
   </div>

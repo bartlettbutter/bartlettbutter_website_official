@@ -32,7 +32,7 @@ CryptoSift is free to download, with no ads and no account. The Briefing, Market
 
 ## Managing and Canceling Your Subscription
 
-You can switch plans or cancel anytime in **Settings → Apple Account → Subscriptions** on your device, or by tapping Manage Subscription on the Premium banner in the app's Settings. Canceling stops the next renewal; Premium stays active until the end of the current billing period. Deleting the app does not cancel your subscription.
+You can switch plans or cancel anytime in **Settings → Apple Account → Subscriptions** on your device, or by tapping the Premium banner in the app's Settings. Canceling stops the next renewal; Premium stays active until the end of the current billing period. Deleting the app does not cancel your subscription.
 
 ## Refunds
 

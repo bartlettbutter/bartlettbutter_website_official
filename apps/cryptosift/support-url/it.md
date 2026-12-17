@@ -56,13 +56,13 @@ Le Picks coprono sei sezioni con 22 gruppi e 114 monete curate. Ogni sezione mos
 | Real-World Assets (asset del mondo reale) | Tokenization, On-chain Credit, Enterprise |
 | AI, Gaming & Memes (IA, gaming e meme) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
-### Perché non trovo stablecoin o token wrapped?
+### Perché stablecoin e token wrapped non compaiono in Picks?
 
-Stablecoin, token wrapped, ricevute di token in staking, e azioni, materie prime e fondi tokenizzati seguono il valore di un altro asset, quindi sono esclusi da Picks, dai movimenti e dai settori di Markets, dalla ricerca e dallo Screener. In questo modo ogni selezione è un cripto-asset a tutti gli effetti e i rendimenti dei settori non vengono falsati. Il gruppo Liquid Staking & Restaking include i token propri dei protocolli di staking, mai i token in staking in sé.
+Stablecoin, token wrapped, ricevute di token in staking, e azioni, materie prime e fondi tokenizzati seguono il valore di un altro asset, quindi sono esclusi da Picks, dai movimenti e dai settori di Markets, dal Briefing e dallo Screener. In questo modo ogni selezione è un cripto-asset a tutti gli effetti e i rendimenti dei settori non vengono falsati. La ricerca li trova comunque: il risultato indica che la moneta segue un altro asset, e la sua pagina mostra una breve nota al posto degli scenari rialzisti e di rischio. Il gruppo Liquid Staking & Restaking include i token propri dei protocolli di staking, mai i token in staking in sé.
 
 ### Quali monete posso cercare?
 
-La ricerca copre le 300 monete più grandi per capitalizzazione di mercato più tutte le monete curate, per nome o simbolo, al netto delle esclusioni indicate sopra. I risultati compaiono all'istante mentre digiti.
+La ricerca copre le 300 monete più grandi per capitalizzazione di mercato più tutte le monete curate, per nome o simbolo, incluse le stablecoin e le altre monete che seguono un altro asset. I risultati compaiono all'istante mentre digiti.
 
 ### Come viene scritto il Briefing?
 
@@ -80,7 +80,7 @@ Il Briefing viene generato sul tuo dispositivo con regole fisse a partire dagli 
 
 ### Cos'è CryptoSift Premium?
 
-CryptoSift Premium è un abbonamento opzionale a rinnovo automatico che sblocca lo Screener. Tutto il resto di CryptoSift resta gratuito. I piani sono annuale, semestrale e mensile, e i prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti. Il pagamento viene addebitato sul tuo Account Apple alla conferma dell'acquisto.
+CryptoSift Premium è un abbonamento opzionale a rinnovo automatico che sblocca lo Screener. Tutto il resto di CryptoSift è attualmente gratuito. I piani sono annuale, semestrale e mensile, e i prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti. Il pagamento viene addebitato sul tuo Account Apple alla conferma dell'acquisto.
 
 ### Cos'è lo Screener?
 
@@ -88,7 +88,7 @@ Lo Screener filtra le 300 monete più grandi più tutte le monete curate in base
 
 ### Come gestisco, annullo o ripristino il mio abbonamento?
 
-Per gestire o annullare, apri **Settings** in CryptoSift e tocca **Manage Subscription** (gestisci abbonamento) sul banner Premium, oppure vai in **Impostazioni → Account Apple → Abbonamenti** sul tuo dispositivo. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca **Restore Purchases** (ripristina acquisti) nella schermata dei piani, con lo stesso Account Apple. Per aprire la schermata dei piani, tocca il banner Premium in Settings o la scheda Screener. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/cryptosift/terms/it/) per tutti i dettagli sull'abbonamento.
+Per gestire o annullare, apri **Settings** in CryptoSift e tocca il banner Premium, oppure vai in **Impostazioni → Account Apple → Abbonamenti** sul tuo dispositivo. Gli abbonamenti si rinnovano automaticamente a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Per ripristinare Premium su un nuovo dispositivo o dopo una reinstallazione, tocca **Restore Purchases** (ripristina acquisti) nella schermata dei piani, con lo stesso Account Apple. Per aprire la schermata dei piani, tocca il banner Premium in Settings o la scheda Screener. Le richieste di rimborso sono gestite da Apple. Consulta i [Termini di utilizzo](/cryptosift/terms/it/) per tutti i dettagli sull'abbonamento.
 
 ### Quanto sono aggiornati i dati?
 
@@ -118,7 +118,7 @@ Alcune note e sezioni richiedono dati per la finestra di rendimento che hai scel
 
 ### Il grafico dei prezzi o la sezione del rischio non compaiono
 
-Il grafico e i dati di rischio di una moneta richiedono il suo storico dei prezzi. Quando lo storico non può essere caricato, per esempio se sei offline o se il servizio dello storico ha raggiunto il limite giornaliero, la pagina lo indica invece di restare in caricamento all'infinito. Controlla la connessione e riapri la moneta più tardi.
+Il grafico e i dati di rischio di una moneta richiedono il suo storico dei prezzi. Quando lo storico non può essere caricato, per esempio se sei offline o se lo storico dei prezzi è temporaneamente non disponibile, la pagina lo indica invece di restare in caricamento all'infinito. Controlla la connessione e riapri la moneta più tardi.
 
 ### Lo Screener mostra una schermata dei piani invece dei risultati
 
@@ -134,7 +134,7 @@ Assicurati di utilizzare la versione più recente dall'App Store, quindi forza l
 
 ## Fonti dei Dati
 
-I dati di mercato di CryptoSift provengono da [CoinMarketCap](https://coinmarketcap.com) e vengono forniti tramite il servizio dati proprietario di CryptoSift (ospitato su Cloudflare), che li memorizza in cache e li invia all'app. I loghi delle monete vengono caricati da CoinMarketCap. Gli acquisti sono gestiti da Apple.
+I dati di mercato di CryptoSift provengono da [CoinMarketCap](https://coinmarketcap.com) e vengono forniti tramite il servizio dati proprietario di CryptoSift, che li memorizza in cache e li invia all'app. I loghi delle monete vengono caricati da CoinMarketCap. Gli acquisti sono gestiti da Apple.
 
 ## Compatibilità
 

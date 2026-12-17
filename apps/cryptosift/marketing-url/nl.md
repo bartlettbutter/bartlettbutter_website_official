@@ -33,7 +33,7 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">coins op marktkapitalisatie plus alle 114 geselecteerde coins vormen zoeken en de Screener, zonder stablecoins en wrapped of getokeniseerde assets</span>
+    <span class="marketing-stat-label">coins op marktkapitalisatie plus alle 114 geselecteerde coins vormen zoeken, en de Screener gebruikt dezelfde lijst zonder stablecoins en wrapped of getokeniseerde assets</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ Crypto slaapt nooit, maar jij hoeft de markt niet de hele dag in de gaten te hou
     </article>
     <article class="marketing-card">
       <h3>Alleen echte crypto-assets</h3>
-      <p>Stablecoins, wrapped tokens, ontvangstbewijzen van gestakete tokens, en getokeniseerde aandelen, grondstoffen en fondsen worden uit Picks, de bewegers en sectoren in Markets, zoeken en de Screener gefilterd.</p>
+      <p>Stablecoins, wrapped tokens, ontvangstbewijzen van gestakete tokens, en getokeniseerde aandelen, grondstoffen en fondsen worden uit Picks, de bewegers en sectoren in Markets, de Briefing en de Screener gefilterd.</p>
       <ul class="marketing-list">
         <li>Elke selectie is een crypto-asset op zichzelf</li>
         <li>Sectorprestaties worden niet scheefgetrokken door coins die aan iets anders gekoppeld zijn</li>
-        <li>Zoeken en de Screener gebruiken dezelfde gefilterde lijst</li>
+        <li>Zoeken vindt ze nog steeds, met een melding dat ze een ander asset volgen</li>
       </ul>
     </article>
   </div>

@@ -56,13 +56,13 @@ Seçimler, 22 grup ve özenle seçilmiş 114 coin içeren altı bölümü kapsar
 | Real-World Assets (Gerçek Dünya Varlıkları) | Tokenization, On-chain Credit, Enterprise (Tokenizasyon, Zincir Üstü Kredi, Kurumsal) |
 | AI, Gaming & Memes (Yapay Zeka, Oyun ve Memeler) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins (Yapay Zeka ve Veri, Yapay Zeka Ajanları, Oyun ve Metaverse, Meme Coin'ler) |
 
-### Neden stablecoin'leri veya sarmalanmış token'ları bulamıyorum?
+### Stablecoin'ler veya sarmalanmış token'lar neden Seçimler'de görünmüyor?
 
-Stablecoin'ler, sarmalanmış (wrapped) token'lar, stake edilmiş token makbuzları ile tokenize edilmiş hisseler, emtialar ve fonlar başka bir varlığın değerini takip eder; bu nedenle Seçimler, Piyasalar sekmesindeki en çok hareket edenler ve sektörler, arama ve Screener dışında tutulur. Bu sayede her seçim kendi başına bir kripto varlık olur ve sektör getirileri çarpıtılmaz. Liquid Staking & Restaking (Likit Staking ve Restaking) grubunda staking protokollerinin kendi token'ları yer alır; stake edilmiş token'ların kendisi asla yer almaz.
+Stablecoin'ler, sarmalanmış (wrapped) token'lar, stake edilmiş token makbuzları ile tokenize edilmiş hisseler, emtialar ve fonlar başka bir varlığın değerini takip eder; bu nedenle Seçimler, Piyasalar sekmesindeki en çok hareket edenler ve sektörler, Brifing ve Screener dışında tutulur. Bu sayede her seçim kendi başına bir kripto varlık olur ve sektör getirileri çarpıtılmaz. Arama ise onları yine de bulur: sonuçta coin'in başka bir varlığı takip ettiği belirtilir ve coin sayfasında yükseliş ve risk senaryoları yerine kısa bir not gösterilir. Liquid Staking & Restaking (Likit Staking ve Restaking) grubunda staking protokollerinin kendi token'ları yer alır; stake edilmiş token'ların kendisi asla yer almaz.
 
 ### Hangi coin'leri arayabilirim?
 
-Arama, yukarıdaki hariç tutmalardan sonra, piyasa değerine göre en büyük 300 coin'i ve özenle seçilmiş tüm coin'leri ada veya sembole göre kapsar. Sonuçlar siz yazarken anında görünür.
+Arama, stablecoin'ler ve başka bir varlığı takip eden diğer coin'ler dahil, piyasa değerine göre en büyük 300 coin'i ve özenle seçilmiş tüm coin'leri ada veya sembole göre kapsar. Sonuçlar siz yazarken anında görünür.
 
 ### Brifing nasıl yazılır?
 
@@ -80,7 +80,7 @@ Brifing, Seçimler ve Piyasalar ile aynı piyasa verilerinden, sabit kurallarla 
 
 ### CryptoSift Premium nedir?
 
-CryptoSift Premium, Screener'ın kilidini açan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. CryptoSift'teki diğer her şey ücretsiz kalır. Planlar yıllık, 6 aylık ve aylıktır; fiyatlar abone olmadan önce plan ekranında yerel para biriminizde görünür. Ödeme, satın alma onayında Apple Hesabınızdan tahsil edilir.
+CryptoSift Premium, Screener'ın kilidini açan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. CryptoSift'teki diğer her şey şu anda ücretsizdir. Planlar yıllık, 6 aylık ve aylıktır; fiyatlar abone olmadan önce plan ekranında yerel para biriminizde görünür. Ödeme, satın alma onayında Apple Hesabınızdan tahsil edilir.
 
 ### Screener nedir?
 
@@ -88,7 +88,7 @@ Screener, en büyük 300 coin'i ve özenle seçilmiş tüm coin'leri sizin belir
 
 ### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
 
-Yönetmek veya iptal etmek için CryptoSift'te **Settings**'i açıp Premium bannerında **Manage Subscription**'a (Aboneliği Yönet) dokunun ya da cihazınızın **Ayarlar > Apple Hesabı > Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Restore Purchases**'a (Satın Alımları Geri Yükle) dokunun. Plan ekranını açmak için Settings'teki Premium bannerına veya Screener sekmesine dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/cryptosift/terms/tr/) sayfasına bakın.
+Yönetmek veya iptal etmek için CryptoSift'te **Settings**'i açıp Premium bannerına dokunun ya da cihazınızın **Ayarlar > Apple Hesabı > Abonelikler** bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için aynı Apple Hesabıyla plan ekranında **Restore Purchases**'a (Satın Alımları Geri Yükle) dokunun. Plan ekranını açmak için Settings'teki Premium bannerına veya Screener sekmesine dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/cryptosift/terms/tr/) sayfasına bakın.
 
 ### Veriler ne kadar güncel?
 
@@ -118,7 +118,7 @@ Bazı notlar ve bölümler, seçtiğiniz getiri dönemine ait verilere ihtiyaç 
 
 ### Fiyat grafiği veya risk bölümü görünmüyor
 
-Bir coin'in grafiği ve risk rakamları, fiyat geçmişine ihtiyaç duyar. Geçmiş yüklenemediğinde, örneğin çevrimdışıyken veya geçmiş hizmeti günlük sınırına ulaştığında, sayfa sonsuza kadar yüklenmek yerine bunu belirtir. Bağlantınızı kontrol edin ve coin'i daha sonra yeniden açın.
+Bir coin'in grafiği ve risk rakamları, fiyat geçmişine ihtiyaç duyar. Geçmiş yüklenemediğinde, örneğin çevrimdışıyken veya fiyat geçmişi geçici olarak kullanılamadığında, sayfa sonsuza kadar yüklenmek yerine bunu belirtir. Bağlantınızı kontrol edin ve coin'i daha sonra yeniden açın.
 
 ### Screener sonuç yerine bir plan ekranı gösteriyor
 
@@ -134,7 +134,7 @@ App Store'dan en son sürümü çalıştırdığınızdan emin olun, ardından u
 
 ## Veri Kaynakları
 
-CryptoSift'in piyasa verileri [CoinMarketCap](https://coinmarketcap.com)'ten gelir; verileri önbelleğe alıp uygulamaya gönderen CryptoSift'in kendi veri hizmeti (Cloudflare üzerinde barındırılır) aracılığıyla iletilir. Coin logoları CoinMarketCap'ten yüklenir. Satın almalar Apple tarafından yürütülür.
+CryptoSift'in piyasa verileri [CoinMarketCap](https://coinmarketcap.com)'ten gelir; verileri önbelleğe alıp uygulamaya gönderen CryptoSift'in kendi veri hizmeti aracılığıyla iletilir. Coin logoları CoinMarketCap'ten yüklenir. Satın almalar Apple tarafından yürütülür.
 
 ## Uyumluluk
 

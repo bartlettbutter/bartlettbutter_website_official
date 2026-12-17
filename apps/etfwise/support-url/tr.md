@@ -45,7 +45,7 @@ ETFWise, App Store'dan ücretsiz indirilir; reklam ve hesap yoktur. Günlük se�
 
 ### ETFWise Premium nedir?
 
-ETFWise Premium, Screener'ın ve özel uyarıların (en fazla 20) kilidini açan ve günlük özeti 3 fondan 25 fona çıkaran, isteğe bağlı ve otomatik yenilenen bir aboneliktir. ETFWise'daki diğer her şey ücretsiz kalır. Planlar yıllık, 6 aylık ve aylıktır; fiyatlar abone olmadan önce plan ekranında yerel para biriminizde görünür. Ücretsiz deneme yoktur. Ödeme, satın alma onayında Apple Hesabınızdan tahsil edilir.
+ETFWise Premium, Screener'ın ve özel uyarıların (en fazla 20) kilidini açan ve günlük özeti 3 fondan 25 fona çıkaran, isteğe bağlı ve otomatik yenilenen bir aboneliktir. ETFWise'daki diğer her şey şu anda ücretsizdir. Planlar yıllık, 6 aylık ve aylıktır; fiyatlar abone olmadan önce plan ekranında yerel para biriminizde görünür. Ücretsiz deneme yoktur. Ödeme, satın alma onayında Apple Hesabınızdan tahsil edilir.
 
 ### Screener nedir?
 
@@ -57,7 +57,7 @@ Ayarlar > Günlük Özet ve Uyarılar'ı ya da herhangi bir fon sayfasındaki zi
 
 ### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
 
-Yönetmek veya iptal etmek için ETFWise'da Ayarlar'ı açıp Premium bannerında Yönet'e dokunun ya da cihazınızın Ayarlar > Apple Hesabı > Abonelikler bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için plan ekranında (Ayarlar'daki Premium bannerında Yükselt ile açılır), aynı Apple Hesabıyla Satın Alımları Geri Yükle'ye dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/etfwise/terms/tr/) sayfasına bakın.
+Yönetmek veya iptal etmek için ETFWise'da Ayarlar'ı açıp Premium bannerına dokunun ya da cihazınızın Ayarlar > Apple Hesabı > Abonelikler bölümüne gidin. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe otomatik olarak yenilenir. Premium'u yeni bir cihazda veya yeniden yüklemeden sonra geri yüklemek için plan ekranında (Ayarlar'daki Premium bannerında Yükselt ile açılır), aynı Apple Hesabıyla Satın Alımları Geri Yükle'ye dokunun. İade talepleri Apple tarafından ele alınır. Tüm abonelik ayrıntıları için [Kullanım Koşulları](/etfwise/terms/tr/) sayfasına bakın.
 
 ### Yükseliş ve risk senaryoları nasıl oluşturulur?
 
@@ -69,7 +69,7 @@ Uygulama, her ETF için yakın tarihli haber makalelerini analiz eder ve pozitif
 
 ### Belirli bir ETF arayabilir miyim?
 
-Evet. Bir ETF'yi hisse sembolü veya adıyla bulmak için arama çubuğunu kullanın. Arama, ETFWise'ın Nasdaq Trader'dan indirip yaklaşık günde bir kez yenilediği bir dizinden ABD'de işlem gören 5.000'den fazla ETF'yi ve uygulamaya yerleşik 480 fonu kapsar (dizin ilk kez indirilene kadar yalnızca bu 480 fonu). Seçimler, Genel Bakış'taki en çok yükselenler ve düşenler ile Screener yerleşik 480 fonu kapsar.
+Evet. Bir ETF'yi hisse sembolü veya adıyla bulmak için arama çubuğunu kullanın. Arama, ETFWise'ın yaklaşık günde bir kez yenilediği, ABD'de işlem gören ETF'lerden oluşan bir dizindeki 5.000'den fazla ETF'yi ve uygulamaya yerleşik 480 fonu kapsar (dizin ilk kez indirilene kadar yalnızca bu 480 fonu). Seçimler, Genel Bakış'taki en çok yükselenler ve düşenler ile Screener yerleşik 480 fonu kapsar.
 
 ### Verilerim gizli mi?
 

@@ -56,13 +56,13 @@ Picks umfassen sechs Bereiche mit 22 Gruppen und 114 kuratierten Coins. Jeder Be
 | Real-World Assets (reale Vermögenswerte) | Tokenization, On-chain Credit, Enterprise |
 | AI, Gaming & Memes (KI, Gaming & Memes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
-### Warum finde ich keine Stablecoins oder Wrapped Token?
+### Warum erscheinen Stablecoins oder Wrapped Token nicht in Picks?
 
-Stablecoins, Wrapped-Token, Staking-Quittungstoken sowie tokenisierte Aktien, Rohstoffe und Fonds bilden den Wert eines anderen Vermögenswerts ab und werden daher aus Picks, den Bewegungen und Sektoren in Markets, der Suche und dem Screener ausgeschlossen. So bleibt jede Auswahl ein eigenständiges Krypto-Asset, und die Sektorrenditen werden nicht verzerrt. Die Gruppe Liquid Staking & Restaking enthält die eigenen Token der Staking-Protokolle, niemals die gestakten Token selbst.
+Stablecoins, Wrapped-Token, Staking-Quittungstoken sowie tokenisierte Aktien, Rohstoffe und Fonds bilden den Wert eines anderen Vermögenswerts ab und werden daher aus Picks, den Bewegungen und Sektoren in Markets, dem Briefing und dem Screener ausgeschlossen. So bleibt jede Auswahl ein eigenständiges Krypto-Asset, und die Sektorrenditen werden nicht verzerrt. Die Suche findet sie trotzdem: Das Ergebnis weist darauf hin, dass der Coin einen anderen Vermögenswert abbildet, und seine Coin-Seite zeigt statt der Bull- und Risiko-Szenarien einen kurzen Hinweis. Die Gruppe Liquid Staking & Restaking enthält die eigenen Token der Staking-Protokolle, niemals die gestakten Token selbst.
 
 ### Welche Coins kann ich suchen?
 
-Die Suche umfasst die 300 größten Coins nach Marktkapitalisierung plus jeden kuratierten Coin, nach Name oder Symbol, nach den oben genannten Ausschlüssen. Die Ergebnisse erscheinen sofort während der Eingabe.
+Die Suche umfasst die 300 größten Coins nach Marktkapitalisierung plus jeden kuratierten Coin, nach Name oder Symbol, einschließlich Stablecoins und anderer Coins, die einen anderen Vermögenswert abbilden. Die Ergebnisse erscheinen sofort während der Eingabe.
 
 ### Wie wird das Briefing verfasst?
 
@@ -80,7 +80,7 @@ Das Briefing wird auf deinem Gerät nach festen Regeln aus denselben Marktdaten 
 
 ### Was ist CryptoSift Premium?
 
-CryptoSift Premium ist ein optionales, automatisch verlängerndes Abo, das den Screener freischaltet. Alles andere in CryptoSift bleibt kostenlos. Die Pläne sind jährlich, 6-monatlich und monatlich, und die Preise erscheinen vor dem Abschluss in deiner Landeswährung auf dem Planbildschirm. Die Zahlung wird bei Kaufbestätigung deinem Apple Account belastet.
+CryptoSift Premium ist ein optionales, automatisch verlängerndes Abo, das den Screener freischaltet. Alles andere in CryptoSift ist derzeit kostenlos. Die Pläne sind jährlich, 6-monatlich und monatlich, und die Preise erscheinen vor dem Abschluss in deiner Landeswährung auf dem Planbildschirm. Die Zahlung wird bei Kaufbestätigung deinem Apple Account belastet.
 
 ### Was ist der Screener?
 
@@ -88,7 +88,7 @@ Der Screener filtert die 300 größten Coins plus jeden kuratierten Coin nach Re
 
 ### Wie verwalte, kündige oder stelle ich mein Abo wieder her?
 
-Zum Verwalten oder Kündigen öffne **Settings** in CryptoSift und tippe im Premium-Banner auf **Manage Subscription** (Abo verwalten), oder gehe auf deinem Gerät zu **Einstellungen → Apple Account → Abonnements**. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm auf **Restore Purchases** (Käufe wiederherstellen) und verwende denselben Apple Account. Um den Planbildschirm zu öffnen, tippe in Settings auf das Premium-Banner oder auf den Screener-Tab. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/cryptosift/terms/de/).
+Zum Verwalten oder Kündigen öffne **Settings** in CryptoSift und tippe auf das Premium-Banner, oder gehe auf deinem Gerät zu **Einstellungen → Apple Account → Abonnements**. Abos verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Um Premium auf einem neuen Gerät oder nach einer Neuinstallation wiederherzustellen, tippe auf dem Planbildschirm auf **Restore Purchases** (Käufe wiederherstellen) und verwende denselben Apple Account. Um den Planbildschirm zu öffnen, tippe in Settings auf das Premium-Banner oder auf den Screener-Tab. Rückerstattungsanfragen werden von Apple bearbeitet. Alle Details zum Abonnement findest du in den [Nutzungsbedingungen](/cryptosift/terms/de/).
 
 ### Wie aktuell sind die Daten?
 
@@ -118,7 +118,7 @@ Einige Notizen und Abschnitte benötigen Daten für den gewählten Renditezeitra
 
 ### Der Preischart oder der Risikobereich wird nicht angezeigt
 
-Chart und Risikokennzahlen eines Coins benötigen seine Preishistorie. Wenn die Historie nicht geladen werden kann, etwa weil du offline bist oder der Historiendienst sein Tageslimit erreicht hat, weist die Seite darauf hin, statt endlos zu laden. Prüfe deine Verbindung und öffne den Coin später erneut.
+Chart und Risikokennzahlen eines Coins benötigen seine Preishistorie. Wenn die Historie nicht geladen werden kann, etwa weil du offline bist oder die Preishistorie vorübergehend nicht verfügbar ist, weist die Seite darauf hin, statt endlos zu laden. Prüfe deine Verbindung und öffne den Coin später erneut.
 
 ### Der Screener zeigt einen Planbildschirm statt Ergebnissen
 
@@ -134,7 +134,7 @@ Stelle sicher, dass du die neueste Version aus dem App Store verwendest, beende 
 
 ## Datenquellen
 
-Die Marktdaten von CryptoSift stammen von [CoinMarketCap](https://coinmarketcap.com) und werden über den eigenen Datendienst von CryptoSift (gehostet auf Cloudflare) bereitgestellt, der sie zwischenspeichert und an die App sendet. Die Coin-Logos werden von CoinMarketCap geladen. Käufe werden von Apple abgewickelt.
+Die Marktdaten von CryptoSift stammen von [CoinMarketCap](https://coinmarketcap.com) und werden über den eigenen Datendienst von CryptoSift bereitgestellt, der sie zwischenspeichert und an die App sendet. Die Coin-Logos werden von CoinMarketCap geladen. Käufe werden von Apple abgewickelt.
 
 ## Kompatibilität
 

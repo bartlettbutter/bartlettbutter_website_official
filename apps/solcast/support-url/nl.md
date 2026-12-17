@@ -25,11 +25,11 @@ Open gewoon Solcast. Geen account, geen aanmelding. Sta locatietoegang toe als d
 
 Tik op het tandwiel (rechtsboven) om Instellingen te openen. Deze onderdelen bepalen je advies:
 
-- **About You**: temperatuureenheid (°C/°F), of je het meestal snel koud of warm hebt, en gevoeligheid voor zon, ogen, allergieën en migraine
-- **Style**: kledingstijl (Casual, Business Casual, Formal, Sporty) en of je buiten sport
-- **Household**: kinderen, huisdieren en auto
+- **About You**: of je het meestal snel koud of warm hebt, en gevoeligheid voor zon, ogen, allergieën en migraine
+- **Style**: kledingstijl (Casual, Business Casual, Formal, Sporty) en of je buiten sport of fietst
+- **Household**: kinderen, huisdieren, auto en de was buiten drogen
 
-Elke wijziging werkt meteen. Er zijn ook **General**, waar je systeem-, lichte of donkere weergave kiest, en **Premium**, waar je een abonnement neemt of Premium-functies aanpast.
+Elke wijziging werkt meteen. Er zijn ook **Unit Format**, waar je Imperial- of Metric-eenheden kiest, **Appearance**, waar je systeem-, lichte of donkere modus kiest, en **Premium**, waar je een abonnement neemt of Premium-functies aanpast.
 
 ### Hoe beheer ik locaties?
 
@@ -79,7 +79,7 @@ Als een nationale weerdienst een waarschuwing voor je stad afgeeft, bijvoorbeeld
 
 ### Wat is Today's Briefing?
 
-Een kaart bovenaan je dashboard met tot 10 tips voor je dag (16 met Premium), het belangrijkste eerst, op basis van je instellingen en de verwachting. Hij waarschuwt voor veranderingen later op de dag (bijvoorbeeld 'Droge ochtend, maar in de middag komt er regen') en herinnert je aan feestdagen in de stad die je bekijkt. Af en toe vraagt hij ook hoe je outfit voelde (**Too Cold**, **Just Right** of **Too Warm**), en volgende outfitkeuzes passen zich aan je antwoord aan.
+Een kaart bovenaan je dashboard met tot 10 tips voor je dag (16 met Premium), het belangrijkste eerst, op basis van je instellingen en de verwachting. Hij waarschuwt voor veranderingen later op de dag (bijvoorbeeld 'Droge ochtend, maar in de middag komt er regen') en herinnert je aan feestdagen in de stad die je bekijkt.
 
 ### Verzamelt Solcast mijn gegevens?
 
@@ -93,9 +93,9 @@ Ja, voor actueel weer. Als je wisselt tussen bewaarde steden, verschijnt recent 
 
 Ja. Solcast werkt op iPhone en iPad, met een indeling voor het grotere scherm.
 
-### Kan ik wisselen tussen Celsius en Fahrenheit?
+### Kan ik wisselen tussen metrische en imperiale eenheden?
 
-Ja. Ga naar Instellingen > About You en gebruik bovenaan de keuze 'Temperature Unit'. Alle temperaturen passen zich meteen aan.
+Ja. Ga naar Instellingen > Unit Format en kies Imperial (°F, mph, in) of Metric (°C, km/h, mm). Temperatuur, wind, regen, sneeuw, luchtdruk en afstanden passen zich meteen aan.
 
 ### Waar komen de weergegevens vandaan?
 

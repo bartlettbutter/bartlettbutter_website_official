@@ -56,13 +56,13 @@ As Picks abrangem seis seções com 22 grupos e 114 moedas curadas. Cada seção
 | Real-World Assets (ativos do mundo real) | Tokenization, On-chain Credit, Enterprise |
 | AI, Gaming & Memes (IA, games e memes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
-### Por que não encontro stablecoins nem tokens encapsulados?
+### Por que stablecoins e tokens encapsulados não aparecem em Picks?
 
-Stablecoins, tokens encapsulados (wrapped), recibos de tokens em staking, e ações, commodities e fundos tokenizados acompanham o valor de outro ativo, por isso ficam de fora de Picks, das maiores variações e dos setores do Markets, da busca e do Screener. Assim, cada seleção é um criptoativo por si só e os retornos dos setores não ficam distorcidos. O grupo Liquid Staking & Restaking (staking líquido e restaking) reúne os tokens próprios dos protocolos de staking, nunca os tokens em staking em si.
+Stablecoins, tokens encapsulados (wrapped), recibos de tokens em staking, e ações, commodities e fundos tokenizados acompanham o valor de outro ativo, por isso ficam de fora de Picks, das maiores variações e dos setores do Markets, do Briefing e do Screener. Assim, cada seleção é um criptoativo por si só e os retornos dos setores não ficam distorcidos. A busca ainda os encontra: o resultado informa que a moeda acompanha outro ativo, e a página da moeda mostra uma nota curta no lugar dos argumentos de alta e de risco. O grupo Liquid Staking & Restaking (staking líquido e restaking) reúne os tokens próprios dos protocolos de staking, nunca os tokens em staking em si.
 
 ### Quais moedas posso buscar?
 
-A busca abrange as 300 maiores moedas por capitalização de mercado, mais todas as moedas curadas, por nome ou símbolo, após as exclusões acima. Os resultados aparecem na hora, enquanto você digita.
+A busca abrange as 300 maiores moedas por capitalização de mercado, mais todas as moedas curadas, por nome ou símbolo, incluindo stablecoins e outras moedas que acompanham outro ativo. Os resultados aparecem na hora, enquanto você digita.
 
 ### Como o Briefing é escrito?
 
@@ -80,7 +80,7 @@ O Briefing é gerado no seu dispositivo por regras fixas a partir dos mesmos dad
 
 ### O que é o CryptoSift Premium?
 
-O CryptoSift Premium é uma assinatura opcional de renovação automática que desbloqueia o Screener. Todo o resto do CryptoSift continua gratuito. Os planos são anual, semestral e mensal, e os preços aparecem na sua moeda local na tela de planos antes de você assinar. O pagamento é cobrado na sua Conta Apple na confirmação da compra.
+O CryptoSift Premium é uma assinatura opcional de renovação automática que desbloqueia o Screener. Todo o resto do CryptoSift é atualmente gratuito. Os planos são anual, semestral e mensal, e os preços aparecem na sua moeda local na tela de planos antes de você assinar. O pagamento é cobrado na sua Conta Apple na confirmação da compra.
 
 ### O que é o Screener?
 
@@ -88,7 +88,7 @@ O Screener filtra as 300 maiores moedas, mais todas as moedas curadas, com as re
 
 ### Como gerencio, cancelo ou restauro minha assinatura?
 
-Para gerenciar ou cancelar, abra **Settings** no CryptoSift e toque em **Manage Subscription** (gerenciar assinatura) no banner Premium, ou vá em **Ajustes → Conta Apple → Assinaturas** no seu dispositivo. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual. Para restaurar o Premium em um novo dispositivo ou após reinstalar, toque em **Restore Purchases** (restaurar compras) na tela de planos, usando a mesma Conta Apple. Para abrir a tela de planos, toque no banner Premium em Settings ou na aba Screener. Os pedidos de reembolso são tratados pela Apple. Consulte os [Termos de Uso](/cryptosift/terms/pt/) para ver todos os detalhes da assinatura.
+Para gerenciar ou cancelar, abra **Settings** no CryptoSift e toque no banner Premium, ou vá em **Ajustes → Conta Apple → Assinaturas** no seu dispositivo. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual. Para restaurar o Premium em um novo dispositivo ou após reinstalar, toque em **Restore Purchases** (restaurar compras) na tela de planos, usando a mesma Conta Apple. Para abrir a tela de planos, toque no banner Premium em Settings ou na aba Screener. Os pedidos de reembolso são tratados pela Apple. Consulte os [Termos de Uso](/cryptosift/terms/pt/) para ver todos os detalhes da assinatura.
 
 ### Quão atualizados são os dados?
 
@@ -118,7 +118,7 @@ Algumas notas e seções precisam de dados para a janela de retorno que você es
 
 ### O gráfico de preços ou a seção de risco não aparece
 
-O gráfico e os números de risco de uma moeda precisam do histórico de preços. Quando o histórico não pode ser carregado, por exemplo quando você está offline ou o serviço de histórico atingiu o limite diário, a página informa isso em vez de ficar carregando sem parar. Verifique sua conexão e abra a moeda novamente mais tarde.
+O gráfico e os números de risco de uma moeda precisam do histórico de preços. Quando o histórico não pode ser carregado, por exemplo quando você está offline ou o histórico de preços está temporariamente indisponível, a página informa isso em vez de ficar carregando sem parar. Verifique sua conexão e abra a moeda novamente mais tarde.
 
 ### O Screener mostra uma tela de planos em vez de resultados
 
@@ -134,7 +134,7 @@ Certifique-se de estar usando a versão mais recente da App Store, depois force 
 
 ## Fontes de Dados
 
-Os dados de mercado do CryptoSift vêm da [CoinMarketCap](https://coinmarketcap.com) e são entregues pelo serviço de dados próprio do CryptoSift (hospedado na Cloudflare), que os armazena em cache e os envia ao app. Os logotipos das moedas são carregados da CoinMarketCap. As compras são tratadas pela Apple.
+Os dados de mercado do CryptoSift vêm da [CoinMarketCap](https://coinmarketcap.com) e são entregues pelo serviço de dados próprio do CryptoSift, que os armazena em cache e os envia ao app. Os logotipos das moedas são carregados da CoinMarketCap. As compras são tratadas pela Apple.
 
 ## Compatibilidade
 

@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/tr/
 ---
 
-**Yürürlük Tarihi:** 13 Aralık 2026
+**Yürürlük Tarihi:** 16 Aralık 2026
 
 Solcast ("Uygulama"), iPhone ve iPad için hava durumu ve günlük öneriler sunan, ücretsiz indirilen ve isteğe bağlı Premium aboneliği olan bir uygulamadır. Bu politika, Solcast'i kullandığınızda hangi verilerin söz konusu olduğunu, nereye gittiğini ve neleri asla toplamadığımızı açıklar.
 
@@ -41,7 +41,7 @@ Kaydettiğiniz şehirler yalnızca cihazınızda tutulur. Cihazınızdan yalnız
 
 ### Tercihler
 
-Ayarlarınız (sıcaklık birimi, duyarlılıklar, giyim tarzı, hane ve tepki verdiğiniz polenler ile bahçeniz gibi Premium seçimleri) cihazınızda saklanır ve hiçbir yere gönderilmez.
+Ayarlarınız (birim biçimi, duyarlılıklar, giyim tarzı, hane ve tepki verdiğiniz polenler ile bahçeniz gibi Premium seçimleri) cihazınızda saklanır ve hiçbir yere gönderilmez.
 
 ### Cihazınızda Hesaplanan Öneriler
 

@@ -33,7 +33,7 @@ CryptoSift'i indirmek ücretsizdir; reklam ve hesap yoktur. Brifing, Piyasalar, 
 
 ## Aboneliğinizi Yönetme ve İptal Etme
 
-İstediğiniz zaman cihazınızda **Ayarlar → Apple Hesabı → Abonelikler** bölümünden veya uygulamanın Settings bölümünde Premium bannerındaki Manage Subscription'a (Aboneliği Yönet) dokunarak plan değiştirebilir ya da iptal edebilirsiniz. İptal, bir sonraki yenilemeyi durdurur; Premium mevcut faturalandırma döneminin sonuna kadar etkin kalır. Uygulamayı silmek aboneliğinizi iptal etmez.
+İstediğiniz zaman cihazınızda **Ayarlar → Apple Hesabı → Abonelikler** bölümünden veya uygulamanın Settings bölümünde Premium bannerına dokunarak plan değiştirebilir ya da iptal edebilirsiniz. İptal, bir sonraki yenilemeyi durdurur; Premium mevcut faturalandırma döneminin sonuna kadar etkin kalır. Uygulamayı silmek aboneliğinizi iptal etmez.
 
 ## Para İadeleri
 

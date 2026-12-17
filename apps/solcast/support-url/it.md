@@ -25,11 +25,11 @@ Apri Solcast. Nessun account, nessuna registrazione. Quando richiesto, consenti 
 
 Tocca l'ingranaggio (in alto a destra) per aprire Impostazioni. Queste sezioni definiscono i tuoi consigli:
 
-- **About You**: unità di temperatura (°C/°F), se di solito senti freddo o caldo, e sensibilità a sole, occhi, allergie ed emicrania
-- **Style**: stile di abbigliamento (Casual, Business Casual, Formal, Sporty) e se fai sport all'aperto
-- **Household**: bambini, animali e auto
+- **About You**: se di solito senti freddo o caldo, e sensibilità a sole, occhi, allergie ed emicrania
+- **Style**: stile di abbigliamento (Casual, Business Casual, Formal, Sporty) e se fai sport o vai in bici all'aperto
+- **Household**: bambini, animali, auto e bucato steso all'aperto
 
-Ogni modifica vale subito. Ci sono anche **General**, dove scegli l'aspetto di sistema, chiaro o scuro, e **Premium**, dove puoi abbonarti o regolare le funzioni Premium.
+Ogni modifica vale subito. Ci sono anche **Unit Format**, dove scegli unità Imperial o Metric, **Appearance**, dove scegli la modalità di sistema, chiara o scura, e **Premium**, dove puoi abbonarti o regolare le funzioni Premium.
 
 ### Come gestisco le località?
 
@@ -79,7 +79,7 @@ Quando un servizio meteorologico nazionale emette un'allerta per la tua città, 
 
 ### Cos'è Today's Briefing?
 
-Una scheda in cima alla dashboard con fino a 10 consigli per la giornata (16 con Premium), i più importanti per primi, in base alle tue impostazioni e alle previsioni. Ti avvisa dei cambiamenti nel corso della giornata (ad esempio «Mattina asciutta, ma nel pomeriggio arriva la pioggia») e ti ricorda le festività della città che stai guardando. Ogni tanto ti chiede anche come ti sei trovato con l'outfit (**Too Cold**, **Just Right** o **Too Warm**), e i suggerimenti di outfit successivi si adattano alla tua risposta.
+Una scheda in cima alla dashboard con fino a 10 consigli per la giornata (16 con Premium), i più importanti per primi, in base alle tue impostazioni e alle previsioni. Ti avvisa dei cambiamenti nel corso della giornata (ad esempio «Mattina asciutta, ma nel pomeriggio arriva la pioggia») e ti ricorda le festività della città che stai guardando.
 
 ### Solcast raccoglie i miei dati?
 
@@ -93,9 +93,9 @@ Sì, per avere il meteo aggiornato. Quando passi da una città salvata all'altra
 
 Sì. Solcast funziona su iPhone e iPad, con un layout pensato per lo schermo più grande.
 
-### Posso passare da Celsius a Fahrenheit?
+### Posso passare dalle unità metriche a quelle imperiali?
 
-Sì. Vai in Impostazioni > About You e usa il selettore «Temperature Unit» in alto. Tutte le temperature si aggiornano subito.
+Sì. Vai in Impostazioni > Unit Format e scegli Imperial (°F, mph, in) o Metric (°C, km/h, mm). Temperatura, vento, pioggia, neve, pressione e distanze si aggiornano subito.
 
 ### Da dove vengono i dati meteo?
 

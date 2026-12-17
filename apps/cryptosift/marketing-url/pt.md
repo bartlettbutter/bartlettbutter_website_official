@@ -33,7 +33,7 @@ O mercado cripto nunca dorme, mas você não precisa acompanhá-lo o dia todo. S
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">moedas por capitalização de mercado, mais as 114 moedas curadas, formam a busca e o Screener, sem stablecoins nem ativos encapsulados ou tokenizados</span>
+    <span class="marketing-stat-label">moedas por capitalização de mercado, mais as 114 moedas curadas, formam a busca, e o Screener usa a mesma lista sem stablecoins nem ativos encapsulados ou tokenizados</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ O mercado cripto nunca dorme, mas você não precisa acompanhá-lo o dia todo. S
     </article>
     <article class="marketing-card">
       <h3>Apenas criptoativos de verdade</h3>
-      <p>Stablecoins, tokens encapsulados (wrapped), recibos de tokens em staking, e ações, commodities e fundos tokenizados são excluídos de Picks, das maiores variações e dos setores do Markets, da busca e do Screener.</p>
+      <p>Stablecoins, tokens encapsulados (wrapped), recibos de tokens em staking, e ações, commodities e fundos tokenizados são excluídos de Picks, das maiores variações e dos setores do Markets, do Briefing e do Screener.</p>
       <ul class="marketing-list">
         <li>Cada seleção é um criptoativo por si só</li>
         <li>O desempenho dos setores não é distorcido por moedas atreladas a outra coisa</li>
-        <li>A busca e o Screener usam a mesma lista filtrada</li>
+        <li>A busca ainda os encontra, com uma nota de que acompanham outro ativo</li>
       </ul>
     </article>
   </div>

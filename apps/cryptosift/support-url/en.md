@@ -55,13 +55,13 @@ Picks cover six sections with 22 groups and 114 curated coins. Each section show
 | Real-World Assets | Tokenization, On-chain Credit, Enterprise |
 | AI, Gaming & Memes | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
-### Why can't I find stablecoins or wrapped tokens?
+### Why don't stablecoins or wrapped tokens appear in Picks?
 
-Stablecoins, wrapped tokens, staked-token receipts, and tokenized stocks, commodities, and funds track the value of another asset, so they're left out of Picks, the Markets movers and sectors, search, and the Screener. This keeps every pick a crypto asset in its own right and keeps sector returns from being skewed. The Liquid Staking & Restaking group holds the staking protocols' own tokens, never the staked tokens themselves.
+Stablecoins, wrapped tokens, staked-token receipts, and tokenized stocks, commodities, and funds track the value of another asset, so they're left out of Picks, the Markets movers and sectors, the Briefing, and the Screener. This keeps every pick a crypto asset in its own right and keeps sector returns from being skewed. Search still finds them: the result notes that the coin tracks another asset, and its coin page shows a short note in place of the bull and risk cases. The Liquid Staking & Restaking group holds the staking protocols' own tokens, never the staked tokens themselves.
 
 ### Which coins can I search?
 
-Search covers the 300 largest coins by market cap plus every curated coin, by name or symbol, after the exclusions above. Results appear instantly as you type.
+Search covers the 300 largest coins by market cap plus every curated coin, by name or symbol, including stablecoins and other coins that track another asset. Results appear instantly as you type.
 
 ### How is the Briefing written?
 
@@ -79,7 +79,7 @@ The Briefing is generated on your device by fixed rules from the same market dat
 
 ### What is CryptoSift Premium?
 
-CryptoSift Premium is an optional auto-renewing subscription that unlocks the Screener. Everything else in CryptoSift stays free. Plans are yearly, 6-month, and monthly, and prices appear in your local currency on the plan screen before you subscribe. Payment is charged to your Apple Account at confirmation of purchase.
+CryptoSift Premium is an optional auto-renewing subscription that unlocks the Screener. Everything else in CryptoSift is currently free. Plans are yearly, 6-month, and monthly, and prices appear in your local currency on the plan screen before you subscribe. Payment is charged to your Apple Account at confirmation of purchase.
 
 ### What is the Screener?
 
@@ -87,7 +87,7 @@ The Screener filters the 300 largest coins plus every curated coin by rules you 
 
 ### How do I manage, cancel, or restore my subscription?
 
-To manage or cancel, open **Settings** in CryptoSift and tap **Manage Subscription** on the Premium banner, or go to your device's **Settings → Apple Account → Subscriptions**. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap **Restore Purchases** on the plan screen, using the same Apple Account. To open the plan screen, tap the Premium banner in Settings or the Screener tab. Refund requests are handled by Apple. See the [Terms of Use](/cryptosift/terms/) for full subscription details.
+To manage or cancel, open **Settings** in CryptoSift and tap the Premium banner, or go to your device's **Settings → Apple Account → Subscriptions**. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap **Restore Purchases** on the plan screen, using the same Apple Account. To open the plan screen, tap the Premium banner in Settings or the Screener tab. Refund requests are handled by Apple. See the [Terms of Use](/cryptosift/terms/) for full subscription details.
 
 ### How fresh is the data?
 
@@ -117,7 +117,7 @@ Some notes and sections need data for the return window you chose. The 14-day, y
 
 ### The price chart or risk section isn't showing
 
-A coin's chart and risk figures need its price history. When the history can't load, for example when you're offline or the history service has reached its daily limit, the page says so instead of loading forever. Check your connection and reopen the coin later.
+A coin's chart and risk figures need its price history. When the history can't load, for example when you're offline or the price history is temporarily unavailable, the page says so instead of loading forever. Check your connection and reopen the coin later.
 
 ### The Screener shows a plan screen instead of results
 
@@ -133,7 +133,7 @@ Make sure you're running the latest version from the App Store, then force-close
 
 ## Data Sources
 
-CryptoSift's market data comes from [CoinMarketCap](https://coinmarketcap.com), delivered through CryptoSift's own data service (hosted on Cloudflare), which caches it and sends it to the app. Coin logos load from CoinMarketCap. Purchases are handled by Apple.
+CryptoSift's market data comes from [CoinMarketCap](https://coinmarketcap.com), delivered through CryptoSift's own data service, which caches it and sends it to the app. Coin logos load from CoinMarketCap. Purchases are handled by Apple.
 
 ## Compatibility
 

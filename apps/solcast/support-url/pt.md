@@ -25,11 +25,11 @@ Basta abrir o Solcast. Sem conta, sem cadastro. Quando solicitado, permita o ace
 
 Toque na engrenagem (canto superior direito) para abrir os Ajustes. Estas seções definem suas dicas:
 
-- **About You**: unidade de temperatura (°C/°F), se você costuma sentir frio ou calor, e sensibilidade ao sol, aos olhos, a alergias e a enxaqueca
-- **Style**: estilo de roupa (Casual, Business Casual, Formal, Sporty) e se você se exercita ao ar livre
-- **Household**: filhos, pets e carro
+- **About You**: se você costuma sentir frio ou calor, e sensibilidade ao sol, aos olhos, a alergias e a enxaqueca
+- **Style**: estilo de roupa (Casual, Business Casual, Formal, Sporty) e se você se exercita ou pedala ao ar livre
+- **Household**: filhos, pets, carro e roupa no varal ao ar livre
 
-Cada mudança vale na hora. Há também **General**, onde você escolhe a aparência do sistema, clara ou escura, e **Premium**, onde pode assinar ou ajustar os recursos Premium.
+Cada mudança vale na hora. Há também **Unit Format**, onde você escolhe unidades Imperial ou Metric, **Appearance**, onde você escolhe o modo do sistema, claro ou escuro, e **Premium**, onde pode assinar ou ajustar os recursos Premium.
 
 ### Como gerencio os locais?
 
@@ -79,7 +79,7 @@ Quando um serviço meteorológico nacional emite um alerta para sua cidade, como
 
 ### O que é o Today's Briefing?
 
-Um cartão no topo do painel com até 10 dicas para o seu dia (16 com o Premium), as mais importantes primeiro, com base nos seus ajustes e na previsão. Ele avisa sobre mudanças ao longo do dia (por exemplo, "Manhã seca, mas a chuva chega à tarde") e lembra os feriados da cidade que você está vendo. Ele também pergunta de vez em quando como você se sentiu com o look (**Too Cold**, **Just Right** ou **Too Warm**), e as próximas sugestões de look se ajustam à sua resposta.
+Um cartão no topo do painel com até 10 dicas para o seu dia (16 com o Premium), as mais importantes primeiro, com base nos seus ajustes e na previsão. Ele avisa sobre mudanças ao longo do dia (por exemplo, "Manhã seca, mas a chuva chega à tarde") e lembra os feriados da cidade que você está vendo.
 
 ### O Solcast coleta meus dados?
 
@@ -93,9 +93,9 @@ Sim, para ter o clima atualizado. Ao alternar entre cidades salvas, o clima carr
 
 Sim. O Solcast funciona no iPhone e no iPad, com um layout pensado para a tela maior.
 
-### Posso alternar entre Celsius e Fahrenheit?
+### Posso alternar entre unidades métricas e imperiais?
 
-Sim. Vá em Ajustes > About You e use o seletor "Temperature Unit" no topo. Todas as temperaturas mudam na hora.
+Sim. Vá em Ajustes > Unit Format e escolha Imperial (°F, mph, in) ou Metric (°C, km/h, mm). Temperatura, vento, chuva, neve, pressão e distâncias mudam na hora.
 
 ### De onde vêm os dados do clima?
 

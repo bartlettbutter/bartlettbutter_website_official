@@ -33,7 +33,7 @@ CryptoSift ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Briefing,
 
 ## Abonnement verwalten und kündigen
 
-Sie können jederzeit den Tarif wechseln oder kündigen, und zwar auf Ihrem Gerät unter **Einstellungen → Apple Account → Abonnements** oder indem Sie im Tab Settings der App im Premium-Banner auf Manage Subscription (Abo verwalten) tippen. Eine Kündigung stoppt die nächste Verlängerung; Premium bleibt bis zum Ende des aktuellen Abrechnungszeitraums aktiv. Durch das Löschen der App wird Ihr Abonnement nicht gekündigt.
+Sie können jederzeit den Tarif wechseln oder kündigen, und zwar auf Ihrem Gerät unter **Einstellungen → Apple Account → Abonnements** oder indem Sie im Tab Settings der App auf das Premium-Banner tippen. Eine Kündigung stoppt die nächste Verlängerung; Premium bleibt bis zum Ende des aktuellen Abrechnungszeitraums aktiv. Durch das Löschen der App wird Ihr Abonnement nicht gekündigt.
 
 ## Rückerstattungen
 

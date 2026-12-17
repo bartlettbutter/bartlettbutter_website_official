@@ -31,7 +31,7 @@ O ETFWise é gratuito para baixar, sem anúncios e sem conta. As seleções diá
 
 ## Gerenciar e Cancelar sua Assinatura
 
-Você pode trocar de plano ou cancelar a qualquer momento em **Ajustes → seu nome → Assinaturas** no seu dispositivo, ou tocando em Gerenciar no banner Premium nos Ajustes do aplicativo. O cancelamento interrompe a próxima renovação; o Premium continua ativo até o fim do período de cobrança atual. Apagar o aplicativo não cancela sua assinatura.
+Você pode trocar de plano ou cancelar a qualquer momento em **Ajustes → seu nome → Assinaturas** no seu dispositivo, ou tocando no banner Premium nos Ajustes do aplicativo. O cancelamento interrompe a próxima renovação; o Premium continua ativo até o fim do período de cobrança atual. Apagar o aplicativo não cancela sua assinatura.
 
 ## Reembolsos
 

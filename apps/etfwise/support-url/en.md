@@ -44,7 +44,7 @@ ETFWise is free to download from the App Store, with no ads and no account. Dail
 
 ### What is ETFWise Premium?
 
-ETFWise Premium is an optional auto-renewing subscription that unlocks the Screener and custom alerts (up to 20) and raises the Daily Digest from 3 funds to 25. Everything else in ETFWise stays free. Plans are yearly, 6-month, and monthly, and prices appear in your local currency on the plan screen before you subscribe. There is no free trial. Payment is charged to your Apple Account at confirmation of purchase.
+ETFWise Premium is an optional auto-renewing subscription that unlocks the Screener and custom alerts (up to 20) and raises the Daily Digest from 3 funds to 25. Everything else in ETFWise is currently free. Plans are yearly, 6-month, and monthly, and prices appear in your local currency on the plan screen before you subscribe. There is no free trial. Payment is charged to your Apple Account at confirmation of purchase.
 
 ### What is the Screener?
 
@@ -56,7 +56,7 @@ Open Settings > Daily Digest & Alerts, or the bell menu on any fund page. The Da
 
 ### How do I manage, cancel, or restore my subscription?
 
-To manage or cancel, open Settings in ETFWise and tap Manage on the Premium banner, or go to your device's Settings > Apple Account > Subscriptions. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap Restore Purchases on the plan screen (open it with Upgrade on the Premium banner in Settings), using the same Apple Account. Refund requests are handled by Apple. See the [Terms of Use](/etfwise/terms/) for full subscription details.
+To manage or cancel, open Settings in ETFWise and tap the Premium banner, or go to your device's Settings > Apple Account > Subscriptions. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. To restore Premium on a new device or after reinstalling, tap Restore Purchases on the plan screen (open it with Upgrade on the Premium banner in Settings), using the same Apple Account. Refund requests are handled by Apple. See the [Terms of Use](/etfwise/terms/) for full subscription details.
 
 ### How are the bull and risk cases generated?
 
@@ -68,7 +68,7 @@ The app analyzes recent news articles for each ETF and scores them for positive 
 
 ### Can I search for a specific ETF?
 
-Yes. Use the search bar to find an ETF by ticker symbol or name. Search covers more than 5,000 US-listed ETFs, from a directory ETFWise downloads from Nasdaq Trader and refreshes about once a day, plus the 480 funds built into the app (until the directory first downloads, only those 480). Picks, the Overview movers, and the Screener cover the 480 built-in funds.
+Yes. Use the search bar to find an ETF by ticker symbol or name. Search covers more than 5,000 US-listed ETFs, from a directory that ETFWise refreshes about once a day, plus the 480 funds built into the app (until the directory first downloads, only those 480). Picks, the Overview movers, and the Screener cover the 480 built-in funds.
 
 ### Is my data private?
 

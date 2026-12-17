@@ -22,11 +22,11 @@ Just open Solcast. There's no account and no sign-up. When asked, allow location
 
 Tap the gear icon (top right) to open Settings. These sections shape your advice:
 
-- **About You**: temperature unit (°C/°F), whether you usually feel cold or warm, and sun, eye, allergy, and migraine sensitivity
-- **Style**: dressing style (Casual, Business Casual, Formal, Sporty) and whether you exercise outdoors
-- **Household**: kids, pets, and car
+- **About You**: whether you usually feel cold or warm, and sun, eye, allergy, and migraine sensitivity
+- **Style**: dressing style (Casual, Business Casual, Formal, Sporty) and whether you exercise or cycle outdoors
+- **Household**: kids, pets, car, and outdoor laundry
 
-Every change takes effect right away. Settings also has **General**, where you choose system, light, or dark appearance, and **Premium**, where you can subscribe or adjust Premium features.
+Every change takes effect right away. Settings also has **Unit Format**, where you choose Imperial or Metric units, **Appearance**, where you choose system, light, or dark mode, and **Premium**, where you can subscribe or adjust Premium features.
 
 ### How do I manage locations?
 
@@ -76,7 +76,7 @@ When a national weather agency issues a warning for your city, such as a storm, 
 
 ### What is Today's Briefing?
 
-A card at the top of your dashboard with up to 10 tips for your day (16 with Premium), most important first, based on your settings and the forecast. It warns you about changes later in the day (for example, "Dry morning, but rain arrives in the afternoon") and reminds you of public holidays in the city you're viewing. It also asks now and then how your outfit felt (**Too Cold**, **Just Right**, or **Too Warm**), and future outfit picks adjust to your answer.
+A card at the top of your dashboard with up to 10 tips for your day (16 with Premium), most important first, based on your settings and the forecast. It warns you about changes later in the day (for example, "Dry morning, but rain arrives in the afternoon") and reminds you of public holidays in the city you're viewing.
 
 ### Does Solcast collect my data?
 
@@ -90,9 +90,9 @@ Yes, to get fresh weather. When you switch between saved cities, weather you loa
 
 Yes. Solcast works on iPhone and iPad, with a layout designed for the larger screen.
 
-### Can I switch between Celsius and Fahrenheit?
+### Can I switch between metric and imperial units?
 
-Yes. Go to Settings > About You and use the Temperature Unit picker at the top. All temperatures update right away.
+Yes. Go to Settings > Unit Format and choose Imperial (°F, mph, in) or Metric (°C, km/h, mm). Temperature, wind, rain, snow, pressure, and distances all update right away.
 
 ### Where does the weather data come from?
 

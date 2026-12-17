@@ -31,7 +31,7 @@ ETFWise'ı indirmek ücretsizdir; reklam ve hesap yoktur. Günlük seçimler, pi
 
 ## Aboneliğinizi Yönetme ve İptal Etme
 
-İstediğiniz zaman cihazınızda **Ayarlar → adınız → Abonelikler** bölümünden veya uygulamanın Ayarlar bölümünde Premium bannerındaki Yönet'e dokunarak plan değiştirebilir ya da iptal edebilirsiniz. İptal, bir sonraki yenilemeyi durdurur; Premium mevcut faturalandırma döneminin sonuna kadar etkin kalır. Uygulamayı silmek aboneliğinizi iptal etmez.
+İstediğiniz zaman cihazınızda **Ayarlar → adınız → Abonelikler** bölümünden veya uygulamanın Ayarlar bölümünde Premium bannerına dokunarak plan değiştirebilir ya da iptal edebilirsiniz. İptal, bir sonraki yenilemeyi durdurur; Premium mevcut faturalandırma döneminin sonuna kadar etkin kalır. Uygulamayı silmek aboneliğinizi iptal etmez.
 
 ## Para İadeleri
 

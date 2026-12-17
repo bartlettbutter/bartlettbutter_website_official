@@ -33,7 +33,7 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">cryptomonnaies par capitalisation, plus les 114 cryptos sélectionnées, composent la recherche et le Screener, hors stablecoins et actifs encapsulés ou tokenisés</span>
+    <span class="marketing-stat-label">cryptomonnaies par capitalisation, plus les 114 cryptos sélectionnées, composent la recherche, et le Screener utilise la même liste, hors stablecoins et actifs encapsulés ou tokenisés</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ La crypto ne dort jamais, mais vous n'avez pas besoin de la surveiller toute la 
     </article>
     <article class="marketing-card">
       <h3>Uniquement de vrais crypto-actifs</h3>
-      <p>Les stablecoins, les jetons encapsulés (wrapped), les reçus de jetons stakés, ainsi que les actions, matières premières et fonds tokenisés sont exclus de Picks, des mouvements et secteurs de Markets, de la recherche et du Screener.</p>
+      <p>Les stablecoins, les jetons encapsulés (wrapped), les reçus de jetons stakés, ainsi que les actions, matières premières et fonds tokenisés sont exclus de Picks, des mouvements et secteurs de Markets, du Briefing et du Screener.</p>
       <ul class="marketing-list">
         <li>Chaque sélection est un crypto-actif à part entière</li>
         <li>La performance des secteurs n'est pas faussée par des jetons indexés sur autre chose</li>
-        <li>La recherche et le Screener utilisent la même liste filtrée</li>
+        <li>La recherche les trouve toujours, avec une note indiquant qu'ils suivent un autre actif</li>
       </ul>
     </article>
   </div>

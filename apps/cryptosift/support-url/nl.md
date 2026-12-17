@@ -56,13 +56,13 @@ Picks beslaan zes secties met 22 groepen en 114 geselecteerde coins. Elke sectie
 | Real-World Assets (reële activa) | Tokenization, On-chain Credit, Enterprise |
 | AI, Gaming & Memes (AI, gaming & memes) | AI & Data, AI Agents, Gaming & Metaverse, Meme Coins |
 
-### Waarom kan ik geen stablecoins of wrapped tokens vinden?
+### Waarom verschijnen stablecoins of wrapped tokens niet in Picks?
 
-Stablecoins, wrapped tokens, ontvangstbewijzen van gestakete tokens, en getokeniseerde aandelen, grondstoffen en fondsen volgen de waarde van een ander asset, dus worden ze uit Picks, de bewegers en sectoren in Markets, zoeken en de Screener weggelaten. Zo blijft elke selectie een crypto-asset op zichzelf en worden sectorrendementen niet scheefgetrokken. De groep Liquid Staking & Restaking bevat de eigen tokens van de stakingprotocollen, nooit de gestakete tokens zelf.
+Stablecoins, wrapped tokens, ontvangstbewijzen van gestakete tokens, en getokeniseerde aandelen, grondstoffen en fondsen volgen de waarde van een ander asset, dus worden ze uit Picks, de bewegers en sectoren in Markets, de Briefing en de Screener weggelaten. Zo blijft elke selectie een crypto-asset op zichzelf en worden sectorrendementen niet scheefgetrokken. Zoeken vindt ze nog steeds: het resultaat vermeldt dat de coin een ander asset volgt, en de coinpagina toont een korte melding in plaats van de bull- en risicoscenario's. De groep Liquid Staking & Restaking bevat de eigen tokens van de stakingprotocollen, nooit de gestakete tokens zelf.
 
 ### Welke coins kan ik zoeken?
 
-Zoeken omvat de 300 grootste coins op marktkapitalisatie plus elke geselecteerde coin, op naam of symbool, na de uitsluitingen hierboven. Resultaten verschijnen direct terwijl je typt.
+Zoeken omvat de 300 grootste coins op marktkapitalisatie plus elke geselecteerde coin, op naam of symbool, inclusief stablecoins en andere coins die een ander asset volgen. Resultaten verschijnen direct terwijl je typt.
 
 ### Hoe wordt de Briefing geschreven?
 
@@ -80,7 +80,7 @@ De Briefing wordt op je apparaat gegenereerd volgens vaste regels, op basis van 
 
 ### Wat is CryptoSift Premium?
 
-CryptoSift Premium is een optioneel automatisch verlengend abonnement dat de Screener ontgrendelt. Al het andere in CryptoSift blijft gratis. Er zijn jaar-, halfjaar- en maandabonnementen, en de prijzen verschijnen in je lokale valuta op het plannenscherm voordat je je abonneert. De betaling wordt bij bevestiging van de aankoop afgeschreven van je Apple-account.
+CryptoSift Premium is een optioneel automatisch verlengend abonnement dat de Screener ontgrendelt. Al het andere in CryptoSift is momenteel gratis. Er zijn jaar-, halfjaar- en maandabonnementen, en de prijzen verschijnen in je lokale valuta op het plannenscherm voordat je je abonneert. De betaling wordt bij bevestiging van de aankoop afgeschreven van je Apple-account.
 
 ### Wat is de Screener?
 
@@ -88,7 +88,7 @@ De Screener filtert de 300 grootste coins plus elke geselecteerde coin op regels
 
 ### Hoe beheer, annuleer of herstel ik mijn abonnement?
 
-Om te beheren of te annuleren, open je **Settings** in CryptoSift en tik je op **Manage Subscription** (abonnement beheren) op de Premium-banner, of ga je op je apparaat naar **Instellingen → Apple-account → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij ze minstens 24 uur voor het einde van de lopende periode worden geannuleerd. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op **Restore Purchases** (aankopen herstellen) op het plannenscherm, met hetzelfde Apple-account. Om het plannenscherm te openen, tik je op de Premium-banner in Settings of op het tabblad Screener. Terugbetalingsverzoeken worden door Apple afgehandeld. Zie de [gebruiksvoorwaarden](/cryptosift/terms/nl/) voor alle details over abonnementen.
+Om te beheren of te annuleren, open je **Settings** in CryptoSift en tik je op de Premium-banner, of ga je op je apparaat naar **Instellingen → Apple-account → Abonnementen**. Abonnementen worden automatisch verlengd, tenzij ze minstens 24 uur voor het einde van de lopende periode worden geannuleerd. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op **Restore Purchases** (aankopen herstellen) op het plannenscherm, met hetzelfde Apple-account. Om het plannenscherm te openen, tik je op de Premium-banner in Settings of op het tabblad Screener. Terugbetalingsverzoeken worden door Apple afgehandeld. Zie de [gebruiksvoorwaarden](/cryptosift/terms/nl/) voor alle details over abonnementen.
 
 ### Hoe actueel zijn de gegevens?
 
@@ -118,7 +118,7 @@ Sommige notities en secties hebben gegevens nodig voor de rendementsperiode die 
 
 ### De koersgrafiek of de risicosectie wordt niet weergegeven
 
-De grafiek en risicocijfers van een coin hebben de koersgeschiedenis nodig. Als de geschiedenis niet kan worden geladen, bijvoorbeeld omdat je offline bent of de geschiedenisdienst zijn daglimiet heeft bereikt, staat dat op de pagina in plaats van dat die eindeloos blijft laden. Controleer je verbinding en open de coin later opnieuw.
+De grafiek en risicocijfers van een coin hebben de koersgeschiedenis nodig. Als de geschiedenis niet kan worden geladen, bijvoorbeeld omdat je offline bent of de koersgeschiedenis tijdelijk niet beschikbaar is, staat dat op de pagina in plaats van dat die eindeloos blijft laden. Controleer je verbinding en open de coin later opnieuw.
 
 ### De Screener toont een plannenscherm in plaats van resultaten
 
@@ -134,7 +134,7 @@ Zorg ervoor dat je de nieuwste versie uit de App Store gebruikt, sluit dan de ap
 
 ## Gegevensbronnen
 
-De marktgegevens van CryptoSift komen van [CoinMarketCap](https://coinmarketcap.com) en worden geleverd via de eigen datadienst van CryptoSift (gehost op Cloudflare), die ze in de cache opslaat en naar de app stuurt. Coinlogo's worden geladen van CoinMarketCap. Aankopen worden door Apple afgehandeld.
+De marktgegevens van CryptoSift komen van [CoinMarketCap](https://coinmarketcap.com) en worden geleverd via de eigen datadienst van CryptoSift, die ze in de cache opslaat en naar de app stuurt. Coinlogo's worden geladen van CoinMarketCap. Aankopen worden door Apple afgehandeld.
 
 ## Compatibiliteit
 

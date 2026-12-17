@@ -33,7 +33,7 @@ O CryptoSift é gratuito para baixar, sem anúncios e sem conta. O Briefing, o M
 
 ## Gerenciar e Cancelar sua Assinatura
 
-Você pode trocar de plano ou cancelar a qualquer momento em **Ajustes → Conta Apple → Assinaturas** no seu dispositivo, ou tocando em Manage Subscription (gerenciar assinatura) no banner Premium da aba Settings do aplicativo. O cancelamento interrompe a próxima renovação; o Premium continua ativo até o fim do período de cobrança atual. Apagar o aplicativo não cancela sua assinatura.
+Você pode trocar de plano ou cancelar a qualquer momento em **Ajustes → Conta Apple → Assinaturas** no seu dispositivo, ou tocando no banner Premium da aba Settings do aplicativo. O cancelamento interrompe a próxima renovação; o Premium continua ativo até o fim do período de cobrança atual. Apagar o aplicativo não cancela sua assinatura.
 
 ## Reembolsos
 

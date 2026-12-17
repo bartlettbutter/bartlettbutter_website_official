@@ -9,7 +9,7 @@ redirect_from:
   - /privacy-policies/solcast/it/
 ---
 
-**Data di entrata in vigore:** 13 dicembre 2026
+**Data di entrata in vigore:** 16 dicembre 2026
 
 Solcast («l'App») è un'app di meteo e consigli quotidiani per iPhone e iPad, da scaricare gratis con un abbonamento Premium facoltativo. Questa informativa spiega quali dati entrano in gioco quando usi Solcast, dove vanno e cosa non raccogliamo mai.
 
@@ -41,7 +41,7 @@ Le città che salvi restano solo sul tuo dispositivo. Ne escono solo come posizi
 
 ### Preferenze
 
-Le tue impostazioni (unità di temperatura, sensibilità, stile, famiglia e scelte Premium come i pollini a cui reagisci e il tuo giardino) sono salvate sul dispositivo e non vengono mai inviate da nessuna parte.
+Le tue impostazioni (formato delle unità, sensibilità, stile, famiglia e scelte Premium come i pollini a cui reagisci e il tuo giardino) sono salvate sul dispositivo e non vengono mai inviate da nessuna parte.
 
 ### Consigli Calcolati sul Dispositivo
 

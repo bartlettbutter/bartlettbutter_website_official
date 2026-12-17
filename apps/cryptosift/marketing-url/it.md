@@ -33,7 +33,7 @@ Il mercato cripto non dorme mai, ma tu non devi seguirlo tutto il giorno. Ogni v
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">Top 300</span>
-    <span class="marketing-stat-label">monete per capitalizzazione di mercato più tutte le 114 monete curate formano la ricerca e lo Screener, escluse stablecoin e asset wrapped o tokenizzati</span>
+    <span class="marketing-stat-label">monete per capitalizzazione di mercato più tutte le 114 monete curate formano la ricerca, e lo Screener usa lo stesso elenco escluse stablecoin e asset wrapped o tokenizzati</span>
   </article>
   <article class="marketing-stat">
     <span class="marketing-stat-value">8</span>
@@ -88,11 +88,11 @@ Il mercato cripto non dorme mai, ma tu non devi seguirlo tutto il giorno. Ogni v
     </article>
     <article class="marketing-card">
       <h3>Solo veri cripto-asset</h3>
-      <p>Stablecoin, token wrapped, ricevute di token in staking, e azioni, materie prime e fondi tokenizzati sono esclusi da Picks, dai movimenti e dai settori di Markets, dalla ricerca e dallo Screener.</p>
+      <p>Stablecoin, token wrapped, ricevute di token in staking, e azioni, materie prime e fondi tokenizzati sono esclusi da Picks, dai movimenti e dai settori di Markets, dal Briefing e dallo Screener.</p>
       <ul class="marketing-list">
         <li>Ogni selezione è un cripto-asset a tutti gli effetti</li>
         <li>La performance dei settori non è falsata da monete ancorate a qualcos'altro</li>
-        <li>La ricerca e lo Screener usano lo stesso elenco filtrato</li>
+        <li>La ricerca li trova comunque, con una nota che indica che seguono un altro asset</li>
       </ul>
     </article>
   </div>

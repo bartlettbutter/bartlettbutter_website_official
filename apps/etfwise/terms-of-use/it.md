@@ -31,7 +31,7 @@ ETFWise è gratuito da scaricare, senza pubblicità e senza account. Selezioni g
 
 ## Gestire e Annullare l'Abbonamento
 
-Puoi cambiare piano o annullare in qualsiasi momento da **Impostazioni → il tuo nome → Abbonamenti** sul tuo dispositivo, oppure toccando Gestisci sul banner Premium nelle Impostazioni dell'app. L'annullamento interrompe il rinnovo successivo; Premium resta attivo fino alla fine del periodo di fatturazione in corso. Eliminare l'app non annulla l'abbonamento.
+Puoi cambiare piano o annullare in qualsiasi momento da **Impostazioni → il tuo nome → Abbonamenti** sul tuo dispositivo, oppure toccando il banner Premium nelle Impostazioni dell'app. L'annullamento interrompe il rinnovo successivo; Premium resta attivo fino alla fine del periodo di fatturazione in corso. Eliminare l'app non annulla l'abbonamento.
 
 ## Rimborsi
 

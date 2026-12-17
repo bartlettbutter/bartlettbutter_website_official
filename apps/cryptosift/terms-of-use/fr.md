@@ -33,7 +33,7 @@ CryptoSift est gratuit à télécharger, sans publicité et sans compte. Le Brie
 
 ## Gérer et Annuler votre Abonnement
 
-Vous pouvez changer de forfait ou annuler à tout moment dans **Réglages → Compte Apple → Abonnements** sur votre appareil, ou en touchant Manage Subscription (gérer l'abonnement) sur la bannière Premium dans l'onglet Settings de l'application. L'annulation arrête le prochain renouvellement ; Premium reste actif jusqu'à la fin de la période de facturation en cours. Supprimer l'application n'annule pas votre abonnement.
+Vous pouvez changer de forfait ou annuler à tout moment dans **Réglages → Compte Apple → Abonnements** sur votre appareil, ou en touchant la bannière Premium dans l'onglet Settings de l'application. L'annulation arrête le prochain renouvellement ; Premium reste actif jusqu'à la fin de la période de facturation en cours. Supprimer l'application n'annule pas votre abonnement.
 
 ## Remboursements
 

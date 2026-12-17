@@ -31,7 +31,7 @@ ETFWise is gratis te downloaden, zonder advertenties en zonder account. Dagelijk
 
 ## Uw abonnement beheren en opzeggen
 
-U kunt op elk moment van abonnement wisselen of opzeggen via **Instellingen → uw naam → Abonnementen** op uw apparaat, of door in de Instellingen van de app op Beheren op de Premium-banner te tikken. Opzeggen stopt de volgende verlenging; Premium blijft actief tot het einde van de huidige factureringsperiode. Het verwijderen van de app zegt uw abonnement niet op.
+U kunt op elk moment van abonnement wisselen of opzeggen via **Instellingen → uw naam → Abonnementen** op uw apparaat, of door in de Instellingen van de app op de Premium-banner te tikken. Opzeggen stopt de volgende verlenging; Premium blijft actief tot het einde van de huidige factureringsperiode. Het verwijderen van de app zegt uw abonnement niet op.
 
 ## Terugbetalingen
 

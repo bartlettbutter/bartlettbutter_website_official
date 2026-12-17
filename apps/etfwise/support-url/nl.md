@@ -45,7 +45,7 @@ ETFWise is gratis te downloaden uit de App Store, zonder advertenties en zonder 
 
 ### Wat is ETFWise Premium?
 
-ETFWise Premium is een optioneel automatisch verlengend abonnement dat de Screener en eigen meldingen (maximaal 20) ontgrendelt en de dagelijkse samenvatting uitbreidt van 3 naar 25 fondsen. Al het andere in ETFWise blijft gratis. De plannen zijn jaar-, halfjaar- en maandelijks, en de prijzen verschijnen in je lokale valuta op het plannenscherm voordat je je abonneert. Er is geen gratis proefperiode. De betaling wordt bij bevestiging van de aankoop afgeschreven van je Apple-account.
+ETFWise Premium is een optioneel automatisch verlengend abonnement dat de Screener en eigen meldingen (maximaal 20) ontgrendelt en de dagelijkse samenvatting uitbreidt van 3 naar 25 fondsen. Al het andere in ETFWise is momenteel gratis. De plannen zijn jaar-, halfjaar- en maandelijks, en de prijzen verschijnen in je lokale valuta op het plannenscherm voordat je je abonneert. Er is geen gratis proefperiode. De betaling wordt bij bevestiging van de aankoop afgeschreven van je Apple-account.
 
 ### Wat is de Screener?
 
@@ -57,7 +57,7 @@ Open Instellingen > Dagelijkse samenvatting & meldingen, of het belmenu op de pa
 
 ### Hoe beheer, annuleer of herstel ik mijn abonnement?
 
-Om te beheren of te annuleren, open je Instellingen in ETFWise en tik je op Beheren op de Premium-banner, of ga je naar de Instellingen van je apparaat > Apple-account > Abonnementen. Abonnementen worden automatisch verlengd, tenzij ze minstens 24 uur voor het einde van de lopende periode worden geannuleerd. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op Aankopen herstellen op het plannenscherm (open het met Upgrade op de Premium-banner in Instellingen), met hetzelfde Apple-account. Terugbetalingsverzoeken worden door Apple afgehandeld. Zie de [gebruiksvoorwaarden](/etfwise/terms/nl/) voor alle details over abonnementen.
+Om te beheren of te annuleren, open je Instellingen in ETFWise en tik je op de Premium-banner, of ga je naar de Instellingen van je apparaat > Apple-account > Abonnementen. Abonnementen worden automatisch verlengd, tenzij ze minstens 24 uur voor het einde van de lopende periode worden geannuleerd. Om Premium op een nieuw apparaat of na een herinstallatie te herstellen, tik je op Aankopen herstellen op het plannenscherm (open het met Upgrade op de Premium-banner in Instellingen), met hetzelfde Apple-account. Terugbetalingsverzoeken worden door Apple afgehandeld. Zie de [gebruiksvoorwaarden](/etfwise/terms/nl/) voor alle details over abonnementen.
 
 ### Hoe worden de bull- en risicoscenario's gegenereerd?
 
@@ -69,7 +69,7 @@ De app analyseert recente nieuwsartikelen voor elke ETF en beoordeelt ze op een 
 
 ### Kan ik naar een specifieke ETF zoeken?
 
-Ja. Gebruik de zoekbalk om een ETF op tickersymbool of naam te vinden. De zoekopdracht dekt meer dan 5.000 in de VS genoteerde ETF's, uit een lijst die ETFWise downloadt van Nasdaq Trader en ongeveer eenmaal per dag vernieuwt, plus de 480 fondsen die in de app zijn ingebouwd (totdat de lijst voor het eerst is gedownload, alleen die 480). Selecties, de stijgers en dalers in Overzicht en de Screener dekken de 480 ingebouwde fondsen.
+Ja. Gebruik de zoekbalk om een ETF op tickersymbool of naam te vinden. De zoekopdracht dekt meer dan 5.000 in de VS genoteerde ETF's, uit een lijst die ETFWise ongeveer eenmaal per dag vernieuwt, plus de 480 fondsen die in de app zijn ingebouwd (totdat de lijst voor het eerst is gedownload, alleen die 480). Selecties, de stijgers en dalers in Overzicht en de Screener dekken de 480 ingebouwde fondsen.
 
 ### Zijn mijn gegevens privé?
 

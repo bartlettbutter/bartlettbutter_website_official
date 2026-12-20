@@ -188,7 +188,7 @@ Mach ein Foto von einem beliebigen Hund und Barkpedia nennt dir die Rasse und ö
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Kostenlos starten</span>
       <h3 class="marketing-price-summary">Scans, Profile und Spiele sind kostenlos.</h3>
-      <p>Identifiziere Rassen, lies vollständige Profile, speichere Favoriten, erkunde die Karte, spiele beide Spiele und sieh dir dein bestes Lebensstil-Match-Ergebnis an, alles ohne Konto. KI-Kunst und alle fünf Lebensstil-Match-Ergebnisse gehören zum optionalen Barkpedia Premium.</p>
+      <p>Identifiziere Rassen, lies vollständige Profile, speichere Favoriten, erkunde die Karte und spiele beide Spiele, alles ohne Konto. KI-Kunst und Lebensstil-Match gehören zum optionalen Barkpedia Premium.</p>
       <p class="marketing-price-note">Premium ist ein automatisch verlängerndes Abo mit Jahres-, 6-Monats- und Monatsplan, verwaltet über deinen Apple Account. Für iPhone und iPad ab iOS 18.0 oder neuer.</p>
     </article>
     <article class="marketing-price-card">

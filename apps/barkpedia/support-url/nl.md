@@ -25,11 +25,11 @@ Niet voor het grootste deel van de ervaring. Rasherkenning, opgeslagen favoriete
 
 ### Is Barkpedia echt gratis?
 
-Ja. Barkpedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasprofielen, Favorieten, Ontdekken, Mijn collectie, de Rassenquiz, Hondenweetjes en je beste Leefstijlmatch zijn allemaal gratis. Barkpedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Barkpedia Premium?" hieronder.
+Ja. Barkpedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasprofielen, Favorieten, Ontdekken, Mijn collectie, de Rassenquiz en Hondenweetjes zijn allemaal gratis. Barkpedia Premium is een optioneel abonnement dat meer toevoegt. Zie "Wat is Barkpedia Premium?" hieronder.
 
 ### Wat is Barkpedia Premium?
 
-Barkpedia Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt al je vijf beste Leefstijlmatch-resultaten, met matchpercentages en eigenschapsmeters, en AI-kunstportretten van je hond in zes stijlen: Anime, Koninklijk, Superheld, Astronaut, Chef-kok en Detective. AI-kunst gebruikt Apple Intelligence en werkt alleen op apparaten die dit ondersteunen. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
+Barkpedia Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt al je vijf beste Leefstijlmatch-resultaten, met matchpercentages en eigenschapsmeters, en AI-kunstportretten van je hond in negen stijlen: Anime, Chibi, Manga, Ninja, Samoerai, Superheld, Astronaut, Chef-kok en Detective. AI-kunst gebruikt Apple Intelligence en werkt alleen op apparaten die dit ondersteunen. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
 
 ### Hoe kan ik mijn abonnement beheren, opzeggen of herstellen?
 

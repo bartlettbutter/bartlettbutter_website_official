@@ -17,7 +17,7 @@ Barkpedia size satılmaz; Apple'ın [Lisanslı Uygulama Son Kullanıcı Lisans S
 
 ## Ücretsiz ve Premium Özellikler
 
-Barkpedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk profilleri, Favoriler, Keşfet, Koleksiyonum, Irk bilgi yarışması, İlginç köpek bilgileri ve en iyi "Yaşam tarzı eşleşmesi" sonucunuz ücretsizdir. Barkpedia Premium; uyum yüzdeleri ve özellik göstergeleriyle birlikte ilk beş "Yaşam tarzı eşleşmesi" sonucunuzun tamamını ve köpeğinizin altı stilde YZ Sanatı portrelerini ekler: Anime, Kraliyet, Süper kahraman, Astronot, Aşçı ve Dedektif. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır; diğer cihazlarda Premium, "Yaşam tarzı eşleşmesi" sonuçlarının tamamını içerir.
+Barkpedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk profilleri, Favoriler, Keşfet, Koleksiyonum, Irk bilgi yarışması ve İlginç köpek bilgileri ücretsizdir. Barkpedia Premium; uyum yüzdeleri ve özellik göstergeleriyle birlikte ilk beş "Yaşam tarzı eşleşmesi" sonucunuzun tamamını ve köpeğinizin dokuz stilde YZ Sanatı portrelerini ekler: Anime, Chibi, Manga, Ninja, Samuray, Süper kahraman, Astronot, Aşçı ve Dedektif. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır; diğer cihazlarda Premium, "Yaşam tarzı eşleşmesi" sonuçlarının tamamını içerir.
 
 ## Otomatik Yenilenen Abonelikler
 

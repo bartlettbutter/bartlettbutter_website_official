@@ -188,7 +188,7 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">免費開始</span>
       <h3 class="marketing-price-summary">掃描、品種資料和遊戲皆免費。</h3>
-      <p>識別品種、閱讀完整資料、儲存收藏、探索地圖、遊玩兩款遊戲，以及查看您的最佳生活方式配對結果，皆無需帳戶。AI 藝術和全部五個生活方式配對結果屬於可選的 Barkpedia 高級版。</p>
+      <p>識別品種、閱讀完整資料、儲存收藏、探索地圖、遊玩兩款遊戲，皆無需帳戶。AI 藝術和生活方式配對屬於可選的 Barkpedia 高級版。</p>
       <p class="marketing-price-note">高級版是自動續訂的訂閱，提供年度、6個月和月度方案，透過您的 Apple 帳號管理。適用於 iOS 18.0 或更高版本的 iPhone 和 iPad。</p>
     </article>
     <article class="marketing-price-card">

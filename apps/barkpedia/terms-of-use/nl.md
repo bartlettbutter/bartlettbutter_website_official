@@ -17,7 +17,7 @@ Barkpedia wordt niet aan u verkocht, maar in licentie gegeven onder Apples [Lice
 
 ## Gratis functies en Premium
 
-Barkpedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasprofielen, Favorieten, Ontdekken, Mijn collectie, de Rassenquiz, Hondenweetjes en uw beste Leefstijlmatch zijn gratis. Barkpedia Premium biedt daarnaast al uw vijf beste Leefstijlmatch-resultaten, met matchpercentages en eigenschapsmeters, en AI-kunstportretten van uw hond in zes stijlen: Anime, Koninklijk, Superheld, Astronaut, Chef-kok en Detective. AI-kunst wordt gemaakt met Apple Intelligence en werkt alleen op apparaten die dit ondersteunen; op andere apparaten bevat Premium de volledige Leefstijlmatch-resultaten.
+Barkpedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasprofielen, Favorieten, Ontdekken, Mijn collectie, de Rassenquiz en Hondenweetjes zijn gratis. Barkpedia Premium biedt daarnaast al uw vijf beste Leefstijlmatch-resultaten, met matchpercentages en eigenschapsmeters, en AI-kunstportretten van uw hond in negen stijlen: Anime, Chibi, Manga, Ninja, Samoerai, Superheld, Astronaut, Chef-kok en Detective. AI-kunst wordt gemaakt met Apple Intelligence en werkt alleen op apparaten die dit ondersteunen; op andere apparaten bevat Premium de volledige Leefstijlmatch-resultaten.
 
 ## Automatisch verlengde abonnementen
 

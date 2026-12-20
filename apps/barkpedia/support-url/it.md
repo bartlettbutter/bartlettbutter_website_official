@@ -25,11 +25,11 @@ No per la maggior parte dell'esperienza. L'identificazione delle razze, i prefer
 
 ### Barkpedia è davvero gratuito?
 
-Sì. Barkpedia è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle razze, profili delle razze, Preferiti, Esplora, La mia collezione, il Quiz sulle razze, le Curiosità sui cani e il tuo miglior risultato di Razza su misura sono tutti gratuiti. Barkpedia Premium è un abbonamento opzionale che aggiunge altre funzioni. Vedi "Cos'è Barkpedia Premium?" qui sotto.
+Sì. Barkpedia è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle razze, profili delle razze, Preferiti, Esplora, La mia collezione, il Quiz sulle razze e le Curiosità sui cani sono tutti gratuiti. Barkpedia Premium è un abbonamento opzionale che aggiunge altre funzioni. Vedi "Cos'è Barkpedia Premium?" qui sotto.
 
 ### Cos'è Barkpedia Premium?
 
-Barkpedia Premium è un abbonamento opzionale a rinnovo automatico con piani mensile, semestrale e annuale. Sblocca tutti e cinque i tuoi migliori risultati di Razza su misura, con percentuali di affinità e indicatori dei tratti, e i ritratti Arte IA del tuo cane in sei stili: Anime, Reale, Supereroe, Astronauta, Chef e Detective. Arte IA è realizzata con Apple Intelligence e funziona solo sui dispositivi che la supportano. I prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti, e il pagamento viene addebitato sul tuo Account Apple.
+Barkpedia Premium è un abbonamento opzionale a rinnovo automatico con piani mensile, semestrale e annuale. Sblocca tutti e cinque i tuoi migliori risultati di Razza su misura, con percentuali di affinità e indicatori dei tratti, e i ritratti Arte IA del tuo cane in nove stili: Anime, Chibi, Manga, Ninja, Samurai, Supereroe, Astronauta, Chef e Detective. Arte IA è realizzata con Apple Intelligence e funziona solo sui dispositivi che la supportano. I prezzi compaiono nella tua valuta locale nella schermata dei piani prima di abbonarti, e il pagamento viene addebitato sul tuo Account Apple.
 
 ### Come gestisco, annullo o ripristino il mio abbonamento?
 

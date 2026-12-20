@@ -17,7 +17,7 @@ L'application Nekopedia vous est concédée sous licence, et non vendue, conform
 
 ## Fonctionnalités Gratuites et Premium
 
-Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les fiches de race, Favoris, Explorer, Ma collection, le Quiz photo et les Anecdotes sur les chats sont gratuits. Nekopedia Premium ajoute Compatibilité mode de vie, qui, à partir de 10 questions rapides, vous indique les cinq races les mieux adaptées à votre foyer, ainsi que des portraits Art IA de votre chat dans six styles. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend Compatibilité mode de vie.
+Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les fiches de race, Favoris, Explorer, Ma collection, le Quiz photo et les Anecdotes sur les chats sont gratuits. Nekopedia Premium ajoute Compatibilité mode de vie, qui, à partir de 10 questions rapides, vous indique les cinq races les mieux adaptées à votre foyer, ainsi que des portraits Art IA de votre chat dans neuf styles. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend Compatibilité mode de vie.
 
 ## Abonnements à Renouvellement Automatique
 

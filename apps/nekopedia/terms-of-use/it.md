@@ -17,7 +17,7 @@ L'app Nekopedia ti viene concessa in licenza, non venduta, ai sensi del [Contrat
 
 ## Funzioni Gratuite e Premium
 
-Nekopedia è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle razze, dettagli delle razze, Preferiti, Esplora, La mia collezione, il Quiz fotografico e il Trivia sui gatti sono gratuiti. Nekopedia Premium aggiunge Affinità di stile di vita, che con 10 domande rapide ti indica le cinque razze più adatte alla tua casa, e i ritratti Arte IA del tuo gatto in sei stili. Arte IA è realizzata con Apple Intelligence e funziona solo sui dispositivi che la supportano; sugli altri dispositivi, Premium include Affinità di stile di vita.
+Nekopedia è gratuito da scaricare, senza pubblicità e senza account. Scansioni delle razze, dettagli delle razze, Preferiti, Esplora, La mia collezione, il Quiz fotografico e il Trivia sui gatti sono gratuiti. Nekopedia Premium aggiunge Affinità di stile di vita, che con 10 domande rapide ti indica le cinque razze più adatte alla tua casa, e i ritratti Arte IA del tuo gatto in nove stili. Arte IA è realizzata con Apple Intelligence e funziona solo sui dispositivi che la supportano; sugli altri dispositivi, Premium include Affinità di stile di vita.
 
 ## Abbonamenti a Rinnovo Automatico
 

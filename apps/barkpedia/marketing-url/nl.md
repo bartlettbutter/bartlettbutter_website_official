@@ -188,7 +188,7 @@ Maak een foto van een willekeurige hond en Barkpedia noemt het ras, en opent daa
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Gratis om te beginnen</span>
       <h3 class="marketing-price-summary">Scans, profielen en spellen zijn gratis.</h3>
-      <p>Herken rassen, lees volledige profielen, bewaar favorieten, verken de kaart, speel beide spellen en bekijk je beste Leefstijlmatch zonder account. AI-kunst en alle vijf Leefstijlmatch-resultaten maken deel uit van het optionele Barkpedia Premium.</p>
+      <p>Herken rassen, lees volledige profielen, bewaar favorieten, verken de kaart en speel beide spellen, allemaal zonder account. AI-kunst en Leefstijlmatch maken deel uit van het optionele Barkpedia Premium.</p>
       <p class="marketing-price-note">Premium is een automatisch verlengend abonnement met jaar-, halfjaar- en maandplannen, beheerd via je Apple-account. Voor iPhone en iPad op iOS 18.0 of hoger.</p>
     </article>
     <article class="marketing-price-card">

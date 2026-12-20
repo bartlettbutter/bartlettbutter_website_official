@@ -188,7 +188,7 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">免费开始</span>
       <h3 class="marketing-price-summary">扫描、品种资料和游戏均免费。</h3>
-      <p>识别品种、阅读完整资料、保存收藏、探索地图、畅玩两款游戏，以及查看您的最佳生活方式匹配结果，均无需账户。AI艺术和全部五个生活方式匹配结果属于可选的Barkpedia高级版。</p>
+      <p>识别品种、阅读完整资料、保存收藏、探索地图、畅玩两款游戏，均无需账户。AI艺术和生活方式匹配属于可选的Barkpedia高级版。</p>
       <p class="marketing-price-note">高级版是自动续订的订阅，提供年度、6个月和月度方案，通过您的Apple账户管理。适用于iOS 18.0或更高版本的iPhone和iPad。</p>
     </article>
     <article class="marketing-price-card">

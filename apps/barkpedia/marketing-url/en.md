@@ -187,7 +187,7 @@ Snap a photo of any dog and Barkpedia names the breed, then opens the whole stor
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Free to start</span>
       <h3 class="marketing-price-summary">Scans, profiles, and games are free.</h3>
-      <p>Identify breeds, read full profiles, save favorites, explore the map, play both games, and see your best Lifestyle Match without an account. AI Art and all five Lifestyle Match results are part of optional Barkpedia Premium.</p>
+      <p>Identify breeds, read full profiles, save favorites, explore the map, and play both games without an account. AI Art and Lifestyle Match are part of optional Barkpedia Premium.</p>
       <p class="marketing-price-note">Premium is an auto-renewing subscription with yearly, 6-month, and monthly plans, managed through your Apple Account. For iPhone and iPad on iOS 18.0 or later.</p>
     </article>
     <article class="marketing-price-card">

@@ -16,7 +16,7 @@ Nekopedia is licensed to you, not sold, under Apple's [Licensed Application End 
 
 ## Free and Premium Features
 
-Nekopedia is free to download, with no ads and no account. Breed scans, breed details, Favorites, Explore, My Collection, the Photo Quiz, and Cat Trivia are free. Nekopedia Premium adds Lifestyle Match, which answers 10 quick questions with the five breeds that best fit your home, and AI Art portraits of your cat in six styles. AI Art is made with Apple Intelligence and works only on devices that support it; on other devices, Premium includes Lifestyle Match.
+Nekopedia is free to download, with no ads and no account. Breed scans, breed details, Favorites, Explore, My Collection, the Photo Quiz, and Cat Trivia are free. Nekopedia Premium adds Lifestyle Match, which answers 10 quick questions with the five breeds that best fit your home, and AI Art portraits of your cat in nine styles. AI Art is made with Apple Intelligence and works only on devices that support it; on other devices, Premium includes Lifestyle Match.
 
 ## Auto-Renewable Subscriptions
 

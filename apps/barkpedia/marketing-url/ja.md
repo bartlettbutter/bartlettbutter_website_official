@@ -188,7 +188,7 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">無料で始められます</span>
       <h3 class="marketing-price-summary">スキャン、プロフィール、ゲームは無料です。</h3>
-      <p>品種の識別、完全なプロフィールの閲覧、お気に入りの保存、地図の探索、両方のゲーム、そしてライフスタイル診断で最も合う結果。アカウントなしで楽しめます。AIアートとライフスタイル診断の5件すべての結果は、任意のBarkpediaプレミアムに含まれます。</p>
+      <p>品種の識別、完全なプロフィールの閲覧、お気に入りの保存、地図の探索、両方のゲームを、アカウントなしで楽しめます。AIアートとライフスタイル診断は、任意のBarkpediaプレミアムに含まれます。</p>
       <p class="marketing-price-note">プレミアムは、年額、6か月、月額のプランがある自動更新サブスクリプションで、Appleアカウントを通じて管理されます。iOS 18.0以降のiPhoneおよびiPadに対応。</p>
     </article>
     <article class="marketing-price-card">

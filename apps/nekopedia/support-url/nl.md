@@ -29,7 +29,7 @@ Ja. Nekopedia is gratis te downloaden, zonder advertenties en zonder account. Ra
 
 ### Wat is Nekopedia Premium?
 
-Nekopedia Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt Leefstijlmatch, dat op basis van 10 korte vragen de vijf rassen vindt die het best bij je huishouden passen, en AI-kunstportretten van je kat in zes stijlen. AI-kunst gebruikt Apple Intelligence en werkt alleen op apparaten die dit ondersteunen. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
+Nekopedia Premium is een optioneel, automatisch verlengd abonnement per maand, per 6 maanden of per jaar. Het ontgrendelt Leefstijlmatch, dat op basis van 10 korte vragen de vijf rassen vindt die het best bij je huishouden passen, en AI-kunstportretten van je kat in negen stijlen. AI-kunst gebruikt Apple Intelligence en werkt alleen op apparaten die dit ondersteunen. Prijzen zie je in je lokale valuta op het plannenscherm voordat je je abonneert, en de betaling wordt in rekening gebracht bij je Apple-account.
 
 ### Hoe kan ik mijn abonnement beheren, opzeggen of herstellen?
 

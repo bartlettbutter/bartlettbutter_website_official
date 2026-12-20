@@ -17,7 +17,7 @@ Nekopedia wordt niet aan u verkocht, maar in licentie gegeven onder Apples [Lice
 
 ## Gratis functies en Premium
 
-Nekopedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasdetails, Favorieten, Ontdekken, Mijn collectie, de Fotoquiz en Kattenweetjes zijn gratis. Nekopedia Premium biedt daarnaast Leefstijlmatch, dat op basis van 10 korte vragen de vijf rassen vindt die het best bij uw huishouden passen, en AI-kunstportretten van uw kat in zes stijlen. AI-kunst wordt gemaakt met Apple Intelligence en werkt alleen op apparaten die dit ondersteunen; op andere apparaten bevat Premium Leefstijlmatch.
+Nekopedia is gratis te downloaden, zonder advertenties en zonder account. Rasscans, rasdetails, Favorieten, Ontdekken, Mijn collectie, de Fotoquiz en Kattenweetjes zijn gratis. Nekopedia Premium biedt daarnaast Leefstijlmatch, dat op basis van 10 korte vragen de vijf rassen vindt die het best bij uw huishouden passen, en AI-kunstportretten van uw kat in negen stijlen. AI-kunst wordt gemaakt met Apple Intelligence en werkt alleen op apparaten die dit ondersteunen; op andere apparaten bevat Premium Leefstijlmatch.
 
 ## Automatisch verlengde abonnementen
 

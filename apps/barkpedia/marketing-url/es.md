@@ -188,7 +188,7 @@ Haz una foto de cualquier perro y Barkpedia nombra la raza, luego abre toda la h
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Gratis para empezar</span>
       <h3 class="marketing-price-summary">Los escaneos, los perfiles y los juegos son gratis.</h3>
-      <p>Identifica razas, lee perfiles completos, guarda favoritos, explora el mapa, juega a ambos juegos y descubre tu mejor resultado de Raza a tu medida sin cuenta. Arte IA y los cinco resultados de Raza a tu medida forman parte de Barkpedia Premium, que es opcional.</p>
+      <p>Identifica razas, lee perfiles completos, guarda favoritos, explora el mapa y juega a ambos juegos sin cuenta. Arte IA y Raza a tu medida forman parte de Barkpedia Premium, que es opcional.</p>
       <p class="marketing-price-note">Premium es una suscripción de renovación automática con planes anual, de 6 meses y mensual, gestionada a través de tu cuenta de Apple. Para iPhone y iPad con iOS 18.0 o posterior.</p>
     </article>
     <article class="marketing-price-card">

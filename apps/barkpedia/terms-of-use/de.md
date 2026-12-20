@@ -17,7 +17,7 @@ Barkpedia wird Ihnen nicht verkauft, sondern lizenziert, und zwar gemäß Apples
 
 ## Kostenlose Funktionen und Premium
 
-Barkpedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassenprofile, Favoriten, Entdecken, Meine Sammlung, das Rassen-Quiz, Hunde-Wissen und Ihr bestes Lebensstil-Match-Ergebnis sind kostenlos. Barkpedia Premium bietet zusätzlich alle fünf Ihrer besten Lebensstil-Match-Ergebnisse mit Übereinstimmung in Prozent und Eigenschaftsbalken sowie KI-Kunst-Porträts Ihres Hundes in sechs Stilen: Anime, Königlich, Superheld, Astronaut, Chefkoch und Detektiv. KI-Kunst wird mit Apple Intelligence erstellt und funktioniert nur auf Geräten, die dies unterstützen; auf anderen Geräten umfasst Premium die vollständigen Lebensstil-Match-Ergebnisse.
+Barkpedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassenprofile, Favoriten, Entdecken, Meine Sammlung, das Rassen-Quiz und Hunde-Wissen sind kostenlos. Barkpedia Premium bietet zusätzlich alle fünf Ihrer besten Lebensstil-Match-Ergebnisse mit Übereinstimmung in Prozent und Eigenschaftsbalken sowie KI-Kunst-Porträts Ihres Hundes in neun Stilen: Anime, Chibi, Manga, Ninja, Samurai, Superheld, Astronaut, Chefkoch und Detektiv. KI-Kunst wird mit Apple Intelligence erstellt und funktioniert nur auf Geräten, die dies unterstützen; auf anderen Geräten umfasst Premium die vollständigen Lebensstil-Match-Ergebnisse.
 
 ## Automatisch verlängerte Abonnements
 

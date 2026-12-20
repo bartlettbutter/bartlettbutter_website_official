@@ -25,11 +25,11 @@ Pas pour la majeure partie de l'expérience. L'identification des races, les fav
 
 ### Barkpedia est-il vraiment gratuit ?
 
-Oui. Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des races, les Anecdotes canines et votre meilleur résultat Race sur mesure sont tous gratuits. Barkpedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Barkpedia Premium ? » ci-dessous.
+Oui. Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des races et les Anecdotes canines sont tous gratuits. Barkpedia Premium est un abonnement optionnel qui offre davantage. Voir « Qu'est-ce que Barkpedia Premium ? » ci-dessous.
 
 ### Qu'est-ce que Barkpedia Premium ?
 
-Barkpedia Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque vos cinq meilleurs résultats Race sur mesure, avec les pourcentages de correspondance et les jauges de traits, ainsi que des portraits Art IA de votre chien dans six styles : Anime, Royal, Super-héros, Astronaute, Chef cuisinier et Détective. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
+Barkpedia Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque vos cinq meilleurs résultats Race sur mesure, avec les pourcentages de correspondance et les jauges de traits, ainsi que des portraits Art IA de votre chien dans neuf styles : Anime, Chibi, Manga, Ninja, Samouraï, Super-héros, Astronaute, Chef cuisinier et Détective. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
 
 ### Comment gérer, annuler ou restaurer mon abonnement ?
 

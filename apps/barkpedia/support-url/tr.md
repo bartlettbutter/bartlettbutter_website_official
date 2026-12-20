@@ -25,11 +25,11 @@ Temel deneyim için gerekmez. Irk tanımlama, kaydedilen favoriler, ırk arama v
 
 ### Barkpedia gerçekten ücretsiz mi?
 
-Evet. Barkpedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk profilleri, Favoriler, Keşfet, Koleksiyonum, Irk bilgi yarışması, İlginç köpek bilgileri ve en iyi "Yaşam tarzı eşleşmesi" sonucunuz ücretsizdir. Barkpedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Barkpedia Premium nedir?" bölümüne bakın.
+Evet. Barkpedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk profilleri, Favoriler, Keşfet, Koleksiyonum, Irk bilgi yarışması ve İlginç köpek bilgileri ücretsizdir. Barkpedia Premium, daha fazlasını ekleyen isteğe bağlı bir aboneliktir. Aşağıdaki "Barkpedia Premium nedir?" bölümüne bakın.
 
 ### Barkpedia Premium nedir?
 
-Barkpedia Premium; aylık, 6 aylık ve yıllık planları olan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. Uyum yüzdeleri ve özellik göstergeleriyle birlikte ilk beş "Yaşam tarzı eşleşmesi" sonucunuzun tamamının ve köpeğinizin altı stilde YZ Sanatı portrelerinin kilidini açar: Anime, Kraliyet, Süper kahraman, Astronot, Aşçı ve Dedektif. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır. Fiyatlar, abone olmadan önce plan ekranında yerel para biriminizde gösterilir ve ödeme Apple Hesabınızdan tahsil edilir.
+Barkpedia Premium; aylık, 6 aylık ve yıllık planları olan, isteğe bağlı ve otomatik yenilenen bir aboneliktir. Uyum yüzdeleri ve özellik göstergeleriyle birlikte ilk beş "Yaşam tarzı eşleşmesi" sonucunuzun tamamının ve köpeğinizin dokuz stilde YZ Sanatı portrelerinin kilidini açar: Anime, Chibi, Manga, Ninja, Samuray, Süper kahraman, Astronot, Aşçı ve Dedektif. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır. Fiyatlar, abone olmadan önce plan ekranında yerel para biriminizde gösterilir ve ödeme Apple Hesabınızdan tahsil edilir.
 
 ### Aboneliğimi nasıl yönetir, iptal eder veya geri yüklerim?
 

@@ -17,7 +17,7 @@ L'application Barkpedia vous est concédée sous licence, et non vendue, conform
 
 ## Fonctionnalités Gratuites et Premium
 
-Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des races, les Anecdotes canines et votre meilleur résultat Race sur mesure sont gratuits. Barkpedia Premium ajoute vos cinq meilleurs résultats Race sur mesure, avec les pourcentages de correspondance et les jauges de traits, ainsi que des portraits Art IA de votre chien dans six styles : Anime, Royal, Super-héros, Astronaute, Chef cuisinier et Détective. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend les résultats complets de Race sur mesure.
+Barkpedia est gratuit à télécharger, sans publicité et sans compte. Les scans de race, les profils de races, Favoris, Explorer, Ma collection, le Quiz des races et les Anecdotes canines sont gratuits. Barkpedia Premium ajoute vos cinq meilleurs résultats Race sur mesure, avec les pourcentages de correspondance et les jauges de traits, ainsi que des portraits Art IA de votre chien dans neuf styles : Anime, Chibi, Manga, Ninja, Samouraï, Super-héros, Astronaute, Chef cuisinier et Détective. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles ; sur les autres appareils, Premium comprend les résultats complets de Race sur mesure.
 
 ## Abonnements à Renouvellement Automatique
 

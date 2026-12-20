@@ -24,11 +24,11 @@ Not for most of the experience. Breed identification, saved favorites, breed sea
 
 ### Is Barkpedia really free?
 
-Yes. Barkpedia is free to download, with no ads and no account. Breed scans, breed profiles, Favorites, Explore, My Collection, the Breed Quiz, Dog Trivia, and your best Lifestyle Match are all free. Barkpedia Premium is an optional subscription that adds more. See "What is Barkpedia Premium?" below.
+Yes. Barkpedia is free to download, with no ads and no account. Breed scans, breed profiles, Favorites, Explore, My Collection, the Breed Quiz and Dog Trivia are all free. Barkpedia Premium is an optional subscription that adds more. See "What is Barkpedia Premium?" below.
 
 ### What is Barkpedia Premium?
 
-Barkpedia Premium is an optional auto-renewing subscription with monthly, 6-month, and yearly plans. It unlocks all five of your top Lifestyle Match results, with match percentages and trait meters, and AI Art portraits of your dog in six styles: Anime, Royal, Superhero, Astronaut, Chef, and Detective. AI Art uses Apple Intelligence and works only on devices that support it. Prices appear in your local currency on the plan screen before you subscribe, and payment is charged to your Apple Account.
+Barkpedia Premium is an optional auto-renewing subscription with monthly, 6-month, and yearly plans. It unlocks all five of your top Lifestyle Match results, with match percentages and trait meters, and AI Art portraits of your dog in nine styles: Anime, Chibi, Manga, Ninja, Samurai, Superhero, Astronaut, Chef, and Detective. AI Art uses Apple Intelligence and works only on devices that support it. Prices appear in your local currency on the plan screen before you subscribe, and payment is charged to your Apple Account.
 
 ### How do I manage, cancel, or restore my subscription?
 

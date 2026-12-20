@@ -16,7 +16,7 @@ Barkpedia is licensed to you, not sold, under Apple's [Licensed Application End 
 
 ## Free and Premium Features
 
-Barkpedia is free to download, with no ads and no account. Breed scans, breed profiles, Favorites, Explore, My Collection, the Breed Quiz, Dog Trivia, and your best Lifestyle Match are free. Barkpedia Premium adds all five of your top Lifestyle Match results, with match percentages and trait meters, and AI Art portraits of your dog in six styles: Anime, Royal, Superhero, Astronaut, Chef, and Detective. AI Art is made with Apple Intelligence and works only on devices that support it; on other devices, Premium includes the full Lifestyle Match results.
+Barkpedia is free to download, with no ads and no account. Breed scans, breed profiles, Favorites, Explore, My Collection, the Breed Quiz and Dog Trivia are free. Barkpedia Premium adds all five of your top Lifestyle Match results, with match percentages and trait meters, and AI Art portraits of your dog in nine styles: Anime, Chibi, Manga, Ninja, Samurai, Superhero, Astronaut, Chef, and Detective. AI Art is made with Apple Intelligence and works only on devices that support it; on other devices, Premium includes the full Lifestyle Match results.
 
 ## Auto-Renewable Subscriptions
 

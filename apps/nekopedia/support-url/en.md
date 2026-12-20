@@ -28,7 +28,7 @@ Yes. Nekopedia is free to download, with no ads and no account. Breed scans, bre
 
 ### What is Nekopedia Premium?
 
-Nekopedia Premium is an optional auto-renewing subscription with monthly, 6-month, and yearly plans. It unlocks Lifestyle Match, which answers 10 quick questions with the five breeds that best fit your home, and AI Art portraits of your cat in six styles. AI Art uses Apple Intelligence and works only on devices that support it. Prices appear in your local currency on the plan screen before you subscribe, and payment is charged to your Apple Account.
+Nekopedia Premium is an optional auto-renewing subscription with monthly, 6-month, and yearly plans. It unlocks Lifestyle Match, which answers 10 quick questions with the five breeds that best fit your home, and AI Art portraits of your cat in nine styles. AI Art uses Apple Intelligence and works only on devices that support it. Prices appear in your local currency on the plan screen before you subscribe, and payment is charged to your Apple Account.
 
 ### How do I manage, cancel, or restore my subscription?
 

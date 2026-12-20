@@ -17,7 +17,7 @@ Nekopedia依據Apple的[《授權應用程式終端使用者授權協議》](htt
 
 ## 免費與Premium功能
 
-Nekopedia可免費下載，沒有廣告，也無需帳戶。品種掃描、品種詳情、收藏、探索、我的圖鑑、看圖測驗和貓咪趣聞均免費。Nekopedia Premium增加生活風格配對和AI藝術：生活風格配對只需回答10個簡短問題，即可為您找出最適合您居家環境的五個品種；AI藝術可為您的貓咪創作六種風格的肖像。AI藝術使用Apple Intelligence建立，僅可在支援Apple Intelligence的裝置上使用；在其他裝置上，Premium包含生活風格配對。
+Nekopedia可免費下載，沒有廣告，也無需帳戶。品種掃描、品種詳情、收藏、探索、我的圖鑑、看圖測驗和貓咪趣聞均免費。Nekopedia Premium增加生活風格配對和AI藝術：生活風格配對只需回答10個簡短問題，即可為您找出最適合您居家環境的五個品種；AI藝術可為您的貓咪創作九種風格的肖像。AI藝術使用Apple Intelligence建立，僅可在支援Apple Intelligence的裝置上使用；在其他裝置上，Premium包含生活風格配對。
 
 ## 自動續訂訂閱
 

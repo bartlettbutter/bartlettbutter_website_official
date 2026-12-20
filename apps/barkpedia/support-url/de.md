@@ -25,11 +25,11 @@ Nicht für den Großteil des Erlebnisses. Rassenerkennung, gespeicherte Favorite
 
 ### Ist Barkpedia wirklich kostenlos?
 
-Ja. Barkpedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassenprofile, Favoriten, Entdecken, Meine Sammlung, das Rassen-Quiz, Hunde-Wissen und dein bestes Lebensstil-Match-Ergebnis sind kostenlos. Barkpedia Premium ist ein optionales Abonnement, das noch mehr bietet. Siehe „Was ist Barkpedia Premium?" weiter unten.
+Ja. Barkpedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassenscans, Rassenprofile, Favoriten, Entdecken, Meine Sammlung, das Rassen-Quiz und Hunde-Wissen sind kostenlos. Barkpedia Premium ist ein optionales Abonnement, das noch mehr bietet. Siehe „Was ist Barkpedia Premium?" weiter unten.
 
 ### Was ist Barkpedia Premium?
 
-Barkpedia Premium ist ein optionales, automatisch verlängertes Abonnement mit monatlichem, 6-monatigem und jährlichem Tarif. Es schaltet alle fünf deiner besten Lebensstil-Match-Ergebnisse frei, mit Übereinstimmung in Prozent und Eigenschaftsbalken, sowie KI-Kunst-Porträts deines Hundes in sechs Stilen: Anime, Königlich, Superheld, Astronaut, Chefkoch und Detektiv. KI-Kunst nutzt Apple Intelligence und funktioniert nur auf Geräten, die dies unterstützen. Die Preise werden dir vor dem Abschluss auf dem Planbildschirm in deiner Landeswährung angezeigt, und die Zahlung wird deinem Apple Account belastet.
+Barkpedia Premium ist ein optionales, automatisch verlängertes Abonnement mit monatlichem, 6-monatigem und jährlichem Tarif. Es schaltet alle fünf deiner besten Lebensstil-Match-Ergebnisse frei, mit Übereinstimmung in Prozent und Eigenschaftsbalken, sowie KI-Kunst-Porträts deines Hundes in neun Stilen: Anime, Chibi, Manga, Ninja, Samurai, Superheld, Astronaut, Chefkoch und Detektiv. KI-Kunst nutzt Apple Intelligence und funktioniert nur auf Geräten, die dies unterstützen. Die Preise werden dir vor dem Abschluss auf dem Planbildschirm in deiner Landeswährung angezeigt, und die Zahlung wird deinem Apple Account belastet.
 
 ### Wie verwalte, kündige oder stelle ich mein Abonnement wieder her?
 

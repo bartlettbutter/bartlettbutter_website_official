@@ -29,7 +29,7 @@ Ja. Nekopedia ist kostenlos herunterzuladen, ohne Werbung und ohne Konto. Rassen
 
 ### Was ist Nekopedia Premium?
 
-Nekopedia Premium ist ein optionales, automatisch verlängertes Abonnement mit monatlichem, 6-monatigem und jährlichem Tarif. Es schaltet Lifestyle-Match frei, das anhand von 10 kurzen Fragen die fünf Rassen ermittelt, die am besten zu deinem Zuhause passen, sowie KI-Kunst-Porträts deiner Katze in sechs Stilen. KI-Kunst nutzt Apple Intelligence und funktioniert nur auf Geräten, die dies unterstützen. Die Preise werden dir vor dem Abschluss auf dem Planbildschirm in deiner Landeswährung angezeigt, und die Zahlung wird deinem Apple Account belastet.
+Nekopedia Premium ist ein optionales, automatisch verlängertes Abonnement mit monatlichem, 6-monatigem und jährlichem Tarif. Es schaltet Lifestyle-Match frei, das anhand von 10 kurzen Fragen die fünf Rassen ermittelt, die am besten zu deinem Zuhause passen, sowie KI-Kunst-Porträts deiner Katze in neun Stilen. KI-Kunst nutzt Apple Intelligence und funktioniert nur auf Geräten, die dies unterstützen. Die Preise werden dir vor dem Abschluss auf dem Planbildschirm in deiner Landeswährung angezeigt, und die Zahlung wird deinem Apple Account belastet.
 
 ### Wie verwalte, kündige oder stelle ich mein Abonnement wieder her?
 

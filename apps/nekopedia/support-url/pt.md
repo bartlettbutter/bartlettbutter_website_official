@@ -29,7 +29,7 @@ Sim. O Nekopedia é gratuito para baixar, sem anúncios e sem conta. Os escaneam
 
 ### O que é o Nekopedia Premium?
 
-O Nekopedia Premium é uma assinatura opcional de renovação automática com planos mensal, semestral e anual. Ele desbloqueia a Afinidade de estilo de vida, que, a partir de 10 perguntas rápidas, mostra as cinco raças que melhor combinam com a sua casa, e retratos em Arte IA do seu gato em seis estilos. A Arte IA usa a Apple Intelligence e só funciona nos dispositivos compatíveis. Os preços aparecem na sua moeda local na tela de planos antes de você assinar, e o pagamento é cobrado na sua Conta Apple.
+O Nekopedia Premium é uma assinatura opcional de renovação automática com planos mensal, semestral e anual. Ele desbloqueia a Afinidade de estilo de vida, que, a partir de 10 perguntas rápidas, mostra as cinco raças que melhor combinam com a sua casa, e retratos em Arte IA do seu gato em nove estilos. A Arte IA usa a Apple Intelligence e só funciona nos dispositivos compatíveis. Os preços aparecem na sua moeda local na tela de planos antes de você assinar, e o pagamento é cobrado na sua Conta Apple.
 
 ### Como gerencio, cancelo ou restauro minha assinatura?
 

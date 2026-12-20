@@ -17,7 +17,7 @@ Nekopedia size satılmaz; Apple'ın [Lisanslı Uygulama Son Kullanıcı Lisans S
 
 ## Ücretsiz ve Premium Özellikler
 
-Nekopedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk ayrıntıları, Favoriler, Keşfet, Koleksiyonum, Fotoğraf Testi ve Kedi Bilgileri ücretsizdir. Nekopedia Premium; 10 kısa soruya verdiğiniz yanıtlara göre evinize en uygun beş ırkı sunan Yaşam Tarzı Eşleşmesi'ni ve kedinizin altı stilde YZ Sanatı portrelerini ekler. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır; diğer cihazlarda Premium, Yaşam Tarzı Eşleşmesi'ni içerir.
+Nekopedia'yı indirmek ücretsizdir; reklam ve hesap yoktur. Irk taramaları, ırk ayrıntıları, Favoriler, Keşfet, Koleksiyonum, Fotoğraf Testi ve Kedi Bilgileri ücretsizdir. Nekopedia Premium; 10 kısa soruya verdiğiniz yanıtlara göre evinize en uygun beş ırkı sunan Yaşam Tarzı Eşleşmesi'ni ve kedinizin dokuz stilde YZ Sanatı portrelerini ekler. YZ Sanatı, Apple Intelligence ile oluşturulur ve yalnızca bunu destekleyen cihazlarda çalışır; diğer cihazlarda Premium, Yaşam Tarzı Eşleşmesi'ni içerir.
 
 ## Otomatik Yenilenen Abonelikler
 

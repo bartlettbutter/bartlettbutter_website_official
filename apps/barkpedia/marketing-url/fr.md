@@ -188,7 +188,7 @@ Prenez une photo de n'importe quel chien et Barkpedia nomme la race, puis dévoi
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Gratuit pour commencer</span>
       <h3 class="marketing-price-summary">Les scans, les profils et les jeux sont gratuits.</h3>
-      <p>Identifiez des races, lisez des profils complets, enregistrez des favoris, explorez la carte, jouez aux deux jeux et découvrez votre meilleur résultat Race sur mesure sans compte. Art IA et les cinq résultats Race sur mesure font partie de Barkpedia Premium, proposé en option.</p>
+      <p>Identifiez des races, lisez des profils complets, enregistrez des favoris, explorez la carte et jouez aux deux jeux sans compte. Art IA et Race sur mesure font partie de Barkpedia Premium, proposé en option.</p>
       <p class="marketing-price-note">Premium est un abonnement à renouvellement automatique avec des formules annuelle, de 6 mois et mensuelle, géré via votre compte Apple. Pour iPhone et iPad sous iOS 18.0 ou version ultérieure.</p>
     </article>
     <article class="marketing-price-card">

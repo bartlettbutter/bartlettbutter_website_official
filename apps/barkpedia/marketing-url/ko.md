@@ -188,7 +188,7 @@ redirect_from:
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">무료로 시작</span>
       <h3 class="marketing-price-summary">스캔, 프로필, 게임은 무료입니다.</h3>
-      <p>계정 없이 품종을 식별하고, 전체 프로필을 읽고, 즐겨찾기를 저장하고, 지도를 탐색하고, 두 게임을 모두 즐기고, 가장 잘 맞는 라이프스타일 매칭 결과를 확인하세요. AI 아트와 라이프스타일 매칭 결과 5개 전체는 선택형 Barkpedia 프리미엄에 포함됩니다.</p>
+      <p>계정 없이 품종을 식별하고, 전체 프로필을 읽고, 즐겨찾기를 저장하고, 지도를 탐색하고, 두 게임을 모두 즐길 수 있습니다. AI 아트와 라이프스타일 매칭은 선택형 Barkpedia 프리미엄에 포함됩니다.</p>
       <p class="marketing-price-note">프리미엄은 연간, 6개월, 월간 플랜을 갖춘 자동 갱신 구독이며 Apple 계정을 통해 관리됩니다. iOS 18.0 이상의 iPhone 및 iPad와 호환됩니다.</p>
     </article>
     <article class="marketing-price-card">

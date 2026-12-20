@@ -188,7 +188,7 @@ Herhangi bir köpeğin fotoğrafını çekin; Barkpedia ırkı adlandırsın ve 
     <article class="marketing-price-card is-featured">
       <span class="marketing-price-tier">Ücretsiz başlayın</span>
       <h3 class="marketing-price-summary">Taramalar, profiller ve oyunlar ücretsizdir.</h3>
-      <p>Hesap olmadan ırkları tanımlayın, tam profilleri okuyun, favorileri kaydedin, haritayı keşfedin, her iki oyunu da oynayın ve en iyi "Yaşam tarzı eşleşmesi" sonucunuzu görün. YZ Sanatı ve beş "Yaşam tarzı eşleşmesi" sonucunun tamamı, isteğe bağlı Barkpedia Premium'un bir parçasıdır.</p>
+      <p>Hesap olmadan ırkları tanımlayın, tam profilleri okuyun, favorileri kaydedin, haritayı keşfedin ve her iki oyunu da oynayın. YZ Sanatı ve "Yaşam tarzı eşleşmesi", isteğe bağlı Barkpedia Premium'un bir parçasıdır.</p>
       <p class="marketing-price-note">Premium; yıllık, 6 aylık ve aylık planlarla otomatik yenilenen bir aboneliktir ve Apple Hesabınız üzerinden yönetilir. iOS 18.0 veya sonrasında iPhone ve iPad için.</p>
     </article>
     <article class="marketing-price-card">

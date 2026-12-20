@@ -29,7 +29,7 @@ Oui. Nekopedia est gratuit à télécharger, sans publicité et sans compte. Les
 
 ### Qu'est-ce que Nekopedia Premium ?
 
-Nekopedia Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque Compatibilité mode de vie, qui, à partir de 10 questions rapides, vous indique les cinq races les mieux adaptées à votre foyer, ainsi que des portraits Art IA de votre chat dans six styles. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
+Nekopedia Premium est un abonnement optionnel à renouvellement automatique, proposé en formules mensuelle, semestrielle et annuelle. Il débloque Compatibilité mode de vie, qui, à partir de 10 questions rapides, vous indique les cinq races les mieux adaptées à votre foyer, ainsi que des portraits Art IA de votre chat dans neuf styles. Art IA repose sur Apple Intelligence et ne fonctionne que sur les appareils compatibles. Les prix s'affichent dans votre devise locale sur l'écran des formules avant de vous abonner, et le paiement est débité de votre compte Apple.
 
 ### Comment gérer, annuler ou restaurer mon abonnement ?
 
